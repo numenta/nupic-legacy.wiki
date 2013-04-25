@@ -1,0 +1,3 @@
+We are in the process of open-sourcing Numenta's core algorithms, which we're calling the Numenta Platform for Intelligent Computing (NuPIC). As events develop over the next few months, you'll find updates at http://numenta.org.
+
+Scott and I will start willing out this wiki once we've finally gotten the NuPIC codebase extracted from our [Grok](https://numenta.com/product.html) engine code. Scott's hard at work on this right now. Seriously... _right now_.
