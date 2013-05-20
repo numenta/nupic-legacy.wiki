@@ -60,7 +60,7 @@ Contributors should review NuPIC's [Contribution Standards](https://github.com/n
 We expect our community to self-regulating in a friendly, cooperative, and collaborative manner. We are all here to learn from one another, and disrespectful conduct is unnecessary and unacceptable.
 
 ## 5. Decision making process
-Technical discussions are conducted on GitHub, the bug tracker, and the Contributor Mailing List. The Forum should mainly be used for technical support. Occasionally, sensitive discussions may occur on the private Reviewers' Mailing List.
+Technical discussions are conducted on GitHub, the bug tracker, and the Contributor Mailing List. Occasionally, sensitive discussions may occur on the private Reviewers' Mailing List.
 
 In order to ensure that the project is not bogged down by endless discussion and continual voting, the project operates a policy of lazy consensus. This allows the majority of decisions to be made without resorting to a formal vote.
 
