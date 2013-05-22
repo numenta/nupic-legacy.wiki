@@ -1,3 +1,9 @@
+***
+
+> WORKING DRAFT
+
+***
+
 This tutorial explains Numenta's branching strategy and developer workflow for making and submitting contributions to the project.
 
 This tutorial assumes you already have Git installed and working. Also be sure to [sign our Contributor License](http://numenta.org/licenses/cl/), if you haven't already, before you contribute. 
