@@ -17,7 +17,7 @@ Development happens on five main branches. The following describes what each of 
 
   * `dev-master` : Current working branches containing code that **has not** been through the CI process. Developers check their changes in to this integration branch for the automated testing system to validate. Once they are validated, the code is merged into `master`.
 
-## Initial Setup
+## Initial Setup (for non-committers)
 
    1. Fork the project on GitHub (http://www.github.com/numenta/nupic).
    1. Clone the fork to your local environment for development.
