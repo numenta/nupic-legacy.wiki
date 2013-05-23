@@ -8,19 +8,28 @@ This tutorial explains Numenta's branching strategy and developer workflow for m
 
 This tutorial assumes you already have Git installed and working. Also be sure to [sign our Contributor License](http://numenta.org/licenses/cl/), if you haven't already, before you contribute. 
 
-
 ## Branch Information
 
-Development happens on five main branches. The following describes what each of these code branches represents:
+Development happens on two main branches. The following describes what each of these code branches represents:
 
   * `master`: (Read-only) Do not commit directly into this branch. *All code in this branch has built and fully passed all unit tests and should be stable.*
 
   * `dev-master` : Current working branches containing code that **has not** been through the CI process. Developers check their changes in to this integration branch for the automated testing system to validate. Once they are validated, the code is merged into `master`.
 
+## Git Pull Request Model
+
+We follow a simplified version of Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+
+![Our git branching model](http://numenta.org/images/wiki/git-branch-model.jpg)
+
+The main difference between our model and Vincent's is that we don't currently deal with release branches. These will potentially be added in the future as this project matures.
+
 ## Initial Setup (for non-committers)
 
    1. Fork the project on GitHub (http://www.github.com/numenta/nupic).
    1. Clone the fork to your local environment for development.
+
+> Note: If you are already a committer, you don't have to fork the repository. You can simply create a remote feature branch on the main repo.
 
 ## Do Good Stuff
 
