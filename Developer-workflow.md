@@ -18,11 +18,23 @@ Development happens on two main branches. The following describes what each of t
 
 ## Git Pull Request Model
 
-We follow a simplified version of Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+We follow a simplified version of Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). The main difference between our model and Vincent's is that we don't currently deal with release branches. These will potentially be added in the future as this project matures.
+
+#### Successful Merge
+
+If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), all tests should pass locally. The reviewer should attempt to run tests on a local checkout of the feature branch if suspicious of the changes. If everything passes, documentation is provided, and there are no breaking changes, the reviewer will approve the pull request and merge into the `dev-master` branch for the Continuous Integration (CI) system to take over and run the entire automated test suite.
 
 ![Our git branching model](http://numenta.org/images/wiki/git-branch-model.jpg)
 
-The main difference between our model and Vincent's is that we don't currently deal with release branches. These will potentially be added in the future as this project matures.
+Once the CI process builds and runs all tests (and they pass!), the changes on `dev-master` will be merged into the `master` branch.
+
+#### Unsuccessful Merge
+
+Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the continuous integration process fails, we can't merge. At this point, the CI system sends out notifications to anyone involved in the feature branch, including contributors and reviewers.
+
+![git branch model when CI process fails](http://numenta.org/images/wiki/git-branch-model-failure.jpg)
+
+At this point, the main priority for everyone is to fix the problem and get `dev-master` back into a green state. 
 
 ## Initial Setup (for non-committers)
 
