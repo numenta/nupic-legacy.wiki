@@ -31,10 +31,10 @@ We follow a simplified version of Vincent Driessen's [git branching model](http:
 
    1. Create a feature branch to house atomic code changes.
    1. Satisfy the contribution requirements (see [NuPIC Contribution Standards](https://github.com/numenta/nupic/wiki/Contribution-Standards)).
-   1. Push changes to your fork.
-   1. Submit a pull request from your fork to the `dev-master` branch for review.
+   1. Push changes to your fork (or remote branch).
+   1. Submit a pull request from your fork or branch to the `dev-master` branch for review.
    1. Incorporate community feedback.
-   1. Push changes to your fork -- the pull request will automatically update.
+   1. Push changes to your fork/branch -- the pull request will automatically update.
    1. Repeat if necessary.
 
 All changes should continue to be made on the feature branch; that way the pull request you submit will automatically update to include them. Make sure to keep the feature branch updated with the latest changes from master, so that they don't diverge during your development process.
