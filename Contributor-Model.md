@@ -103,6 +103,10 @@ In summary:
    * Those who don't agree with the proposal should vote “-1” and offer a counter-proposal.
    * Those who agree should vote “+1”; it is hoped they will actively assist in implementing the proposal.
 
+
+<div class="warning">
+
+
 ### 5.3. Types of approval
 Different actions require different types of approval, ranging from lazy consensus to a majority decision by the Reviewers. These are summarised in the table below. The section after the table describes which type of approval should be used in common situations.
 
@@ -184,6 +188,8 @@ Every effort is made to allow the majority of decisions to be taken through disc
 <td>Unanimous consensus of the Reviewer community</td>
 </tr>	
 </table>	
+
+</div>
 
 ## 6. Conclusion
 _This project is your project._ The point of this document is to grow the project by enabling, facilitating, and securing contributions in a manner that satisfies everyone. Let us know through the [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) if you have any comments!
