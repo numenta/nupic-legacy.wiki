@@ -33,7 +33,7 @@ Committers are community members who have shown that they are committed to the c
 
 While committership indicates a valued member of the community who has demonstrated a healthy respect for the project's aims and objectives, their work continues to be reviewed by Reviewers (see below) before acceptance in an official release.
 
-To become a Committer, one must have shown a willingness and ability to participate in the project as a team player. Typically, a potential Committer will need to show that they have an understanding of and alignment with the project, its objectives, and its strategy. They will also have provided valuable contributions to the project over a period of time <span class="warning">and, specifically, a minimum of *10* qualifying pull requests. What's a qualifying pull request? One that carries significant technical weight and requires little effort to accept because it’s well documented and tested</span>.
+To become a Committer, one must have shown a willingness and ability to participate in the project as a team player. Typically, a potential Committer will need to show that they have an understanding of and alignment with the project, its objectives, and its strategy. They will also have provided valuable contributions to the project over a period of time.
 
 New Committers can be nominated by any existing Committer. Once they have been nominated, there will be a vote by the Reviewers (see below). Committer voting is one of the few activities that takes place on the project's private management list. Once the vote has been held, the aggregated voting results are published on the NuPIC Mailing List. The nominee is entitled to request an explanation of any 'no' votes against them, regardless of the outcome of the vote. This explanation will be provided by the Reviewers (see below) and will be anonymous and constructive in nature.
 
@@ -47,7 +47,7 @@ Reviewers are individuals identified as "project admins" for the project on GitH
 
 Reviewers' contributions can be reviewed by other Reviewers, but this is not explicitly required. Reviewers do not have significant authority over other members of the community, although it is the Reviewers that vote on new Committers. They also make decisions when community consensus cannot be reached. In addition, the Reviewers have access to the project's private Reviewers' Mailing List and its archives. This list is used for sensitive issues, such as votes for new Committers and legal matters that cannot be discussed in public. It is never used for project management, planning, or discussion of technical matters.
 
-A Committer is invited to become a Reviewer by existing Reviewers. <span class="warning">An existing Committer may considered for Reviewer status only after they have submitted *50* qualifying pull requests of technical significance that have been accepted without significant rework into the project.</span> A nomination will result in discussion and then a vote by the existing Reviewers.
+A Committer is invited to become a Reviewer by existing Reviewers. A nomination will result in discussion and then a vote by the existing Reviewers.
 
 ## 3. Support
 All participants in the community are encouraged to provide support for new Users as a way of growing the community. Those seeking support should recognize that all support activity within the project is voluntary and is therefore provided as and when time allows. A User requiring guaranteed response times or results should therefore seek to purchase a support contract from a community member. However, for those willing to engage with the project on its own terms, and willing to help support other users, the community support channels are ideal.
@@ -103,93 +103,6 @@ In summary:
    * Those who don't agree with the proposal should vote “-1” and offer a counter-proposal.
    * Those who agree should vote “+1”; it is hoped they will actively assist in implementing the proposal.
 
-
-<div class="warning">
-
-
-### 5.3. Types of approval
-Different actions require different types of approval, ranging from lazy consensus to a majority decision by the Reviewers. These are summarised in the table below. The section after the table describes which type of approval should be used in common situations.
-
-<table>
-<tr>
-<td>Type</td>
-<td>Description</td>	
-<td>Duration</td>
-</tr>
-<tr>
-<td>Lazy consensus</td>
-<td>An action with lazy consensus is implicitly allowed unless a binding -1 vote is received.</td>
-<td>72 hours (excluding weekends and holidays)</td>
-</tr>
-<tr>
-<td>Lazy majority</td>
-<td>A lazy majority vote requires more binding +1 votes than binding -1 votes.</td>
-<td>72 hours (excluding weekends and holidays)</td>
-</tr>
-<tr>
-<td>Consensus approval</td>
-<td>Consensus approval requires three binding +1 votes and no binding -1 votes.</td>
-<td>72 hours (excluding weekends and holidays)</td>
-</tr>
-<tr>
-<td>Unanimous consensus</td>
-<td>All of the binding votes that are cast are to be +1 and there can be no binding vetoes (-1).</td>
-<td>120 hours (excluding weekends and holidays)</td>
-</tr>
-<tr>
-<td>2/3 majority</td>
-<td>Some strategic actions require a 2/3 majority of Reviewers; in addition, 2/3 of the binding votes cast must be +1. Such actions typically affect the foundation of the project (e.g., adopting a new codebase to replace an existing product).</td>
-<td>120 hours (excluding weekends and holidays)</td>
-</tr>
-</table>	
-
-### 5.4. When is a vote required?
-Every effort is made to allow the majority of decisions to be taken through discussion and lazy consensus. That is, simply stating one’s intentions is assumed to be enough to proceed, unless an objection is raised. However, some activities require a more formal approval process in order to ensure fully transparent decision making. The table below describes some of the actions that will require a vote. It also identifies which type of vote should be called.
-
-<table>
-<tr>
-<td>Action</td>
-<td>Description</td>
-<td>Approval type</td>
-</tr>
-<tr>
-<td>Documentation or tests</td>
-<td>Fixing typos, adding unit tests.</td>
-<td>None required, unless at the request of the submitter</td>
-</tr>	
-<tr>
-<td>Code change</td>
-<td>Pull request or other code-related proposal</td>
-<td>Lazy consensus, or explicit approval with waiver of the waiting period by a Reviewer</td>
-</tr>	
-<tr>
-<td>Architectural change</td>
-<td>Major change with large impact</td>
-<td>2/3 majority of the Reviewers</td>
-</tr>	
-<tr>
-<td>New Committer</td>
-<td>A new Committer has been proposed.</td>
-<td>Consensus approval of the Reviewers</td>
-</tr>	
-<tr>
-<td>New Reviewer</td>
-<td>A new Reviewer has been proposed.</td>
-<td>Consensus approval of the Reviewers</td>
-</tr>		
-<tr>
-<td>Committer removal</td>
-<td>When removal of commit privileges is sought.</td>
-<td>Unanimous consensus of the Reviewers</td>
-</tr>	
-<tr>
-<td>Reviewer removal</td>
-<td>When removal of Reviewer membership is sought.</td>
-<td>Unanimous consensus of the Reviewer community</td>
-</tr>	
-</table>	
-
-</div>
 
 ## 6. Conclusion
 _This project is your project._ The point of this document is to grow the project by enabling, facilitating, and securing contributions in a manner that satisfies everyone. Let us know through the [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) if you have any comments!
