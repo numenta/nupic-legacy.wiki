@@ -119,3 +119,33 @@ Data structures related to inference elements are located in **opfutils.py**.
 
 For reasons unknown and poorly explained, the OPF handles different data types for inferences differently. This helps with the automation of handling new inference types, but can be confusing.
 
+#### Mapping Inferences to Input Values
+
+In order to compute metrics and write output, the OPF needs to know which input values (i.e. attributes of SensorInput) correspond to each inference element. This mapping between inputs and outputs are defined in InferenceElement.\_\_inferenceInputMap. By specifying this mapping here, the same logic can be used both for writing to output and computing metrics
+
+￼￼Below is an example.
+
+    class InferenceElement(...):
+
+    ...
+
+        _inferenceInputMap = {
+            "prediction": "dataRow",
+            "encodings": "dataEncodings",
+            "classification": "category",
+            "multiStepPredictions": "dataRow"
+        }
+
+> Snippet 1: Mapping inferences to input
+
+In this example, we can see that the “_prediction_” inference element is associated with SensorInput.dataRow, and the “_classification_” inference element is associated with SensorInput.category.
+
+This association is used to compute metrics and to determine which parts of the input to write to output. For example, to compute error, the value of “_prediction_” will be compared to the value of SensorInput.dataRow, and the value of “_classification_” will be compared to value of SensorInput.category
+
+> Figure 3: Inference Elements
+
+When a new inference element is added, an entry needs to be added in this map to connect it with input.
+
+For example, if we add a new inferenceElement InferenceElement.foo, which corresponds to dataRow (i.e. the groundTruth value for foo will be contained in dataRow), you will need to add an entry:
+
+    {InferenceElement.foo : "dataRow"}
