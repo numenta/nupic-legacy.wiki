@@ -220,3 +220,43 @@ and storing the relevant information here.
     - Returns a dictionary with the metric value and any auxillary information. The
 metric's value is stored under the key 'value' (confusing, right?) 
         - Ex. { 'value': 10.3, 'numIterations': 1003}
+
+## Output
+
+Types: Different inference value types are handled differently. The OPF distinguishes between 3 types: lists, dicts, and other. Lists are assumed to be associated with the model's getFieldInfo() output. An individual element is always output as a string, no matter it's actual type. Dicts are the most general, and separate columns are created for each key. Each entry in a dictionary is output as a string, no matter its type.
+
+#### Outputting Inferences
+- type inference on inference values
+- writing to a file (re: column creation)
+- writing to a db
+- Types
+
+#### InferenceTypes
+Each model instance holds and InferenceType, which defines what "type" of predictions this model makes. In essence, and inferenceType indicates to the Model which set of inferenceElements should be produced.
+
+-------------------------------------
+
+### Experiment Descriptions
+
+Config vs. Control dictionaries Deferred Dictionary Reading
+- 3 Responsibilities o Models
+    - Metrics
+    - Output
+- Concepts
+    - ModelResult object
+        - Raw vs. Sensor Input
+        - Inferences and dataTypes
+        - Metrics
+    - InferenceType
+￼    - InferenceElements
+        - Input element mappings
+        - How time shifting works 
+        - Output:
+            - PredictionWriter interface 
+            - Writing to a file
+                - Columns
+            - Writing to database
+    - Metrics
+        - Metric specs
+        - Writing metrics
+- Description.py
