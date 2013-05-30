@@ -172,3 +172,51 @@ Because OPF Models make predictions about the future, the OPF needs to line up i
       return 0
 
 > Snippet 2: The getTemporalDelay() method defines how inferences are shifted
+
+The **InferenceElement** class defines the **getTemporalDelay()** method, which specifies how much a given inference element needs to be shifted in time. For dictionaries, an optional key argument is supplied, each entry in the dictionary can be shifted by a different amount.
+
+This shifting applies to both csv output and metrics calculation. Each inference element in a ModelResult is shifted independently of the other inference elements, so you can have inferences about multiple points in the future all contained in a single ModelResult.
+
+Below is an example of how this shifting occurs to compute errors:
+
+> Figure 4: Shifting
+
+## Metrics
+
+The 2nd responsibility of the OPF is to compute metrics on a model's output. Typically, this is some form of error metric, but in truth it can be any kind of score computed from the information in the input record and the output inferences. Metric calculations are handled by the PredictionMetricManager, which is instantiated with a series of MetricSpec objects (see below). The MetricsManager also handles shifting all the inferences appropriately before they are fed into their respective metrics modules
+
+### Metric Specs
+
+A metric calculation is specified by creating a MetricSpec object. This is a container object that contains 4 fields:
+
+- inferenceElement
+- metric
+- field (optional)
+- params (optional)
+
+Here is an example MetricSpec:
+
+    MetricSpec(  inferenceElement=InferenceElement.multiStepBest, 
+                 metric="aae", 
+                 field="foo",
+                 params = {"window" : 200 } )
+
+This means that we are calculating the average absolute error ("aae") on the multiStepBest inference element, for the entry that corresponds to the field "foo", and with an optional parameter "window" set to 200.
+
+### MetricLabels
+
+Metrics need to be able to be uniquely identified, so that the experiment can indicate which metric should be optimized and which should be written to output. To this end, metric specs can return a "metric label", which is a "human readable" (barely) string that contains all the information to uniquely identify the metric. The metric label for the above metric spec would be:
+
+    "multiStepBest:aae:window=200:field=foo"
+
+### Metrics Calculation Modules (metrics.py)
+
+The modules that actually calculate metrics are located in metrics.py. They all inherit the abstact base class Metric, and they must define the following methods.
+
+- **addInstance( prediction, groundTruth, record)**: This is the method where a new inference-groundTruth pair is passed to the metric. Additionally, the raw input record is
+also passed to the metric calculator. The module is responsible for calculating the metric
+and storing the relevant information here.
+- **getMetric()**
+  - Returns a dictionary with the metric value and any auxillary information. The
+metric's value is stored under the key 'value' (confusing, right?) 
+    - Ex. { 'value': 10.3, 'numIterations': 1003}
