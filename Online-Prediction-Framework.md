@@ -217,6 +217,6 @@ The modules that actually calculate metrics are located in metrics.py. They all 
 also passed to the metric calculator. The module is responsible for calculating the metric
 and storing the relevant information here.
 - **getMetric()**
-  - Returns a dictionary with the metric value and any auxillary information. The
+    - Returns a dictionary with the metric value and any auxillary information. The
 metric's value is stored under the key 'value' (confusing, right?) 
-    - Ex. { 'value': 10.3, 'numIterations': 1003}
+        - Ex. { 'value': 10.3, 'numIterations': 1003}
