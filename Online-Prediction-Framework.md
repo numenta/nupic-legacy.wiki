@@ -149,3 +149,26 @@ When a new inference element is added, an entry needs to be added in this map to
 For example, if we add a new inferenceElement InferenceElement.foo, which corresponds to dataRow (i.e. the groundTruth value for foo will be contained in dataRow), you will need to add an entry:
 
     {InferenceElement.foo : "dataRow"}
+
+#### Shifting Inferences
+
+Because OPF Models make predictions about the future, the OPF needs to line up inferences with their respective ground truth values so that it can compute metrics and write results appropriately. For example, InferenceElement.prediction is a prediction about the next record. In order to compute error metrics, this inference needs to be shifted one record forward in time to be compared with its corresponding ground-truth record.
+
+    def getTemporalDelay(inferenceElement, key=None):
+      
+      if inferenceElement in (InferenceElement.prediction,
+                              InferenceElement.encodings):
+        return 1
+      
+      if inferenceElement in (InferenceElement.anomalyScore,
+                              InferenceElement.classification,
+                              InferenceElement.classConfidences):
+        return 0
+      
+      if inferenceElement in (InferenceElement.multiStepPredictions,
+                              InferenceElement.multiStepBestPredictions):
+        return int(key)
+      
+      return 0
+
+> Snippet 2: The getTemporalDelay() method defines how inferences are shifted
