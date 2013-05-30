@@ -87,4 +87,35 @@ It also provides the following functionality, common to all models:
 Certain field types need to be converted into primitive input types. For example, datetime types are converted to 2 integer values, timeOfDay and dayOfWeek. In the OPF, this process is called **translation**. Generally, all models will have a translation step. Conceptually, translation produces two parallel lists (for performance reasons): A list of field metadata, and a list of translated field values. In practice, the first list is constant, so it can be pre-computed and stored in the model. This is the return value of **getFieldInfo()**.
 
 #### Encoding
-Additionally, for some model types (such as the CLA model), the translated inputs are quantized (put into buckets) and converted into binary vector representation. This process is called **encoding**. Most models may not need to encode the input (or, more likely, they will just need to quantize the input).
+Additionally, for some model types (such as the CLA model), the translated inputs are quantized (put into buckets) and converted into binary vector representation. This process is called **_encoding_**. Most models may not need to encode the input (or, more likely, they will just need to quantize the input).
+
+### Model Output: The ModelResult Object
+
+The ModelResult object is the main data container in the OPF. When a record is fed to a model, it instantiates a new ModelResult instance, which contains model input and inferences, and is shuttled around to the various OPF modules. Below is a description of each of the ModelResult attributes. They default to **None** when the ModelResult is instantiated, and must be populated by the Model object.
+
+- **rawInput**: This is the exact record that is fed into the model. It is a dictionary-like object where the keys are the input field names, and the values are input values of the fields. All the input values maintain their original types.
+- **sensorInput**: The tranlated input record, as well as auxillary information about the input (See below)
+- **inferences**: A dictionary that contains the output of a model (i.e. it's inference). The keys are InferenceElement values (described below), and the values are the corresponding inference values
+- **metrics**: A dictionary where the keys are the unique metric labels, and the values are the metric values (a single float). This is the only element that is not populated by the model object, but by the surrounding code.
+
+#### Raw Input vs. Sensor Input
+
+As explained above, fields from the raw input are translated into primitive input types. There also may be additional information about the input record that is needed by the OPF framework. The SensorInput object is a container that stores translated input record, as well
+as auxiliary information about the input. More attributes may be added to the SensorInput object as new features require them. Note: not every model needs to populate every field in SensorInput, and the exact requirements depend on which inferences and metrics are being computed.
+
+- **sequenceReset**: Control field for temporal patterns. This field has a value of 1 if an explicit temporal reset was specified for this record, 0 otherwise. Resets are currently not being used.
+- **dataRow**: The translated version of the input row.
+- **dataEncodings**: The encoded version of the input, used by some metrics. This is a list of
+binary numpy arrays, one for each field in dataRow.
+- **category**: In classification problems, this is the class label for the input record.
+
+### Inference Elements
+
+The concept of InferenceElements is a key part of the OPF. A model's inference may have multiple parts to it. For example, a model may output both a prediction and an anomaly score. Models output their set of inferences as a dictionary that is keyed by the enumerated type InferenceElement. Each entry in an inference dictionary is considered a separate inference element, and is handled independently by the OPF.
+
+Data structures related to inference elements are located in **opfutils.py**.
+
+#### Inference Data Types
+
+For reasons unknown and poorly explained, the OPF handles different data types for inferences differently. This helps with the automation of handling new inference types, but can be confusing.
+
