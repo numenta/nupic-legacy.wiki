@@ -29,7 +29,7 @@ We follow a simplified version of Vincent Driessen's [git branching model](http:
 
 ## Do Good Stuff
 
-   1. Create a feature branch to house atomic code changes.
+   1. Create a feature branch off `master` to house atomic code changes.
    1. Satisfy the contribution requirements (see [NuPIC Contribution Standards](https://github.com/numenta/nupic/wiki/Contribution-Standards)).
    1. Push changes to your fork (or remote branch).
    1. Submit a pull request from your fork or branch to the `dev-master` branch for review.
