@@ -14,7 +14,7 @@ Development happens on two main branches. The following describes what each of t
 
   * `master`: (Read-only) Do not commit directly into this branch. *All code in this branch has built and fully passed all unit tests and should be stable.*
 
-  * `dev-master` : Current working branches containing code that **has not** been through the CI process. Developers check their changes in to this integration branch for the automated testing system to validate. Once they are validated, the code is merged into `master`.
+  * `dev-master` : Current working branches containing code that **has not** been through the Continuous Integration (CI) process. Developers check their changes in to this integration branch for the automated testing system to validate. Once they are validated, the code is merged into `master`.
 
 ## Git Pull Request Model
 
