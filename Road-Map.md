@@ -3,7 +3,7 @@
 ## Upcoming Tasks
 
 - Builds and tests in all major environments
-- Standard Experiment Framework
+- [Extensible experiment framework](https://issues.numenta.org/browse/NPC-123)
 - [No external dependencies](https://issues.numenta.org/browse/NPC-120) (modularity)
 - Clean up extension interfaces
 - [Automatic documentation created and published on each build](https://issues.numenta.org/browse/NPC-54)
