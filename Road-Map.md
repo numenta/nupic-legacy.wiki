@@ -8,7 +8,7 @@
 - Clean up extension interfaces
 - [Automatic documentation created and published on each build](https://issues.numenta.org/browse/NPC-54)
 - [Python 2.7](https://issues.numenta.org/browse/NPC-121)
-- [Nupic is installable with pip](https://issues.numenta.org/browse/NPC-56)
+- [NuPIC is installable with pip](https://issues.numenta.org/browse/NPC-56)
 - Implement other standard ML algorithms as OPF models
 - Create standard benchmarks for CLA model vs other models
 - Create new encoders and metrics
