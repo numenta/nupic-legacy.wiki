@@ -7,12 +7,12 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 ## Table of Contents
 
 - Development Processes
-  - [Agile Planning](Agile-Planning)
-  - [Contributor Model](Contributor-Model)
-  - [Developer Workflow](Developer-workflow)
-  - [Contribution Standards](Contribution-standards)
+  - [Agile Planning](wiki/Agile-Planning)
+  - [Contributor Model](wiki/Contributor-Model)
+  - [Developer Workflow](wiki/Developer-workflow)
+  - [Contribution Standards](wiki/Contribution-standards)
 - Code Docs
-  - [Online Prediction Framework](Online-Prediction-Framework)
+  - [Online Prediction Framework](wiki/Online-Prediction-Framework)
 - Other Stuff
-  - [Data Sets](Data-Sets-for-NuPIC)
-  - [Road Map](Road-Map)
+  - [Data Sets](wiki/Data-Sets-for-NuPIC)
+  - [Road Map](wiki/Road-Map)
