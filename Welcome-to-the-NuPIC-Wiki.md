@@ -1,1 +1,0 @@
-We are in the process of open-sourcing Numenta's core algorithms, which we're calling the Numenta Platform for Intelligent Computing (NuPIC). As events develop over the next few months, you'll find updates at http://numenta.org.
