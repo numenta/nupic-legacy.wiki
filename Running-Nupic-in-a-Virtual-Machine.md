@@ -5,6 +5,24 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways:
     - `sudo gem install vagrant` on *nix
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
-1. Download the [NuPIC VM](https://s3-us-west-2.amazonaws.com/public.numenta.org/vagrant/nupic.2013.06.13-01.box) (635 MB)
 1. Make a directory to run Vagrant and cd into that directory
-1. 
+1. `vagrant init` : This will create `Vagrantfile` in the directory.
+1. Edit `Vagrantfile`:
+  - change line 10: `config.vm.box = "base"` to `config.vm.box = "nupic"`
+  - Uncomment the setting `config.vm.box_url` (line 14) and set it to the following value. This is the URL of the actual virtual machine we have hosted on Amazon S3:
+     - `config.vm.box_url = "https://s3-us-west-2.amazonaws.com/public.numenta.org/vagrant/nupic-current.box"`
+1. Edit any other VM settings in `Vagrantfile` (you might want to change the CPUs and RAM allocation, or port forwarding).
+2. `vagrant up`
+  - downloads the VM from Amazon S3 (it's 635MB, so sit tight)
+  - brings up the VM locally
+1. The default settings in `Vagrantfile` will make any files inside the current directory accessible from within the vm in the `/vagrant` directory
+1. Expose NuPIC codebase to the vagrant instance
+  - If you have the codebase checkout out, you can copy or move it into the current directory (soft links won't work)
+  - If you don't, simply run: `git checkout git@github.com:numenta/nupic.git`
+1. Connect to the VM: `vagrant ssh`
+
+Now you should be able to cd into your `/vagrant` directory and see the NuPIC codebase. Follow the directions in the [README.md](https://github.com/numenta/nupic/blob/master/README.md) from here, and everything should run swimmingly.
+
+### Tips
+- suspend your VM with `vagrant suspend`
+- destroy your VM with `vagrant destroy`
