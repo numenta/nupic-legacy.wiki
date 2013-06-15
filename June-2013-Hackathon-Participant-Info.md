@@ -12,9 +12,6 @@
 
 Food and drinks will be provided, but there is also a diverse selection of restaurants within walking distance.
 
-## Protocol
-When you enter our offices, head upstairs to the right to find our reception desk. We'll need to identify you as one of our hackathon participants and give you a badge (just to keep track of everyone). Our office manager, Teri, will be here to greet you if I am not available.
-
 ## Preparations
 I recommend you get a [github](http://github.com) account if you don't already have one. Then you can get the code by simply running `git clone git@github.com:numenta/nupic.git`. If you don't want to create a github account, you can [download the code directly](https://github.com/numenta/nupic/archive/master.zip). If you've been following our [mailing list](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-June/thread.html), you know that some people have had trouble getting NuPIC building and running. Please make an attempt to build, run tests, and run the sample application as specified in the [README](https://github.com/numenta/nupic#numenta-platform-for-intelligent-computing-nupic). If you're still having trouble when you arrive, we'll help you get set up.
 
