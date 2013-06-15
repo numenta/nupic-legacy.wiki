@@ -15,6 +15,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 2. `vagrant up`
   - downloads the VM from Amazon S3 (it's 635MB, so sit tight)
   - brings up the VM locally
+  - <span style="color:red;background-color:yellow">may take a long time</span>
 1. The default settings in `Vagrantfile` will make any files inside the current directory accessible from within the vm in the `/vagrant` directory
 1. Expose NuPIC codebase to the vagrant instance
   - If you have the codebase checkout out, you can copy or move it into the current directory (soft links won't work)
