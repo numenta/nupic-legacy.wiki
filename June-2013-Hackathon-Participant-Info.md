@@ -1,11 +1,14 @@
 ## Schedule
 **Friday June 21**
-5:00 PM: Kickoff with Jeff Hawkins
-5:15 PM: Introduction to NuPIC with Matt and Scott
-5:30 PM: NuPIC Demonstration
-6:00 PM: HACK START
+
+- 5:00 PM: Kickoff with Jeff Hawkins
+- 5:15 PM: Introduction to NuPIC with Matt and Scott
+- 5:30 PM: NuPIC Demonstration
+- 6:00 PM: HACK START
+
 **Saturday June 22**
-4:00PM - ?: Demonstrations and Prizes
+- 4:00PM: HACK STOP
+- 4:00PM - ?: Demonstrations and Prizes
 
 Food and drinks will be provided, but there is also a diverse selection of restaurants within walking distance.
 
