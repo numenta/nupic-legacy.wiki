@@ -42,7 +42,7 @@ Our model involves feature branches and pull requests. Once a pull request has b
    1. Push changes to your fork/branch -- the pull request will automatically update and PR validation will run again.
    1. Repeat if necessary.
 
-All changes should continue to be made on the feature branch; that way the pull request you submit will automatically update to include them. Make sure to keep the feature branch updated with the latest changes from master, so that they don't diverge during your development process.
+All changes should continue to be made on the feature branch; that way the pull request you submit will automatically update to include them. Make sure to keep the feature branch updated with the latest changes from master, so that they don't diverge during your development process (this will also cause the PR validation to fail).
 
 #### Happy Path
 
