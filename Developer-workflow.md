@@ -54,11 +54,11 @@ If a contributor adheres to our [contribution standards](https://github.com/nume
 
 During validation, the PR will be marked as `pending`:
 
-![A pull request pending successful validation](images/prstatus-pending.jpg)
+![A pull request pending successful validation](images/prstatus-pending.png)
 
 After validation has passed, the PR will be ready to merge:
 
-![A pull request after successful validation](images/prstatus-success.jpg)
+![A pull request after successful validation](images/prstatus-success.png)
 
 Below is a detailed view of all the steps happening behind the scenes for a pull request.
 
@@ -66,7 +66,7 @@ Below is a detailed view of all the steps happening behind the scenes for a pull
 
 #### Not So Happy Path
 
-![A pull request after failed validation](images/prstatus-failure.jpg)
+![A pull request after failed validation](images/prstatus-failure.png)
 
 Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the validation process described above fails, we can't merge. If the Travis-CI build fails notifications are sent to all participants of the pull request. If any other validation steps fail, an indication of the failure is affixed to the PR in github. The Pull Request should never be approved unless the entire validation passes.
 
