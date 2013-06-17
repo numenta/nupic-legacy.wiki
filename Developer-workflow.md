@@ -64,11 +64,11 @@ After validation has passed, the PR will be ready to merge:
 Below is a detailed view of all the steps happening behind the scenes for a pull request.
 ![Our developer workflow branching strategy (detailed)](images/workflow2.jpg)
 
-#### Not So Happy Path
+### Not So Happy Path
 
 ![A pull request after failed validation](images/prstatus-failed.png)
 
-Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the validation process described above fails, we can't merge. If the Travis-CI build fails notifications are sent to all participants of the pull request. If any other validation steps fail, an indication of the failure is affixed to the PR in github. The Pull Request should never be approved unless the entire validation passes.
+Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the validation process described above fails, we can't merge. If the Travis-CI build fails notifications are sent to all participants of the pull request. If any other validation steps fail, an indication of the failure is affixed to the PR in github. The Pull Request should never be approved unless the entire validation passes. Sometimes (like in the example above), the solution is simply to ensure the PR branch has merged `master` into itself. If any PRs are approved and merged into `master` while the current PR is under review, the validation process will mark the PR as failed until it has been fast-forwarded.
 
 ## Important Tips
 
