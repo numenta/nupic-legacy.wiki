@@ -18,46 +18,57 @@ Development occurs on branches. If you are contributing to the project, you shou
 
 All other branches are considered simply feature branches. It is preferred that all feature branches exist within forked repositories, not within the NuPIC repo itself. Only committers with push access may create branches on the NuPIC repository, so the normal flow for outside contributions involves a feature branch on a local fork.
 
+> We don't currently deal with release branches. These will potentially be added in the future as this project matures.
+
 ## Git Pull Request Model
 
 Our model involves feature branches and pull requests. Once a pull request has been created against the `master` branch of NuPIC, the PR is validated by our [tools server](http://github.com/numenta/nupic.tools) to confirm that it meets submission requirements. A Reviewer must confirm that PR is approved by the validation process before merging into master. Validation indications are clearly posted on the PR.
-
-![Our git branching model, happy path](images/workflow1.jpg)
-
-> We don't currently deal with release branches. These will potentially be added in the future as this project matures.
 
 ## Initial Setup (for non-committers)
 
    1. Fork the project on GitHub (http://www.github.com/numenta/nupic).
    1. Clone the fork to your local environment for development.
 
-> Note: If you are already a committer, you don't have to fork the repository. You can simply create a remote feature branch on the main repo.
-
 ## Do Good Stuff
+
+![Our developer workflow branching strategy](images/workflow1.jpg)
 
    1. Create a feature branch off `master` to house atomic code changes.
    1. Satisfy the contribution requirements (see [NuPIC Contribution Standards](https://github.com/numenta/nupic/wiki/Contribution-Standards)).
    1. Push changes to your fork (or remote branch).
-   1. Submit a pull request from your fork or branch to the `dev-master` branch for review.
+   1. Submit a pull request from your fork or branch to the `master` branch for review.
+   1. Allow PR Validation to complete
    1. Incorporate community feedback.
-   1. Push changes to your fork/branch -- the pull request will automatically update.
+   1. Push changes to your fork/branch -- the pull request will automatically update and PR validation will run again.
    1. Repeat if necessary.
 
 All changes should continue to be made on the feature branch; that way the pull request you submit will automatically update to include them. Make sure to keep the feature branch updated with the latest changes from master, so that they don't diverge during your development process.
 
 #### Happy Path
 
-If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), all tests should pass locally. The reviewer should attempt to run tests on a local checkout of the feature branch if suspicious of the changes. If everything passes, documentation is provided, and there are no breaking changes, the reviewer will approve the pull request and merge into the `dev-master` branch for the Continuous Integration (CI) system to take over and run the entire automated test suite.
+If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), the PR validation should run successfully. This validation includes:
 
-Once the CI process builds and runs all tests (and they pass!), the changes on `dev-master` will be merged into the `master` branch.
+- [Travis-CI](https://travis-ci.org/numenta/nupic) build
+- Confirmation that author is on our list of [contributors](http://numenta.org/licenses/cl/contributors.html)
+- Assurance the PR has merged the `master` branch
+
+During validation, the PR will be marked as `pending`:
+
+![A pull request pending successful validation](images/prstatus-pending.jpg)
+
+After validation has passed, the PR will be ready to merge:
+
+![A pull request after successful validation](images/prstatus-success.jpg)
+
+Below is a detailed view of all the steps happening behind the scenes for a pull request.
+
+![Our developer workflow branching strategy (detailed)](images/workflow2.jpg)
 
 #### Not So Happy Path
 
-Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the continuous integration process fails, we can't merge. At this point, the CI system sends out notifications to anyone involved in the feature branch, including contributors and reviewers.
+![A pull request after failed validation](images/prstatus-failure.jpg)
 
-![git branch model when the CI process fails](http://numenta.org/images/wiki/git-branch-model-failure.jpg)
-
-At this point, the main priority for everyone is to fix the problem and get `dev-master` back into a green state. 
+Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the validation process described above fails, we can't merge. If the Travis-CI build fails notifications are sent to all participants of the pull request. If any other validation steps fail, an indication of the failure is affixed to the PR in github. The Pull Request should never be approved unless the entire validation passes.
 
 ## Important Tips
 
