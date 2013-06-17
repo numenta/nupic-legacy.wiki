@@ -66,7 +66,7 @@ Below is a detailed view of all the steps happening behind the scenes for a pull
 
 #### Not So Happy Path
 
-![A pull request after failed validation](images/prstatus-failure.png)
+![A pull request after failed validation](images/prstatus-failed.png)
 
 Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the validation process described above fails, we can't merge. If the Travis-CI build fails notifications are sent to all participants of the pull request. If any other validation steps fail, an indication of the failure is affixed to the PR in github. The Pull Request should never be approved unless the entire validation passes.
 
