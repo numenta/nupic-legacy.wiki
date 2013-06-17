@@ -4,21 +4,27 @@
 
 ***
 
-This tutorial explains Numenta's branching strategy and developer workflow for making and submitting contributions to the project.
+This tutorial explains Numenta's developer workflow for making and submitting contributions to the project.
 
 This tutorial assumes you already have Git installed and working. Also be sure to [sign our Contributor License](http://numenta.org/licenses/cl/), if you haven't already, before you contribute. 
 
 ## Branch Information
 
-Development happens on two main branches. The following describes what each of these code branches represents:
+Development occurs on branches. If you are contributing to the project, you should fork the repository and create a "feature branch" for your work. Once you have it complete, create a pull request against the `master` branch.
 
-  * `master`: (Read-only) Do not commit directly into this branch. *All code in this branch has built and fully passed all unit tests and should be stable.*
+  * `master`: (Read-only) Do not commit directly into this branch. **All code in this branch has built and fully passed all unit tests and should be stable.**
 
-  * `dev-master` : Current working branches containing code that **has not** been through the Continuous Integration (CI) process. Developers check their changes in to this integration branch for the automated testing system to validate. Once they are validated, the code is merged into `master`.
+  * `gh-pages`: The [Github Pages](http://pages.github.com) branch, which builds <http://numenta.org>.
+
+All other branches are considered simply feature branches. It is preferred that all feature branches exist within forked repositories, not within the NuPIC repo itself. Only committers with push access may create branches on the NuPIC repository, so the normal flow for outside contributions involves a feature branch on a local fork.
 
 ## Git Pull Request Model
 
-We follow a simplified version of Vincent Driessen's [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). The main difference between our model and Vincent's is that we don't currently deal with release branches. These will potentially be added in the future as this project matures.
+Our model involves feature branches and pull requests. Once a pull request has been created against the `master` branch of NuPIC, the PR is validated by our [tools server](http://github.com/numenta/nupic.tools) to confirm that it meets submission requirements. A Reviewer must confirm that PR is approved by the validation process before merging into master. Validation indications are clearly posted on the PR.
+
+![Our git branching model, happy path](images/workflow1.jpg)
+
+> We don't currently deal with release branches. These will potentially be added in the future as this project matures.
 
 ## Initial Setup (for non-committers)
 
@@ -42,8 +48,6 @@ All changes should continue to be made on the feature branch; that way the pull 
 #### Happy Path
 
 If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), all tests should pass locally. The reviewer should attempt to run tests on a local checkout of the feature branch if suspicious of the changes. If everything passes, documentation is provided, and there are no breaking changes, the reviewer will approve the pull request and merge into the `dev-master` branch for the Continuous Integration (CI) system to take over and run the entire automated test suite.
-
-![Our git branching model, happy path](images/workflow1.jpg)
 
 Once the CI process builds and runs all tests (and they pass!), the changes on `dev-master` will be merged into the `master` branch.
 
