@@ -8,6 +8,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
     - `sudo gem install vagrant` on *nix
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
 1. Make a directory to run Vagrant and cd into that directory
+    - By default, this directory will be mounting in the VM as /vagrant and the .bashrc in the VM is set up to use /vagrant as the NuPIC repo location.  Both of these can be modified but the easiest setup is to `vagrant init` from the NuPIC repo.
 1. `vagrant init` : This will create `Vagrantfile` in the directory.
 1. Edit `Vagrantfile`:
   - change line 10: `config.vm.box = "base"` to `config.vm.box = "nupic"`
