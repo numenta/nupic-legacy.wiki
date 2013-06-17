@@ -44,7 +44,7 @@ Our model involves feature branches and pull requests. Once a pull request has b
 
 All changes should continue to be made on the feature branch; that way the pull request you submit will automatically update to include them. Make sure to keep the feature branch updated with the latest changes from master, so that they don't diverge during your development process (this will also cause the PR validation to fail).
 
-#### Happy Path
+### Happy Path
 
 If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), the PR validation should run successfully. This validation includes:
 
@@ -60,8 +60,8 @@ After validation has passed, the PR will be ready to merge:
 
 ![A pull request after successful validation](images/prstatus-success.png)
 
+### A Pull Request, Step by Step
 Below is a detailed view of all the steps happening behind the scenes for a pull request.
-
 ![Our developer workflow branching strategy (detailed)](images/workflow2.jpg)
 
 #### Not So Happy Path
