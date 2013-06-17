@@ -4,6 +4,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 
 > These instructions are **detailed**, but they are not very hard to accomplish. Don't be intimidated by the number of steps. :)
 
+1. Download and install [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways:
     - `sudo gem install vagrant` on *nix
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
