@@ -25,7 +25,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
   - If you don't, simply run: `git clone git@github.com:numenta/nupic.git`
 1. Connect to the VM: `vagrant ssh`
 
-Now you should be able to cd into your `/vagrant` directory and see the NuPIC codebase. Follow the directions in the [README.md](https://github.com/numenta/nupic/blob/master/README.md) from here, and everything should run swimmingly.
+After connecting you will be in the `/home/vagrant` directory on the virtual machine. Change directories to `/vagrant` directory, which should contain the NuPIC codebase. Follow the directions in the [README.md](https://github.com/numenta/nupic/blob/master/README.md) from here, and everything should run swimmingly.
 
 ### Tips
 - suspend your VM with `vagrant suspend`
