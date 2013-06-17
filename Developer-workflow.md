@@ -43,7 +43,7 @@ All changes should continue to be made on the feature branch; that way the pull 
 
 If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), all tests should pass locally. The reviewer should attempt to run tests on a local checkout of the feature branch if suspicious of the changes. If everything passes, documentation is provided, and there are no breaking changes, the reviewer will approve the pull request and merge into the `dev-master` branch for the Continuous Integration (CI) system to take over and run the entire automated test suite.
 
-![Our git branching model, happy path](http://numenta.org/images/wiki/git-branch-model.jpg)
+![Our git branching model, happy path](wiki/images/Slide1.jpg)
 
 Once the CI process builds and runs all tests (and they pass!), the changes on `dev-master` will be merged into the `master` branch.
 
