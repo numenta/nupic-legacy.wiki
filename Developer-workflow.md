@@ -67,5 +67,3 @@ Sometimes things don't go well! Failure is always a possibility. We want to keep
 ## Important Tips
 
   * Always work from a feature branch. Since all code submissions will be through a Pull Request, feature branches isolate changes from one submission to another.
-  * Always start your new branch from the branch you want to submit to: `git checkout -b myfeature dev-master`
-  * Remember to submit your Pull Request to the `dev-master` branch and not `master`.
