@@ -18,7 +18,7 @@ All other branches are considered simply feature branches. It is preferred that 
 
 Our model involves feature branches and pull requests. Once a pull request has been created against the `master` branch of NuPIC, the PR is validated by our [tools server](http://github.com/numenta/nupic.tools) to confirm that it meets submission requirements. A Reviewer must confirm that PR is approved by the validation process before merging into master. Validation indications are clearly posted on the PR.
 
-## Initial Setup (for non-committers)
+## Initial Setup
 
    1. Fork the project on GitHub (http://www.github.com/numenta/nupic).
    1. Clone the fork to your local environment for development.
