@@ -49,6 +49,7 @@
 - http://www.stats.com/ (Sports Data)
 - http://www.physionet.org/cgi-bin/atm/ATM (annotated, digitized physiologic signals and time series)
 - http://www.ldc.upenn.edu/Catalog/CatalogEntry.jsp?catalogId=LDC93S1 (The TIMIT dataset as mentioned by Andrew Ng in Unsupervised Feature Learning and Deep Learning. Note: available for purchase only; no free download. :( )
+- http://www.ncbi.nlm.nih.gov/genome/ (Genomic Data)
  
 ## Specific Datasets
  
