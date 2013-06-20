@@ -2,8 +2,8 @@
 
 ## Getting the code (read-only)
 
-* Install [git](http://git-scm.com/).
-* Clone the repository: `git clone git@github.com:numenta/nupic.git`
+* Follow the [Github instructions](https://help.github.com/articles/set-up-git) to set up git.
+* Clone the repository: `git clone https://github.com/numenta/nupic.git`
 
 ## Getting the code (for developers)
 
