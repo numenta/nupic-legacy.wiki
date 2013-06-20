@@ -6,6 +6,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 
 ## Table of Contents
 
+- [Getting Started](Getting-Started)
 - Development Processes
   - [Agile Planning](wiki/Agile-Planning)
   - [Contributor Model](wiki/Contributor-Model)
