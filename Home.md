@@ -10,7 +10,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [Agile Planning](wiki/Agile-Planning)
   - [Contributor Model](wiki/Contributor-Model)
   - [Developer Workflow](wiki/Developer-workflow)
-  - [Contribution Standards](wiki/Contribution-standards)
+  - [Contribution Standards](wiki/Contribution-Standards)
 - Code Docs
   - [Online Prediction Framework](wiki/Online-Prediction-Framework)
 - Other Stuff
