@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Getting the code (read-only)
 
 * Follow the [Github instructions](https://help.github.com/articles/set-up-git) to set up git.
