@@ -76,7 +76,7 @@ This document describes the build and test system for what was formerly known as
   * Support for NuPIC releases that are a subset of the NPP release (e.g. the binary release, but also releases used for building standalone applications)
   * Support for source releases
   * Support for regression testing
-  * &nbsp;Support for building standalone applications.
+  * Support for building standalone applications.
 
 # Build Environment
 
@@ -152,7 +152,6 @@ To build and test it on Windows requires the following tools:
 
 Additionally, the autobuild system requires
 
-* pysvn
 * dnspython
 * putty (pscp, plink)
 
@@ -199,9 +198,9 @@ The top level of nupic has the following directories
   * win32
     * windows-specific scripts and files
   * post_build
-    * a build system project that copies extra (non-compiled) files into&nbsp;an installation.
+    * a build system project that copies extra (non-compiled) files into an installation.
 * examples
-  * Example HTM applications for use in demos and tutorials. Projects appearing in an NPP release are determined by install rules in&nbsp;build_system/post_build/files_to_copy.txt.
+  * Example HTM applications for use in demos and tutorials. Projects appearing in an NPP release are determined by install rules in build_system/post_build/files_to_copy.txt.
 * py
   * All Python code; C++ code that enables Regions to be implemented in Python; math and algorithms bindings
 * lang
@@ -342,7 +341,7 @@ Goals of the release tree structure (as originally conceived/described for NuPIC
 
   * Everything installs in one neat package. We will not scatter files all over the file system.
   * A consequence of the above: multiple NuPIC installations can coexist on the same machine.
-  * The public NuPIC platform (binary) release is a subset of the release tree. &nbsp;(Obsolete)
+  * The public NuPIC platform (binary) release is a subset of the release tree. (Obsolete)
   * Use standard Unix conventions as much as possible, both to make it easier for us to work with third party tools and so that it is familiar to developers.
   * The tree built by an engineering build will have the same structure as a release.
   * Automate the process of building the entire release structure, as much as possible.
@@ -404,7 +403,7 @@ The long-term goal is to have an "invisible build system", in which all build fi
 
 A "project" (the name is borrowed from Visual Studio terminology) is a set of rules that builds a single entity (static library, executable, python module). Each project corresponds to a directory in the tree and the name of the project is the name of the directory. For example, nta/engine is a project that builds the engine library (libengine.a/.lib).
 
-The Metabuild system generates buildfiles (a Makefile.am and a .vcproj file) for each project.&nbsp; Project directories are identified by the existence of a file named "buildinfo.py". generate_buildfiles.py creates a Unix and Windows build file for each directory that contains buildinfo.py. Note that merely generating a project build file does not make it part of the build -- it must be added to one of the handcrafted files (Makefile.am or trunk.sln) to make it a part of the build.
+The Metabuild system generates buildfiles (a Makefile.am and a .vcproj file) for each project. Project directories are identified by the existence of a file named "buildinfo.py". generate_buildfiles.py creates a Unix and Windows build file for each directory that contains buildinfo.py. Note that merely generating a project build file does not make it part of the build -- it must be added to one of the handcrafted files (Makefile.am or trunk.sln) to make it a part of the build.
 
 ### buildinfo.py
 
@@ -438,12 +437,12 @@ Because we link statically, the build will fail if the dependencies are incorrec
 
 The buildfile generator collects a list of files using the file collector (e.g. *.cpp and *.hpp) and uses this list to construct the buildfiles that is inserted into the template. The set of files chosen depends on the file collector:
 
-  * The default file collector includes all .cpp, .hpp, .c and .h files, except those whose name contains "_private_".
-  * The testeverything file collector first runs the default file collector for the current directory, and then finds and includes all C++ unit test code, and includes it directly in the testeverything project. It also generates header files for the testeverything project, so that all of these unit tests can be included in the application itself.
+* The default file collector includes all .cpp, .hpp, .c and .h files, except those whose name contains "_private_".
+* The testeverything file collector first runs the default file collector for the current directory, and then finds and includes all C++ unit test code, and includes it directly in the testeverything project. It also generates header files for the testeverything project, so that all of these unit tests can be included in the application itself.
 
-Templates are located in build_system/buildfile_gen/templates, and there is a Unix and&nbsp; Windows template for each template type.
+Templates are located in build_system/buildfile_gen/templates, and there is a Unix and Windows template for each template type.
 
-The buildfile generator uses a Unix and a Win32 "helper" that handle the platform-specific aspects of generating a build file. These helpers mostly handle details such as line-ending and line-continuation characters, and how to refer to another project. The Unix helper excludes files whose names contain "win_" -- these are windows-specific files used in python bindings.&nbsp;&nbsp;
+The buildfile generator uses a Unix and a Win32 "helper" that handle the platform-specific aspects of generating a build file. These helpers mostly handle details such as line-ending and line-continuation characters, and how to refer to another project. The Unix helper excludes files whose names contain "win_" -- these are windows-specific files used in python bindings.
 
 ## How the build system works (Unix)
 
@@ -472,7 +471,7 @@ The "configure" script generates all of your Makefiles and is the last preparati
 
 Configure takes the following options:
 
-* --enable-debugsymbols={yes,no}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+* --enable-debugsymbols={yes,no}
   * "yes" means -g (of -gfull on darwin) is used
   * "no" means do not use -g (results in smaller executable)
   * The default for engineers is "yes"
@@ -492,7 +491,7 @@ Configure takes the following options:
   * The default for engineers and releases is "no"
   * This feature has not been used or tested in a long time. YMMV.
 * --prefix=<prefix>
-  * Changes the installation location.&nbsp; By default, the installation directory ("prefix" directory) is ~/nta/eng. You can relocate this directory anywhere.
+  * Changes the installation location.  By default, the installation directory ("prefix" directory) is ~/nta/eng. You can relocate this directory anywhere.
 
 Configure automatically figures out what type of machine it is being run on, and makes the appropriate substitutions to generate the Makefiles.
 
@@ -524,7 +523,7 @@ To install the software into the prefix directory, type `make install`. You can 
 
 Many files are simply copied from the source tree to the install tree, including all of the examples and quite a bit of test data. Copying is performed by the "post_build" project, which copies all of the directories/files listed in build_system/post_build/files_to_copy.txt. Copying it every time would be time consuming.
 
-The copy itself is handled by the routine smartCopy() in build_system/pybuild/install.py. smartCopy() skips .svn directories, and .pyc and .pyo files. Normally, all other files are copied. If the environment variable NTAX_DEVELOPER_BUILD is specified, then smartCopy() creates a link when possible, and if not (e.g. on windows) will copy the file only if the modification time of the source is newer than the modification time of the destination.
+The copy itself is handled by the routine smartCopy() in build_system/pybuild/install.py. smartCopy() skips .pyc and .pyo files. Normally, all other files are copied. If the environment variable NTAX_DEVELOPER_BUILD is specified, then smartCopy() creates a link when possible, and if not (e.g. on windows) will copy the file only if the modification time of the source is newer than the modification time of the destination.
 
 ## Running the standard regression test (Unix and Windows)
 
@@ -571,7 +570,7 @@ name
 
 \----
 
-There is the algorithms library which is a static library, nupic.algorithms.bindings module.&nbsp;
+There is the algorithms library which is a static library, nupic.algorithms.bindings module.
 
 py/bindings/algorithms/buildinfo.py
 
@@ -641,7 +640,7 @@ Why don’t we use shared libraries? Basically for reasons that made sense for N
 
 (This is historical information, for reference, in case we decide to move to shared libraries.)
 
-First, we would have have to put them in $NTA/lib and somehow set LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) to be able to find them. Everything including python would have to be wrapped. Second, since developers with a source license can modify our libraries, they might make incompatible changes that work with their plugins or tools, but cause the runtime engine or Numenta plugins to fail.&nbsp; System shared libraries are not normally modified, but may not be available on the system, and may be incompatible, even with an identical version number (e.g. libstdc++). By statically linking wherever possible, we mostly immunize ourselves against all of these issues.
+First, we would have have to put them in $NTA/lib and somehow set LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) to be able to find them. Everything including python would have to be wrapped. Second, since developers with a source license can modify our libraries, they might make incompatible changes that work with their plugins or tools, but cause the runtime engine or Numenta plugins to fail. System shared libraries are not normally modified, but may not be available on the system, and may be incompatible, even with an identical version number (e.g. libstdc++). By statically linking wherever possible, we mostly immunize ourselves against all of these issues.
 
 Note: we no longer statically link against libstdc++. (See NPC-59).
 
@@ -695,23 +694,25 @@ After the build output of a source release is validated, the build output is cop
 
 # The Autobuild system
 
-The autobuild system continuously builds and tests the entire platform on all architectures. It sends notification on failure. All passed autobuild releases are made available on a web server, and are installed on shona and neo. During the research release phase of Numenta (starting at 1.3) autobuilds are also used for customer releases.
+**This is outdated. For the open source NuPIC project we are using Travis CI as our continuous integration system.**
 
-The script build_system/autobuild/autobuild.py is the main autobuild driver. It is invoked every five minutes on all build systems.&nbsp; Detailed output is logged using the python logging module.
+The autobuild system continuously builds and tests the entire platform on all architectures. It sends notification on failure. All passed autobuild releases are made available on a web server, and are installed on internal servers. During the research release phase of Numenta (starting at 1.3) autobuilds are also used for customer releases.
+
+The script build_system/autobuild/autobuild.py is the main autobuild driver. It is invoked every five minutes on all build systems. Detailed output is logged using the python logging module.
 
 ## The pybuild package
 
 Most of the details are handled by methods in the pybuild package (build_system/pybuild) as destribed here:
 
   * arch.py
-    * Figures out the NuPIC architecture. &nbsp;
+    * Figures out the NuPIC architecture.
   * build.py
     * Performs the build itself (using the make-based system on Unix and the VS-based system on windows)
     * Performs pre- and post-build steps (e.g. copying extra files in the post-build on windows and running configure on Unix)
   * clicker.py
     * Some tests intentionally segfault or return another error. These failures may be trapped on windows and cause a dialog to be displayed (e.g. "Do you want to start the JIT debugger?") The clicker runs in a separate thread during autobuild tests and clicks on a button to dismiss the dialog. Otherwise, these tests would hang the autobuild.
   * install.py
-    * smart copying of files on a local host (doesn’t copy svn directories)
+    * smart copying of files on a local host
   * mail.py
     * sending mail
     * Used by the autobuild but not part of customer releases.
@@ -724,7 +725,7 @@ Most of the details are handled by methods in the pybuild package (build_system/
     * Clearly labels an incomplete build or a build that fails to pass as unsuitable for distribution to customers. Labels the release with a file named ".buildinfo" in the top level directory.
     * Detects and prevents easy mistakes, such as trying to build twice into the same location, trying to restart a failed build that has not been completely cleaned up, etc.
   * qa.py
-    * Creates "qa" releases. A qa release is everything needed for testing a release. Mostly this is the trunk/qa directory, but it contains a few other things as well. &nbsp;
+    * Creates "qa" releases. A qa release is everything needed for testing a release. Mostly this is the trunk/qa directory, but it contains a few other things as well.
   * test_release.py
     * Contains most of the infrastructure for running tests
     * Running autotests using arbitrary set of testlists, individual tests and excluded tests
@@ -758,7 +759,7 @@ Status files are represented by the BuildStatusInfo class defined in autobuild.p
 
 ## High level view of the autobuild
 
-The autobuild script is run every five minutes from a cron job (Unix) or task scheduler (Windows) on each build system. The autobuild script uses the directory ~buildaccount/autobuild (on both Unix and&nbsp; Windows). This directory contains log files, releases, lock files, source, and other files.
+The autobuild script is run every five minutes from a cron job (Unix) or task scheduler (Windows) on each build system. The autobuild script uses the directory ~buildaccount/autobuild (on both Unix and Windows). This directory contains log files, releases, lock files, source, and other files.
 
 The darwin86 build system is a "master build system", primarily because it can compile the software and run the tests faster than any other platform. This system runs continuously in the following loop.
 
@@ -777,7 +778,7 @@ The other build systems run in the following loop:
 
 ## Mid-level view of the autobuild
 
-Here is what goes on inside the build/test cycle after svn revision has been selected.&nbsp;
+Here is what goes on inside the build/test cycle after revision has been selected.
 
 * Create a "stamp" based on the revision number (e.g. rXXXXX)
 * Create a directory for building and for installing.
@@ -788,7 +789,7 @@ Here is what goes on inside the build/test cycle after svn revision has been sel
 * Run regression tests (also in a temporary copy) [currently disabled]
 * Create the npp release. This is just a tgz or zip archive of the original installation directory.
 * Create the binary release from the original installation. This creates a tgz or zip file. [currently commented out]
-* Extract the binary release and test it. &nbsp;[currently disabled]
+* Extract the binary release and test it. [currently disabled]
 * Create the windows NPP and binary installers if we’re running on Windows.
 * Create the source release if we’re on the master system or copy if from the master system. [currently commented out]
 * Build the source release and make sure that the build output exactly matches the build output manifest. [currently disabled]
@@ -806,7 +807,7 @@ Autobuild configuration is mostly contained in a file autobuild.cfg in the trunk
 
 The autobuild can be run in test mode. Edit autobuild.py and change the testAutobuild flag to True. Autobuild will then use an alternate configuration file -- autobuild_test.cfg. Instead of building from the trunk, it will build from the repository /tmp/autobuild_test. An entire autobuild cycle on darwin86 takes about a minute in test mode.
 
-Autobuild logs are contained in ~buildaccount/autobuild/status. The short log (sent in email) is in slog.r-arch.txt and the long log is in log.rarch.txt.&nbsp; There is a special log, syslog, that records every time an autobuild starts up. The monitoring system checks this file and alarms if its modification date is too old, meaning that the autobuild hasn’t been running.
+Autobuild logs are contained in ~buildaccount/autobuild/status. The short log (sent in email) is in slog.r-arch.txt and the long log is in log.rarch.txt. There is a special log, syslog, that records every time an autobuild starts up. The monitoring system checks this file and alarms if its modification date is too old, meaning that the autobuild hasn’t been running.
 
 # Writing automated tests
 
@@ -814,7 +815,7 @@ This section describes at a high level how to write and run automated tests. Our
 
 ## Writing C++ Unit Tests
 
-All C++ code should have unit tests.&nbsp; Unit tests directly test the interface to a class and don’t require a full runtime engine to execute. Unit tests are executed by one of three test executables -- testruntime, testplugins or testtools. In the context of NuPIC, the word "unit test" only applies to C++ code. We do not have a unit test infrastructure for python code. To write a unit test, you must define a unit test class in a file in a directory named unittests which is a subdirectory of the directory containing the class to be tested.
+All C++ code should have unit tests. Unit tests directly test the interface to a class and don’t require a full runtime engine to execute. Unit tests are executed by one of three test executables -- testruntime, testplugins or testtools. In the context of NuPIC, the word "unit test" only applies to C++ code. We do not have a unit test infrastructure for python code. To write a unit test, you must define a unit test class in a file in a directory named unittests which is a subdirectory of the directory containing the class to be tested.
 
 Include . The unit test class must inherit from Tester.
 
@@ -834,7 +835,7 @@ The autotest framework is our mechanism for running tests automatically. An auto
 
 Autotests live in the directory qa/autotest, which contains:
 
-  * QATest.py is a base class for automated tests. It sets up the test environment and makes available functionality that is used by many tests.&nbsp; This class has extensive internal documentation.
+  * QATest.py is a base class for automated tests. It sets up the test environment and makes available functionality that is used by many tests.  This class has extensive internal documentation.
   * Individual automated tests (all other .py files in the autotest dir) subclass QATest and implement at least the "test" method, which should throw an exception on failure.
   * Testlist files (e.g. "standard.testlist") define sets of tests that are run in automated testing.
 
