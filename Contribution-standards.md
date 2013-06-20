@@ -4,4 +4,4 @@
 
 ***
 
- * [Python Style Guide](wiki/Python-Style-Guide)
+ * [Python Style Guide](Python-Style-Guide)
