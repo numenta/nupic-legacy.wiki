@@ -1,0 +1,21 @@
+# Getting Started
+
+## Getting the code (read-only)
+
+* Install [git](http://git-scm.com/).
+* Clone the repository: `git clone git@github.com:numenta/nupic.git`
+
+## Getting the code (for developers)
+
+* Create a [Github account](https://github.com/) if you don't have one already.
+* Install [git](http://git-scm.com/).
+* [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
+* Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
+
+## NuPIC Installation
+
+See the [installation instructions](https://github.com/numenta/nupic/blob/master/README.md#installation).
+
+## Next Steps
+
+* Read about the [Online Prediction Framework](Online-Prediction-Framework)
