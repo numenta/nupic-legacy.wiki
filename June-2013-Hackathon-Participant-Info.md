@@ -1,7 +1,7 @@
 ## Schedule
 **Friday June 21**
 
-- 5:00 PM: Kickoff with Jeff Hawkins
+- 5:00 PM: Kickoff with Jeff Hawkins ([slide deck here](http://numenta.org/hackathons/june2013/slides))
 - 5:15 PM: Introduction to NuPIC with Matt and Scott
 - 5:30 PM: NuPIC Demonstration
 - 6:00 PM: HACK START
