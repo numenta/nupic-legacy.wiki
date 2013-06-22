@@ -8,7 +8,7 @@ The OPF has three main responsibilities:
 1. Provide an interface to write model output to a permanent store (csv file or some form
 of database)
 
-Each of these 3 components is in a separate set of modules. Metrics and writing output are option al when running models.
+Each of these 3 components is in a separate set of modules. Metrics and writing output are optional when running models.
 
 ![Data flow in the OPF](http://numenta.org/images/wiki/opf-figure1.png)
 > Figure 1: Data flow in the OPF
