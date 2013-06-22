@@ -17,3 +17,4 @@ See the [installation instructions](https://github.com/numenta/nupic/blob/master
 ## Next Steps
 
 * Read about the [Online Prediction Framework](Online-Prediction-Framework)
+* Look through the simple model code in $NUPIC/examples/opf/clients/hotgym/hotgym.py
