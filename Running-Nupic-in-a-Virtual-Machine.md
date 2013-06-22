@@ -36,8 +36,6 @@ After connecting, you will be in the `/home/vagrant` directory on the virtual ma
 #### More Memory
 
     config.vm.provider :virtualbox do |vb|
-      # Don't boot with headless mode
-      vb.gui = true
       # Use VBoxManage to customize the VM. For example to change memory:
       vb.customize ["modifyvm", :id, "--memory", "4096"]
       vb.customize ["modifyvm", :id, "--cpus", "4"]
