@@ -1,11 +1,11 @@
-Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you can download and run locally on OS X, Windows, or Linux. It will provide an environment guaranteed to be set up to run NuPIC without any fiddling.
+Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you can download and run locally on OS X, Windows, or Linux. It will provide an environment guaranteed to be set up to run NuPIC without any fiddling. You do not need to configure your own VM. A working VM is provided below.
 
 ## Instructions
 
 > These instructions are **detailed**, but they are not very hard to accomplish. Don't be intimidated by the number of steps. :)
 
 1. Download and install [Virtual Box](https://www.virtualbox.org/wiki/Download_Old_Builds_4_1)
-LiveDVD.iso) - You can run the LiveCD then install it to the VM's disk
+LiveDVD.iso)
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways (on your host OS):
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
     - `sudo gem install vagrant` on *nix (Mac users and perhaps others beware: the rubygems repositories seem to have an old version of vagrant which can't deal with the `nupic` box file, so you'll do best to download the binary from the above link.)
