@@ -1,6 +1,6 @@
 just a quick draft. 
 
-Some if the static bundeled libraries will now be moved to **shared libs** (so they don't bloat the NUPIC codebase, are up-to-date, etc). 
+Some of the static bundeled libraries will now be moved to **shared libs** (so they don't bloat the NUPIC codebase, are up-to-date, etc). 
 
 One of these are Python modules, extra libraries for python. In NUPIC these are used now: 
 _numpy, Crypto,  PIL,  matplotlib,  pkg_resources.py,  psutil,  pylab.py,  pytz,  simplejson,  tweepy,  yaml_. 
