@@ -1,6 +1,7 @@
 # Let's build a list of other projects, paper, people working on the HTM CLA. 
 
-### Projects (with sources): 
+## Projects (with sources):
+_if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
 * [openhtm](http://sourceforge.net/p/openhtm) (.NET)
 * [htm](http://code.google.com/p/htm/) (java)
 * [htm-cla](http://github.com/breznak/htm-cla) (java)
@@ -14,3 +15,7 @@
 * [OCodeHtm](http://github.com/neural5torm/OCodeHtm) (C#)
 * [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, C#, nice GUI)
 * [cla](https://github.com/gilsho/cla) (python)
+
+## Papers
+
+## Websites, ML and other
