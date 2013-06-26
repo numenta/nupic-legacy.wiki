@@ -31,8 +31,35 @@ The 'classifierOnly' flag on the predicted field's encoder tells the OPF to not 
 ## Running a spatial classification experiment in the OPF
 
 To run the 'category_1' example in the OPF, execute the following commands:
+
      cd examples/opf/experiments/spatial_classification  
      python $NTA/share/opf/bin/OpfRunExperiment.py category_1  
+
+This will produce an output .csv file in category_1/inference that contains the input and output of the model at each time step. This particular experiment gets its input from the datasets/category_1.csv file. 
+
+
+## Running inference only
+
+In the category_1 example, every row of the input file contains a value for the 'classification' input (the 'classification' column is the predicted field in this particular experiment). This allows the model to updated its learning on every record. You may instead though want to ask the model to only perform inference. Simply putting in 'None' for the value of the predicted field in any row will send the row to the model and get the output without updating the learning. 
+
+For example, the last few rows of the category_1.csv file contain:
+
+    12,12
+    0,0
+    41,41
+    36,36
+    22,22
+
+If you replaced the predicted field values with None, the OPF will perform only inference on the last few records:
+
+    12,12
+    0,0
+    None,41
+    None,36
+    None,22
+
+
+
 
 
 
