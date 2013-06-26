@@ -14,6 +14,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [Contribution Standards](wiki/Contribution-Standards)
 - Code Docs
   - [Online Prediction Framework](wiki/Online-Prediction-Framework)
+  - [Spatial Classification](wiki/Spatial-Classification)
 - Other Stuff
   - [Data Sets](wiki/Data-Sets-for-NuPIC)
   - [Road Map](wiki/Road-Map)
