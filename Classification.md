@@ -13,3 +13,10 @@ As an example, let's say you wanted to create a model that, given attributes of 
 
 Here, the category column is what the model should output given the data in all the other columns. In contrast to a temporal problem, the data in record N-1 (or N-2, N-3, etc.) has no bearing on what the model should output at record N. 
 
+## Creating a spatial classification model using the OPF
+
+See the examples/opf/experiments/spatial_classification directory for some examples of OPF spatial classification experiments. 
+
+There are two important aspects in the description.py file that identify a spatial classification experiment from a temporal prediction experiment. 
+1. The config['modelParams']['inferenceType'] will be 'NontemporalClassification' (in a temporal prediction experiment it will typically be 'TemporalMultistep') 
+2. The config['modelparams']['clParams']['steps'] will be 0. 
