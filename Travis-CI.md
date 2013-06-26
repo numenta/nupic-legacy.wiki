@@ -1,0 +1,1 @@
+We use Travis-CI for our builds. The environment for builds is documented [here](http://about.travis-ci.org/docs/user/ci-environment/).
