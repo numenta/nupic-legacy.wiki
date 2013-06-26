@@ -1,3 +1,5 @@
+# Introduction
+
 If you have a dataset that does not have temporal sequences in it, you can tell nupic to create a "spatial classification" model for it. Here we are using the term "spatial" to mean that all of the information required to produce an output at time 't' is present at time 't' and no historical data is required. 
 
 As an example, let's say you wanted to create a model that, given attributes of an item in the grocery store, outputs the item name. You could construct the records for this dataset as follows:
