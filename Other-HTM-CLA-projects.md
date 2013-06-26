@@ -1,0 +1,16 @@
+# Let's build a list of other projects, paper, people working on the HTM CLA. 
+
+### Projects (with sources): 
+* [openhtm](http://sourceforge.net/p/openhtm) (.NET)
+* [htm](http://code.google.com/p/htm/) (java)
+* [htm-cla](http://github.com/breznak/htm-cla) (java)
+* [pyHTM](https://github.com/carver/pyHTM) (python)
+* [hacktm](https://github.com/glguida/hacktm) (C++)
+* [thesis](http://websvn.mohammadzadeh.info/listing.php?repname=Thesis) (C++)
+* [HTM-Camera-Toolkit](http://github.com/binarybarry/HTM-Camera-Toolkit) (python, java, C, C++)
+* [j-htm](http://github.com/wealth/j-htm) (java)
+* [UIhtmCal](http://github.com/UKirsche/UIHtmCal) (C#)
+* [dooHTM](http://github.com/avogab/dooHTM) (C#)
+* [OCodeHtm](http://github.com/neural5torm/OCodeHtm) (C#)
+* [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, C#, nice GUI)
+* [cla](https://github.com/gilsho/cla) (python)
