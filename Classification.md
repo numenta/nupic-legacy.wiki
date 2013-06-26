@@ -66,7 +66,7 @@ As mentioned in the introduction, a spatial classification model does not need h
 
 ## Future work
 
-The current spatial classification support in the OPF is a very simple, early implementation and not much effort has been put into yet as far as optimizing its performance across various datasets. The principle goal was to get the basic plumbing in place. Future work will focus on improving it's performance, perhaps by using different network topologies and/or different classifiers. 
+The current spatial classification support in the OPF is a very simple, early implementation and not much effort has been put into it yet as far as optimizing its performance across various datasets. The principle goal was to get the basic plumbing in place. Future work will focus on improving it's performance, perhaps by using different network topologies and/or different classifiers. 
 
 
 
