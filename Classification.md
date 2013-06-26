@@ -40,7 +40,7 @@ This will produce an output .csv file in category_1/inference that contains the 
 
 ## Running inference only
 
-In the category_1 example, every row of the input file contains a value for the 'classification' input (the 'classification' column is the predicted field in this particular experiment). This allows the model to updated its learning on every record. You may instead though want to ask the model to only perform inference. Simply putting in 'None' for the value of the predicted field in any row will send the row to the model and get the output without updating the learning. 
+In the category_1 example, every row of the input file contains a value for the 'classification' input (the 'classification' input is the predicted field in this particular experiment). This allows the model to updated its learning on every record. You may instead though want to ask the model to only perform inference. Simply putting in 'None' for the value of the predicted field in any row will send the row to the model and get the output without updating the learning. 
 
 For example, the last few rows of the category_1.csv file contain:
 
@@ -50,7 +50,7 @@ For example, the last few rows of the category_1.csv file contain:
     36,36
     22,22
 
-If you replaced the predicted field values with None, the OPF will perform only inference on the last few records:
+If you replace any of the predicted field values with None, the OPF will perform only inference on those specific records:
 
     12,12
     0,0
@@ -59,8 +59,14 @@ If you replaced the predicted field values with None, the OPF will perform only 
     None,22
 
 
+## Online learning and spatial classification
+
+As mentioned in the introduction, a spatial classification model does not need historical inputs in order to correctly classify the current input. An important distinction however is that a Nupic model is generally always online learning (unless you have disabled learning for a specific record by putting in None for the predicted value). So, even though the prior history is not strictly used to classify the current input, the prior history still impacts the learned state of the model after each record. 
 
 
+## Future work
+
+The current spatial classification support in the OPF is a very simple, early implementation and not much effort has been put into yet as far as optimizing its performance across various datasets. The principle goal was to get the basic plumbing in place. Future work will focus on improving it's performance, perhaps by using different network topologies and/or different classifiers. 
 
 
 
