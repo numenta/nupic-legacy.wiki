@@ -1,4 +1,4 @@
-We use [Travis-CI](https://travis-ci.org/) for our builds and validation of PRs. The environment for builds is documented [here](http://about.travis-ci.org/docs/user/ci-environment/).
+We use [Travis-CI](https://travis-ci.org/) for our builds and validation of PRs (pull-requests). The environment for builds is documented [here](http://about.travis-ci.org/docs/user/ci-environment/).
 
 ## Run Travis CI on your forks 
 _~rhyolight on ML:_
