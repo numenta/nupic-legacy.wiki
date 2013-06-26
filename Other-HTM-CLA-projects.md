@@ -4,7 +4,7 @@
 _if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
 * [openhtm](http://sourceforge.net/p/openhtm) (.NET)
 * [htm](http://code.google.com/p/htm/) (java)
-* [htm-cla](http://github.com/breznak/htm-cla) (java)
+* [htm-cla](http://github.com/breznak/htm-cla) (java) `stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P`
 * [pyHTM](https://github.com/carver/pyHTM) (python)
 * [hacktm](https://github.com/glguida/hacktm) (C++)
 * [thesis](http://websvn.mohammadzadeh.info/listing.php?repname=Thesis) (C++)
