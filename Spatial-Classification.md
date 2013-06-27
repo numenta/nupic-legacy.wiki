@@ -40,7 +40,7 @@ This will produce an output .csv file in category_1/inference that contains the 
 
 ## Running inference only
 
-In the category_1 example, every row of the input file contains a value for the 'classification' input (the 'classification' input is the predicted field in this particular experiment). This allows the model to updated its learning on every record. You may instead though want to ask the model to only perform inference. Simply putting in 'None' for the value of the predicted field in any row will send the row to the model and get the output without updating the learning. 
+In the category_1 example, every row of the input file contains a value for the 'classification' input (the 'classification' input is the predicted field in this particular experiment). This allows the model to update its learning on every record. You may instead though want to ask the model to only perform inference. Simply putting in 'None' for the value of the predicted field in any row will send the row to the model and get the output without updating the learning. 
 
 For example, the last few rows of the category_1.csv file contain:
 
