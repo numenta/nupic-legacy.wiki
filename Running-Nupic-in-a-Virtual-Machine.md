@@ -4,7 +4,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 
 > These instructions are **detailed**, but they are not very hard to accomplish. Don't be intimidated by the number of steps. :)
 
-1. Download and install [Virtual Box](https://www.virtualbox.org/wiki/Download_Old_Builds_4_1)
+1. Download and install [Virtual Box](https://www.virtualbox.org/wiki/Download_Old_Builds_4_2). 4.2.12 is known to work with Vagrant 1.2.2, 4.2.14 (current as of 7/3/13) is known to not work with Vagrant.
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways (on your host OS):
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
     - if you run Vagrant in Windows, you can run vagrant via MINGW32 or Cygwin. Ignore the .bat file and run the regular vagrant script if you are using Windows
@@ -34,6 +34,10 @@ After connecting, you will be in the `/home/vagrant` directory on the virtual ma
 - suspend your VM with `vagrant suspend`
 - destroy your VM with `vagrant destroy`
 
+Both of the following snippets require that you be using a version 2 Vagrantfile. You can tell that you have a V2 configuration file if the following line is at the top of your Vagrantfile.
+
+    Vagrant.configure("2") do |config|
+
 #### More Memory
 
     config.vm.provider :virtualbox do |vb|
@@ -41,3 +45,21 @@ After connecting, you will be in the `/home/vagrant` directory on the virtual ma
       vb.customize ["modifyvm", :id, "--memory", "4096"]
       vb.customize ["modifyvm", :id, "--cpus", "4"]
     end
+
+#### Dynamically assign Memory and CPUs to the VM.
+To be able to dynamically set CPU and RAM by setting environment variables, add this snippet to your Vagrantfile:
+
+    config.vm.provider :virtualbox do |vb|
+      # Don't boot with headless mode
+      # vb.gui = true
+
+      if ENV.has_key?('VAGRANT_RAM')
+        vb.customize ["modifyvm", :id, "--memory", ENV['VAGRANT_RAM']]
+      end
+      # Set CPUS
+      if ENV.has_key?('VAGRANT_CPUS')
+        vb.customize ["modifyvm", :id, "--cpus", ENV['VAGRANT_CPUS']]
+      end
+    end
+
+Please note that this does no sanity checking, it hands your settings off to VirtualBox and lets it deal with them.
