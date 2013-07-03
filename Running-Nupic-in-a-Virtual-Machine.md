@@ -8,7 +8,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways (on your host OS):
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
     - if you run Vagrant in Windows, you can run vagrant via MINGW32 or Cygwin. Ignore the .bat file and run the regular vagrant script if you are using Windows
-    - `sudo gem install vagrant` on *nix (Mac users and perhaps others beware: the rubygems repositories seem to have an old version of vagrant which can't deal with the `nupic` box file, so you'll do best to download the binary from the above link.)
+    - Do not `sudo gem install vagrant` on *nix or Mac OS X: the rubygems repositories have an old version of vagrant which can't deal with the `nupic` box file, so you'll do best to download the binary from the above link.
     
 1. Make a directory to run Vagrant and cd into that directory
     - By default, this directory will be mounting in the VM as /vagrant and the .bashrc in the VM is set up to use /vagrant as the NuPIC repo location.  Both of these can be modified but the easiest setup is to `vagrant init` from the NuPIC repo.
@@ -21,7 +21,7 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 2. `vagrant up`
   - downloads the VM from Amazon S3 (it's 635MB, so sit tight)
   - brings up the VM locally
-  - __*may take a long time*__, depending on your internect connection
+  - __*may take a long time*__, depending on your internet connection
 1. The default settings in `Vagrantfile` will make any files inside the current directory accessible from within the vm in the `/vagrant` directory
 1. Expose NuPIC codebase to the vagrant instance
   - If you have the codebase checkout out, you can copy or move it into the current directory (soft links won't work)
