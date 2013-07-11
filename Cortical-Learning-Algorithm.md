@@ -10,4 +10,4 @@ See also:
 
 | When | What |
 | ---- | ---- |
-| 2005-2009? | Prior to the CLA, Numenta had a non-CLA implementation of [HTM](Hierarchical-Temporal-Memory) that was primarily used for vision. |
+| 2005-2009? | Prior to the CLA, Numenta had a non-CLA implementation of [HTM](Hierarchical-Temporal-Memory) called [Zeta 1](Zeta-1) that was primarily used for vision. |
