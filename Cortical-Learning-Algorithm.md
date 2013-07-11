@@ -5,3 +5,9 @@ See also:
 - [Spatial Pooler](Spatial-Pooler)
 - [Temporal Pooler](Temporal-Pooler)
 - [CLA Classifier](CLA-Classifier)
+
+## History
+
+| When | What |
+| ---- | ---- |
+| 2005-2009? | Prior to the CLA, Numenta had a non-CLA implementation of [HTM](Hierarchical-Temporal-Memory) that was primarily used for vision. |
