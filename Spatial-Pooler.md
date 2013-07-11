@@ -2,4 +2,6 @@ See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgor
 
 ## History
 
-TODO: add information on the historical evolution and experiments with the SP.
+| When | What |
+| ---- | ---- |
+| ??? | High tier was added. TODO: describe this |
