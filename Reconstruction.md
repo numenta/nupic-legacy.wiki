@@ -1,0 +1,3 @@
+Reconstruction is the process of producing predictions by "reconstructing" the input bits.  The predicted columns in the TP are used to determine the predicted coincidences in the SP.  These are then used to determine the predicted input bits based on which input bits are connected to the predicted coincidences.  The predicted input bits are then turned into a predicted value based on the data type.
+
+Reconstruction was replaced by the [CLA classifier](CLA-Classifier), which results better results.
