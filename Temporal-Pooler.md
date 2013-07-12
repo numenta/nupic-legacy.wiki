@@ -7,3 +7,8 @@ __TODO__
 ## History
 
 TODO: add information on the historical evolution and experiments with the TP.
+
+| When | What |
+| ---- | ---- |
+| ??? | Sequence Resets |
+| ??? | Backtracking |
