@@ -8,7 +8,7 @@ __TODO__
 
 | When | What |
 | ---- | ---- |
-| ??? | Topology |
-| ??? | Cloning |
+| ??? | Spatial Pooler Memorization (aka "high tier") was added to increase learning speed. TODO: describe this |
 | ??? | Reconstruction |
-| ??? | High tier was added. TODO: describe this |
+| ??? | Cloning |
+| ??? | Topology |
