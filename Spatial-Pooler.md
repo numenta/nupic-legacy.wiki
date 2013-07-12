@@ -8,4 +8,5 @@ __TODO__
 
 | When | What |
 | ---- | ---- |
+| ??? | Topology |
 | ??? | High tier was added. TODO: describe this |
