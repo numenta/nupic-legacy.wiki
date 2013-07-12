@@ -6,6 +6,10 @@ See also:
 - [Temporal Pooler](Temporal-Pooler)
 - [CLA Classifier](CLA-Classifier)
 
+## Differences Between White Paper and Implementation
+
+__TODO__
+
 ## History
 
 | When | What |
