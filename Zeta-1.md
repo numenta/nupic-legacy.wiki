@@ -1,1 +1,1 @@
-Zeta 1 was the first implementation of [HTM](Hierarchical-Temporal-Memory) by Numenta.  It was succeeded by the [CLA](Cortical-Learning-Algorithm).
+Zeta 1 was the first implementation of [HTM](Hierarchical-Temporal-Memory) by Numenta.  It was succeeded by [Zeta 2](Zeta-2).
