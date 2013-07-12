@@ -9,4 +9,6 @@ __TODO__
 | When | What |
 | ---- | ---- |
 | ??? | Topology |
+| ??? | Cloning |
+| ??? | Reconstruction |
 | ??? | High tier was added. TODO: describe this |
