@@ -16,4 +16,4 @@ __TODO__
 | ---- | ---- |
 | June-July 2013 | [Spatial classification](Spatial-Classification) was added. |
 | 2009? | Encoders were added to allow for arbitrary data types. Previously with vision problems there was no need for encoders. |
-| 2005-2009? | Prior to the CLA, Numenta had non-CLA implementations of [HTM](Hierarchical-Temporal-Memory) called [Zeta 1](Zeta-1) and [Zeta 2](Zeta-2) that were primarily used for vision. |
+| 2005-2009? | Prior to the CLA, Numenta had non-CLA implementations of [HTM](Hierarchical-Temporal-Memory) called [Zeta 1](Zeta-1) and [Zeta 2](Zeta-2) that were completely different algorithms.
