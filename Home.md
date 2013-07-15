@@ -26,3 +26,4 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 - Other Stuff
   - [Data Sets](wiki/Data-Sets-for-NuPIC)
   - [Road Map](wiki/Road-Map)
+  - [Other CLA Projects](https://github.com/numenta/nupic/wiki/Other-HTM-CLA-projects)
