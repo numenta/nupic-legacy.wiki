@@ -15,6 +15,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [OCodeHtm](http://github.com/neural5torm/OCodeHtm) (C#)
 * [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, C#, nice GUI)
 * [cla](https://github.com/gilsho/cla) (python)
+* [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (java)
 
 ## Papers
 
