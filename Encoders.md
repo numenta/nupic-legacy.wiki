@@ -1,4 +1,4 @@
-Encoders turn different data types into [sparse distributed representations](Sparse-Distributed-Representations).
+Encoders turn different data types into [sparse distributed representations](Sparse-Distributed-Representations).  They take external inputs and convert them into a binary representation understood by the CLA, similar to how the retina or cochlea turn external signals and convert them into binary neural representations.
 
 ## Current Encoders
 
