@@ -1,3 +1,4 @@
+- http://www.quandl.com
 - http://infochimps.org/datasets
 - http://junar.com/ (also a dataset search engine)
 - http://archive.ics.uci.edu/ml/
