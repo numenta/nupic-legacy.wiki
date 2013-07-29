@@ -23,8 +23,6 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [Spatial Pooler](wiki/Spatial-Pooler)
   - [Temporal Pooler](wiki/Temporal-Pooler)
   - [CLA Classifier](wiki/CLA-Classifier)
-- Theory
-  - [Sensorimotor Integration](wiki/Sensorimotor-Integration)
 - Other Stuff
   - [Data Sets](wiki/Data-Sets-for-NuPIC)
   - [Road Map](wiki/Road-Map)
