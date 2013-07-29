@@ -20,10 +20,10 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [Spatial Classification](wiki/Spatial-Classification)
 - Theory
   - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
-    - [Encoders](wiki/Encoders)
-    - [Spatial Pooler](wiki/Spatial-Pooler)
-    - [Temporal Pooler](wiki/Temporal-Pooler)
-    - [CLA Classifier](wiki/CLA-Classifier)
+     - [Encoders](wiki/Encoders)
+     - [Spatial Pooler](wiki/Spatial-Pooler)
+     - [Temporal Pooler](wiki/Temporal-Pooler)
+     - [CLA Classifier](wiki/CLA-Classifier)
   - [Sensorimotor Integration](wiki/Sensorimotor-Integration)
 - Other Stuff
   - [Data Sets](wiki/Data-Sets-for-NuPIC)
