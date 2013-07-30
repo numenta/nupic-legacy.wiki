@@ -1,10 +1,10 @@
 ##  Network Engine Architecture
 
-## 1	Introduction
+### 1	Introduction
 
 The Numenta Platform for Intelligent Computing (NuPIC) allows programmers to design, create, train, test and deploy Hierarchical Temporary Memory (HTM) technology. As described in the NuPIC 2 Overview document, NuPIC consists of a Network Engine library along with layered software including examples and frameworks. Core HTM functionality is provided by the Network Engine, which can create and manipulate HTM Networks. 
 
-## 2	Goals and Technical Requirements
+### 2	Goals and Technical Requirements
 
 An HTM Network is a collection of Regions that implement HTM algorithms and other algorithms.  The Network Engine allows users to create and manipulate HTM Networks, including:
 -	Creating, saving and loading networks
@@ -25,7 +25,7 @@ A "Network" is a Network, not a proxy; no asynchronous operation; exceptions pro
 -	Easy to add support for new algorithms
 Modular architecture for algorithms; isolate algorithm developers from needing to know much about Network Engine internals. 
 
-## 3	Overview of the Network Engine
+### 3	Overview of the Network Engine
 
 ### 3.1	Network Structure
 
