@@ -11,6 +11,7 @@ An HTM Network is a collection of Regions that implement HTM algorithms and othe
 -	Configuring networks
 -	Running networks
 -	Querying networks
+
 The design goals of the Network Engine were:
 
 -	Provide all essential functionality for using HTM Networks, but no more.
