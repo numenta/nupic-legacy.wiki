@@ -153,3 +153,44 @@ Note: in the current Region model, where a Region is a collection of nodes, a Li
 
 A Collection is a templatized container used throughout the API instead of STL containers. It is easy to wrap, because its interface is simpler than an STL interface, and it provides a consistent way to access collections of objects. A container provides lookup by name and by index.  In the external API, a container is always read-only. 
 
+### 5	Specific topics
+
+### 5.1	Network serialization
+
+Networks are serialized into a "bundle", which is a directory with several files. Automatic zip support (so that the network bundle can be distributed as a single file) is anticipated, but won't be implemented until there is a demonstrated need. 
+
+Each network bundle contains:
+
+-	A network structure file, network.yaml. This is a yaml-formatted file that specifies all of the regions and links in the file, but not the internal (RegionImpl) state of a region. 
+
+-	One or more files for each RegionImpl, containing the state of the RegionImpl. For regions implemented in Python, this is usually the pickled state of the region. (Network bundles containing such pickled state cannot be safely shared because they essentially contain arbitrary code). The state of the first region is saved in files with a prefix "R0-"; the state of the next region is saved in files with the prefix "R1-", and so on. The region name is not part of the filename, so that region names are not restricted to names allowed by the filesystem. 
+
+Network serialization proceeds as follows:
+
+- The Network serializes its structure to the network.yaml file. 
+-	Iterates through its Regions, asking them to serialize their state (exclusive of RegionImpl state)
+-	Iterations through all of the links on all of the inputs on all of the regions, asking them to serialize their state. 
+- The Network asks each region to serialize its RegionImpl state to the bundle
+
+Network de-serialization is the reverse of the serialization process. 
+
+### 5.2	Network initialization
+
+Network initialization involves a complicated choreography. Much of the complication is related to inducing dimensions on Regions and making sure that all dimensions are consistent. That part of network initialization is not described here because Region dimensions may be removed from the API. 
+
+0. (not described). Determine the dimensions of each Region through an iterative process of link evaluation. 
+1. Allocate all Ouput buffers. Each Region has enough information to figure out the size of its outputs. 
+2. Allocate all Input buffers. For each Input, the buffer size is determined by examining the incoming links and summing their source output sizes. 
+3. Initialize the RegionImpl in each Region. The RegionImpl is given pointers to its input and output buffers, which it can safely cache. 
+4. Set the minimum and maximum enabled phase for the Network. 
+
+### 5.3	Running a network
+
+The main job of a Network is to choreograph Region computation by calling Region compute() methods in the right order. The network associates with each region a list of one or more integer phases. The method run(n) is best shown by pseudocode:
+
+for iteration in (1, …, n):
+  for phase in (minPhase, …, maxPhase):
+    for each region associated with this phase:
+      region.prepareInputs()
+      region.compute()
+  invoke all network callbacks
