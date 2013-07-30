@@ -188,9 +188,11 @@ Network initialization involves a complicated choreography. Much of the complica
 
 The main job of a Network is to choreograph Region computation by calling Region compute() methods in the right order. The network associates with each region a list of one or more integer phases. The method run(n) is best shown by pseudocode:
 
+``
 for iteration in (1, …, n):
   for phase in (minPhase, …, maxPhase):
     for each region associated with this phase:
       region.prepareInputs()
       region.compute()
   invoke all network callbacks
+``
