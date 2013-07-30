@@ -24,3 +24,4 @@ The API should be consistent and easy to learn; it should not use fancy or obscu
 A "Network" is a Network, not a proxy; no asynchronous operation; exceptions propagate directly to the caller and the call stack is visible and comprehensible. 
 -	Easy to add support for new algorithms
 Modular architecture for algorithms; isolate algorithm developers from needing to know much about Network Engine internals. 
+
