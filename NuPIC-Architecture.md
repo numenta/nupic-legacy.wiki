@@ -77,3 +77,21 @@ Network is the "root" object in the Network Engine. All other objects are contai
 Conceptually, a network is just a container of regions, with links between those regions. A network can be constructed programmatically by adding regions with addRegion() and linking them together with link(). 
 
 The main data members of Network are a Collection of Regions, and a data structure that contains a set of regions at each phase. The Network owns the Regions, which are destroyed in the Network destructor. This is really all there is to it. Some components in Figure 1 you might expect to be contained directly by Network, but are not. As described below, Region Inputs and Outputs are owned by Region; Links are owned by Region inputs. 
+
+A Network must be initialized before it can run. Network initialization can be explicit but is usually done implicitly when run() is called. Initialization is discussed in more detail in the "Initialization" section below. 
+
+Two pieces of information replicated between the Network and its contained regions. The first is the region name, which is needed by the region to be able to produce good error messages, but also appears as the key in the Network's Region collection, where it is used to retrieve a Region by name. The second is the phase information, which the network stores in a way that allows it so quickly select all regions at a given phase, and which the Region stores to facilitate serialization. The network controls both pieces of information, and there is no public/external API on Region to set the name or phase of a Region.
+
+### 4.2	Region
+
+A Region is the fundamental computational unit in an HTM. A region has inputs and outputs, and has a compute() method that generates the outputs (from inputs, internal state, and perhaps external data sources, such as a file).  A region without inputs is known as a sensor, and a region without outputs is known as an effector.  A Region owns its inputs and outputs, and is responsible for choreographing their initialization.
+
+A Region caches the following values. These values are not needed for any computation.
+
+-	name -- needed for good error messages
+-	network -- needed by inspectors that start with one region but can open inspectors for other regions
+-	phase -- needed for serialization (more convenient to store with the region than with the network) and region.getPhases()
+
+Most of the real work of a Region (compute(), execute() methods, getting and setting parameters) is delegated to a RegionImpl. Each Region contains a single RegionImpl, which is gets from the RegionImplFactory.  A RegionImpl determines what inputs, outputs and parameters a Region has. 
+
+
