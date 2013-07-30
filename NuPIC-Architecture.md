@@ -94,4 +94,27 @@ A Region caches the following values. These values are not needed for any comput
 
 Most of the real work of a Region (compute(), execute() methods, getting and setting parameters) is delegated to a RegionImpl. Each Region contains a single RegionImpl, which is gets from the RegionImplFactory.  A RegionImpl determines what inputs, outputs and parameters a Region has. 
 
+The Region can profile itself, recording accumulated time in compute() and in execute() methods. 
+
+Region has a set of setParameter/getParameter methods. These methods are typed (e.g. getParameterInt32) but not templated for several interacting reasons. They are typed because a typed interface is much faster an untyped interface (as in NuPIC 1) in which all values are converted to/from strings. The typed methods could have been overloaded (for setParameter only) but swig generates very slow code in this case. They could not be templated because they are passed through to RegionImpl, and templated methods on RegionImpl could not be overridden by subclasses (which is the whole point). 
+
+The prepareInputs() method of Region evaluates all of the incoming links and copies necessary data into each of the Region's inputs. 
+
+### 4.3	RegionImpl
+
+The RegionImpl does all of the algorithm-specific work of a region. It is a base class from which the actual algorithm-specific class is derived. Regions types implemented in C++ are derived directly from RegionImpl. The PyNodeBase class, which can load any Region type defined in Python, is also derived from RegionImpl. 
+
+All of the setup of inputs and outputs are done by the Region container, so that RegionImpl can focus just on computation and parameter management. 
+
+A call to Network::run() goes to Region::compute() and then to RegionImpl::compute() -- these will all be visible in a stack trace from inside RegionImpl::compute(). In this sense, network computation is transparent, which was one of the design goals -- there are no proxies and no asynchronous behavior (unlike in the previous version of NuPIC). 
+
+The RegionImpl supplies (via a class method) the RegionSpec for the type of Region it implements. The ReigonSpec includes a list of inputs, outputs, parameters, and execute methods. 
+
+### 4.4	Output
+
+An Output is essentially a contiguous buffer of typed data (in the data_ member) plus a list of Links whose source is that Output. The buffer is not allocated when the Output is created, but in the initialize()  method, which is called (indirectly) at Network initialization time. 
+
+Output objects are allocated in the Region constructor, which creates an Output for each output specified in the RegionSpec. 
+
+The size of the Output buffer is specified by the RegionImpl (via getNodeOutputElementCount), i.e.:
 
