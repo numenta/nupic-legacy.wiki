@@ -25,3 +25,17 @@ A "Network" is a Network, not a proxy; no asynchronous operation; exceptions pro
 -	Easy to add support for new algorithms
 Modular architecture for algorithms; isolate algorithm developers from needing to know much about Network Engine internals. 
 
+## 3	Overview of the Network Engine
+
+### 3.1	Network Structure
+
+An example  HTM network is shown in Figure 1.
+
+[Needs to place example htm network here]
+
+The key structural features of this network are:
+-	A network is composed of zero or more named regions
+-	A region has zero or more named inputs and zero or more named outputs
+-	The output of one region may be connected to the input of another region with a link. 
+While the figure does not show it, an input may be linked to multiple outputs and vice-versa. 
+
