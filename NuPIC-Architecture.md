@@ -56,4 +56,24 @@ A few other auxiliary classes are present in the API, including the NodeSpec, Co
 
 Note: as of 10/2010, a Region is logically a collection of one or more nodes, and there is a corresponding node class. It is possible that we will remove nodes from the object model. Because of this, nodes and region functionality related to nodes are not described in this document. 
 
+### 3.3	Internal and External API
 
+NuPIC users access the Network Engine through the Core API.  The Core API does not include the full object model. Only the Network and Region classes are exposed to users, and only a subset of their methods ("public external" methods, as described below) are seen by users. Other classes and methods are only used internally by the Network Engine. The details of how methods are selectively exposed in the Core API are described in the Language Bindings Design document. 
+
+There are three types of methods in the Network Engine object model.
+
+-	Public/external methods are declared "public" in the C++ definition and are exposed in the Core API. They are also called internally within the Network Engine. 
+-	Public/internal methods are declared "public" in the C++ definition and are not exposed in the Core API. They are used internally by other classes within the Network Engine. 
+-	Private methods are declared "private" in the C++ definition and are only available to the class for which they are defined. 
+
+### 4	Network Engine Classes
+
+This section gives an overview of each important class. It assumes that the reader has access to header and implementation files in nta/*. 
+
+### 4.1	Network
+
+Network is the "root" object in the Network Engine. All other objects are contained within a Network object, either directly or indirectly.  A Network can be saved to a network bundle, loaded from a network bundle, or constructed programmatically (see "Network Serialization", below). All of the Network public API is also external. There are no public/internal methods. 
+
+Conceptually, a network is just a container of regions, with links between those regions. A network can be constructed programmatically by adding regions with addRegion() and linking them together with link(). 
+
+The main data members of Network are a Collection of Regions, and a data structure that contains a set of regions at each phase. The Network owns the Regions, which are destroyed in the Network destructor. This is really all there is to it. Some components in Figure 1 you might expect to be contained directly by Network, but are not. As described below, Region Inputs and Outputs are owned by Region; Links are owned by Region inputs. 
