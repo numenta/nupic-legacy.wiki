@@ -12,7 +12,7 @@ All other branches are considered simply feature branches. It is preferred that 
 
 > We don't currently deal with release branches. These will potentially be added in the future as this project matures.
 
-## Git Pull Request Model
+## GitHub Pull Request Model
 
 Our model involves feature branches and pull requests. Once a pull request has been created against the `master` branch of NuPIC, the PR is validated by our [tools server](http://github.com/numenta/nupic.tools) to confirm that it meets submission requirements. A Reviewer must confirm that PR is approved by the validation process before merging into master. Validation indications are clearly posted on the PR.
 
