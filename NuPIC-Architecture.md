@@ -39,3 +39,21 @@ The key structural features of this network are:
 -	The output of one region may be connected to the input of another region with a link. 
 While the figure does not show it, an input may be linked to multiple outputs and vice-versa. 
 
+### 3.2	Object Model
+
+The Network Engine is a library written in C++ using an object-oriented design. 
+
+The Network Engine defines a class corresponding to each of the components shown in Figure 1. Each of which is discussed in more detail in the next section. They are:
+-	Network
+-	Region
+-	Input
+-	Output
+-	Link
+
+Additionally, the RegionImpl class provides a base class for different region types (which of which can implement a separate algorithm) and the LinkPolicy class provides a base class for different link behaviors. 
+
+A few other auxiliary classes are present in the API, including the NodeSpec, Collections and Dimensions.
+
+Note: as of 10/2010, a Region is logically a collection of one or more nodes, and there is a corresponding node class. It is possible that we will remove nodes from the object model. Because of this, nodes and region functionality related to nodes are not described in this document. 
+
+
