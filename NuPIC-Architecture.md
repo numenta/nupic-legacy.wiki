@@ -118,3 +118,38 @@ Output objects are allocated in the Region constructor, which creates an Output 
 
 The size of the Output buffer is specified by the RegionImpl (via getNodeOutputElementCount), i.e.:
 
+-	Region creates Output
+-	Region creates RegionImpl
+-	Region queries RegionImpl for output buffer size
+-	During initialization, Region asks Output to allocate buffer of given size
+
+(Note: currently, the output size is calculated from the NodeOutputElementCount times the number of nodes in the Region. If we move to one node per region, the output size will be given directly by the RegionImpl). 
+
+The Output has a list of pointers to Links for which it is the source, but it does not own those links (links are owned by the Input on the other side). 
+
+### 4.5	Input
+
+An Input has similar structure to an Output -- it has a contiguous buffer of typed data, plus a list of Links whose destination is that Input. Input objects are allocated in the Region constructor, which creates an Input for each input specified in the RegionSpec. 
+
+The size of the Input buffer is determined by the incoming links -- it is the sum of the sizes of connected Output buffers. The buffer is allocated in the last phase of network initialization, after Output buffers are allocated. 
+
+The Input has a list of pointers to Links for which it is the destination. The Input is the owner of those Links, and the Links are deallocated in the Input destructor. The order of links matters, as this determines how output data is mapped into the input buffer. 
+
+The Input design anticipates a future "zero copy" optimization for inputs. Currently, data is always copied from the source Output into the destination Input. If an Input has only a single incoming Link, then there is a one-to-one mapping between an Output and Input, and Input buffer can simply be a pointer to the linked Output buffer. This optimization is deferred until there is a demonstrated need. 
+
+### 4.6	Link
+
+A Link is logically a connection from one Output to one Input. Internally, the Link keeps track of this information in two ways. First it contains strings with the names of the source and destination Regions and Input/Output. This information is used in serialization and de-serialization. Second, it contains pointers to the source Output and destination Input. These pointers are initialized at network initialization time, and make it possible to quickly traverse a link (get from source to destination or destination to source). 
+
+An Input or Output may have multiple links. An example of an Input with multiple links is shown in Figure 2. The input buffer is essentially a concatenation of data in the output buffers. 
+
+[Need to insert img here]
+
+The link also keeps track of its offset within its destination input buffer. The offset is calculated at Network initialization time, when all linking is complete. 
+
+Note: in the current Region model, where a Region is a collection of nodes, a Link performs the node-level mapping between Ouput and Input -- specifically, it can generate a splitter map, or directly generate the input for a specific destination node. This functionality is not described here because it may be removed.  A Link contains a LinkPolicy, also not described here, which is responsible for generating the splitter map. 
+
+### 4.7	Collection
+
+A Collection is a templatized container used throughout the API instead of STL containers. It is easy to wrap, because its interface is simpler than an STL interface, and it provides a consistent way to access collections of objects. A container provides lookup by name and by index.  In the external API, a container is always read-only. 
+
