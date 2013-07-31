@@ -10,6 +10,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 
 - [Getting Started](wiki/Getting-Started)
 - Development Processes
+  - [Issue Tracker](https://issues.numenta.org)
   - [Agile Planning](wiki/Agile-Planning)
   - [Contributor Model](wiki/Contributor-Model)
   - [Developer Workflow](wiki/Developer-workflow)
@@ -19,7 +20,6 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
   - [Spatial Classification](wiki/Spatial-Classification)
   - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
- 
 - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
   - [Encoders](wiki/Encoders)
   - [Spatial Pooler](wiki/Spatial-Pooler)
