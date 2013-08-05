@@ -2,11 +2,11 @@ The CLA can compute an anomaly score. This is essentially the inverse of predict
 
 ## TemporalAnomaly
 
-See [the memo](https://github.com/numenta/nupic/wiki/Anomaly-Score-Memo#computation) for computation details.
+See [the memo](https://github.com/numenta/nupic/wiki/Anomaly-Score-Memo#computation-1) for computation details.
 
 ## NontemporalAnomaly
 
-See [the memo](https://github.com/numenta/nupic/wiki/Anomaly-Score-Memo#computation-1) for computation details.
+See [the memo](https://github.com/numenta/nupic/wiki/Anomaly-Score-Memo#computation) for computation details.
 
 ## History
 
