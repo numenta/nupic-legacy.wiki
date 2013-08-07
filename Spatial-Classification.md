@@ -68,6 +68,9 @@ As mentioned in the introduction, a spatial classification model does not need h
 
 The current spatial classification support in the OPF is a very simple, early implementation and not much effort has been put into it yet as far as optimizing its performance across various datasets. The principle goal was to get the basic plumbing in place. Future work will focus on improving it's performance, perhaps by using different network topologies and/or different classifiers. 
 
+## FAQ
 
-
+* TODO: What classifier algorithm(s) are used? 
+* TODO: Does this Spatial classification predict only "output label" fields, or can it predict also "expected input bits"? As in [reconstruction](Reconstruction), eg. for noisy inputs.
+* TODO: From above: "So, even though the prior history is not strictly used to classify the current input, the prior history still impacts the learned state of the model after each record. " So, how do I pass a sample for classification, without anyhow modifying the state of the network? I can't set all the fields to None. ... 
 
