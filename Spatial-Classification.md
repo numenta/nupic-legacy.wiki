@@ -50,7 +50,7 @@ For example, the last few rows of the category_1.csv file contain:
     36,36
     22,22
 
-If you replace any of the predicted field values with None, the OPF will perform only inference on those specific records:
+If you replace any of the predicted field values with None, the OPF will perform only inference on those specific records:(TODO: reword, only on the 3rd-5th row? Or only try predict value for the None fields?)
 
     12,12
     0,0
