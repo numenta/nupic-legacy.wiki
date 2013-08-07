@@ -15,18 +15,18 @@ Here, the category column is what the model should output given the data in all 
 
 ## Creating a spatial classification model using the OPF
 
-See the examples/opf/experiments/spatial_classification directory for some examples of OPF spatial classification experiments. 
+See the `examples/opf/experiments/spatial_classification` directory for some examples of OPF spatial classification experiments. 
 
-There are three important distinctions in the description.py file that identify a spatial classification experiment from a temporal prediction experiment (see examples/opf/experiments/spatial_classification/base/description.py for reference):
-   1. The config['modelParams']['inferenceType'] will be 'NontemporalClassification' (in a temporal prediction experiment it will typically be 'TemporalMultistep').   
-   2. The config['modelparams']['clParams']['steps'] will be '0'. 
+There are three important distinctions in the `description.py` file that identify a spatial classification experiment from a temporal prediction experiment (see `examples/opf/experiments/spatial_classification/base/description.py` for reference):
+   1. The `config['modelParams']['inferenceType']` will be 'NontemporalClassification' (in a temporal prediction experiment it will typically be 'TemporalMultistep').   
+   2. The `config['modelparams']['clParams']['steps']` will be '0'. 
    3. The encoder that encodes the predicted field has 'classifierOnly' set to True. 
 
 The inferenceType setting tells the OPF what algorithmic components to put into the model. In the current implementation, 'NontemporalClassification' tells the OPF to build a model that contains only encoders and a classifier (no spatial or temporal pooler). 
 
-The config['modelparams']['clParams']['steps'] setting tells the classifier to associate the current input with the current value of the predicted field. 
+The `config['modelparams']['clParams']['steps']` setting tells the classifier to associate the current input with the current value of the predicted field. 
 
-The 'classifierOnly' flag on the predicted field's encoder tells the OPF to not feed this field into the bottom of the network. It will only be fed in to the classifier as the classification input. NOTE: The name of the predicted field is defined in the control['inferenceArgs']['predictedField'] entry of description.py. 
+The 'classifierOnly' flag on the predicted field's encoder tells the OPF to not feed this field into the bottom of the network. It will only be fed in to the classifier as the classification input. NOTE: The name of the predicted field is defined in the `control['inferenceArgs']['predictedField']` entry of description.py. 
 
 ## Running a spatial classification experiment in the OPF
 
