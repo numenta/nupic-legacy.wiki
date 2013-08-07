@@ -2,7 +2,6 @@ Encoders turn different data types into [sparse distributed representations](Spa
 
 ## Current Encoders
 
-- Identity
 - Scalar
 - Adaptive Scalar
 - Category
@@ -11,15 +10,7 @@ Encoders turn different data types into [sparse distributed representations](Spa
 - Log
 - Multi - Takes multiple values and creates a combined SDR from multiple other encoders.
 - Non-uniform scalar
-- More?
-
-## Identity / Pass through Encoder
-
-This encoder is useful when your raw input data is already in the SDR format (sparse distributed representation), so it would be pointless to run in through the Spatial pooler (to get a SDR again). 
-This is not really an encoder per se, but we are now able to feed data directly to the Temporal pooler, which is exactly what we need here. 
-Please see  `nupic/examples/tp/hello_tp.py` for details. 
-
- 
+- Identity (not yet implemented)
 
 ## Scalar Encoders
 
@@ -37,3 +28,9 @@ The first thing to note is that values that fall into the same bucket are repres
 ## Adaptive Scalar Encoder
 
 This encoder is identical to the scalar encoder except that it will increase `maxval` if it sees a larger value and it will decrease `minval` if it sees a smaller value.  In our implementation we did not update the spatial pooler connectedness to the input bits so the spatial patterns that had been learned would become out of date as the min and max values changed.  As such, we recommend using the regular scalar encoder with a fixed min/max range.
+
+## Identity / Pass through Encoder
+
+*Not yet implemented*
+
+This encoder takes an SDR input and outputs the SDR without changes.  It is useful for when your preprocessing creates an SDR or when you are experimenting with a new encoder scheme.
