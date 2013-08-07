@@ -1,4 +1,4 @@
-See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) for information on the temporal pooler.
+See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) for information on the temporal pooler.  There is a code example for using the TP directly in `$NUPIC/examples/tp/hello_tp.py`.
 
 ## Differences Between White Paper and Implementation
 
