@@ -22,7 +22,7 @@ There are three important distinctions in the `description.py` file that identif
    2. The `config['modelparams']['clParams']['steps']` will be '0'. 
    3. The encoder that encodes the predicted field has 'classifierOnly' set to True. 
 
-The inferenceType setting tells the OPF what algorithmic components to put into the model. In the current implementation, 'NontemporalClassification' tells the OPF to build a model that contains only encoders and a classifier (no spatial or temporal pooler). 
+The inferenceType setting tells the OPF what algorithmic components to put into the model. In the current implementation, 'NontemporalClassification' tells the OPF to build a model that contains only [encoders](Encoders) and a [classifier](Classifier-Algorithms) (no spatial or temporal pooler). 
 
 The `config['modelparams']['clParams']['steps']` setting tells the classifier to associate the current input with the current value of the predicted field. 
 
@@ -70,7 +70,7 @@ The current spatial classification support in the OPF is a very simple, early im
 
 ## FAQ
 
-* TODO: What classifier algorithm(s) are used? 
+* TODO: What [classifier algorithm(s)](Classifier-Algorithms) are used? 
 * TODO: Does this Spatial classification predict only "output label" fields, or can it predict also "expected input bits"? As in [reconstruction](Reconstruction), eg. for noisy inputs.
 * TODO: From above: "So, even though the prior history is not strictly used to classify the current input, the prior history still impacts the learned state of the model after each record. " So, how do I pass a sample for classification, without anyhow modifying the state of the network? I can't set all the fields to None. ... 
 
