@@ -14,8 +14,8 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
   - Builders
   - Experimeters
   - Users
-  - Contributors
-2. Consumers will advance through these roles from "Watcher" towards "Contributor" (see the funnel graphic below).
+1. Consumers will advance through these roles from "Watcher" towards "User" (see the funnel graphic below).
+1. Someone in any of the categories above could potentially become a Contributor without advancing through the funnel.
 
 ### Consumer Engagement Funnel
 
@@ -25,9 +25,16 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
 
 Below are definitions of roles used in the text and graphic above.
 
+##### Global Roles
 <blockquote><dl>
   <dt>Consumer</dt>
   <dd>Any person who could potentially consume Numenta-created web content, including website content on <a href="http://numenta.org">numenta.org</a>, our mailing lists, social networking sites, or Github. This is the broadest category and includes all other categories below.</dd>
+  <dt>Contributor</dt>
+  <dd>Anyone whos has signed our contributor license and been involved in any code or documentation changes.</dd>
+</dl></blockquote>
+
+##### Funneled Roles
+<blockquote><dl>
   <dt>Watcher</dt>
   <dd>Visitors to <a href="http://numenta.org">numenta.org</a>, github, or followers of our social media streams. Have not downloaded any code. Either actively researching our theory and technology, or passively consuming social media streams.</dd>
   <dt>Builder</dt>
@@ -36,8 +43,6 @@ Below are definitions of roles used in the text and graphic above.
   <dd>Have build NuPIC and run sample apps successfully. Might have attempted to alter experiments, tweak model parameters, or use their own data to get results from NuPIC. Still experimenting with NuPIC. Have not produced much value from the project yet, but still trying to figure it out.</dd>
   <dt>User</dt>
   <dd>Have created something valuable to them using NuPIC. Users are people who are using their down data and solving a problem with the codebase. </dd>
-  <dt>Contributor</dt>
-  <dd>Have contributed code changes to NuPIC.</dd>
 </dl></blockquote>
 
 ### Advancing Consumers Through the Funnel
