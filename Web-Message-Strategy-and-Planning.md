@@ -16,6 +16,9 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
   - Users
 1. Consumers will advance through these roles from "Watcher" towards "User" (see the funnel graphic below).
 1. Someone in any of the categories above could potentially become a Contributor without advancing through the funnel.
+1. Increasing the number of Users will increase the number of Contributors.
+
+Given #4 above, the **primary object should be to increase the number of productive users of NuPIC**.
 
 ### Consumer Engagement Funnel
 
