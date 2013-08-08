@@ -25,7 +25,7 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
 
 Below are definitions of terms used in the text and graphic above.
 
-<dl>
+<blockquote><dl>
   <dt>Consumer</dt>
   <dd>Any person who could potentially consume Numenta-created web content, including website content on <a href="http://numenta.org">numenta.org</a>, our mailing lists, social networking sites, or Github. This is the broadest category and includes all other categories below.</dd>
   <dt>Watcher</dt>
@@ -38,13 +38,9 @@ Below are definitions of terms used in the text and graphic above.
   <dd>Have created something valuable to them using NuPIC. Users are people who are using their down data and solving a problem with the codebase. </dd>
   <dt>Contributor</dt>
   <dd>Have contributed code changes to NuPIC.</dd>
-</dl>
+</dl></blockquote>
 
 With the assumptions and goals above, we can devise the following tactics to get more consumers into the funnel, as well as advance them downward through the funnel.
-
-#### Remove obstacles that prevent consumers from advancing through the funnel.
-
-
 
 
 ## road map
