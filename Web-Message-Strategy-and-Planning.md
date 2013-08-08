@@ -55,7 +55,22 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
   - confirmation that this project is the same project hinted at in Jeff's book, _On Intelligence_
 - will not consider the CLA until it has been published in a peer-reviewed journal
 
-#### Builder ⟹  Experimenter
+#### Builder ⟹ Experimenter Obstacles
+
+- instructions are too hard to follow, or they take too long to implement
+- instructions simply don't work for their environment 
+  - python 2.7 on OS X
+  - C compiler doesn't work
+- doesn't agree with the build setup and approach (for example, some people don't like being forced to set ENV variables)
+
+#### Experimenter ⟹ User Obstacles
+
+- instructions are too hard to follow, or they take too long to implement
+- instructions simply don't work for their environment 
+  - python 2.7 on OS X
+  - C compiler doesn't work
+- doesn't agree with the build setup and approach (for example, some people don't like being forced to set ENV variables)
+
 
 With the assumptions and goals above, we can devise the following tactics to get more consumers into the funnel, as well as advance them downward through the funnel.
 
