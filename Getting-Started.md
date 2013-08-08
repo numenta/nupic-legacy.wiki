@@ -18,3 +18,13 @@ See the [installation instructions](https://github.com/numenta/nupic/blob/master
 
 * Read about the [Online Prediction Framework](Online-Prediction-Framework)
 * Look through the simple model code in $NUPIC/examples/opf/clients/hotgym/hotgym.py
+
+## What can I do with the NuPIC CLA? 
+
+This section shows what tasks can be approached with the CLA model.
+
+* [Spatial classification](Spatial-Classification) is a classification/clustering task where we classify (=assign labels) to data (one or more input fields) 
+* [Temporal classification](Temporal-Classification) here time plays a role. We try to say "the sequence A-B-C-D looks like LabelABCDSequence"
+* [Prediction](Online-Prediction-Framework) to predict next (nth step) value in future. 
+* [Anomaly detection](Anomalies) to say how weird/unexpected your input sample is. 
+* just create a [SDR](Sparse-Distributed-Representations) of the data.
