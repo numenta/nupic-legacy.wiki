@@ -6,3 +6,7 @@
    3. `brew link autoconf automake libtool`
 
 Now run $NUPIC/build.sh
+
+## XCode project support
+
+There's an effort to enable [building as an XCode project](Running-NuPIC-with-XCode). 
