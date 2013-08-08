@@ -5,7 +5,7 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
 2. Increase the number of code contributors to NuPIC
 
 ### Assumptions
-1. Consumers of Numenta web content can be broken into 5 categories ([see below](NuPIC-Consumer-Engagement-Strategy#roles)).
+1. Consumers of Numenta web content can be broken into 4 roles ([see below](NuPIC-Consumer-Engagement-Strategy#roles)).
   - Watchers
   - Builders
   - Experimeters
