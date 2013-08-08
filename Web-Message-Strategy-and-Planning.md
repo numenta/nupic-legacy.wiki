@@ -21,9 +21,9 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
 
 ![Engagement Funnel](images/engagement-funnel.jpg)
 
-#### Terms
+#### Roles
 
-Below are definitions of terms used in the text and graphic above.
+Below are definitions of roles used in the text and graphic above.
 
 <blockquote><dl>
   <dt>Consumer</dt>
@@ -39,6 +39,23 @@ Below are definitions of terms used in the text and graphic above.
   <dt>Contributor</dt>
   <dd>Have contributed code changes to NuPIC.</dd>
 </dl></blockquote>
+
+### Advancing Consumers Through the Funnel
+
+As shown it the above graphic, various obstacles restrict unfettered flow of consumers through the funnel from one role to the next.
+
+#### Watcher ⟹ Builder Obstacles
+
+- doesn't understand what NuPIC is
+- doesn't agree that the CLA is a viable and useful technology, and would rather pursue traditional AI
+- can't find what they're looking for, for example:
+  - an answer to a specific question
+  - a place to start a conversation on a topic
+  - the codebase itself
+  - confirmation that this project is the same project hinted at in Jeff's book, _On Intelligence_
+- will not consider the CLA until it has been published in a peer-reviewed journal
+
+#### Builder ⟹  Experimenter
 
 With the assumptions and goals above, we can devise the following tactics to get more consumers into the funnel, as well as advance them downward through the funnel.
 
