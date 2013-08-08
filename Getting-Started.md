@@ -14,6 +14,11 @@
 
 See the [installation instructions](https://github.com/numenta/nupic/blob/master/README.md#installation).
 
+Available howtos for Running NuPIC on: 
+* [Linux](Running-NuPIC-on-Ubuntu)
+* [Mac OSX](Running-NuPIC-on-OS-X)
+* [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
+
 ## Next Steps
 
 * Read about the [Online Prediction Framework](Online-Prediction-Framework)
