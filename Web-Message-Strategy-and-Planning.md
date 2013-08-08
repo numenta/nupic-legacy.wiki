@@ -1,4 +1,6 @@
-engagement funnel
+## engagement funnel
 
-road map
+![Engagement Funnel](images/engagement-funnel.jpg)
+
+## road map
 
