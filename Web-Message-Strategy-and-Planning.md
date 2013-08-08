@@ -1,57 +1,51 @@
 ### Goals
-
 The primary goal of Numenta is to increase the adoption of the usage of the CLA. With regards to the NuPIC project, this translates into two very clear objectives:
 
 1. Increase the number of productive users of NuPIC
 2. Increase the number of code contributors to NuPIC
 
 ### Assumptions
-
-1. Consumers of Numenta web content can be broken into 5 categories [see below](#Roles).
+1. Consumers of Numenta web content can be broken into 5 categories ([see below](#Roles)).
   - Watchers
   - Builders
   - Experimeters
   - Users
-1. Consumers will advance through these roles from "Watcher" towards "User" (see the funnel graphic below).
+1. Consumers advance through these roles from "Watcher" towards "User" without skipping any roles (see the funnel graphic below).
 1. Someone in any of the categories above could potentially become a Contributor without advancing through the funnel.
 1. Increasing the number of Users will increase the number of Contributors.
 
 Given #4 above, the **primary object should be to increase the number of productive users of NuPIC**.
 
 ### Consumer Engagement Funnel
-
 ![Engagement Funnel](images/engagement-funnel.jpg)
 
 #### Roles
-
 Below are definitions of roles used in the text and graphic above.
 
 ##### Global Roles
 <blockquote><dl>
   <dt>Consumer</dt>
-  <dd>Any person who could potentially consume Numenta-created web content, including website content on <a href="http://numenta.org">numenta.org</a>, our mailing lists, social networking sites, or Github. This is the broadest category and includes all other categories below.</dd>
+  <dd>Any person who could potentially consume NuPIC-related web content, including website content on <a href="http://numenta.org">numenta.org</a>, our mailing lists, social networking sites, or Github. This is the broadest category and includes all roles within the engagement funnel.</dd>
   <dt>Contributor</dt>
-  <dd>Anyone whos has signed our contributor license and been involved in any code or documentation changes.</dd>
+  <dd>Anyone who has signed our contributor license and been involved in any code or documentation change(s).</dd>
 </dl></blockquote>
 
 ##### Funneled Roles
 <blockquote><dl>
   <dt>Watcher</dt>
-  <dd>Visitors to <a href="http://numenta.org">numenta.org</a>, github, or followers of our social media streams. Have not downloaded any code. Either actively researching our theory and technology, or passively consuming social media streams.</dd>
+  <dd>Visitor to <a href="http://numenta.org">numenta.org</a>, github, or follower of our social media streams. Has not downloaded any code. Either actively researching our theory and technology, or passively consuming social media streams.</dd>
   <dt>Builder</dt>
-  <dd>Have download or cloned our codebase, but have not been successful building, running tests, or running sample applications.</dd>
+  <dd>Has download or cloned our codebase, but has not successfully the build and run instructions in the <a href="https://github.com/numenta/nupic#readme">README</a>.</dd>
   <dt>Experimenter</dt>
-  <dd>Have build NuPIC and run sample apps successfully. Might have attempted to alter experiments, tweak model parameters, or use their own data to get results from NuPIC. Still experimenting with NuPIC. Have not produced much value from the project yet, but still trying to figure it out.</dd>
+  <dd>Has build NuPIC and run sample apps successfully. Might have attempted to alter experiments, tweak model parameters, or use their own data to get results from NuPIC. Still experimenting with NuPIC. Has not produced much value from the project yet, but still trying to figure it out.</dd>
   <dt>User</dt>
-  <dd>Have created something valuable to them using NuPIC. Users are people who are using their down data and solving a problem with the codebase. </dd>
+  <dd>Has created something valuable to them using NuPIC. Using their own data and solving a relevant problem with the codebase.</dd>
 </dl></blockquote>
 
-### Advancing Consumers Through the Funnel
-
+### Obstacles Against Advancement
 As shown it the above graphic, various obstacles restrict unfettered flow of consumers through the funnel from one role to the next.
 
 #### Watcher ⟹ Builder Obstacles
-
 - doesn't understand what NuPIC is
 - doesn't agree that the CLA is a viable and useful technology, and would rather pursue traditional AI
 - can't find what they're looking for, for example:
@@ -62,7 +56,6 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 - will not consider the CLA until it has been published in a peer-reviewed journal
 
 #### Builder ⟹ Experimenter Obstacles
-
 - instructions are too hard to follow, or they take too long to implement
 - instructions simply don't work for their environment 
   - python 2.7 on OS X
@@ -70,7 +63,6 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 - doesn't agree with the build setup and approach (for example, some people don't like being forced to set ENV variables)
 
 #### Experimenter ⟹ User Obstacles
-
 - confusion about how to set up model parameters
 - results are too hard to interpret
 - results are not good enough or unexpected
@@ -80,7 +72,12 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 - can't understand the CLA representation of the data stream
 
 
-## Road Map
+### Addressing Obstacles
 
-> Placeholder
+#### Matt's Ideas
 
+1. Refocus <http://numenta.org> Towards *Watchers*
+  - **Landing page** should draw in new watchers to consume as much content as possible.
+  - **Top-level "CLA primer" page** should give a high-level overview of concepts, to include details visualizations, animations, etc. This should be entirely theory, and not mention NuPIC code at all. This audience is laymen interesting in biologically-inspired machine intelligence. At the end, we can link to the white paper.
+  - **NuPIC Code Primer page** should give a high-level overview of what the  NuPIC codebase is. It should not explain CLA concepts, but be focused on describing the software engineering aspects of the codebase. The audience here are Watchers with coding experience who want to find out more about the structure of the codebase.
+  - **Why this is important page** will explain to laymen, academics, and software engineer audiences alike why we think this is the only pathway towards truly intelligent machines. It should also describe why and how this technology will benefit humanity, as well as putting NuPIC and the CLA in perspective with respect to the upcoming advancements required for truly intelligence machines to appear.
