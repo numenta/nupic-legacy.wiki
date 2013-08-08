@@ -70,15 +70,16 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 
 #### Experimenter ⟹ User Obstacles
 
-- instructions are too hard to follow, or they take too long to implement
-- instructions simply don't work for their environment 
-  - python 2.7 on OS X
-  - C compiler doesn't work
-- doesn't agree with the build setup and approach (for example, some people don't like being forced to set ENV variables)
+- confusion about how to set up model parameters
+- results are too hard to interpret
+- results are not good enough or unexpected
+  - CLA might not see any patterns, but Experimenter cannot tell if that is the case
+  - data may be noisy and require aggregation or cleanup
+- can't figure out how to properly set up anomoly detection
+- can't understand the CLA representation of the data stream
 
 
-With the assumptions and goals above, we can devise the following tactics to get more consumers into the funnel, as well as advance them downward through the funnel.
+## Road Map
 
-
-## road map
+> Placeholder
 
