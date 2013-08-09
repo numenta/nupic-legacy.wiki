@@ -1,7 +1,7 @@
 ### Goals
 The primary goal of Numenta is to increase the adoption of the usage of the CLA. With regards to the NuPIC project, this translates into two very clear objectives:
 
-1. Increase the number of productive users of NuPIC
+1. Increase the number of productive developers of NuPIC
 2. Increase the number of code contributors to NuPIC
 
 ### Assumptions
@@ -9,12 +9,12 @@ The primary goal of Numenta is to increase the adoption of the usage of the CLA.
   - Watchers
   - Builders
   - Experimeters
-  - Users
-1. Consumers advance through these roles from "Watcher" towards "User" without skipping any roles (see the funnel graphic below).
+  - Developers
+1. Consumers advance through these roles from "Watcher" towards "Developer" without skipping any roles (see the funnel graphic below).
 1. Someone in any of the categories above could potentially become a Contributor without advancing through the funnel.
-1. Increasing the number of Users will increase the number of Contributors.
+1. Increasing the number of Developers will increase the number of Contributors.
 
-Given #4 above, the **primary object should be to increase the number of productive users of NuPIC**.
+Given #4 above, the **primary object should be to increase the number of productive Developers of NuPIC**.
 
 ### Consumer Engagement Funnel
 ![Engagement Funnel](images/engagement-funnel.jpg)
@@ -38,7 +38,7 @@ Below are definitions of roles used in the text and graphic above.
   <dd>Has download or cloned our codebase, but has not successfully the build and run instructions in the <a href="https://github.com/numenta/nupic#readme">README</a>.</dd>
   <dt>Experimenter</dt>
   <dd>Has build NuPIC and run sample apps successfully. Might have attempted to alter experiments, tweak model parameters, or use their own data to get results from NuPIC. Still experimenting with NuPIC. Has not produced much value from the project yet, but still trying to figure it out.</dd>
-  <dt>User</dt>
+  <dt>Developer</dt>
   <dd>Has created something valuable to them using NuPIC. Using their own data and solving a relevant problem with the codebase.</dd>
 </dl></blockquote>
 
@@ -62,7 +62,7 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
   - C compiler doesn't work
 - doesn't agree with the build setup and approach (for example, some people don't like being forced to set ENV variables)
 
-#### Experimenter ⟹ User Obstacles
+#### Experimenter ⟹ Developer Obstacles
 - confusion about how to set up model parameters
 - results are too hard to interpret
 - results are not good enough or unexpected
