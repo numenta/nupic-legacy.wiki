@@ -86,3 +86,6 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 1. *Builders* can run README without environment changes, thus converting them immediately into *Experimenters*
   - Python 2.7 support (__HUGE WIN__: I think this is our single largest bottleneck by far)
   - All major C compiler support (clang, gcc, all recent versions)
+
+#### Experimenter ⟹ Developer Obstacles
+1. Open source [Swarming Logic](https://issues.numenta.org/browse/NPC-73).
