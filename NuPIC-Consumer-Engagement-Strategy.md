@@ -54,6 +54,7 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
   - the codebase itself
   - confirmation that this project is the same project hinted at in Jeff's book, _On Intelligence_
 - will not consider the CLA until it has been published in a peer-reviewed journal
+- NuPIC does not have an interface for their desired environment or programming language
 
 #### Builder ⟹ Experimenter Obstacles
 - instructions are too hard to follow, or they take too long to implement
