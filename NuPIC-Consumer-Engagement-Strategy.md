@@ -82,6 +82,7 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
   - **NuPIC Code Primer page** should give a high-level overview of what the  NuPIC codebase is. It should not explain CLA concepts, but be focused on describing the software engineering aspects of the codebase. The audience here are Watchers with coding experience who want to find out more about the structure of the codebase.
   - **Why this is important page** will explain to laymen, academics, and software engineer audiences alike why we think this is the only pathway towards truly intelligent machines. It should also describe why and how this technology will benefit humanity, as well as putting NuPIC and the CLA in perspective with respect to the upcoming advancements required for truly intelligence machines to appear.
   - **FAQ** page should be highly visible and fully populated with categorized Q/A
+2. Introduce a "buildless" options for **Watcher** installation, like pip or easy_install. This essentially removes the **Builder** phase entirely.
 
 #### Builder ⟹ Experimenter Obstacles
 1. *Builders* can run README without environment changes, thus converting them immediately into *Experimenters*
