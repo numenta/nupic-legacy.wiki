@@ -78,7 +78,7 @@ It also provides the following functionality, common to all models:
 
 -   **_serializeExtraData(extaDataDir)/_deSerializeExtraData(extraDataDir)**
 
-    If there is state that cannot be pickled and needs to be saved separately, this can be done by overriding these methods (implemented as no-ops be default).
+    If there is state that cannot be pickled and needs to be saved separately, this can be done by overriding these methods (implemented as no-ops by default).
 
 ### Model Input
 
