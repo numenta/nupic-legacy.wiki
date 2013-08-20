@@ -2,7 +2,17 @@ See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgor
 
 ## Differences Between White Paper and Implementation
 
-__TODO__
+## Concepts
+
+* Orphan Columns
+
+* Shared Inputs 
+
+* Cloning
+
+* High Tier (VIP) Columns
+
+* 
 
 ## History
 
