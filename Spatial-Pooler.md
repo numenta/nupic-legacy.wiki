@@ -14,9 +14,11 @@ For vision problems, the columns are laid out regularly in a 2D grid and each co
 
 ### Shared Inputs
 
-There was an option added to reduce the amount that a column's connection to an input bit is incremented if the input bit is shared with other active columns.
+Shared inputs are inputs that are connected, via connected synapses, to more than one active columns. Remember that our goal is to have each column learn a unique spatial pattern. Shared inputs, by definition, do not lend themselves to such a goal. As such, the permanence values associated with shared inputs used to be incremented slightly less than non-shared inputs.
 
 ### Cloning
+
+
 
 ### High Tier (VIP) Columns
 
