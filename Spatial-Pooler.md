@@ -8,14 +8,7 @@ See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgor
 
 ### Input Border
 
-For vision problems, the columns are laid out regularly in a 2D grid and each column as a square radius of inputs that it is connected to. Specifying an input border would result in the input bits on the exterior of the grid to not be included in the potential pools (which in the domain of vision is also referred to as receptive fields). For example, specifying an input border of '1' would result in the bits labeled '*' in the illustration below to be excluded.
-    ********************
-    *@@@@@@@@@@@@@@@@@@*
-    *@@@@@@@@@@@@@@@@@@*
-    *@@@@@@@@@@@@@@@@@@*
-    *@@@@@@@@@@@@@@@@@@*
-    *@@@@@@@@@@@@@@@@@@*
-    ********************
+For vision problems, the columns are laid out regularly in a 2D grid and each column as a square radius of inputs that it is connected to. Specifying an input border would result in the input bits on the exterior of the grid to not be included in the potential pools (which in the domain of vision is also referred to as receptive fields). For example, specifying an input border of '2' would result in the bits on the 2 leftmost columns, the 2 rightmost columns, the 2 top rows, and 2 bottom rows to be excluded from the potential pools of all columns
 
 ### Shared Inputs
 
