@@ -18,7 +18,7 @@ Shared inputs are inputs that are connected, via connected synapses, to more tha
 
 ### Cloning
 
-
+In vision related problems, it is typical that lower level regions learn to represent nearly identical patterns, namely edges. This makes it possible to optimize the learning process by replicating a set of learned permanences from a small subset of columns throughout the entire CLA region. This is also known as 'weight sharing' in other machine learning domains. Cloning has been removed from the code base since its implementation has resulted in a lot of complexity.
 
 ### High Tier (VIP) Columns
 
@@ -26,6 +26,7 @@ Shared inputs are inputs that are connected, via connected synapses, to more tha
 
 | When | What |
 | ---- | ---- |
+| August 20 2013 | Cloning Removed |
 | ??? | Spatial Pooler Memorization (aka "high tier") was added to increase learning speed. TODO: describe this |
 | ??? | Reconstruction |
 | ??? | Cloning |
