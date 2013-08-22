@@ -58,6 +58,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [Create an easily navigable index for these reports to visitors can peruse the history](https://issues.numenta.org/browse/NPC-334)
 - [Create trend reports, to include alerts when coverage decreases](https://issues.numenta.org/browse/NPC-335)
 - [Unit test output should be xunit format so CI can properly report errors](https://issues.numenta.org/browse/NPC-114)
+- [Trend report on build duration](https://issues.numenta.org/browse/NPC-336)
 
 ## Backlog of Upcoming Issues
 - Automated API documentation
