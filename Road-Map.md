@@ -4,9 +4,49 @@ The primary goal of Numenta is to increase the adoption and usage of the Cortica
 1. Increase the number of productive developers of NuPIC
 2. Increase the number of code contributors to NuPIC
 
-## Developer Ease of Use
+### Developer Ease of Use
 One important way to increase the number of productive developers of NuPIC is to focus on improving the overall developer experience and ease of use of the NuPIC codebase.
 
+The following prioritized list of tangible tasks represent the direction the NuPIC team plans on driving our project over the next quarter.
+
+## Task List, as of August 2013
+
+### Partical Swarm Optimization
+
+**Status:** In Progress
+
+**Description:** Within Numenta, there exists logic for creating optimal model parameters, given some base params and a data set to use for experimentation. The swarm logic makes attempts to choose sets of parameters, then starts running data through the CLA (we call this a swarm). It runs several swarms at once, and chooses those with the best results before trying different sets of parameters. This is a CPU-intensive process, but quite valuable in automatically identifying the best set of model parameters for a data set. We'd like to move this logic into the open source world so NuPIC consumers can also take advantage of it.
+
+**Tasks:**
+- [Implementation in NuPIC](https://issues.numenta.org/browse/NPC-73)
+- [Instructional Presentation](https://issues.numenta.org/browse/NPC-327)
+- [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328)
+
+### Introduce Proper Versioning Strategy
+
+**Status:** Open
+
+**Description:** We need to have a standard versioning and release strategy, to include major/minor version numbers and point releases (bugfixes). This will help us plan our project better, especially if we take advantage of the JIRA tooks available for software milestones and versions.
+
+**Tasks:**
+- Configure JIRA to define versions and features of versions for better tracking
+- Take advantage of Github Releases https://github.com/blog/1547-release-your-software
+- Reorganize Roadmap based on releases
+
+
+### Continuous Test Reporting and Archiving
+
+**Status:** Open
+
+**Description:** While we do run tests, the coverage is bad, and the report doesn't go anywhere. For every build that runs against master, we should publish reports that are easily accessible from numenta.org. Once these reports exist, we can start keeping track of trends within our builds like duration and test coverage percentage.
+
+**Tasks:**
+- Publish test results and coverage reports to S3
+- Create an easily navigable index for these reports to visitors can peruse the history
+- Create trend reports, to include alerts when coverage decreases
+
+
+## Backlog of Upcoming Issues
 Automated API documentation
 
 pip installable
@@ -34,3 +74,7 @@ Backwards-compatibility promise for future 1.X.X releases
 - Implement other standard ML algorithms as OPF models
 - Create standard benchmarks for CLA model vs other models
 - Create new encoders and metrics
+
+
+## Completed Issues
+- [Build Archives](https://issues.numenta.org/browse/NPC-148)
