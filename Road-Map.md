@@ -47,24 +47,14 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 
 ## Backlog of Upcoming Issues
-Automated API documentation
-
-pip installable
-
-Versioned binary releases
-
-Pure C++ implementation
-
-Language bindings for arbitrary languages
-
-Language-independent serialization format
-
-Backwards-compatibility promise for future 1.X.X releases
-
-(Maybe) Windows supported
-
+- Automated API documentation
+- pip installable
+- Pure C++ implementation
+- Language bindings for arbitrary languages
+- Language-independent serialization format
+- Backwards-compatibility promise for future 1.X.X releases
+- (Maybe) Windows supported
 - Builds and tests in all major environments
-
 - [Extensible experiment framework](https://issues.numenta.org/browse/NPC-123)
 - [No external dependencies](https://issues.numenta.org/browse/NPC-120) (modularity)
 - Clean up extension interfaces
