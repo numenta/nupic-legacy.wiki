@@ -39,7 +39,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Status:** Open
 
-**Description:** We need to have a standard versioning and release strategy, to include major/minor version numbers and point releases (bugfixes). This will help us plan our project better, especially if we take advantage of the JIRA tooks available for software milestones and versions.
+**Description:** We need to have a standard versioning and release strategy, to include major/minor version numbers and point releases (bugfixes). This will help us plan our project better, especially if we take advantage of the JIRA tools available for software milestones and versions.
 
 **Tasks:**
 - [Configure JIRA to define versions and features of versions for better tracking](https://issues.numenta.org/browse/NPC-330)
