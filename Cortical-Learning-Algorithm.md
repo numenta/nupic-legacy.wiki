@@ -1,4 +1,4 @@
-Primary documentation for the CLA is in the [white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf).
+Primary documentation for the CLA is in the [white paper](http://numenta.org/cla-white-paper.html).
 
 See also:
 - [Encoders](Encoders)
