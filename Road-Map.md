@@ -22,6 +22,19 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [Instructional Presentation](https://issues.numenta.org/browse/NPC-327)
 - [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328)
 
+### [Numenta.org Content Reorg](https://issues.numenta.org/browse/NPC/component/10006)
+
+**Status:** In Progress
+
+**Description:** See [Watcher ⟹ Builder Obstacles](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy#watcher--builder-obstacles-1)
+
+**Tasks:**
+- [New numenta.org landing page focused towards Watchers](https://issues.numenta.org/browse/NPC-288)
+- [New NuPIC website page with emphasis on Watchers](https://issues.numenta.org/browse/NPC-291)
+- [New CLA page on numenta.org](https://issues.numenta.org/browse/NPC-289)
+- [New page on numenta.org focusing on defining the importance of the CLA and NuPIC](https://issues.numenta.org/browse/NPC-292)
+- [FAQ page needs to be fully populated and categorized](https://issues.numenta.org/browse/NPC-287)
+
 ### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
 **Status:** Open
