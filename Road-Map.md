@@ -48,7 +48,6 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Backlog of Upcoming Issues
 - Automated API documentation
-- pip installable
 - Pure C++ implementation
 - Language bindings for arbitrary languages
 - Language-independent serialization format
