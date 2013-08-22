@@ -1,8 +1,30 @@
-![Why we need a road map](http://3.bp.blogspot.com/-vWTiKzrw4V0/URuMZXvYpKI/AAAAAAAAApY/QHspt9czYsY/s1600/confusing-street-sign1.jpg)
+## Goals
+The primary goal of Numenta is to increase the adoption and usage of the Cortical Learning Algorithm (CLA). With regards to the NuPIC project, this translates into two very clear objectives:
 
-## Upcoming Tasks
+1. Increase the number of productive developers of NuPIC
+2. Increase the number of code contributors to NuPIC
+
+## Developer Ease of Use
+One important way to increase the number of productive developers of NuPIC is to focus on improving the overall developer experience and ease of use of the NuPIC codebase.
+
+Automated API documentation
+
+pip installable
+
+Versioned binary releases
+
+Pure C++ implementation
+
+Language bindings for arbitrary languages
+
+Language-independent serialization format
+
+Backwards-compatibility promise for future 1.X.X releases
+
+(Maybe) Windows supported
 
 - Builds and tests in all major environments
+
 - [Extensible experiment framework](https://issues.numenta.org/browse/NPC-123)
 - [No external dependencies](https://issues.numenta.org/browse/NPC-120) (modularity)
 - Clean up extension interfaces
