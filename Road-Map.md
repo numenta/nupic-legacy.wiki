@@ -31,19 +31,19 @@ The following prioritized list of tangible tasks represent the direction the NuP
 **Tasks:**
 - [Configure JIRA to define versions and features of versions for better tracking](https://issues.numenta.org/browse/NPC-330)
 - [Take advantage of Github Releases](https://issues.numenta.org/browse/NPC-331)
-- Reorganize Roadmap based on releases
+- [Reorganize Roadmap based on releases](https://issues.numenta.org/browse/NPC-332)
 
 
-### Continuous Test Reporting and Archiving
+### [Continuous Test Reporting and Archiving](https://issues.numenta.org/browse/NPC/component/10016)
 
 **Status:** Open
 
 **Description:** While we do run tests, the coverage is bad, and the report doesn't go anywhere. For every build that runs against master, we should publish reports that are easily accessible from numenta.org. Once these reports exist, we can start keeping track of trends within our builds like duration and test coverage percentage.
 
 **Tasks:**
-- Publish test results and coverage reports to S3
-- Create an easily navigable index for these reports to visitors can peruse the history
-- Create trend reports, to include alerts when coverage decreases
+- [Publish test results and coverage reports to S3](https://issues.numenta.org/browse/NPC-333)
+- [Create an easily navigable index for these reports to visitors can peruse the history](https://issues.numenta.org/browse/NPC-334)
+- [Create trend reports, to include alerts when coverage decreases](https://issues.numenta.org/browse/NPC-335)
 
 
 ## Backlog of Upcoming Issues
