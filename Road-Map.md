@@ -11,7 +11,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Task List, as of August 2013
 
-### Partical Swarm Optimization
+### [Partical Swarm Optimization](https://issues.numenta.org/browse/NPC/component/10014)
 
 **Status:** In Progress
 
