@@ -22,15 +22,15 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [Instructional Presentation](https://issues.numenta.org/browse/NPC-327)
 - [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328)
 
-### Introduce Proper Versioning Strategy
+### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
 **Status:** Open
 
 **Description:** We need to have a standard versioning and release strategy, to include major/minor version numbers and point releases (bugfixes). This will help us plan our project better, especially if we take advantage of the JIRA tooks available for software milestones and versions.
 
 **Tasks:**
-- Configure JIRA to define versions and features of versions for better tracking
-- Take advantage of Github Releases https://github.com/blog/1547-release-your-software
+- [Configure JIRA to define versions and features of versions for better tracking](https://issues.numenta.org/browse/NPC-330)
+- [Take advantage of Github Releases](https://issues.numenta.org/browse/NPC-331)
 - Reorganize Roadmap based on releases
 
 
