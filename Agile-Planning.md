@@ -22,6 +22,10 @@ We will also review the current build status and any new PRs that have been crea
 1. Review Travis-CI build status
 1. Review new PRs
 
+## Pre Sprint Planning Tasks
+
+The Scrum Master must [plan ahead](https://github.com/numenta/nupic/wiki/Pre-Sprint-Planning-Tasks).
+
 ## Sprint Planning Meeting
 
 This meeting is for planning the upcoming sprint. 
