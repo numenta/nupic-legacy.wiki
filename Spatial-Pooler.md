@@ -9,6 +9,10 @@ In the white paper, active columns are determined based on their neighboring col
 
 Theoretically, every column has a permanence value associated with every input bit in its potential pool. Practically though, many of the permanence values are extremely small. To reduce the memory footprint of the spatial pooler, permanence values below a certain threshold are zero'ed out. This is referred to as trimming.
 
+### Raising Permanences To Overlap Threshold
+
+Columns must have a certain overlap score in order to be considered for activation. This is called the stimulus threshold. If the number of synapses in a connected state drop below this threshold, then it would be impossible for that column to be activated. While the activation duty cycle of such a column will eventually decrease enough such that it's permanence values will be boosted, we also take extra care to ensure that every column has at least the minimum number of connections required to exceed the stimulus threshold.
+
 ## Concepts
 
 ### Orphan Columns
