@@ -20,13 +20,15 @@ Shared inputs are inputs that are connected, via connected synapses, to more tha
 
 In vision related problems, it is typical that lower level regions learn to represent nearly identical patterns, namely edges. This makes it possible to optimize the learning process by replicating a set of learned permanences from a small subset of columns throughout the entire CLA region. This is also known as 'weight sharing' in other machine learning domains. Cloning has been removed from the code base since its implementation has resulted in a lot of complexity.
 
-### High Tier (VIP) Columns
+### High Tier Columns
+
+High Tier columns were added to support datasets with very little input patterns. It is important to note that this scenario is only relevant for artificial data sets as real, sensory inputs do not lack input patterns (quite the contrary). In scarce input pattern scenarios, only a small subset of the columns would learn to represent the entire range of input patterns, leaving the remainder of the columns to 'starve', i.e. never become active. As these 'starved' columns will have their boost values raised (see boosting), they will eventually displace the columns that have learned to represent the input patterns, and will starve a new set of columns. This will lead to perpetual oscillation among the columns, with a different set of columns learning to represent the same input spatial patterns. High Tier is a method that was conceived to prevent this from happening. With High Tiering, we first look at the overlap percent (i.e. what percentage of connected synapses for a column are connected to input bits which are turned on). If this percentage is sufficiently high, we exclude these columns from participating in the inhibition round, securing their spot in the set of active columns.
 
 ## History
 
 | When | What |
 | ---- | ---- |
-| August 20 2013 | Cloning, orphan columns, shared inputs support removed | 
+| August 20 2013 | Cloning, orphan columns, shared inputs support removed. High Tier relegated to separate base class | 
 | ??? | Spatial Pooler Memorization (aka "high tier") was added to increase learning speed. TODO: describe this |
 | ??? | Reconstruction |
 | ??? | Cloning |
