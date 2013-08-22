@@ -26,7 +26,7 @@ In vision related problems, it is typical that lower level regions learn to repr
 
 | When | What |
 | ---- | ---- |
-| August 20 2013 | Cloning Removed |
+| August 20 2013 | Cloning, orphan columns, shared inputs support removed | 
 | ??? | Spatial Pooler Memorization (aka "high tier") was added to increase learning speed. TODO: describe this |
 | ??? | Reconstruction |
 | ??? | Cloning |
