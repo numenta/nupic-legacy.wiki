@@ -58,7 +58,6 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [No external dependencies](https://issues.numenta.org/browse/NPC-120) (modularity)
 - Clean up extension interfaces
 - [Automatic documentation created and published on each build](https://issues.numenta.org/browse/NPC-54)
-- [Python 2.7](https://issues.numenta.org/browse/NPC-121)
 - [NuPIC is installable with pip](https://issues.numenta.org/browse/NPC-56)
 - Implement other standard ML algorithms as OPF models
 - Create standard benchmarks for CLA model vs other models
@@ -67,3 +66,4 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Completed Issues
 - [Build Archives](https://issues.numenta.org/browse/NPC-148)
+- [Python 2.7](https://issues.numenta.org/browse/NPC-121)
