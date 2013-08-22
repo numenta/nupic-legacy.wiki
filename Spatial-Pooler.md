@@ -2,8 +2,12 @@ See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgor
 
 ## Differences Between White Paper and Implementation
 
-## Global Inhibition
+### Global Inhibition
 In the white paper, active columns are determined based on their neighboring columns. Generally a column becomes active if he has a relatively high overlap score compared to his fellow neighbors. Computing inhibition in this manner is very computationally expensive, and represents a significant bottleneck in the implementation of the CLA algorithm. Global inhibition tries to tackle this problem by picking the columns with the most active columns from the region as a whole. This basically amounts to sorting the columns and selecting the top N most columns to become active. This is particularly useful when there is no topological information present in the data (i.e. the order in which columns are laid out is irrelevant).
+
+### Permanence Trimming
+
+Theoretically, every column has a permanence value associated with every input bit in its potential pool. Practically though, many of the permanence values are extremely small. To reduce the memory footprint of the spatial pooler, permanence values below a certain threshold are zero'ed out. This is referred to as trimming.
 
 ## Concepts
 
