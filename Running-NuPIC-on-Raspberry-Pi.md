@@ -1,1 +1,0 @@
-[http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-August/000905.html](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-August/000905.html)
