@@ -13,3 +13,4 @@ The output of the swarm is a an OPF (Online Prediction Framework) description.py
 
 
 
+TODO: Need to mention that you have to install MySQL
