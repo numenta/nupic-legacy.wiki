@@ -20,11 +20,13 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
   - [Spatial Classification](wiki/Spatial-Classification)
   - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
-- [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
-  - [Encoders](wiki/Encoders)
-  - [Spatial Pooler](wiki/Spatial-Pooler)
-  - [Temporal Pooler](wiki/Temporal-Pooler)
-  - [CLA Classifier](wiki/CLA-Classifier)
+- Theory
+  - [Sparse Distributed Representations](wiki/Sparse-Distributed-Representations)
+  - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
+    - [Encoders](wiki/Encoders)
+    - [Spatial Pooler](wiki/Spatial-Pooler)
+    - [Temporal Pooler](wiki/Temporal-Pooler)
+    - [CLA Classifier](wiki/CLA-Classifier)
 - Other Stuff
   - [Data Sets](wiki/Data-Sets-for-NuPIC)
   - [Road Map](wiki/Road-Map)
