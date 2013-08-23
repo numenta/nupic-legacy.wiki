@@ -29,6 +29,9 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
   - [Data Sets](wiki/Data-Sets-for-NuPIC)
   - [Road Map](wiki/Road-Map)
   - [Other CLA Projects](https://github.com/numenta/nupic/wiki/Other-HTM-CLA-projects)
-- Problem Domains
+- Research Areas
   - [Natural Language Processing](wiki/Natural-Language-Processing)
   - [Vision](wiki/Vision)
+  - Hierarchy
+  - Sensorimotor Integration
+  - Audition
