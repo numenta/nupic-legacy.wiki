@@ -10,30 +10,30 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 
 - [Getting Started](wiki/Getting-Started)
 - Development Processes
-  - [Issue Tracker](https://issues.numenta.org)
-  - [Agile Planning](wiki/Agile-Planning)
-  - [Contributor Model](wiki/Contributor-Model)
-  - [Developer Workflow](wiki/Developer-workflow)
-  - [Contribution Standards](wiki/Contribution-Standards)
+    - [Issue Tracker](https://issues.numenta.org)
+    - [Agile Planning](wiki/Agile-Planning)
+    - [Contributor Model](wiki/Contributor-Model)
+    - [Developer Workflow](wiki/Developer-workflow)
+    - [Contribution Standards](wiki/Contribution-Standards)
 - Code Docs
-  - [Online Prediction Framework](wiki/Online-Prediction-Framework)
-  - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
-  - [Spatial Classification](wiki/Spatial-Classification)
-  - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
+    - [Online Prediction Framework](wiki/Online-Prediction-Framework)
+    - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
+    - [Spatial Classification](wiki/Spatial-Classification)
+    - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
 - Theory
-  - [Sparse Distributed Representations](wiki/Sparse-Distributed-Representations)
-  - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
-    - [Encoders](wiki/Encoders)
-    - [Spatial Pooler](wiki/Spatial-Pooler)
-    - [Temporal Pooler](wiki/Temporal-Pooler)
-    - [CLA Classifier](wiki/CLA-Classifier)
+    - [Sparse Distributed Representations](wiki/Sparse-Distributed-Representations)
+    - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
+        - [Encoders](wiki/Encoders)
+        - [Spatial Pooler](wiki/Spatial-Pooler)
+        - [Temporal Pooler](wiki/Temporal-Pooler)
+        - [CLA Classifier](wiki/CLA-Classifier)
 - Other Stuff
-  - [Data Sets](wiki/Data-Sets-for-NuPIC)
-  - [Road Map](wiki/Road-Map)
-  - [Other CLA Projects](https://github.com/numenta/nupic/wiki/Other-HTM-CLA-projects)
+    - [Data Sets](wiki/Data-Sets-for-NuPIC)
+    - [Road Map](wiki/Road-Map)
+    - [Other CLA Projects](https://github.com/numenta/nupic/wiki/Other-HTM-CLA-projects)
 - Research Areas
-  - [Natural Language Processing](wiki/Natural-Language-Processing)
-  - [Vision](wiki/Vision)
-  - Hierarchy
-  - Sensorimotor Integration
-  - Audition
+    - [Natural Language Processing](wiki/Natural-Language-Processing)
+    - [Vision](wiki/Vision)
+    - Hierarchy
+    - Sensorimotor Integration
+    - Audition
