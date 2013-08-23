@@ -1,6 +1,6 @@
 ## Introduction
 
-Swarming is a process that automatically determines the best model for a specific dataset. That is, the model which most accurately produces the expected output. This entails not only figuring out which components should go into the model (encoders, spatial pooler, temporal pooler, classifier, etc.), but also the parameter values to use for each component. 
+Swarming is a process that automatically determines the best model for a specific dataset (the model which most accurately produces the expected output). This entails figuring out which components should go into the model (encoders, spatial pooler, temporal pooler, classifier, etc.), and the parameter values to use for each component. 
 
 When you run a swarm, you provide the following information:
 * A dataset to optimize over (a .csv file containing the inputs and expected values).
