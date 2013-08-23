@@ -13,4 +13,8 @@ The output of the swarm is a an OPF (Online Prediction Framework) description.py
 
 
 
-TODO: Need to mention that you have to install MySQL
+TODOs: 
+* Need to mention that you have to install MySQL
+* Explain the output files generated (model_0 directory, *.pkl, *report.csv, etc.)
+
+
