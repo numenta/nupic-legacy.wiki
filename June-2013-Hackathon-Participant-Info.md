@@ -29,4 +29,3 @@ Please read through our [community page](http://numenta.org/community.html) to g
 
 ### Streaming Video
 Lots of people are interested in participating remotely. We're going to have at least one web camera set up in the main work area of our office, so it is probable that audio and video of you will be broadcast on the internet during the hackathon. So be sure to brush your hair and look your best ;)
-[up and running NuPIC hackathlon SF 2013](https://www.youtube.com/watch?v=yShNQvJEP6A)
