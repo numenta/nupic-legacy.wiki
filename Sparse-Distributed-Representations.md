@@ -38,7 +38,7 @@ can be stored as
 
 #### Questions
 
-1. Can we formalize the effect of subsampling?  In the case of checking if an SDR is the same as a stored subsample, with what confidence can we say it is the same as a function of the total bits and the number sampled?  This is applicable to the [Comparing](.#comparing) and [Fault Tolerance](.#fault-tolerance) sections below.
+1. Can we formalize the effect of subsampling?  In the case of checking if an SDR is the same as a stored subsample, with what confidence can we say it is the same as a function of the total bits and the number sampled?  This is applicable to the [Comparing](sparse-distributed-representations#comparing) and [Fault Tolerance](sparse-distributed-representations#fault-tolerance) sections below.
 
 ### Comparing
 
