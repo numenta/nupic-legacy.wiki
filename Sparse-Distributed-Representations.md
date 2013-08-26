@@ -36,6 +36,10 @@ can be stored as
 [23, ...] (10 indices)
 ```
 
+#### Questions
+
+1. Can we formalize the effect of subsampling?  In the case of checking if an SDR is the same as a stored subsample, with what confidence can we say it is the same as a function of the total bits and the number sampled?  This is applicable to the [Comparing](#comparing) and [Fault Tolerance](#fault-tolerance) sections below.
+
 ### Comparing
 
 Comparing two representations is as simple as taking the intersection of the two indices sets.  The larger the overlap, the more semantically similar the two values are.  This generally works even when subsampling the bits.
