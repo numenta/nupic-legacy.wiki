@@ -16,7 +16,7 @@ The output of the swarm is an OPF (Online Prediction Framework) description.py t
 
 In order to find the best model as quickly as possible, swarming is able to leverage running across multiple processes at once. You can tell swarming how many processes to use on the command line. Depending on the machine you are running on (available cores and memory), this might be as low as 1 or as high as 32 on a high end machine. 
 
-A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default swarm settings are to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials). If you wish to use a different database instance, name or password, you can edit the "conf/default/nupic-default.xml" configuration file. 
+A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default is to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials). If you wish to use a different database instance, name or password, simply edit the "conf/default/nupic-default.xml" configuration file. 
 
 
 ## Example
