@@ -21,14 +21,15 @@ A MySQL database is used as part of the coordination logic between each of the w
 
 ## Example
 
-To run a sample swarm, execute the following command line (assuming you are currently at the root of the nupic repo). This will launch a swarm using 4 worker processes:
+To run a sample swarm, execute the following command line (assuming the current directory is the root of the nupic repo). This will launch a swarm using 4 worker processes:
 
     run_swarm.py examples/swarm/simple/search_def.json  --maxWorkers=4
 
 As the swarm runs, you will see a bunch of progress messages printed to stdout. For example:
-    <jobID: 1104> 44  models finished [success: 44; EOF: 44; stopped: 0; killed: 0; error: 0; orphaned: 0; unknown: 0]
 
-Once it completes (for this particular example, about 30 seconds on a high-end laptop), it will print a summary message describing the best model found. For example:
+     <jobID: 1104> 44  models finished [success: 44; EOF: 44; stopped: 0; killed: 0; error: 0; orphaned: 0; unknown: 0]
+
+Once it completes (for this particular example, after about 30 seconds on a high-end laptop), it will print a summary message describing the best model found. For example:
 
     Best results on the optimization metric multiStepBestPredictions:multiStep:errorMetric='altMAPE':steps=[1]:window=1000:field=consumption (maximize=False):
     [18] Experiment _GrokModelInfo(jobID=1104, modelID=17507, status=completed, completionReason=eof, updateCounter=7, numRecords=25) (modelParams|sensorParams|encoders|timestamp_timeOfDay:radius_3.375.modelParams|clParams|alpha_0.075025.modelParams|tpParams|minThreshold_11.modelParams|tpParams|activationThreshold_15.modelParams|tpParams|pamLength_4.modelParams|sensorParams|encoders|_classifierInput|n_398.modelParams|inferenceType_NontemporalMultiStep.modelParams|spParams|synPermInactiveDec_0.07625):
