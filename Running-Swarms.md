@@ -49,6 +49,9 @@ In addition to the information printed to stdout, run_swarm also generates the f
 * model_0/params.csv: A csv file containing the parameter values chosen for this best model. 
 * search_def_Report.csv: This is a spreadsheet that lists each of the models that were evaluated as part of the swarm. For each model, it has the parameters that were used and the results that that model generated on each of the error metrics. 
 
+## Specifying a swarm
+
+There are two major pieces of input required to run a swarm: a text file that describes the type of model to create and some meta information about the data
 
 
 
