@@ -5,6 +5,7 @@ See also:
 - [Spatial Pooler](Spatial-Pooler)
 - [Temporal Pooler](Temporal-Pooler)
 - [CLA Classifier](CLA-Classifier)
+- [Serialization](Serialization)
 
 ## Differences Between White Paper and Implementation
 
