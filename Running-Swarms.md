@@ -63,7 +63,15 @@ The _includedFields_ section describes which fields of the .csv file to consider
 
 The _streamDef_ section describes where the data is (it includes the path to the input .csv file) as well as any aggregation you wish to perform. 
 
-The _inferenceType_ section describes the type of model you wish to create. For this particular example, we are creating a prediction model that is capable of predicting multiple steps in advance and so set this value to "MultiStep". A full discussion of the other types of models that are available is beyond the scope of this document. 
+The _inferenceType_ section describes the type of model you wish to create. For this particular example, we are creating a prediction model that is capable of predicting multiple steps in advance, so we set this value to "MultiStep". A full discussion of all the possible model types is beyond the scope of this document. 
+
+The _inferenceArgs_ section for a MultiStep model includes the number of steps in advance you would like to predict as well as the name of the predicted field (i.e. which column in your input .csv file is the predicted field). 
+
+The _iterationCount_ value gives the maximum number of _aggregated_ records to feed into the model. If your datafile contains 1000 records spaced 15 minutes apart, and you've specified a 1 hour aggregation interval, then you have a total of 250 aggregated records available to feed into the model. Setting this value to -1 means to feed all available aggregated records. 
+
+Finally, the _swarmSize_ setting controls how exhaustive the swarm is. The three possible settings are "small", "medium", and "large". A "small" swarm runs very fast and is really just a smell test to make sure you don't have any syntax errors in your description or input data. It evaluates only one possible model and only on the first 100 records of the dataset. For most cases, a "medium" swarm is the best choice. If you're willing to tradeoff extra swarming time for a possibly better model, you can set this to "large". 
+
+
 
 
 
