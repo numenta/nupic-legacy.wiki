@@ -39,9 +39,9 @@ Once it completes (for this particular example, about 30 seconds on a high-end l
     Total wall time for all models: 100
 
     Generating description files for top 1 models...
-    Generating description file for model 17507 at      /Users/ronmarianetti/Projects/Numenta/nupic/examples/swarm/simple/model_0
+    Generating description file for model 17507 at      /Users/me/Projects/Numenta/nupic/examples/swarm/simple/model_0
 
-    Report csv saved in /Users/ronmarianetti/Projects/Numenta/nupic/examples/swarm/simple/search_def_Report.csv
+    Report csv saved in /Users/me/Projects/Numenta/nupic/examples/swarm/simple/search_def_Report.csv
     Elapsed time (h:mm:ss): 0:00:33
 
 In addition to the information printed to stdout, run_swarm also generates the following files in examples/swarm/simple:
