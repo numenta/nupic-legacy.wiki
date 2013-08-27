@@ -129,7 +129,22 @@ When you call run_swarm using a permutations.py file, it also assumes that a des
 Some of the things you can do in the permutations.py file are:
  * Change the range of possible values for a parameter
  * Add additional parameters from the description.py to be permuted over
- * etc. 
+ * Hardcode specific parameter values that are normally permuted over
+
+### Using Custom Error Metrics
+
+By default, your model's accuracy will be evaluated using a MAPE (Mean Average Percent Error) error metric over the last 1000 records seen by the model. To compute this, the OPF takes the average of the absolute error (abs(prediction - actual)) over the last 1000 records divided by the average actual value over the last 1000 records. 
+
+If you would like to evaluate your model's accuracy over a different number of records, or use a completely different error metric, you can do so by adding a "customErrorMetric" section to your swarm JSON description file (or alternatively by putting the custom error metric info into the description.py file if you are running swarms using a permutations.py directly). 
+
+The sample at $NUPIC/examples/swarm/simple/search_def_custom_error.json shows how to do this:
+
+    "customErrorMetric": {
+      "customExpr": "(prediction - groundTruth) ** 2",
+      "errorWindow": 500
+    }
+
+
 
 
 
