@@ -82,7 +82,7 @@ The _iterationCount_ value gives the maximum number of _aggregated_ records to f
 Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. The three possible settings are "small", "medium", and "large". A "small" swarm runs very fast and is really just a smell test to make sure you don't have any syntax errors in your description or input data files. It evaluates only one possible model and only on the first 100 records of the dataset. For most cases, a "medium" swarm is the best choice. If you're willing to tradeoff extra swarming time for a possibly better model, you can set this to "large". 
 
 
-### The Input csv File
+### The Data File
 
 Whenever the swarm tool or the OPF tries to open up an input csv file, it searches a list of paths described by the NTA_DATA_PATH environment variable. By default, $NUPIC/env.sh sets up this path to include the examples/prediction/data sub-directory of the nupic repo. For the example we are looking at, the input csv file was specified to be "file://extra/hotgym/hotgym.csv" (as specified in the _streamDef_ section of the search_def.json file) which can be found at $NUPIC/examples/prediction/data/extra/hotgym/hotgym.csv. 
 
