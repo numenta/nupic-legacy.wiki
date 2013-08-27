@@ -146,7 +146,7 @@ The sample at $NUPIC/examples/swarm/simple/search_def_custom_error.json shows ho
 
 This particular example shows how to generate an error metric that evaluates the square of the error between the prediction and the actual and does so over the last 500 records. 
 
-For more complex error functions, you can write a function that utilizes a dictionary to store historical values and intermediate variables. For example, if you wanted to evaluate the following error metric:
+For more complex error functions, you can write a function that utilizes historical values and intermediate variables. Because the custom error metric function is evaluated in a "sandbox", there are special constructs you need to use to store and access these variables. For example, if you wanted to evaluate the following error metric:
 
                       sumOverI (actual[i] * predicted[i]) 
       error =   -1 *  ---------------------------------
