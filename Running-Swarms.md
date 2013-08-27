@@ -122,7 +122,7 @@ ExpGenerator creates the permutation options (search space) for the model and wr
 
     run_swarm.py examples/swarm/simple/permutations.py  --maxWorkers=4
 
-(If you don't already have a permutations.py file, you can call run_swarm with a .JSON file and it will generate both a permutations.py file and description.py file for you). 
+(If you don't already have a permutations.py file, you can call run_swarm with a JSON file and it will generate both a permutations.py file and description.py file for you). 
 
 When you call run_swarm using a permutations.py file, it also assumes that a description.py file can be found in the same directory as the permutations.py. The description.py contains the entire OPF model description with some default parameter values. As swarming runs, various different parameter values, chosen from the parameter space defined by permutations.py, are plugged into this description.py framework in order to generate each model. 
 
