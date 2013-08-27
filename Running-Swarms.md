@@ -137,7 +137,7 @@ By default, your model's accuracy will be evaluated using a MAPE (Mean Average P
 
 If you would like to evaluate your model's accuracy over a different number of records, or use a completely different error metric, you can do so through the "metricWindow" and "customErrorMetric" sections of your swarm JSON description file (or alternatively by editing the description.py file if you are running swarms using a permutations.py directly). 
 
-If you only want to change the number of records that the default error metric is evaluated over, include a metricWindow section in your JSON file:
+If you only want to change the number of records that the default error metric is evaluated over, include a "metricWindow" section in your JSON file:
 
     "metricWindow": 500
 
@@ -170,7 +170,7 @@ The custom error function code you would provide would be as follows (this is ju
       tools.storeData('result', -1 * tools.getData('num') / tools.getData('den'))
     tools.getData('result')
 
-When you embed the above function into your .JSON file, you will need to escape any special characters. The easiest way to do this is to run the text through python's string encode() method:
+When you embed the above function into your JSON file, you will need to escape any special characters. The easiest way to do this is to run the text through python's string encode() method:
 
     > foo = """if tools.getData('num') is None:..."""
     > foo.encode("string_escape")
@@ -184,13 +184,3 @@ After encoding the above function, your JSON file will look like this:
 
 
 
-
-
-
-
-
-
-***
-
-## TODOs:
-* 
