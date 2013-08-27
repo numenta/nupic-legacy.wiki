@@ -21,6 +21,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
     - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
     - [Spatial Classification](wiki/Spatial-Classification)
     - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
+    - [Running Swarms](wiki/Running-Swarms)
 - Theory
     - [Sparse Distributed Representations](wiki/Sparse-Distributed-Representations)
     - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
