@@ -54,7 +54,7 @@ In addition to the information printed to stdout, run_swarm also generates the f
 
 If you now want to run the best model by the swarm in the OPF, issue the following command:
 
-    python /Users/ronmarianetti/nta/eng/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
+    python $NTA/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
 
 
 
