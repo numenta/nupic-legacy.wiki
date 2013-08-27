@@ -135,7 +135,7 @@ Some of the things you can do in the permutations.py file are:
 
 By default, your model's accuracy will be evaluated using a MAPE (Mean Average Percent Error) error metric over the last 1000 records seen by the model. To compute this, the OPF takes the average of the absolute error (abs(prediction - actual)) over the last 1000 records divided by the average actual value over the last 1000 records. 
 
-If you would like to evaluate your model's accuracy over a different number of records, or use a completely different error metric, you can do so by adding a "metricWindow" or "customErrorMetric" section to your swarm JSON description file (or alternatively by putting the custom error metric info into the description.py file if you are running swarms using a permutations.py directly). 
+If you would like to evaluate your model's accuracy over a different number of records, or use a completely different error metric, you can do so through the "metricWindow" and "customErrorMetric" sections of your swarm JSON description file (or alternatively by editing the description.py file if you are running swarms using a permutations.py directly). 
 
 If you only want to change the number of records that the error metric is evaluate over, include a metricWindow section in your JSON file:
 
