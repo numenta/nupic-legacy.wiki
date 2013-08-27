@@ -9,7 +9,7 @@ When you run a swarm, you provide the following information:
 * The task you are trying to perform (i.e. "predict 4 steps in advance").
 * An optional custom error metric to use for evaluating the effectiveness of the model.
 
-The output of the swarm is an OPF (Online Prediction Framework) format description.py text file which completely describes the components of the model and their parameters. This description.py file can in turn be instantiated in the OPF and run against any other dataset you wish.
+The output of a swarm is an OPF (Online Prediction Framework) format description.py text file that completely describes the components of the model and their parameters. This description.py file can in turn be instantiated in the OPF and run against any other dataset you wish.
 
 
 ## Prerequisites
