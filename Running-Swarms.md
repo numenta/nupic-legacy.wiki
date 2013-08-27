@@ -21,7 +21,7 @@ A MySQL database is used as part of the coordination logic between each of the w
 
 ## Example
 
-To run a sample swarm, execute the following command line (assuming the current directory is the root of the nupic repo). This will launch a swarm using 4 worker processes:
+To run a sample swarm, execute the following command line (assuming your current directory is the root of the nupic repo). This will launch a swarm using 4 worker processes:
 
     run_swarm.py examples/swarm/simple/search_def.json  --maxWorkers=4
 
