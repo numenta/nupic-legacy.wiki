@@ -146,7 +146,13 @@ The sample at $NUPIC/examples/swarm/simple/search_def_custom_error.json shows ho
 
 This particular example shows how to generate an error metric that evaluates the square of the error between the prediction and the actual and does so over the last 500 records. 
 
-For more complex error functions, you can have logic like this for example:
+For more complex error functions, you can write a function that utilizes a dictionary to store historical values and intermediate variables. For example, if you wanted to evaluate the following error metric:
+
+                      sumOverI (actual[i] * predicted[i]) 
+      error =   -1 *  ---------------------------------
+                        sumOverI (abs (predicted[i]))
+
+The custom error function code you would provide would be as follows (this is just to give you a flavor for what can be done, an explanation of the complete custom error metric syntax is beyond the scope of this document). 
 
     if tools.getData('num') is None:
       tools.storeData('num', 0)
@@ -159,6 +165,23 @@ For more complex error functions, you can have logic like this for example:
     else:
       tools.storeData('result', -1 * tools.getData('num') / tools.getData('den'))
     tools.getData('result')
+
+When you embed the above function into your .JSON file, you will need to escape any special characters. The easiest way to do this is to run the text through python's string encode() method:
+
+    > foo = """if tools.getData('num') is None:..."""
+    > foo.encode("string_escape")
+
+After encoding the above function, your JSON file will look like this:
+
+    "customErrorMetric": {
+      "customExpr": "\\nif tools.getData(\\'num\\') is None:\\n  tools.storeData(\\'num\\', 0)\\nif tools.getData(\\'den\\') is None:\\n  tools.storeData(\\'den\\', 0)\\ntools.storeData(\\'num\\', tools.getData(\\'num\\') + prediction * groundTruth)\\ntools.storeData(\\'den\\', tools.getData(\\'den\\') + abs(prediction))\\nif tools.getData(\\'den\\') == 0:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / 0.0001)\\nelse:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / tools.getData(\\'den\\'))\\ntools.getData(\\'result\\')\\n",
+      "errorWindow": 500
+    }
+
+
+
+
+
 
 
 
