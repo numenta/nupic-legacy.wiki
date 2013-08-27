@@ -1,22 +1,22 @@
 ## Introduction
 
-Swarming is a process that can automatically determine the best model for a given dataset. By "best", we mean the model that most accurately produces the desired output. Swarming not only figures out which optional components should go into the model (encoders, spatial pooler, temporal pooler, classifier, etc.), but also the best parameter values to use for each one.
+Swarming is a process that automatically determines the best model for a given dataset. By "best", we mean the model that most accurately produces the desired output. Swarming figures out which optional components should go into the model (encoders, spatial pooler, temporal pooler, classifier, etc.), as well as the best parameter values to use for each component.
 
 When you run a swarm, you provide the following information:
-* A dataset to optimize over (a .csv file containing the inputs and expected output).
-* Which fields (columns) of the dataset to consider as inputs and their datatypes.
-* Whether or not you want to aggregate input records before feeding them into the model (i.e. "aggregate hourly").
+* A dataset to optimize over (a .csv file containing the inputs and desired output).
+* Which fields (columns) of the dataset to consider as inputs to the model and their datatypes.
+* How much to aggregate the input records (or not at all) before feeding them into the model (i.e. "aggregate hourly").
 * The task you are trying to perform (i.e. "predict 4 steps in advance").
 * An optional custom error metric to use for evaluating the effectiveness of the model.
 
-The output of the swarm is an OPF (Online Prediction Framework) description.py text file which completely describes the components to use in the model and their parameters. This description.py file can in turn be instantiated in the OPF and run against any other dataset you wish.
+The output of the swarm is an OPF (Online Prediction Framework) format description.py text file which completely describes the components of the model and their parameters. This description.py file can in turn be instantiated in the OPF and run against any other dataset you wish.
 
 
 ## Prerequisites
 
-In order to find the best model as quickly as possible, swarming is able to utilize multiple processes running concurrently on the same machine. You can tell swarming how many processes to use on the command line. Depending on the machine you are running on (available cores and memory), this might be as low as 1 or as high as 32 on a high end machine. 
+To enable finding the best model as quickly as possible, swarming can leverage multiple processes running concurrently on the same machine. You can tell the swarming tool how many processes to use via a command line option. Depending on the machine you are running on (available cores and memory), you might choose a value as low as 1 or as high as 32 on a high end machine. 
 
-A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default is to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials). If you wish to use a different database instance, name or password, simply edit the "conf/default/nupic-default.xml" configuration file. 
+A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default is to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials it creates). If you wish to use a different database instance, name or password, simply edit the "$NUPIC/conf/default/nupic-default.xml" configuration file. 
 
 
 ## Example
@@ -29,7 +29,7 @@ As the swarm runs, you will see a bunch of progress messages printed to stdout. 
 
      <jobID: 1104> 44  models finished [success: 44; EOF: 44; stopped: 0; killed: 0; error: 0; orphaned: 0; unknown: 0]
 
-Once it completes (for this particular example, after about 30 seconds on a high-end laptop), it will print a summary message describing the best model found. For example:
+Once it completes (for this particular example, it takes about 30 seconds on a high-end laptop), it will print a summary message describing the best model found. For example:
 
     Best results on the optimization metric multiStepBestPredictions:multiStep:errorMetric='altMAPE':steps=[1]:window=1000:field=consumption (maximize=False):
     [18] Experiment _GrokModelInfo(jobID=1104, modelID=17507, status=completed, completionReason=eof, updateCounter=7, numRecords=25) (modelParams|sensorParams|encoders|timestamp_timeOfDay:radius_3.375.modelParams|clParams|alpha_0.075025.modelParams|tpParams|minThreshold_11.modelParams|tpParams|activationThreshold_15.modelParams|tpParams|pamLength_4.modelParams|sensorParams|encoders|_classifierInput|n_398.modelParams|inferenceType_NontemporalMultiStep.modelParams|spParams|synPermInactiveDec_0.07625):
@@ -46,11 +46,13 @@ Once it completes (for this particular example, after about 30 seconds on a high
     Elapsed time (h:mm:ss): 0:00:33
 
 In addition to the information printed to stdout, run_swarm also generates the following files in examples/swarm/simple:
-* model_0/description.py: This is an OPF description file which completely describes the best model found. This description file can be run using OpfRunExperiment.py
-* model_0/params.csv: A csv file containing the parameter values chosen for this best model. 
-* search_def_Report.csv: This is a spreadsheet that lists each of the models that were evaluated as part of the swarm. For each model, it has the parameters that were used and the results that that model generated on each of the error metrics. 
+* description.py: This is an OPF description file with default model parameters for the type of model you are creating. 
+* permutations.py: This is a swarming permutations file that defines the extent of the search space used during the swarm. For example, it includes the min and max allowed value for each parameter. Unless you want to perform a more advanced swarm (see below), you can ignore this file. 
+* model_0/description.py: This is an OPF description file which overrides specific parameters from the above description.py with the best values found during the swarming process. This description file can be run using OpfRunExperiment.py. 
+* model_0/params.csv: A csv file containing the parameter values chosen for this best model. This is for reference only. 
+* search_def_Report.csv: This is a spreadsheet that lists information on each of the models that were evaluated as part of the swarm. For each model, it has the parameters that were used and the results that that model generated on each of the error metrics that were evaluated.  
 
-## Specifying a swarm
+## Specifying a Swarm
 
 There are two major pieces of input required to define a swarm: 
  1. The swarm description. This is a text file that describes the type of model to create and meta information about the input data.
@@ -67,14 +69,14 @@ The _streamDef_ section describes where the input data file is (it includes the 
 
 The _inferenceType_ section describes the type of model you wish to create. For this particular example, we are creating a prediction model that is capable of predicting multiple steps in advance, so we set this value to "MultiStep". A full discussion of all the possible model types is beyond the scope of this document. 
 
-The _inferenceArgs_ section for a MultiStep model includes the number of steps in advance you would like to predict as well as the name of the predicted field (i.e. which column in your input .csv file contains the predicted field). 
+The _inferenceArgs_ section for a MultiStep model includes the number of steps in advance you would like to predict as well as the name of the predicted field (i.e. which column in your input .csv file contains the predicted field). In this example, we are trying to predict the value of the "consumption" field 1 step in advance. 
 
 The _iterationCount_ value gives the maximum number of _aggregated_ records to feed into the model. If your data file contains 1000 records spaced 15 minutes apart, and you've specified a 1 hour aggregation interval, then you have a max of 250 aggregated records available to feed into the model. Setting this value to -1 means to feed all available aggregated records. 
 
 Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. The three possible settings are "small", "medium", and "large". A "small" swarm runs very fast and is really just a smell test to make sure you don't have any syntax errors in your description or input data files. It evaluates only one possible model and only on the first 100 records of the dataset. For most cases, a "medium" swarm is the best choice. If you're willing to tradeoff extra swarming time for a possibly better model, you can set this to "large". 
 
 
-### The input csv file
+### The Input csv File
 
 Whenever swarming or the OPF tries to open up an input csv file, it searches the paths described by the NTA_DATA_PATH environment variable. By default, this path includes the examples/prediction/data sub-directory of the nupic repo. For the example we are looking at, the input csv file was specified to be "file://extra/hotgym/hotgym.csv" (in the _streamDef_ section of the search_def.json file) which can be found at <nupic>/examples/prediction/data/extra/hotgym/hotgym.csv. 
 
@@ -86,10 +88,15 @@ The first 3 lines of each input csv file are special header lines. The first lin
     Balgowlah Platinum,Shop 67 197-215 Condamine Street Balgowlah 2093,2010-07-02 00:00:00.0,5.3
     Balgowlah Platinum,Shop 67 197-215 Condamine Street Balgowlah 2093,2010-07-02 00:15:00.0,5.5
 
+## How Swarming Works
 
 
 
+
+
+
+***
 
 ## TODOs:
-* Need to mention that you have to install MySQL
-* Explain the output files generated (model_0 directory, *.pkl, *report.csv, etc.)
+* 
+
