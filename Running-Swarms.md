@@ -107,6 +107,33 @@ Swarming also figures out which fields of the input are useful in making good pr
 For a typical dataset, swarming might need to evaluate 10's or 100's of models in order to settle in on the best set of parameters. If you are running just one process on the machine, only one model can be evaluated at a time. The more processes you run, the more models that can be evaluated simultaneously and the faster the swarm can complete. 
 
 
+## Advanced Usage
+
+This section covers some advanced topics: running a swarm from a permutations.py file and using custom error metrics. 
+
+### Running a Swarm Using a permutations.py File
+
+As described above, the easiest way to create a swarm from scratch is to provide a JSON file with the high level swarm description in it. When you use the run_swarm tool in this manner, before the swarm is actually run, the swarm tool internally does the following:
+ 1. Runs the JSON file through ExpGenerator to generate a permutations.py file and a description.py file.
+ 2. Uses the permutations.py file to guide the parameter search space for the swarm. 
+
+ExpGenerator creates the permutation options (search space) for the model and writes these to a permutations.py file. If you would like to modify these options, you can instead tell run_swarm to use your custom written permutations.py file directly. You do this by providing .py filename argument instead of a 
+.json filename:
+
+    run_swarm.py examples/swarm/simple/permutations.py  --maxWorkers=4
+
+(If you don't already have a permutations.py file, you can call run_swarm with a .JSON file and it will generate both a permutations.py file and description.py file for you). 
+
+When you call run_swarm using a permutations.py file, it also assumes that a description.py file can be found in the same directory as the permutations.py. The description.py contains the entire OPF model description with some default parameter values. As swarming runs, various different parameter values, chosen from the parameter space defined by permutations.py, are plugged into this description.py framework in order to generate each model. 
+
+Some of the things you can do in the permutations.py file are:
+ * Change the range of possible values for a parameter
+ * Add additional parameters from the description.py to be permuted over
+ * etc. 
+
+
+
+
 
 ***
 
