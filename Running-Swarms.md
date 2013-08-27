@@ -137,15 +137,28 @@ By default, your model's accuracy will be evaluated using a MAPE (Mean Average P
 
 If you would like to evaluate your model's accuracy over a different number of records, or use a completely different error metric, you can do so by adding a "customErrorMetric" section to your swarm JSON description file (or alternatively by putting the custom error metric info into the description.py file if you are running swarms using a permutations.py directly). 
 
-The sample at $NUPIC/examples/swarm/simple/search_def_custom_error.json shows how to do this:
+The sample at $NUPIC/examples/swarm/simple/search_def_custom_error.json shows how to do this. Here is an extract from that example:
 
     "customErrorMetric": {
       "customExpr": "(prediction - groundTruth) ** 2",
       "errorWindow": 500
     }
 
+This particular example shows how to generate an error metric that evaluates the square of the error between the prediction and the actual and does so over the last 500 records. 
 
+For more complex error functions, you can have logic like this for example:
 
+    if tools.getData('num') is None:
+      tools.storeData('num', 0)
+    if tools.getData('den') is None:
+      tools.storeData('den', 0)
+    tools.storeData('num', tools.getData('num') + prediction * groundTruth)
+    tools.storeData('den', tools.getData('den') + abs(prediction))
+    if tools.getData('den') == 0:
+      tools.storeData('result', -1 * tools.getData('num') / 0.0001)
+    else:
+      tools.storeData('result', -1 * tools.getData('num') / tools.getData('den'))
+    tools.getData('result')
 
 
 
