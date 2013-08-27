@@ -52,7 +52,7 @@ In addition to the information printed to stdout, run_swarm also generates the f
 * model_0/params.csv: A csv file containing the parameter values chosen for this best model. This is for reference only. 
 * search_def_Report.csv: This is a spreadsheet that lists information on each of the models that were evaluated as part of the swarm. For each model, it has the parameters that were used and the results that that model generated on each of the error metrics that were evaluated.  
 
-If you now want to run the best model found during swarming in the OPF, issue the following command:
+If you now want to run the best model by the swarm in the OPF, issue the following command:
 
     python /Users/ronmarianetti/nta/eng/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
 
