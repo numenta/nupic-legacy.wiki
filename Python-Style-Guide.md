@@ -1,4 +1,3 @@
-
 # Introduction
 
 This document is a _diff_ - it describes how Numenta's Python guidelines differ from or are unspecified by [PEP-8](http://www.python.org/dev/peps/pep-0008/) and [PEP-257](http://www.python.org/dev/peps/pep-0257/).
@@ -11,7 +10,7 @@ As of March 2012, Numenta software requires Python 2.6.7.
 
 ## Pylint
 
-Pylint should be set up and configured after following the [Basic Developer Setup]. This puts the "pylint" command on your path with a symbolic link at ~/.pylintrc to the Numenta configuration.  The pylint command enforces many of the style guidelines from this document and PEP8.
+The NuPIC installation should put `pylint` on your path and you should create a symbolic link at `~/.pylintrc` that points to `$NUPIC/qa/shared_data/pylintrc`.  The pylint command enforces many of the style guidelines from this document and PEP8.
 
 # File Layout
 
