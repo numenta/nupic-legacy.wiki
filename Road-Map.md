@@ -41,6 +41,16 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Tasks:** See link in header above.
 
+## CI and Build Improvements
+
+**Status:** Open
+
+**Tasks:**
+
+- [Travis shouldn't require merging master when it changes](https://issues.numenta.org/browse/NPC-229) [Sprint 4]
+- [Test / Build Index view for archived artifacts](https://issues.numenta.org/browse/NPC-334) [Sprint 4]
+- [Test / Build Index view for archived artifacts](https://issues.numenta.org/browse/NPC-326) [Sprint 4]
+
 ### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
 **Status:** Open
