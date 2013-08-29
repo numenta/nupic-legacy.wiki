@@ -41,7 +41,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Tasks:** See link in header above.
 
-## CI and Build Improvements
+### CI and Build Improvements
 
 **Status:** Open
 
