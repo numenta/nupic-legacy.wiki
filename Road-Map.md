@@ -35,6 +35,12 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [New page on numenta.org focusing on defining the importance of the CLA and NuPIC](https://issues.numenta.org/browse/NPC-292) [In Progress]
 - [FAQ page needs to be fully populated and categorized](https://issues.numenta.org/browse/NPC-287) [Sprint 4]
 
+### [C++ Spatial Pooler Implementation](https://issues.numenta.org/issues/?jql=labels%20%3D%20%22spatial-pooler-c%2B%2B%22)
+
+**Status:** In Progress
+
+**Tasks:** See link in header above.
+
 ### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
 **Status:** Open
@@ -45,12 +51,6 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [Configure JIRA to define versions and features of versions for better tracking](https://issues.numenta.org/browse/NPC-330)
 - [Take advantage of Github Releases](https://issues.numenta.org/browse/NPC-331)
 - [Reorganize Roadmap based on releases](https://issues.numenta.org/browse/NPC-332)
-
-### [C++ Spatial Pooler Implementation](https://issues.numenta.org/issues/?jql=labels%20%3D%20%22spatial-pooler-c%2B%2B%22)
-
-**Status:** In Progress
-
-**Tasks:** See link in header above.
 
 ### [Continuous Test Reporting and Archiving](https://issues.numenta.org/browse/NPC/component/10016)
 
