@@ -18,7 +18,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 **Description:** Within Numenta, there exists logic for creating optimal model parameters, given some base params and a data set to use for experimentation. The swarm logic makes attempts to choose sets of parameters, then starts running data through the CLA (we call this a swarm). It runs several swarms at once, and chooses those with the best results before trying different sets of parameters. This is a CPU-intensive process, but quite valuable in automatically identifying the best set of model parameters for a data set. We'd like to move this logic into the open source world so NuPIC consumers can also take advantage of it.
 
 **Tasks:**
-- [Implementation in NuPIC](https://issues.numenta.org/browse/NPC-73)
+- ~~[Implementation in NuPIC](https://issues.numenta.org/browse/NPC-73)~~
 - [Instructional Presentation](https://issues.numenta.org/browse/NPC-327)
 - [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328)
 
