@@ -19,8 +19,8 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Tasks:**
 - ~~[Implementation in NuPIC](https://issues.numenta.org/browse/NPC-73)~~
-- [Instructional Presentation](https://issues.numenta.org/browse/NPC-327)
-- [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328)
+- [Instructional Presentation](https://issues.numenta.org/browse/NPC-327) [Sprint 4]
+- [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328) [Sprint 4]
 
 ### [Numenta.org Content Reorg](https://issues.numenta.org/browse/NPC/component/10006)
 
@@ -29,11 +29,11 @@ The following prioritized list of tangible tasks represent the direction the NuP
 **Description:** See [Watcher ⟹ Builder Obstacles](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy#watcher--builder-obstacles-1)
 
 **Tasks:**
-- [New numenta.org landing page focused towards Watchers](https://issues.numenta.org/browse/NPC-288)
-- [New NuPIC website page with emphasis on Watchers](https://issues.numenta.org/browse/NPC-291)
-- [New CLA page on numenta.org](https://issues.numenta.org/browse/NPC-289)
-- [New page on numenta.org focusing on defining the importance of the CLA and NuPIC](https://issues.numenta.org/browse/NPC-292)
-- [FAQ page needs to be fully populated and categorized](https://issues.numenta.org/browse/NPC-287)
+- [New numenta.org landing page focused towards Watchers](https://issues.numenta.org/browse/NPC-288) [In Progress]
+- [New NuPIC website page with emphasis on Watchers](https://issues.numenta.org/browse/NPC-291) [In Progress]
+- [New CLA page on numenta.org](https://issues.numenta.org/browse/NPC-289) [In Progress]
+- [New page on numenta.org focusing on defining the importance of the CLA and NuPIC](https://issues.numenta.org/browse/NPC-292) [In Progress]
+- [FAQ page needs to be fully populated and categorized](https://issues.numenta.org/browse/NPC-287) [Sprint 4]
 
 ### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
@@ -46,6 +46,11 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [Take advantage of Github Releases](https://issues.numenta.org/browse/NPC-331)
 - [Reorganize Roadmap based on releases](https://issues.numenta.org/browse/NPC-332)
 
+### [C++ Spatial Pooler Implementation](https://issues.numenta.org/issues/?jql=labels%20%3D%20%22spatial-pooler-c%2B%2B%22)
+
+**Status:** In Progress
+
+**Tasks:** See link in header above.
 
 ### [Continuous Test Reporting and Archiving](https://issues.numenta.org/browse/NPC/component/10016)
 
