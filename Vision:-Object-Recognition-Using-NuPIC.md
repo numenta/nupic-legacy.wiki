@@ -2,11 +2,11 @@
 
 The topic of vision (even limited to object recognition) is a huge topic. A detailed description of computer vision, the visual system, or past literature on this topic is well beyond the scope of this wiki page! The goal of this writeup is to document how we might create CLA networks for object recognition using NuPIC. We've limited the focus to network structure, setting up the experiments, evaluating the results, expected results, etc. The details are currently a reflection of experiments done at Numenta through 2011. Over time we hope the community will add to this page and improve the details.  
 
-## Problem Description
+### The challenge of object recognition
 
-__TODO__
+The goal of object recognition is to reliably recognize objects in images. This is a task that humans perform effortlessly but is notoriously difficult for computers. One of the main reasons for this the problem of invariance. No two images of the same object will be identical. It is almost certain that every pixel will be at least slightly different. Even small changes in the physical object (such as a slight 2D rotation) can cause dramatic changes in the pixel representation.
 
-## Design
+## CLA network design
 
 ### CLA network structure and topology
 
