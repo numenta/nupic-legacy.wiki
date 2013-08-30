@@ -6,7 +6,7 @@ The topic of vision (even limited to object recognition) is a huge topic. A deta
 
 The goal of object recognition is to reliably recognize objects in images. This is a task that humans perform effortlessly but is notoriously difficult for computers. One of the main difficulties is the problem of invariance. No two images of the same object will be identical. It is very likely that every pixel will be at least slightly different. Even small changes in the physical object (such as a slight shift) can cause dramatic changes in the pixel representation.  Ideally we would like to recognize objects under a large number of transformations. This includes pixel noise, changes in lighting, translation (shifts), rotations (2D and 3D), scale changes, occlusions, and clutter. We even want to recognize objects after complex non-rigid deformations. For example, we would like to label a hand as a hand irrespective of finger positioning.
 
-**Invariant representations:** Suppose we could process an input image and create an output representation that was very stable (i.e. invariant) with respect to changes in the object. This would help solve the problem. Unfortunately, as stated, it is insufficient to have an invariant representations. In fact it is trivial to create one: simply output a constant.  
+**Invariant representations:** Suppose we could process an input image and create an output representation that was very stable (i.e. invariant) with respect to changes in the object. This would help solve the problem. Unfortunately, as stated, it is insufficient to simply have an invariant representations. In fact it is trivial to create a useless invariant reprsentation: simply output a constant.  
 
 **Discriminant representations:** To really solve object recognition, you need to meet a second property. You also need a representation that can accurately discriminate between objects.
 
@@ -14,7 +14,7 @@ A raw pixel representation is perfectly discriminant: every object has a differe
 
 Humans are extremely good at this task and the visual cortex has solved this representation problem. For example, there are face specific neurons in the regions V4 and IT that are highly invariant to changes in the input but only respond to faces. (One experiment even detected a Bill Clinton neuron, specific only to pictures of the President.)  
 
-In theory, an accurate theory of the neocortex should be able to achieve the same result. In practice, this is an extremely challenging task.  The sections below describe an initial design and experimental approaches for object recognition with CLA networks.
+In theory, an accurate theory of the neocortex should be able to achieve the same result. In practice, this is an extremely challenging task.  The sections below describe an initial design and experimental approaches for object recognition with CLA based networks.
 
 ## CLA network design
 
