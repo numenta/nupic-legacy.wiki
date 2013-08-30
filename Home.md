@@ -35,7 +35,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
     - [Other CLA Projects](https://github.com/numenta/nupic/wiki/Other-HTM-CLA-projects)
 - Research Areas
     - [Natural Language Processing](wiki/Natural-Language-Processing)
-    - [Vision](wiki/Vision)
+    - [Vision](wiki/Vision:-Object-Recognition-Using-NuPIC)
     - Hierarchy
     - Sensorimotor Integration
     - Audition
