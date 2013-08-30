@@ -12,6 +12,10 @@ The goal of object recognition is to reliably recognize objects in images. This 
 
 A raw pixel representation is perfectly discriminant: every object has a different representation. A constant representation is perfectly invariant. Somewhere in between is a representation that is invariant to the changes we don't care about (such as lighting), but discriminates between changes that we do care about (changing the object).
 
+Humans are extremely good at this task and the visual cortex has solved this representation problem. For example, there are face specific neurons in the regions V4 and IT that are highly invariant to changes in the input but only respond to faces. (One experiment even detected a Bill Clinton neuron, specific only to pictures of the President.)  
+
+In theory, an accurate theory of the neocortex should be able to achieve the same result. In practice, this is an extremely challenging task.  The sections below describe an initial design and experimental approaches for object recognition with CLA networks.
+
 ## CLA network design
 
 ### CLA network structure and topology
