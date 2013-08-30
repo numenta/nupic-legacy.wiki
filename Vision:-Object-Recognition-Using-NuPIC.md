@@ -4,7 +4,13 @@ The topic of vision (even limited to object recognition) is a huge topic. A deta
 
 ### The challenge of object recognition
 
-The goal of object recognition is to reliably recognize objects in images. This is a task that humans perform effortlessly but is notoriously difficult for computers. One of the main reasons for this the problem of invariance. No two images of the same object will be identical. It is almost certain that every pixel will be at least slightly different. Even small changes in the physical object (such as a slight 2D rotation) can cause dramatic changes in the pixel representation.
+The goal of object recognition is to reliably recognize objects in images. This is a task that humans perform effortlessly but is notoriously difficult for computers. One of the main difficulties is the problem of invariance. No two images of the same object will be identical. It is very likely that every pixel will be at least slightly different. Even small changes in the physical object (such as a slight shift) can cause dramatic changes in the pixel representation.  Ideally we would like to recognize objects under a large number of transformations. This includes pixel noise, changes in lighting, translation (shifts), rotations (2D and 3D), scale changes, occlusions, and clutter. We even want to recognize objects after complex non-rigid deformations. For example, we would like to label a hand as a hand irrespective of finger positioning.
+
+**Invariant representations:** Suppose we could process an input image and create an output representation that was very stable (i.e. invariant) with respect to changes in the object. This would help solve the problem. Unfortunately, as stated, it is insufficient to have an invariant representations. In fact it is trivial to create one: simply output a constant.  
+
+**Discriminant representations:** To really solve object recognition, you need to meet a second property. You also need a representation that can accurately discriminate between objects.
+
+A raw pixel representation is perfectly discriminant: every object has a different representation. A constant representation is perfectly invariant. Somewhere in between is a representation that is invariant to the changes we don't care about (such as lighting), but discriminates between changes that we do care about (changing the object).
 
 ## CLA network design
 
