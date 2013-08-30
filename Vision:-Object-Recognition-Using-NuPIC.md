@@ -26,10 +26,9 @@ Images are 2D and the visual cortex is arranged in a matching 2D topology. A CLA
 
 At the lowest level, each column in the spatial pooler receives input from pixels around that center point (i.e. each column has a "receptive field").  It is ok for multiple columns to have the same center point. The extent of the receptive field is a parameter that needs to be determined. In theory this is actually not an important parameter: it should be ok to make the receptive field large **(need rationale for this)**. In practice the computational requirements increase as the receptive field size increases.  Another important practical consideration is the initial permanence values for each column. Although in general any input within the receptive field may be connected, columns generally tend to end up connecting to inputs "close" to their center. As such we found the networks converged faster if permanences were initialized such that they were more likely to be connected near the center of the receptive field.
 
-The columns in the temporal pooler line up with the columns in the spatial pooler. The temporal pooler also creates synapses from cells around the center point (controlled by learningRadius in the pseudocode). In practice we found it desirable to make the learningRadius larger than the spatial pooler's inhibitionRadius. (Please see discussion below regarding the number of cells per column and the use of pooling.)
+The columns in the temporal pooler line up with the columns in the spatial pooler. The temporal pooler also creates synapses from cells around the center point (controlled by _learningRadius_ in the pseudocode). In practice we found it desirable to make the _learningRadius_ larger than the spatial pooler's _inhibitionRadius_. (Please see discussion below regarding the number of cells per column and the use of pooling.)
 
-In order to learn invariant representations across a large scale, the network must be arranged in a hierarchy. [to be filled in]. 
-
+In order to learn invariant representations across a large scale, the network must be arranged in a hierarchy. **(to be filled in)**. 
 
 ### Inputs and encoders
 
@@ -39,9 +38,9 @@ a) the simplest approach is to use binary images and feed pixel data directly to
 
 b) a more sophisticated approach is to use grey scale images followed by some filtering. There are a number of different filtering schemes that can be used. We have had good success using Gabor filters in the past. One approach is to use a number of different Gabor filters at each location, followed by a threshold. Each filter would be sensitive to a slightly different orientation.  Filters should overlap in orientation discrimination so that, for any given edge, you would have multiple neighboring Gabor filters with responses above threshold. This leads to a coarse distributed input suitable for the spatial pooler.
 
-## What do we want the CLA to learn?
+## Experimental design: what do we want the CLA to learn?
 
-[Discussion of onion plots]
+**[Discussion of onion plots]**
 
 __TODO__
 
