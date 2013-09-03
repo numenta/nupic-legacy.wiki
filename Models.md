@@ -55,8 +55,34 @@ version
 predictAheadTime
 </dt>
 <dd>
-TODO
+...
 </dd>
 
+
+<dt>
+modelParams
+</dt>
+<dd>
+  <dl>
+  <dt>inferenceType</dt><dd>The type of inference that this model will perform. Legal values include <ul><li>TemporalNextStep</li><li>TemporalMultiStep</li><li>...</li></ul></dd>
+
+  <dt>sensorParams</dt>
+  <dd>
+    <dl>
+    <dt>verbosity></dt><dd>Sensor diagnostic output verbosity control. If > 0, then the sensor region will print out on screen what it's sensing at each step.
+<ol start="0">
+<li>silent</li>
+<li>some info</li>
+<li>more info</li>
+<li>even more info (see compute() in py/regions/RecordSensor.py)</li></ol>
+</dd>
+    <dt>encoders</dt><dd>...</dd>
+    </dl>
+  </dd>
+
+  <dt>sensorAutoReset</dt>
+  <dd></dd>
+  </dl>
+</dd>
 </dl>
 
