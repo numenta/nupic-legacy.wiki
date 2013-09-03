@@ -17,8 +17,8 @@
 
 Note that the full build process may take 6 hours to complete, so be patient.  The output of the build process is at $BUILDDIR/stdout.txt.  You can view the progress in real time with the following command.
 
- >  tail -f $BUILDDIR/stdout.txt
+    tail -f $BUILDDIR/stdout.txt
 
 Use Ctrl-C to stop viewing the output file.  Once the build is complete you should be able to run the test scripts as per the README.
 
-  > $NTA/bin/htmtest
+    $NTA/bin/htmtest
