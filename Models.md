@@ -40,18 +40,18 @@ For demonstrated usage, see the hotgym and cpu examples.
 <dt>
 model
 </dt>
-<dd>The type of model which will be created by ModelFactory. Values are case sensitive.
+<dd>String field. Controls the type of model which will be created by ModelFactory. Values are case sensitive.<br> Legal values include:
 <ul>
-<li>"CLA" => [`nupic.frameworks.opf.clamodel.CLAModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/clamodel.py)</li>
-<li>"TwoGram" => [`nupic.frameworks.opf.two_gram_model.TwoGramModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/two_gram_model.py)</li>
-<li>"PreviousValue" => [`nupic.frameworks.opf.previousvaluemodel.PreviousValueModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/previousvaluemodel.py)</li>
+<li>"CLA" => <a href="https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/clamodel.py"><code>nupic.frameworks.opf.clamodel.CLAModel</code></a></li>
+<li>"TwoGram" => <a href="https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/two_gram_model.py"><code>nupic.frameworks.opf.two_gram_model.TwoGramModel</code></a></li>
+<li>"PreviousValue" => <a href="https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/previousvaluemodel.py"><code>nupic.frameworks.opf.previousvaluemodel.PreviousValueModel</code></a></li>
 </ul>
 </dd>
 
 <dt>
 version
 </dt>
-<dd>Format of the modelParams dict.</dd>
+<dd>Integer field. Describes the format of the modelParams dict.</dd>
 
 <dt>
 predictAheadTime
@@ -65,25 +65,22 @@ predictAheadTime
 modelParams
 </dt>
 <dd>
+<code>dict</code> field. Defines the parameters for the model.
   <dl>
-  <dt>inferenceType</dt><dd>The type of inference that this model will perform. Legal values include <ul><li>TemporalNextStep</li><li>TemporalMultiStep</li><li>...</li></ul></dd>
+  <dt>inferenceType</dt><dd>String field. The type of inference that this model will perform. <br> Legal values include <ul><li>TemporalNextStep</li><li>TemporalMultiStep</li></ul></dd>
 
   <dt>sensorParams</dt>
   <dd>
+  <code>dict</code> field.
     <dl>
-    <dt>verbosity</dt><dd>Sensor diagnostic output verbosity control. If &gt; 0, then the sensor region will print out on screen what it's sensing at each step.
-<ol start="0">
-<li>silent</li>
-<li>some info</li>
-<li>more info</li>
-<li>even more info (see compute() in py/regions/RecordSensor.py)</li></ol>
+    <dt>verbosity</dt><dd>Integer field. Sensor diagnostic output verbosity control. When greater than 0, the sensor region prints out on screen what it's sensing at each step.
 </dd>
-    <dt>encoders</dt><dd>...</dd>
+    <dt>encoders</dt><dd><code>dict</code> field.</dd>
     </dl>
   </dd>
 
   <dt>sensorAutoReset</dt>
-  <dd>A <code>dict</code> specifying the period for automatically-generated resets from a <code>RecordSensor</code>. Legal values include:
+  <dd><code>dict</code> field that accepts <code>None</code>. Controls the period for automatically-generated resets from a <code>RecordSensor</code>. Legal values include:
 <ul>
 <li><code>None</code> => disable automatically-generated resets. (They are also disabled if all of the specified values evaluate to 0).
 <li><code>dict(kwargs)</code> where <code>kwargs</code> is combination of the following: <code>days</code>, <code>hours</code>, <code>minutes</code>, <code>seconds</code>, <code>milliseconds</code>, <code>microseconds</code>, and <code>weeks</code>, e.g. `dict(days=1,hours=12)`</li>
