@@ -87,7 +87,8 @@ modelParams
 
    <dt>aggregationInfo<dt>
    <dd><code>dict</code> field. Controls which field in the modelInput are aggregated and by how much.<br> This example will tells the model to aggregate the consumption and sum fields into hour bins.
-<pre> { 'days': 0,
+<pre>{
+        'days': 0,
         'fields': [('consumption', 'sum')],
         'hours': 1,
         'microseconds': 0,
