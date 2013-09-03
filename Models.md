@@ -31,7 +31,9 @@ If you create your own Model subclass, you will need to create this yourself as 
 
 ### modelParams schema
 
-Version 1: 
+For demonstrated usage, see the hotgym and cpu examples.
+
+#### Version 1: 
 
 <dl>
 
@@ -69,7 +71,7 @@ modelParams
   <dt>sensorParams</dt>
   <dd>
     <dl>
-    <dt>verbosity></dt><dd>Sensor diagnostic output verbosity control. If > 0, then the sensor region will print out on screen what it's sensing at each step.
+    <dt>verbosity</dt><dd>Sensor diagnostic output verbosity control. If &gt; 0, then the sensor region will print out on screen what it's sensing at each step.
 <ol start="0">
 <li>silent</li>
 <li>some info</li>
@@ -81,7 +83,11 @@ modelParams
   </dd>
 
   <dt>sensorAutoReset</dt>
-  <dd></dd>
+  <dd>A `dict` specifying the period for automatically-generated resets from a RecordSensor. Legal values include:
+<ul>
+<li><b>None</b> => disable automatically-generated resets. (They are also disabled if all of the specified values evaluate to 0).
+<li>A combination of the following: `days`, `hours`, `minutes`, `seconds`, `milliseconds`, `microseconds`, and `weeks`, e.g. `dict(days=1,hours=12)`</li>
+</dd>
   </dl>
 </dd>
 </dl>
