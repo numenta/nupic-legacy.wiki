@@ -83,8 +83,20 @@ modelParams
   <dd>
   <code>dict</code> field.
     <dl>
-    <dt>verbosity</dt><dd>Integer field. Sensor diagnostic output verbosity control. When greater than 0, the sensor region prints out on screen what it's sensing at each step.
-</dd>
+    <dt>verbosity</dt><dd>Integer field. Sensor diagnostic output verbosity control. When greater than 0, the sensor region prints out on screen what it's sensing at each step.</dd>
+
+   <dt>aggregationInfo<dt>
+   <dd><code>dict</code> field. Controls which field in the modelInput are aggregated and by how much.<br> This example will tells the model to aggregate the consumption and sum fields into hour bins. <code> { 'days': 0,
+        'fields': [('consumption', 'sum')],
+        'hours': 1,
+        'microseconds': 0,
+        'milliseconds': 0,
+        'minutes': 0,
+        'months': 0,
+        'seconds': 0,
+        'weeks': 0,
+        'years': 0}</code></dd>
+
     <dt>encoders</dt><dd><code>dict</code> field.</dd>
     </dl>
   </dd>
