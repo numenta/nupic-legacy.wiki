@@ -22,7 +22,7 @@ Each of these 3 components is in a separate set of modules. Metrics and writing 
 
 ### The Model Interface
 
-The OPF defines the abstract "Model" interface for the implementation of any online learning model. All models must implement the following methods:
+The OPF defines the abstract "Model" interface for the implementation of any online learning model. Implementers typically subclass the [base class](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/model.py) provided. All models must implement the following methods:
 
 -   **\_\_init\_\_(modelDescription, inferenceType)**
 
