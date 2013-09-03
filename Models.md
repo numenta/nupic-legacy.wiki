@@ -8,13 +8,23 @@ Models are used by the Online Prediction Framework (OPF). However, "The OPF does
 
 ### CLAModel
 
+[`nupic.frameworks.opf.clamodel.CLAModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/clamodel.py)
+
 Standard model to apply the CLA to the OPF.
+
+
 
 ### TwoGramModel
 
-... 
+[`nupic.frameworks.opf.two_gram_model.TwoGramModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/two_gram_model.py)
+
+...
 
 ### PreviousValueModel
+
+[`nupic.frameworks.opf.previousvaluemodel.PreviousValueModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/previousvaluemodel.py)
+
+Takes the current sensor input and predicts that the next input will be that value, with the probability of 1.  
 
 ...
 
