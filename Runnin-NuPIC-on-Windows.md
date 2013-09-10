@@ -1,10 +1,10 @@
-Download software
-=================
+### Download software
+
 - Microsoft Visual Studio 2012
 - [CMake](2.8 http://www.cmake.org/files/v2.8/cmake-2.8.11.2-win32-x86.exe)
 - [Python 2.7.5 32bit](http://www.python.org/download/releases/2.7.5/) ("install just for me" option)*:
 
-**Set environment variables:**
+#### Set environment variables
 
     PYTHONPATH = path where python is: C:\Python27\Lib
     PYTHONHOME = path where python is: C:\Python27
@@ -16,8 +16,7 @@ Download software
 
 * Tip: copy to root and not ProgramFiles (found error probally due to spaces) and include in PATH env variable on Windows.
 
-Porting Code to Win32
-=======================
+### Porting Code to Win32
 
 Remove in NTA_CXXFLAGS_BASE variable (CMakeLists.txt top file):
     -Wreturn-type -Wunused-variable -Wno-deprecated 
@@ -219,7 +218,6 @@ and delete or hide PY_DEBUG directive:
     //#  define Py_DEBUG
     #endif
 
-Building with CMake
-===================
+### Building with CMake
 
 When generate choose Visual Studio 11 (i.e. 2012)
