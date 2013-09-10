@@ -1,5 +1,5 @@
 ## Overview
-This document describes the algorithm used by swarming in NuPIC to determine the best model for a given dataset.
+This document describes the algorithm used by swarming to determine the best model for a given dataset.
 
 Swarming works by creating and trying multiple different models on a dataset and outputting the parameters for the one model that performed the best (generated the lowest error score). There are a number of factors that swarming considers when creating potential models to evaluate, including which fields from the dataset should be included, which model components should be used (encoders, spatial & temporal poolers, classifier, etc.), and what parameter values should be chosen for each component. 
 
