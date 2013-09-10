@@ -22,6 +22,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
     - [Spatial Classification](wiki/Spatial-Classification)
     - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
     - [Running Swarms](wiki/Running-Swarms)
+    - [The Swarming Algorithm](wiki/Swarming-Algorithm)
 - Theory
     - [Sparse Distributed Representations](wiki/Sparse-Distributed-Representations)
     - [Cortical Learning Algorithm](wiki/Cortical-Learning-Algorithm)
