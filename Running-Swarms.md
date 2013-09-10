@@ -183,4 +183,3 @@ After encoding the above function, your JSON file will look like this:
     }
 
 
-
