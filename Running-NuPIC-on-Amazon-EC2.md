@@ -17,19 +17,3 @@
 
 3. Replace pip with python-pip in $NUPIC/build.sh (Even if I create an alias correctly and is available from my prompt, the alias is not recognized while building NuPIC. I believe the right approach would be to verify in build.sh that the alias is set, and if not, set it to python-pip; l'll be happy to help with a small pull request here).
 4. Follow the instructions from the WIKI. Make sure all the environment variables are set.
-
-***
-
-> Source: [Successful build on Amazon EC2 free instance](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-June/000317.html)
-
-I was able to successfully build and run the tests.
-
-All the problems I encountered were related to the setup of the OS image.
-I had to install following packages:
-yum groupinstall "Development Tools"
-yum install python-devel
-yum install openssl-devel
-
-I also ran into g++ internal error. After searching on the web, it turned out  that there wasn't enough memory for the compiler to complete its job.
-
-I followed instructions suggested on this thread: <https://forum.litecoin.net/index.php?topic=2416.0> to define swap file and that solved the problem.
