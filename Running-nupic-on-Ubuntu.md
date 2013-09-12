@@ -1,8 +1,8 @@
-# Installation on Ubuntu
+# Installation
 
 ***
 
-## Mint 15 64 Bit
+## Mint 15 64 Bit Distribution
 
 * Install dependencies
 
