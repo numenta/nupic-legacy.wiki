@@ -23,6 +23,21 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - Prepare guidance
 - Prepare JIRA items
 
+### Manage External Dependencies Better
+
+**Status:** Stalled
+
+**Description:** We are not so sure that any of the tickets below are truly valid anymore. Initially, because internal Grok projects were a bit non-standard and packaged up all their external dependencies, NuPIC was also doing the same thing. All the tickets below were artifacts of that situation. Because internal Grok processes are changing due to new development, we will likely be able to safely rely on a `requirements.txt` and a packaging tool like `paver` to install these dependencies properly in any environment. In this case, all the tickets below become moot. 
+
+**Tasks:**
+- [Modular design, remove static libs](https://issues.numenta.org/browse/NPC-120)
+- [Create a build script that assumes dependencies are already installed](https://issues.numenta.org/browse/NPC-305)
+- [Document linux64 and darwin64 python environment usage](https://issues.numenta.org/browse/NPC-316)
+- [Remove external dependencies from NuPIC repo](https://issues.numenta.org/browse/NPC-308)
+- ~~[Create virtualenv repo for darwin64](https://issues.numenta.org/browse/NPC-304)~~
+- ~~[Create virtualenv repo for linux64](https://issues.numenta.org/browse/NPC-303)~~
+- [Switch Travis CI to use externals repo](https://issues.numenta.org/browse/NPC-306)
+
 ### [Numenta.org Content Reorg](https://issues.numenta.org/browse/NPC/component/10006)
 
 **Status:** Stalled
