@@ -1,5 +1,7 @@
 Encoders turn different data types into [sparse distributed representations](Sparse-Distributed-Representations).  They take external inputs and convert them into a binary representation understood by the [CLA](Cortical-Learning-Algorithm), similar to how the retina or cochlea turn external signals and convert them into binary neural representations.
 
+Video lecture: See this part of the CLA Basics talk to understand how encoders work, specifically [for scalars](http://youtu.be/3gjVVNPnPYA?t=2m40s)
+
 ## Current Encoders
 
 - Scalar
@@ -31,6 +33,6 @@ This encoder is identical to the scalar encoder except that it will increase `ma
 
 ## Identity / Pass through Encoder
 
-*Not yet implemented*
+*Not yet implemented - work tracked by a NPC*
 
 This encoder takes an SDR input and outputs the SDR without changes.  It is useful for when your preprocessing creates an SDR or when you are experimenting with a new encoder scheme.
