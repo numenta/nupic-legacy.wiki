@@ -41,7 +41,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Status:** Stalled
 
-**Description:** We are not so sure that any of the tickets below are truly valid anymore. Initially, because internal Grok projects were a bit non-standard and packaged up all their external dependencies, NuPIC was also doing the same thing. All the tickets below were artifacts of that situation. Because internal Grok processes are changing due to new development, we will likely be able to safely rely on a `requirements.txt` and a packaging tool like `paver` to install these dependencies properly in any environment. In this case, all the tickets below become moot. 
+**Description:** We are not so sure that any of the tickets below are truly valid anymore. Initially, because internal Grok projects were a bit non-standard and packaged up all their external dependencies, NuPIC was also doing the same thing. All the tickets below were artifacts of that situation. Because internal Grok processes are changing due to new development, we will likely be able to safely rely on a `requirements.txt` and a packaging tool like `setuptools` and `pip` to install these dependencies properly in any environment. In this case, all the tickets below become moot. 
 
 **Tasks:**
 - [Modular design, remove static libs](https://issues.numenta.org/browse/NPC-120)
