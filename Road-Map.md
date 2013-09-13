@@ -27,9 +27,15 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Tasks:**
 - Prepare docs
+  - [Construct Hackathon wiki on NLP Tools available](https://issues.numenta.org/browse/NPC-383)
+  - [Expand existing NLP domain wiki to include some detailed guidance and instructions](https://issues.numenta.org/browse/NPC-384)
 - Prepare tools
-- Prepare guidance
-- Prepare JIRA items
+  - [normalized sdr encoder](https://issues.numenta.org/browse/NPC-382)
+  - ?
+- [NLP Baseline for comparison](https://issues.numenta.org/browse/NPC-385)
+- [Anomaly detection guidance](https://issues.numenta.org/browse/NPC-386)
+- [General word corpus](https://issues.numenta.org/browse/NPC-387)
+- [Find best way of feeding word SDRs into CLA](https://issues.numenta.org/browse/NPC-388)
 
 ### Manage External Dependencies Better
 
