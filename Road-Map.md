@@ -11,13 +11,13 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Task List, as of August 2013
 
-- [Hackathon NLP Focus](#hackathon_nlp_focus)
-- [Manage External Dependencies Better](#managing_external_dependencies_better)
-- [Numenta.org Content Reorg](#numenta_org_content_reorg)
-- [C++ Spatial Pooler Implementation](#c_spatial_pooler_implementation)
-- [CI and Build Improvements](#ci_and_build_improvements)
-- [Introduce Proper Versioning Strategy](#introduce_proper_versioning_strategy)
-- [Continuous Test Reporting and Archiving](#continuous_test_reporting_and_archiving)
+- [Hackathon NLP Focus](#hackathon-nlp-focus)
+- [Manage External Dependencies Better](#managing-external-dependencies-better)
+- [Numenta.org Content Reorg](#numenta-org-content-reorg)
+- [C++ Spatial Pooler Implementation](#c-spatial-pooler-implementation)
+- [CI and Build Improvements](#ci-and-build-improvements)
+- [Introduce Proper Versioning Strategy](#introduce-proper-versioning-strategy)
+- [Continuous Test Reporting and Archiving](#continuous-test-reporting-and-archiving)
 
 ### Hackathon NLP Focus 
 
