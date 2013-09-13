@@ -11,20 +11,21 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Task List, as of August 2013
 
-### [Partical Swarm Optimization](https://issues.numenta.org/browse/NPC/component/10014)
+### Hackathon NLP Focus 
 
 **Status:** In Progress
 
-**Description:** Within Numenta, there exists logic for creating optimal model parameters, given some base params and a data set to use for experimentation. The swarm logic makes attempts to choose sets of parameters, then starts running data through the CLA (we call this a swarm). It runs several swarms at once, and chooses those with the best results before trying different sets of parameters. This is a CPU-intensive process, but quite valuable in automatically identifying the best set of model parameters for a data set. We'd like to move this logic into the open source world so NuPIC consumers can also take advantage of it.
+**Description:** Prepare tools, documentation, and guidance for the upcoming Hackathon Nov 2-3.
 
 **Tasks:**
-- ~~[Implementation in NuPIC](https://issues.numenta.org/browse/NPC-73)~~
-- [Instructional Presentation](https://issues.numenta.org/browse/NPC-327) [Sprint 4]
-- [Live Stream or archived video for community](https://issues.numenta.org/browse/NPC-328) [Sprint 4]
+- Prepare docs
+- Prepare tools
+- Prepare guidance
+- Prepare JIRA items
 
 ### [Numenta.org Content Reorg](https://issues.numenta.org/browse/NPC/component/10006)
 
-**Status:** In Progress
+**Status:** Stalled
 
 **Description:** See [Watcher ⟹ Builder Obstacles](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy#watcher--builder-obstacles-1)
 
@@ -49,7 +50,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 - [Travis shouldn't require merging master when it changes](https://issues.numenta.org/browse/NPC-229) [Sprint 4]
 - [Test / Build Index view for archived artifacts](https://issues.numenta.org/browse/NPC-334) [Sprint 4]
-- [Test / Build Index view for archived artifacts](https://issues.numenta.org/browse/NPC-326) [Sprint 4]
+- ~~[build artifacts are archived by SHA, not travis build number](https://issues.numenta.org/browse/NPC-326)~~
 
 ### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
@@ -94,5 +95,6 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 
 ## Completed Issues
+- Swarming
 - [Build Archives](https://issues.numenta.org/browse/NPC-148)
 - [Python 2.7](https://issues.numenta.org/browse/NPC-121)
