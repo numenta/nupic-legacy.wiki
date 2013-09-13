@@ -12,8 +12,8 @@ The following prioritized list of tangible tasks represent the direction the NuP
 ## Task List, as of August 2013
 
 - [Hackathon NLP Focus](Road-Map#hackathon-nlp-focus)
-- [Manage External Dependencies Better](Road-Map#managing-external-dependencies-better)
-- [Numenta.org Content Reorg](Road-Map#numenta-org-content-reorg)
+- [Manage External Dependencies Better](Road-Map#manage-external-dependencies-better)
+- [Numenta.org Content Reorg](Road-Map#numentaorg-content-reorg)
 - [C++ Spatial Pooler Implementation](Road-Map#c-spatial-pooler-implementation)
 - [CI and Build Improvements](Road-Map#ci-and-build-improvements)
 - [Introduce Proper Versioning Strategy](Road-Map#introduce-proper-versioning-strategy)
