@@ -16,8 +16,9 @@ The output of a swarm is an OPF (Online Prediction Framework) format description
 
 To enable finding the best model as quickly as possible, swarming can leverage multiple processes running concurrently on the same machine. You can tell the swarming tool how many processes to use via a command line option. Depending on the machine you are running on (available cores and memory), you might choose a value as low as 1 or as high as 32 on a high end machine. 
 
-A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default is to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials it creates). If you wish to use a different database instance, name or password, simply edit the "$NUPIC/conf/default/nupic-default.xml" configuration file. 
+A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default is to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials it creates). If you wish to use a different database instance, name or password, simply edit the "$NUPIC/conf/default/nupic-default.xml" configuration file.   You can run the simple test script below to validate that your MySQL setup is compatible with NuPIC:
 
+    python examples/test_db.py
 
 ## Example
 
@@ -56,6 +57,7 @@ If you now want to run the best model by the swarm in the OPF, issue the followi
 
     python $NTA/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
 
+**Note:** when running the swarm, if you get an error such as "No handlers could be found for logger..." it could be a MySQL setup issue. You can check this using the above script.
 
 
 ## Specifying a Swarm
@@ -181,5 +183,4 @@ After encoding the above function, your JSON file will look like this:
       "customExpr": "\\nif tools.getData(\\'num\\') is None:\\n  tools.storeData(\\'num\\', 0)\\nif tools.getData(\\'den\\') is None:\\n  tools.storeData(\\'den\\', 0)\\ntools.storeData(\\'num\\', tools.getData(\\'num\\') + prediction * groundTruth)\\ntools.storeData(\\'den\\', tools.getData(\\'den\\') + abs(prediction))\\nif tools.getData(\\'den\\') == 0:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / 0.0001)\\nelse:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / tools.getData(\\'den\\'))\\ntools.getData(\\'result\\')\\n",
       "errorWindow": 500
     }
-
 
