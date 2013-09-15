@@ -19,6 +19,7 @@ Available howtos for Running NuPIC on:
 * [Mac OSX](Running-NuPIC-on-OS-X)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
+* [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
 
 ## Next Steps
 
