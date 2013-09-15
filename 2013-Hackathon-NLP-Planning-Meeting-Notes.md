@@ -7,13 +7,13 @@
 - Provide necessary tools, documentation, and guidance in the area of NLP to provide a foundation for NLP work for hackathon participants.
 - Identify higher-level building blocks for easier usage of NuPIC in general.
 
-## Tools
+## Current Tools
 
-- retina text to sdr mapping file
-- cept api for word-to-sdr mapping
-  - pycept python client
-- chetan's linguist project for feeding letters into nupic
-- nupic-texts project for converting test into better formats
+- [retina text to sdr mapping file](numenta.org/resources/hackathon/Retina.txt)
+- [cept api for word-to-sdr mapping](https://cept.3scale.net/docs)
+  - [pycept python client](https://github.com/numenta/pycept)
+- [linguist project](https://github.com/chetan51/linguist) for feeding letters into nupic
+- [nupic-texts project](https://github.com/jtauber/nupic-texts) for converting test into better formats
 
 ## Docs
 
