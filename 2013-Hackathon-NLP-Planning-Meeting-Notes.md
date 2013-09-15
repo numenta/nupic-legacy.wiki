@@ -1,4 +1,4 @@
-> On Friday, Sep 15, a planning meeting was held to help decide the direction for the Natural Language Processing (NLP) focus of the upcoming 2013 Fall Hackathon. Following is the agenda for the meeting, and meeting notes. Also in attendance during the meeting were Francisco Webber, Fergal Byrne, Jeff Hawkins, Subutai Ahmad, and Matt Taylor. A partial [video of this meeting is available on YouTube](http://www.youtube.com/watch?v=qX5LST8MrzE).
+> On Friday, Sep 15, a planning meeting was held to help decide the direction for the [Natural Language Processing (NLP) focus](https://github.com/numenta/nupic/wiki/Road-Map#hackathon-nlp-focus) of the upcoming 2013 Fall Hackathon. Following is the agenda for the meeting, and meeting notes. Also in attendance during the meeting were Francisco Webber, Fergal Byrne, Jeff Hawkins, Subutai Ahmad, and Matt Taylor. A partial [video of this meeting is available on YouTube](http://www.youtube.com/watch?v=qX5LST8MrzE).
 
 # Meeting Agenda
 
@@ -48,3 +48,5 @@
   - F. will gather the most frequent words in language
   - Have F. create another mapping file for these
 - Experiment: Train on the raw cept sdrs through the SP with the pass-through encoder, also train on normalized sdrs with fixed density, compare results
+
+You can see all unresolved JIRA tickets related to the upcoming hackathon [here](https://issues.numenta.org/issues/?jql=labels%20%3D%20hackathon%20and%20resolution%3Dunresolved).
