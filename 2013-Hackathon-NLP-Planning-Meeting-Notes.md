@@ -15,7 +15,7 @@
 - [linguist project](https://github.com/chetan51/linguist) for feeding letters into nupic
 - [nupic-texts project](https://github.com/jtauber/nupic-texts) for converting test into better formats
 
-## Docs
+## Docs to Create
 
 - General introduction to NLP
 - How to convert text into SDRs
@@ -23,7 +23,7 @@
 - How to tweak SP / TP settings 
 - Links to relevant external resources
 
-## Questions
+## Open Questions
 
 - Possible to link multiple CLAs into a hierarchy for NLP usage?
     * Get one level working well first
