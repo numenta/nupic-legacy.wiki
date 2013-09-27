@@ -14,6 +14,8 @@ However, there could still be some interesting experiments performed even with t
 
 A preliminary "Pass-Thru" encoder has been merged into master in [PR #257](https://github.com/numenta/nupic/pull/257), which could be used to pass raw SDRs from CEPT into the CLA. 
 
+## [NLP Tools](https://github.com/numenta/nupic/wiki/NLP-Tools)
+
 ## Other sources
 
 The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools that could make word, sentence, phrase, and term extraction easier for corpus pre-processing.
