@@ -24,4 +24,9 @@ The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools 
 
 ## History
 
-*Add info here as you try things...*
+* **Aug 27, 2013**: Community member Chetan Surpur created [linguist](https://github.com/chetan51/linguist) project for predicting the rest of a user's word, phrase, or sentence.
+* **Aug 28, 2013**: Community member James Tauber created [nupic-texts](https://github.com/jtauber/nupic-texts) project for pre-processing of corpus of childrens' text.
+* **Sept 12, 2013**: Francisco Webber provided [offline retina mapping of words](http://numenta.org/resources/hackathon/Retina.txt) within nupic-texts.
+* **Sept 12, 2013**: Created [pycept](https://github.com/numenta/pycept) project to use as python CEPT API client.
+* **Sept 15, 2013**: Had [2013 Hackathon NLP Planning Meeting](https://github.com/numenta/nupic/wiki/2013-Hackathon-NLP-Planning-Meeting-Notes) to discuss the NLP focus of upcoming hackathon.
+* **Sept 26, 2013**: Matt published an [initial project](https://github.com/rhyolight/nupic_nlp) that uses the CEPT API to download a library of SDRs for nouns in singular and plural forms extracted from the corpus of text included within NLTK.
