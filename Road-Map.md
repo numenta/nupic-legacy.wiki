@@ -27,14 +27,14 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 **Tasks:**
 - Prepare docs
-  - [Construct Hackathon wiki on NLP Tools available](https://issues.numenta.org/browse/NPC-383)
-  - [Expand existing NLP domain wiki to include some detailed guidance and instructions](https://issues.numenta.org/browse/NPC-384)
+  - ~~[Construct Hackathon wiki on NLP Tools available](https://issues.numenta.org/browse/NPC-383)~~
+  - ~~[Expand existing NLP domain wiki to include some detailed guidance and instructions](https://issues.numenta.org/browse/NPC-384)~~
 - Prepare tools
   - [normalized sdr encoder](https://issues.numenta.org/browse/NPC-382)
   - ?
-- [NLP Baseline for comparison](https://issues.numenta.org/browse/NPC-385)
+- [NLP Baseline for comparison](https://issues.numenta.org/browse/NPC-385) [In Progress]
 - [Anomaly detection guidance](https://issues.numenta.org/browse/NPC-386)
-- [General word corpus](https://issues.numenta.org/browse/NPC-387)
+- [General word corpus](https://issues.numenta.org/browse/NPC-387) [In Progress]
 - [Find best way of feeding word SDRs into CLA](https://issues.numenta.org/browse/NPC-388)
 
 ### Manage External Dependencies Better
@@ -44,13 +44,13 @@ The following prioritized list of tangible tasks represent the direction the NuP
 **Description:** We are not so sure that any of the tickets below are truly valid anymore. Initially, because internal Grok projects were a bit non-standard and packaged up all their external dependencies, NuPIC was also doing the same thing. All the tickets below were artifacts of that situation. Because internal Grok processes are changing due to new development, we will likely be able to safely rely on a `requirements.txt` and a packaging tool like `setuptools` and `pip` to install these dependencies properly in any environment. In this case, all the tickets below become moot. 
 
 **Tasks:**
-- [Modular design, remove static libs](https://issues.numenta.org/browse/NPC-120)
+- [Modular design, remove static libs](https://issues.numenta.org/browse/NPC-120) **[Blocked]**
 - [Create a build script that assumes dependencies are already installed](https://issues.numenta.org/browse/NPC-305)
 - [Document linux64 and darwin64 python environment usage](https://issues.numenta.org/browse/NPC-316)
-- [Remove external dependencies from NuPIC repo](https://issues.numenta.org/browse/NPC-308)
+- [Remove external dependencies from NuPIC repo](https://issues.numenta.org/browse/NPC-308) **[Blocked]**
 - ~~[Create virtualenv repo for darwin64](https://issues.numenta.org/browse/NPC-304)~~
 - ~~[Create virtualenv repo for linux64](https://issues.numenta.org/browse/NPC-303)~~
-- [Switch Travis CI to use externals repo](https://issues.numenta.org/browse/NPC-306)
+- [Switch Travis CI to use externals repo](https://issues.numenta.org/browse/NPC-306) **[Blocked]**
 
 ### [Numenta.org Content Reorg](https://issues.numenta.org/browse/NPC/component/10006)
 
