@@ -65,12 +65,6 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [New page on numenta.org focusing on defining the importance of the CLA and NuPIC](https://issues.numenta.org/browse/NPC-292) [In Progress]
 - [FAQ page needs to be fully populated and categorized](https://issues.numenta.org/browse/NPC-287) [Sprint 4]
 
-### [C++ Spatial Pooler Implementation](https://issues.numenta.org/issues/?jql=labels%20%3D%20%22spatial-pooler-c%2B%2B%22)
-
-**Status:** In Progress
-
-**Tasks:** See link in header above.
-
 ### CI and Build Improvements
 
 **Status:** Open
@@ -124,6 +118,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 
 ## Completed Issues
+- [C++ Spatial Pooler Implementation](https://issues.numenta.org/issues/?jql=labels%20%3D%20%22spatial-pooler-c%2B%2B%22)
 - Swarming
 - [Build Archives](https://issues.numenta.org/browse/NPC-148)
 - [Python 2.7](https://issues.numenta.org/browse/NPC-121)
