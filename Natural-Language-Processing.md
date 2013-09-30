@@ -24,6 +24,21 @@ The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools 
 [https://code.google.com/p/word2vec/](https://code.google.com/p/word2vec/)
 (Ian Danforth on the ML)
 
+## Challenges!
+
+### Predict plural forms of nouns
+
+Train the CLA on a bunch of nouns and their plural forms, both regular and irregular. Then give it a new singular form and the prediction for the plural form. Whether regular or irregular, the plural form should be correct.
+
+- cat ➡ cats
+- status ➡ statuses
+- dolly ➡ dollies
+- cactus ➡ cacti
+
+### Predict country capitals
+
+Recently, [Google blogged](http://google-opensource.blogspot.com/2013/08/learning-meaning-behind-words.html) about their [word2vec](https://code.google.com/p/word2vec/) tool, and described how it could understand the association of countries and their capitals. Do the same thing!
+
 ## History
 
 * **Aug 27, 2013**: Community member Chetan Surpur created [linguist](https://github.com/chetan51/linguist) project for predicting the rest of a user's word, phrase, or sentence.
