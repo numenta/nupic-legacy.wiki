@@ -39,6 +39,30 @@ Train the CLA on a bunch of nouns and their plural forms, both regular and irreg
 
 Recently, [Google blogged](http://google-opensource.blogspot.com/2013/08/learning-meaning-behind-words.html) about their [word2vec](https://code.google.com/p/word2vec/) tool, and described how it could understand the association of countries and their capitals. Do the same thing!
 
+### Predict part-of-speech (POS, word type)
+
+This could be useful to many applications, train the CLA to tell word-type. I'm thinking of two ways.. 
+for the Spatial pooler, train on pairs :
+- cat -> noun
+- run -> verb
+- swiftly -> adjective
+
+The other way would be harder to learn but should yeld better results, train SP+TP as a sequence for word-type pairs. 
+- T1: Boy-noun
+- T2: ran-verb
+...
+
+### Emergance of grammar (+ontology)
+
+On a (simplified) text dataset train text generation (prediction of the next letter in a sequence) and observe if grammatic structures appear to be learned by the CLA. 
+
+Eg.: 
+- He likeS
+- We like 
+? Tom like(?s/' ') ...this Tom (=some unobserved term) example would require a use of 'ontology', providing an additional vector with info (ground truth he=singular, we=plural, Tom=singular), so training would look like: 
+- T1: {'H', singular}, T2: {'e', singular}...
+
+
 ## History
 
 * **Aug 27, 2013**: Community member Chetan Surpur created [linguist](https://github.com/chetan51/linguist) project for predicting the rest of a user's word, phrase, or sentence.
