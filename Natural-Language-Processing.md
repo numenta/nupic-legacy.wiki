@@ -59,7 +59,7 @@ On a (simplified) text dataset train text generation (prediction of the next let
 Eg.: 
 - He likeS
 - We like 
-? Tom like(?s/' ') ...this Tom (=some unobserved term) example would require a use of 'ontology', providing an additional vector with info (ground truth he=singular, we=plural, Tom=singular), so training would look like: 
+- ? Tom like(?s/' ') ...this Tom (=some unobserved term) example would require a use of 'ontology', providing an additional vector with info (ground truth he=singular, we=plural, Tom=singular), so training would look like: 
 - T1: {'H', singular}, T2: {'e', singular}...
 
 
