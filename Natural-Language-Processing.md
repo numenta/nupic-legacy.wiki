@@ -75,3 +75,4 @@ Eg.:
 * **Sept 12, 2013**: Created [pycept](https://github.com/numenta/pycept) project to use as python CEPT API client.
 * **Sept 15, 2013**: Had [2013 Hackathon NLP Planning Meeting](https://github.com/numenta/nupic/wiki/2013-Hackathon-NLP-Planning-Meeting-Notes) to discuss the NLP focus of upcoming hackathon.
 * **Sept 26, 2013**: Matt published an [initial project](https://github.com/rhyolight/nupic_nlp) that uses the CEPT API to download a library of SDRs for nouns in singular and plural forms extracted from the corpus of text included within NLTK.
+* **Oct 6, 2013**: Matt updated his [NLP Experiments](https://github.com/rhyolight/nupic_nlp#parts-of-speech) project with an example of part of speech prediction using NLTK tagging.
