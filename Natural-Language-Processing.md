@@ -52,6 +52,10 @@ The other way would be harder to learn but should yeld better results, train SP+
 - T2: ran-verb
 ...
 
+### Part of Speech Anomaly Detection
+
+There is already [some work](https://github.com/rhyolight/nupic_nlp#parts-of-speech) done on predicting parts of speech based on NTLK POS input. Adding another experiment to this project that does anomaly detection instead of prediction could provide more value. Once the CLA has learned the typical patterns of POS within a corpus, it might identify grammatical errors with high anomaly scores.
+
 ### Emergance of grammar (+ontology)
 
 On a (simplified) text dataset train text generation (prediction of the next letter in a sequence) and observe if grammatic structures appear to be learned by the CLA. 
