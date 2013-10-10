@@ -88,7 +88,7 @@ Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. Th
 
 ### The Data File
 
-Whenever the swarm tool or the OPF tries to open up an input csv file, it searches a list of paths described by the NTA_DATA_PATH environment variable. By default, $NUPIC/env.sh sets up this path to include the examples/prediction/data sub-directory of the nupic repo. For the example we are looking at, the input csv file was specified to be "file://extra/hotgym/hotgym.csv" (as specified in the _streamDef_ section of the search_def.json file) which can be found at $NUPIC/examples/prediction/data/extra/hotgym/hotgym.csv. 
+Whenever the swarm tool or the OPF tries to open up an input csv file, it searches a list of paths described by the NTA_DATA_PATH environment variable. By default, $NUPIC/env.sh sets up this path to include the examples/prediction/data sub-directory of the nupic repo. For the example we are looking at, the input csv file was specified to be "file://extra/hotgym/hotgym.csv" (as specified in the _streamDef_ section of the search_def.json file) which can be found at $NUPIC/examples/prediction/data/extra/hotgym/hotgym.csv.  You can also put your data file in a subdirectory called "data".
 
 The first 3 lines of each input csv file are special header rows. The first line contains the field names, the second line contains the field types, and the 3rd line contains special flags for each column. Here is an extract of the first few lines from the hotgym.csv file:
 
@@ -110,6 +110,85 @@ Swarming also figures out which fields of the input are useful in making good pr
 
 For a typical dataset, swarming might need to evaluate 10's or 100's of models in order to settle in on the best set of parameters. If you are running just one process on the machine, only one model can be evaluated at a time. The more processes you run, the more models that can be evaluated simultaneously and the faster the swarm can complete. 
 
+### A Simple Example
+
+Here's a simple example of what you need to do to run swarming on your own dataset. Suppose you have a new dataset where the first few lines are as follows:
+
+    dttm,value
+    datetime,float
+    T,
+    2013-07-09 12:05:00.0,117.0666667
+    2013-07-09 12:20:00.0,118.6666667
+    2013-07-09 12:35:00.0,120.0666667
+    2013-07-09 12:50:00.0,121
+
+The field names are different from before and the `gym` column is missing. Create a new directory `~/myswarm` and a subdirectory `~/myswarm/data`. Copy `examples/swarm/simple/search_def.json` into `~/myswarm`. Copy the data file into `~/myswarm/data`.
+
+You now need to edit the .json file to include the new field information as well as the new file name. The field names are specified in several places. The following changed search_def.json should now work (changes marked):
+
+    {
+      "includedFields": [
+        {
+          "fieldName": "dttm",    # CHANGED
+          "fieldType": "datetime"
+        }, 
+        {
+          "fieldName": "value",  # CHANGED
+          "fieldType": "float"
+        }
+      ], 
+      "streamDef": {
+        "info": "test", 
+        "version": 1, 
+        "streams": [
+          {
+            "info": "hotGym.csv", 
+            "source": "file://small_test.csv", # CHANGED
+            "columns": [
+              "*"
+            ], 
+            "last_record": 100
+          }
+        ], 
+        "aggregation": {
+          "hours": 1, 
+          "microseconds": 0, 
+          "seconds": 0, 
+          "fields": [
+            [
+              "value", # CHANGED
+              "sum"
+            ], 
+            # Note: The lines referring to the field 'gym' which is 
+            # no longer present have been removed
+            [
+              "dttm", # CHANGED
+              "first"
+            ]
+          ], 
+          "weeks": 0, 
+          "months": 0, 
+          "minutes": 0, 
+          "days": 0, 
+          "milliseconds": 0, 
+          "years": 0
+        }
+      }, 
+      "inferenceType": "MultiStep", 
+      "inferenceArgs": {
+        "predictionSteps": [
+          1
+        ], 
+        "predictedField": "value" # CHANGED
+      }, 
+      "iterationCount": -1, 
+      "swarmSize": "medium"
+    }
+
+Now type:
+
+    cd ~/myswarm/
+    run_swarm.py search_def.json
 
 ## Advanced Usage
 
@@ -185,3 +264,5 @@ After encoding the above function, your JSON file will look like this:
       "customExpr": "\\nif tools.getData(\\'num\\') is None:\\n  tools.storeData(\\'num\\', 0)\\nif tools.getData(\\'den\\') is None:\\n  tools.storeData(\\'den\\', 0)\\ntools.storeData(\\'num\\', tools.getData(\\'num\\') + prediction * groundTruth)\\ntools.storeData(\\'den\\', tools.getData(\\'den\\') + abs(prediction))\\nif tools.getData(\\'den\\') == 0:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / 0.0001)\\nelse:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / tools.getData(\\'den\\'))\\ntools.getData(\\'result\\')\\n",
       "errorWindow": 500
     }
+
+
