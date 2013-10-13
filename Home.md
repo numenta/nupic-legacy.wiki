@@ -19,6 +19,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 - Code Docs
     - [Online Prediction Framework](wiki/Online-Prediction-Framework)
     - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
+    - modelParams
     - [Spatial Classification](wiki/Spatial-Classification)
     - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
     - [Running Swarms](wiki/Running-Swarms)
