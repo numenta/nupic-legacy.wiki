@@ -147,6 +147,8 @@ You now need to edit the .json file to include the new field information as well
             "columns": [
               "*"
             ], 
+            # Note: the last_record field specifies how many records to run. Leave this OUT to run
+            # on the whole file. Leave this to 100 if you want to do quicker runs for debugging.
             "last_record": 100
           }
         ], 
