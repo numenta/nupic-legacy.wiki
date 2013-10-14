@@ -25,7 +25,8 @@ Available howtos for Running NuPIC on:
 
 * Read about the [Online Prediction Framework](Online-Prediction-Framework)
 * Look through the simple model code in $NUPIC/examples/opf/clients/hotgym/hotgym.py
-* other simplest example like : https://github.com/chetan51/linguist ,is very fit for begining
+* Check out other uses:
+    * [Linguist](https://github.com/chetan51/linguist)
 
 ## What can I do with the NuPIC CLA? 
 
