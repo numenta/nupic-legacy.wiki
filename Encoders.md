@@ -2,7 +2,7 @@ Encoders turn different data types into [sparse distributed representations](Spa
 
 Video lecture: See this part of the CLA Basics talk to understand how encoders work, specifically [for scalars](http://youtu.be/3gjVVNPnPYA?t=2m40s)
 
-## Current Encoders
+## Current Encoders ([see code](https://github.com/numenta/nupic/tree/master/py/nupic/encoders))
 
 - Scalar
 - Adaptive Scalar
