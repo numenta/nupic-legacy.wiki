@@ -12,7 +12,7 @@ Video lecture: See this part of the CLA Basics talk to understand how encoders w
 - Log
 - Multi - Takes multiple values and creates a combined SDR from multiple other encoders.
 - Non-uniform scalar
-- Identity (not yet implemented)
+- PassThru (Identity)
 
 ## Scalar Encoders
 
@@ -32,7 +32,5 @@ The first thing to note is that values that fall into the same bucket are repres
 This encoder is identical to the scalar encoder except that it will increase `maxval` if it sees a larger value and it will decrease `minval` if it sees a smaller value.  In our implementation we did not update the spatial pooler connectedness to the input bits so the spatial patterns that had been learned would become out of date as the min and max values changed.  As such, we recommend using the regular scalar encoder with a fixed min/max range.
 
 ## Identity / Pass through Encoder
-
-*Not yet implemented - work tracked by a NPC*
 
 This encoder takes an SDR input and outputs the SDR without changes.  It is useful for when your preprocessing creates an SDR or when you are experimenting with a new encoder scheme.
