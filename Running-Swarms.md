@@ -55,11 +55,13 @@ In addition to the information printed to stdout, run_swarm also generates the f
 * model_0/params.csv: A csv file containing the parameter values chosen for this best model. This is for reference only. 
 * search_def_Report.csv: This is a spreadsheet that lists information on each of the models that were evaluated as part of the swarm. For each model, it has the parameters that were used and the results that that model generated on each of the error metrics that were evaluated.  
 
-If you now want to run the best model by the swarm in the OPF, issue the following command:
+**Note:** when running the swarm, if you get an error such as "No handlers could be found for logger..." it could be a MySQL setup issue. You can check this using the above script.
+
+## Running the best model found by the swarm
+
+The result of the swarm is a model with the best discovered parameters. The directory model_0 contains the full details. If you now want to run that best model by itself on additional data, issue the following command:
 
     python $NTA/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
-
-**Note:** when running the swarm, if you get an error such as "No handlers could be found for logger..." it could be a MySQL setup issue. You can check this using the above script.
 
 
 ## Specifying a Swarm
