@@ -57,9 +57,9 @@ In addition to the information printed to stdout, run_swarm also generates the f
 
 **Note:** when running the swarm, if you get an error such as "No handlers could be found for logger..." it could be a MySQL setup issue. You can check this using the above script.
 
-## Running the best model found by the swarm
+## Running models discovered by the swarm
 
-The result of the swarm is a model with the best discovered parameters. The directory model_0 contains the full details. If you now want to run that best model by itself on additional data, issue the following command:
+The result of the swarm is a model with the best discovered parameters. The directory ```model_0``` contains the full details. If you now want to run that best model by itself on additional data, issue the following command:
 
     python $NTA/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
 
