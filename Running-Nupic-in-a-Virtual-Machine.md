@@ -6,9 +6,9 @@ There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-o
 
 > These instructions are **detailed**, but they are not very hard to accomplish. Don't be intimidated by the number of steps. :)
 
-1. Download and install [Virtual Box](https://www.virtualbox.org/wiki/Download_Old_Builds_4_2). 4.2.12 is known to work with Vagrant 1.2.2, 4.2.14 (current as of 7/3/13) is known to not work with Vagrant.
+1. Download and install [Virtual Box](https://www.virtualbox.org/). 4.3.0 is known to work with Vagrant 1.3.5 on OS X 10.9 Mavericks as of 2013-10-23.
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways (on your host OS):
-    - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.2.2)
+    - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.3.5)
     - if you run Vagrant in Windows, you can run vagrant via MINGW32 or Cygwin. Ignore the .bat file and run the regular vagrant script if you are using Windows
     - Do not `sudo gem install vagrant` on *nix or Mac OS X: the rubygems repositories have an old version of vagrant which can't deal with the `nupic` box file, so you'll do best to download the binary from the above link.
     
