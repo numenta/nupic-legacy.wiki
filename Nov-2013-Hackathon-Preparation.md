@@ -6,6 +6,8 @@ I recommend you get a [github](http://github.com) account if you don't already h
 ### Virtual Machine
 If nothing else works (or you are using Windows), we have a Virtual Machine instance set up for [Vagrant](http://www.vagrantup.com/). You'll need to follow [these instructions](https://github.com/numenta/nupic/wiki/Running-Nupic-in-a-Virtual-Machine) to get it set up (the VM file is a 635MB download, so you might want to start now if you have a lame internet connection).
 
+> **NOTE**: We will be updating this VM this week for the hackathon.
+
 ## Communication
 Please read through our [community page](http://numenta.org/community.html) to get details about the mailing list and IRC channel. We'll be using them extensively to communicate during the hackathon. A lot of chatter will be happening on IRC, and you'll miss out if you don't take part. If you've never used IRC before, here are some nice IRC clients that make is easy to connect. Just install one of them, and [click here to join the #nupic room](irc://irc.freenode.net/nupic).
 
