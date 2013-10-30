@@ -1,3 +1,5 @@
+> For a high-level introduction to what NuPIC is and why it exists, see [this YouTube video](http://www.youtube.com/watch?v=5r1vZ1ymrQE) of our presentation at OSCON from July, 2013.
+
 ## Getting the code (read-only)
 
 * Follow the [Github instructions](https://help.github.com/articles/set-up-git) to set up git.
