@@ -4,7 +4,7 @@
    1. `brew update`
    2. `brew install autoconf automake libtool`
    3. `brew link autoconf automake libtool`
-4. If you were relying on Xcode for installing gcc, you may discover that the most recent versions of Xcode install clang instead of gcc. In that case, you might try the following to install gcc:
+4. If you were relying on Xcode for installing gcc, you may discover that the most recent versions of Xcode install clang instead of gcc. In that case, here is an example of how to install gcc:
    1. `brew install apple-gcc42`
    2. You may then need to define the following environment variables in your .bashrc to override clang:
       1. `export CC=/usr/local/bin/gcc-4.2`
