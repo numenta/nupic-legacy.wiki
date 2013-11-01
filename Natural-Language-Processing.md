@@ -62,6 +62,8 @@ In [this experiment](), NuPIC is producing SDR predictions based on sequences of
 
 ![CEPT SDR Image](http://www.cept.at/static/img/demo_retina.jpg)
 
+These predicted bitmaps created by [this word association experiment](https://github.com/rhyolight/nupic_nlp#word-association) should have a sort of gaussian property to them. 
+
 ### Emergence of grammar (+ontology)
 
 On a (simplified) text dataset train text generation (prediction of the next letter in a sequence) and observe if grammatic structures appear to be learned by the CLA. 
