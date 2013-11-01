@@ -56,6 +56,12 @@ The other way would be harder to learn but should yeld better results, train SP+
 
 There is already [some work](https://github.com/rhyolight/nupic_nlp#parts-of-speech) done on predicting parts of speech based on NTLK POS input. Adding another experiment to this project that does anomaly detection instead of prediction could provide more value. Once the CLA has learned the typical patterns of POS within a corpus, it might identify grammatical errors with high anomaly scores.
 
+### Creating Word SDR Images from TP Output
+
+In [this experiment](), NuPIC is producing SDR predictions based on sequences of word SDRs it has been fed. These predictions are given to the CEPT API to find closest term for that SDR. It would be interesting to visualize these predicted SDRs in the same way CEPT does through a pixel bitmap, like this: 
+
+![CEPT SDR Image](http://www.cept.at/static/img/demo_retina.jpg)
+
 ### Emergence of grammar (+ontology)
 
 On a (simplified) text dataset train text generation (prediction of the next letter in a sequence) and observe if grammatic structures appear to be learned by the CLA. 
