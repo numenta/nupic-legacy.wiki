@@ -32,6 +32,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
         - [Temporal Pooler](wiki/Temporal-Pooler)
         - [CLA Classifier](wiki/CLA-Classifier)
     - [CLA for ML and AI Researchers](wiki/CLA-for-ML-AI-Researchers)
+    - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
 - Other Stuff
     - [Data Sets](wiki/Data-Sets-for-NuPIC)
     - [Road Map](wiki/Road-Map)
