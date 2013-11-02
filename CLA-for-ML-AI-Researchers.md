@@ -22,7 +22,7 @@ For each term:
 * The closest term or strategy in the traditional community should be briefly discussed.
     * Citations for descriptions of ML/AI terms. e.g. Links to scholarly articles or wikipedia articles.
 * The distinction between the CLA term and the traditional term should be carefully noted.
-* Links to other documentation, or code that explore this idea further.
+* Links to NuPIC documentation, or code that explore this idea further.
 
 :::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
