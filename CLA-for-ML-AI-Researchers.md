@@ -7,3 +7,10 @@ Specifically this document has three goals:
 1. Bridge the terminology gap between CLA and other approaches.
 2. Highlight novel components of CLA researchers might integrate into their work. 
 3. Highlight ideas from conventional approaches that developers might want to use to extend CLA.
+
+#### CLA Terminology Explained
+(CLA -> ML)
+
+#### Machine Learning Ideas and CLA
+(ML -> CLA)
+
