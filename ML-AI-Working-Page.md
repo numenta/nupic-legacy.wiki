@@ -79,7 +79,11 @@ Training
 
 -- Epochs
 
-Error
+Performance Metrics
+
+-- Error
+
+-- Accuracy
 
 Sequence Mining
 
