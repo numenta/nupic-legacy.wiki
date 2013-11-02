@@ -40,6 +40,9 @@ For each term:
 #### Active State
 **TODO** a state in which Cells are active due to Feed-Forward input
 
+#### Boosting
+**TODO**
+
 #### Bottom-Up
 **TODO** synonym to Feed-Forward
 
@@ -66,6 +69,9 @@ HTMs have two different types of dendrite segments.  One is associated with late
 **TODO** desired percentage of Columns active due to Feed-Forward input to a Region 
 
 The percentage only applies within a radius that varies based on the fan-out of feed-forward inputs.  It is “desired” because the percentage varies some based on the particular input.
+
+#### Duty Cycle
+**TODO**
 
 #### Feed-Forward
 **TODO** moving in a direction away from an input, or from a lower Level to a higher Level in a Hierarchy (sometimes called Bottom-Up)
@@ -117,7 +123,7 @@ In this document, we use the word neuron specifically when referring to biologic
 
 A permanence value below a threshold indicates the synapse is not formed.  A permanence value above the threshold indicates the synapse is valid.  Learning in an HTM region is accomplished by modifying permanence values of potential synapses.
 
-#### Potential Synapse
+#### Potential Synapse (Pool)
 **TODO** the subset of all Cells that could potentially form Synapses with a particular Dendrite Segment
 
 Only a subset of potential synapses will be valid synapses at any time based on their permanence value.
@@ -166,13 +172,137 @@ One of the properties of spatial pooling is that overlapping input patterns map 
 
 It is called “variable” because the memory to maintain prior context is allocated as needed.  Thus a memory system that implements variable order prediction can use context going way back in time without requiring exponential amounts of memory.
 
+
+
+    inputDimensions:      A number, list or numpy array representing the 
+                          dimensions of the input vector. Format is [height, 
+                          width, depth, ...], where each value represents the 
+                          size of the dimension. For a topology of one dimesion 
+                          with 100 inputs use 100, or [100]. For a two 
+                          dimensional topology of 10x5 use [10,5]
+    columnDimensions:     A number, list or numpy array representing the 
+                          dimensions of the columns in the region. Format is 
+                          [height, width, depth, ...], where each value 
+                          represents the size of the dimension. For a topology 
+                          of one dimesion with 2000 columns use 2000, or 
+                          [2000]. For a three dimensional topology of 32x64x16 
+                          use [32, 64, 16]. 
+    potentialRadius:      This parameter determines the extent of the input 
+                          that each column can potentially be connected to. 
+                          This can be thought of as the input bits that
+                          are visible to each column, or a 'receptiveField' of 
+                          the field of vision. A large enough value will result 
+                          in the 'global coverage', meaning that each column 
+                          can potentially be connected to every input bit. This 
+                          parameter defines a square (or hyper square) area: a 
+                          column will have a max square potential pool with 
+                          sides of length 2 * potentialRadius + 1. 
+    potentialPct:         The percent of the inputs, within a column's
+                          potential radius, that a column can be connected to. 
+                          If set to 1, the column will be connected to every 
+                          input within its potential radius. This parameter is 
+                          used to give each column a unique potential pool when 
+                          a large potentialRadius causes overlap between the 
+                          columns. At initialization time we choose 
+                          ((2*potentialRadius + 1)^(# inputDimensions) * 
+                          potentialPct) input bits to comprise the column's
+                          potential pool.
+    globalInhibition:     If true, then during inhibition phase the winning 
+                          columns are selected as the most active columns from 
+                          the region as a whole. Otherwise, the winning columns 
+                          are selected with resepct to their local 
+                          neighborhoods. using global inhibition boosts 
+                          performance x60.
+    localAreaDensity:     The desired density of active columns within a local
+                          inhibition area (the size of which is set by the
+                          internally calculated inhibitionRadius, which is in
+                          turn determined from the average size of the 
+                          connected potential pools of all columns). The 
+                          inhibition logic will insure that at most N columns 
+                          remain ON within a local inhibition area, where N = 
+                          localAreaDensity * (total number of columns in 
+                          inhibition area).
+    numActivePerInhArea:  An alternate way to control the density of the active
+                          columns. If numActivePerInhArea is specified then
+                          localAreaDensity must less than 0, and vice versa. 
+                          When using numActivePerInhArea, the inhibition logic 
+                          will insure that at most 'numActivePerInhArea' 
+                          columns remain ON within a local inhibition area (the 
+                          size of which is set by the internally calculated
+                          inhibitionRadius, which is in turn determined from 
+                          the average size of the connected receptive fields of 
+                          all columns). When using this method, as columns 
+                          learn and grow their effective receptive fields, the
+                          inhibitionRadius will grow, and hence the net density
+                          of the active columns will *decrease*. This is in
+                          contrast to the localAreaDensity method, which keeps
+                          the density of active columns the same regardless of
+                          the size of their receptive fields.
+    stimulusThreshold:    This is a number specifying the minimum number of
+                          synapses that must be on in order for a columns to
+                          turn ON. The purpose of this is to prevent noise 
+                          input from activating columns. Specified as a percent 
+                          of a fully grown synapse.
+    synPermInactiveDec:   The amount by which an inactive synapse is 
+                          decremented in each round. Specified as a percent of 
+                          a fully grown synapse.
+    synPermActiveInc:     The amount by which an active synapse is incremented 
+                          in each round. Specified as a percent of a
+                          fully grown synapse.
+    synPermActiveSharedDec: The amount by which to decrease the permanence of 
+                          an active synapse which is connected to another 
+                          column that is active at the same time. Specified as 
+                          a percent of a fully grown synapse.
+    synPermOrphanDec:     The amount by which to decrease the permanence of an 
+                          active synapse on a column which has high overlap 
+                          with the input, but was inhibited (an "orphan" 
+                          column).
+    synPermConnected:     The default connected threshold. Any synapse whose
+                          permanence value is above the connected threshold is
+                          a "connected synapse", meaning it can contribute to
+                          the cell's firing.
+    minPctOvlerapDutyCycle: A number between 0 and 1.0, used to set a floor on
+                          how often a column should have at least
+                          stimulusThreshold active inputs. Periodically, each
+                          column looks at the overlap duty cycle of
+                          all other column within its inhibition radius and 
+                          sets its own internal minimal acceptable duty cycle 
+                          to: minPctDutyCycleBeforeInh * max(other columns' 
+                          duty cycles).
+                          On each iteration, any column whose overlap duty 
+                          cycle falls below this computed value will  get
+                          all of its permanence values boosted up by
+                          synPermActiveInc. Raising all permanences in response
+                          to a sub-par duty cycle before  inhibition allows a
+                          cell to search for new inputs when either its
+                          previously learned inputs are no longer ever active,
+                          or when the vast majority of them have been 
+                          "hijacked" by other columns.
+    minPctActiveDutyCycle: A number between 0 and 1.0, used to set a floor on
+                          how often a column should be activate.
+                          Periodically, each column looks at the activity duty 
+                          cycle of all other columns within its inhibition 
+                          radius and sets its own internal minimal acceptable 
+                          duty cycle to:
+                            minPctDutyCycleAfterInh *
+                            max(other columns' duty cycles).
+                          On each iteration, any column whose duty cycle after
+                          inhibition falls below this computed value will get
+                          its internal boost factor increased.
+    dutyCyclePeriod:      The period used to calculate duty cycles. Higher
+                          values make it take longer to respond to changes in
+                          boost or synPerConnectedCell. Shorter values make it
+                          more unstable and likely to oscillate.
+
 #### Machine Learning/AI Ideas and CLA
 
 :::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
 
 What should go in this area?
 
-This is a glossary of common ML/AI terms and strategies. Researchers should be able to see if and how these ideas appear in NuPIC by reading through this glossary.
+This is a glossary of common ML/AI terms and strategies. If you are knowledgable about a particular ML/AI topic and want to see how it is applied/implemented in/relates to CLA, it should be added below.
+
+Basic terms should also be listed.
 
 For each term:
 * There should be a very brief definition of the term. (The assumption is that readers will be familiar with these terms, however there can be several ways a given term is used so this is a great place to disambiguate)
@@ -183,83 +313,31 @@ For each term:
 
 :::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
-
-Association learning
-**TODO**
-
-Attribute (field, variable, feature)
-**TODO**
-
-  Categorical
-  **TODO**
-
-  Continuous (quantitative)
-  **TODO**
-
-Classifier
-**TODO**
-
-Coverage
-**TODO**
-
-Cross-validation
-**TODO**
-
-Data set
-**TODO**
-
 Dimension
 **TODO**
-An attribute or several attributes that together describe a property. For example, a geographical dimension might consist of three attributes: country, state, city. A time dimension might include 5 attributes: year, month, day, hour, minute.
 
 Feature
-See Attribute.
-
-Feature vector (record, tuple)
 **TODO**
-A list of features describing an instance.
 
-Field
-See Attribute.
-
-i.i.d. sample
-A set of independent and identically distributed instances.
-
-Inducer / induction algorithm
+Feature vector
 **TODO**
-An algorithm that takes as input specific instances and produces a model that generalizes beyond these instances.
 
-Instance (example, case, record)
+Hidden Layer
 **TODO**
-A single object of the world from which a model will be learned, or on which a model will be used (e.g., for prediction). In most machine learning work, instances are described by feature vectors; some work uses more complex representations (e.g., containing relations between instances or between parts of instances).
-
-Missing value
-**TODO**
-The value for an attribute is not known or does not exist. There are several possible reasons for a value to be missing, such as: it was not measured; there was an instrument malfunction; the attribute does not apply, or the attribute's value cannot be known. Some algorithms have problems dealing with missing values.
 
 Model
 **TODO**
-A structure and corresponding interpretation that summarizes or partially summarizes a set of data, for description or prediction. Most inductive algorithms generate models that can then be used as classifiers, as regressors, as patterns for human consumption, and/or as input to subsequent stages of the KDD process.
 
-Model deployment
+Output Layer
 **TODO**
-The use of a learned model. Model deployment usually denotes applying the model to real data.
 
-Record
-see Feature vector.
+Semi-Supervised learning
 
-Regressor
+Supervised Learning
 **TODO**
-A mapping from unlabeled instances to a value within a predefined metric space (e.g., a continuous range).
 
-Schema
+Unit
 **TODO**
-A description of a data set's attributes and their properties.
 
-Supervised learning
+Unsupervised Learning
 **TODO**
-Techniques used to learn the relationship between independent attributes and a designated dependent attribute (the label). Most induction algorithms fall into the supervised learning category.
-
-Unsupervised learning
-**TODO**
-Learning techniques that group instances without a pre-specified dependent attribute. Clustering algorithms are usually unsupervised.
