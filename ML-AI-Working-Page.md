@@ -43,3 +43,38 @@ Unit
 
 Unsupervised Learning
 **TODO**
+
+Restricted Boltzmann Machines
+
+Bayesian Nets
+
+Long Short-Term Memory
+
+Recurrent Neural Networks
+
+Deep Learning
+
+Back propagation
+
+
+Maxout
+
+Weights / Parameters
+
+vs. Permanence
+
+Dropout 
+
+Training
+
+-- Mini batches
+
+-- Online
+
+-- Offline
+
+Error
+
+Sequence Mining
+
+Adverse Event Prediction
