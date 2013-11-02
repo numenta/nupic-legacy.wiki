@@ -15,7 +15,7 @@ Specifically this document has three goals:
 This should be a short, high level description of CLA using mainline terminology. This description should be accurate, but is intended to provide a context for ML/AI researchers who want to dive into the specifics of CLA.
 :::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
-**TODO**
+**TODO - LAST**
 
 
 
