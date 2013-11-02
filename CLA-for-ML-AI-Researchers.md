@@ -8,7 +8,18 @@ Specifically this document has three goals:
 2. Highlight novel components of CLA researchers might integrate into their work. 
 3. Highlight ideas from conventional approaches that CLA developers might want to use to extend CLA.
 
-#### CLA Terminology Explained
+### CLA
+
+:::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
+
+This should be a short, high level description of CLA using mainline terminology. This description should be accurate, but is intended to provide a context for ML/AI researchers who want to dive into the specifics of CLA.
+:::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
+
+**TODO**
+
+
+
+#### CLA Glossary
 
 :::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
 
