@@ -28,7 +28,7 @@ There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-o
 1. Expose NuPIC codebase to the vagrant instance
   - If you have the codebase checkout out, you can copy or move it into the current directory (soft links won't work)
   - If you don't, and have Github with command line integration installed on your machine, simply run: `git clone https://github.com/numenta/nupic.git`
-1. Connect to the VM: `vagrant ssh`
+1. Connect to the VM: `vagrant ssh`. On Windows, follow [the instructions here](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html) for using Putty and PuttyGen.
 
 After connecting, you will be in the `/home/vagrant` directory on the virtual machine. Change directories to `/vagrant` directory, which should contain the NuPIC codebase. Follow the directions in the [README.md](https://github.com/numenta/nupic/blob/master/README.md) from here, and everything should run swimmingly.
 
