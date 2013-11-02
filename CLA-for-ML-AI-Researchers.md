@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 The Cortical Learning Algorithm (CLA) was developed largely in isolation from the traditional Machine Learning and Artificial Intelligence communities. This document should help members of those communities understand CLA as well as give CLA enthusiasts a reference back into the traditional literature.
 
@@ -8,7 +8,7 @@ Specifically this document has three goals:
 2. Highlight novel components of CLA researchers might integrate into their work. 
 3. Highlight ideas from conventional approaches that CLA developers might want to use to extend CLA.
 
-### CLA
+## CLA Description
 
 :::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
 
@@ -19,7 +19,7 @@ This should be a short, high level description of CLA using mainline terminology
 **TODO - LAST**
 
 
-#### CLA Glossary
+### CLA Glossary
 
 :::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
 
@@ -70,7 +70,80 @@ HTMs have two different types of dendrite segments.  One is associated with late
 
 The percentage only applies within a radius that varies based on the fan-out of feed-forward inputs.  It is “desired” because the percentage varies some based on the particular input.
 
+The desired density of active columns within a local
+ inhibition area (the size of which is set by the
+ internally calculated inhibitionRadius, which is in
+ turn determined from the average size of the 
+ connected potential pools of all columns). The 
+ inhibition logic will insure that at most N columns 
+ remain ON within a local inhibition area, where N = 
+ localAreaDensity * (total number of columns in 
+ inhibition area).
+
+#### Dimensions, Input, Spatial Pooler
+**TODO**
+
+A number, list or numpy array representing the dimensions of the input vector. Format is [height, width, depth, ...], where each value represents the size of the dimension. For a topology of one dimension with 100 inputs use 100, or [100]. For a two dimensional topology of 10x5 use [10,5]
+
+#### Dimensions, Columns, Spatial Pooler
+**TODO**
+
+A number, list or numpy array representing the dimensions of the columns in the region. Format is [height, width, depth, ...], where each value represents the size of the dimension. For a topology  of one dimesion with 2000 columns use 2000, or [2000]. For a three dimensional topology of 32x64x16
+
 #### Duty Cycle
+**TODO**
+
+#### Duty Cycle, Minimum Percent Overlap
+**TODO**
+
+A number between 0 and 1.0, used to set a floor on
+ how often a column should have at least
+ stimulusThreshold active inputs. Periodically, each
+ column looks at the overlap duty cycle of
+ all other column within its inhibition radius and 
+ sets its own internal minimal acceptable duty cycle 
+ to: minPctDutyCycleBeforeInh * max(other columns' 
+ duty cycles).
+ 
+ On each iteration, any column whose overlap duty 
+ cycle falls below this computed value will  get
+ all of its permanence values boosted up by
+ synPermActiveInc. Raising all permanences in response
+ to a sub-par duty cycle before  inhibition allows a
+ cell to search for new inputs when either its
+ previously learned inputs are no longer ever active,
+ or when the vast majority of them have been 
+ "hijacked" by other columns.
+
+#### Duty Cycle, Minimum Percent Active
+**TODO**
+
+A number between 0 and 1.0, used to set a floor on
+ how often a column should be activate.
+ Periodically, each column looks at the activity duty 
+ cycle of all other columns within its inhibition 
+ radius and sets its own internal minimal acceptable 
+ duty cycle to:
+   minPctDutyCycleAfterInh *
+   max(other columns' duty cycles).
+ On each iteration, any column whose duty cycle after
+ inhibition falls below this computed value will get
+ its internal boost factor increased.
+
+#### Duty Cycle, Period
+**TODO**
+The period used to calculate duty cycles. Higher
+ values make it take longer to respond to changes in
+ boost or synPerConnectedCell. Shorter values make it
+ more unstable and likely to oscillate.
+
+#### Encoder, Category
+**TODO**
+
+#### Encoder, Passthrough
+**TODO**
+
+#### Encoder, Scalar
 **TODO**
 
 #### Feed-Forward
@@ -104,8 +177,50 @@ An HTM region is comprised of a layer of highly interconnected cells arranged in
 #### Inference
 **TODO** recognizing a spatial and temporal input pattern as similar to previously learned patterns
 
+#### Inhibition
+**TODO**
+
+#### Inhibition, Number Active Per Area - Spatial Pooler
+**TODO**
+
+An alternate way to control the density of the active
+ columns. If numActivePerInhArea is specified then
+ localAreaDensity must less than 0, and vice versa. 
+ When using numActivePerInhArea, the inhibition logic 
+ will insure that at most 'numActivePerInhArea' 
+ columns remain ON within a local inhibition area (the 
+ size of which is set by the internally calculated
+ inhibitionRadius, which is in turn determined from 
+ the average size of the connected receptive fields of 
+ all columns). When using this method, as columns 
+ learn and grow their effective receptive fields, the
+ inhibitionRadius will grow, and hence the net density
+ of the active columns will *decrease*. This is in
+ contrast to the localAreaDensity method, which keeps
+ the density of active columns the same regardless of
+ the size of their receptive fields.
+
+#### Inhibition, Global - Spatial Pooler
+**TODO** defines the area around a Column that it actively inhibits
+
+If true, then during inhibition phase the winning 
+ columns are selected as the most active columns from 
+ the region as a whole. Otherwise, the winning columns 
+ are selected with resepct to their local 
+ neighborhoods. using global inhibition boosts 
+ performance x60.
+
 #### Inhibition Radius
 **TODO** defines the area around a Column that it actively inhibits
+
+#### Input, Encoder
+**TODO**
+
+#### Input - Spatial Pooler
+**TODO**
+
+#### Input - Temporal Pooler
+**TODO**
 
 #### Lateral Connections
 **TODO** connections between Cells within the same Region
@@ -118,15 +233,61 @@ An HTM region is comprised of a layer of highly interconnected cells arranged in
 
 In this document, we use the word neuron specifically when referring to biological cells, and “cell” when referring to the HTM unit of computation.
 
+#### Overlap - Spatial Pooler
+**TODO**
+
 #### Permanence
 **TODO** a scalar value which indicates the connection state of a Potential Synapse
 
 A permanence value below a threshold indicates the synapse is not formed.  A permanence value above the threshold indicates the synapse is valid.  Learning in an HTM region is accomplished by modifying permanence values of potential synapses.
 
+#### Permanence Decrement
+**TODO** The amount by which an inactive synapse is decremented in each round.
+
+#### Permanence Decrement, Orphaned columns
+**TODO** The amount by which an inactive synapse is decremented in each round.
+
+The amount by which to decrease the permanence of an 
+ active synapse on a column which has high overlap 
+ with the input, but was inhibited (an "orphan" 
+ column).
+
+#### Permanence Increment
+**TODO** 
+The amount by which an active synapse is incremented 
+ in each round.
+
 #### Potential Synapse (Pool)
 **TODO** the subset of all Cells that could potentially form Synapses with a particular Dendrite Segment
 
 Only a subset of potential synapses will be valid synapses at any time based on their permanence value.
+
+#### Potential Radius - Spatial Pooler
+**TODO** the subset of all Cells that could potentially form Synapses with a particular Dendrite Segment
+
+This parameter determines the extent of the input 
+ that each column can potentially be connected to. 
+ This can be thought of as the input bits that
+ are visible to each column, or a 'receptiveField' of 
+ the field of vision. A large enough value will result 
+ in the 'global coverage', meaning that each column 
+ can potentially be connected to every input bit. This 
+ parameter defines a square (or hyper square) area: a 
+ column will have a max square potential pool with 
+ sides of length 2 * potentialRadius + 1. 
+
+#### Potential Percent - Spatial Pooler
+
+The percent of the inputs, within a column's
+ potential radius, that a column can be connected to. 
+ If set to 1, the column will be connected to every 
+ input within its potential radius. This parameter is 
+ used to give each column a unique potential pool when 
+ a large potentialRadius causes overlap between the 
+ columns. At initialization time we choose 
+ ((2*potentialRadius + 1)^(# inputDimensions) * 
+ potentialPct) input bits to comprise the column's
+ potential pool.
 
 #### Prediction
 **TODO** activating Cells (into a predictive state) that will likely become active in the near future due to Feed-Forward input
@@ -141,7 +302,7 @@ If the input to an HTM region is organized as a 2D array of bits, then the recep
 #### Sensor
 **TODO** a source of inputs for an HTM Network
 
-#### Sparse Distributed Representation
+#### Sparse Distributed Representation (SDR)
 **TODO** representation comprised of many bits in which a small percentage are active and where no single bit is sufficient to convey meaning 
 
 #### Spatial Pooler
@@ -164,6 +325,23 @@ One of the properties of spatial pooling is that overlapping input patterns map 
 #### Temporal Pooling
 **TODO** the process of forming a representation of a sequence of input patterns where the resulting representation is more stable than the input
 
+#### Threshold, Connected - Spatial Pooler
+**TODO**
+
+The default connected threshold. Any synapse whose
+ permanence value is above the connected threshold is
+ a "connected synapse", meaning it can contribute to
+ the cell's firing.
+
+#### Threshold, Stimulus - Spatial Pooler
+**TODO**
+
+This is a number specifying the minimum number of
+ synapses that must be on in order for a columns to
+ turn ON. The purpose of this is to prevent noise 
+ input from activating columns.
+ 
+
 #### Top-Down
 **TODO** synonym for Feedback
 
@@ -173,128 +351,7 @@ One of the properties of spatial pooling is that overlapping input patterns map 
 It is called “variable” because the memory to maintain prior context is allocated as needed.  Thus a memory system that implements variable order prediction can use context going way back in time without requiring exponential amounts of memory.
 
 
-
-    inputDimensions:      A number, list or numpy array representing the 
-                          dimensions of the input vector. Format is [height, 
-                          width, depth, ...], where each value represents the 
-                          size of the dimension. For a topology of one dimesion 
-                          with 100 inputs use 100, or [100]. For a two 
-                          dimensional topology of 10x5 use [10,5]
-    columnDimensions:     A number, list or numpy array representing the 
-                          dimensions of the columns in the region. Format is 
-                          [height, width, depth, ...], where each value 
-                          represents the size of the dimension. For a topology 
-                          of one dimesion with 2000 columns use 2000, or 
-                          [2000]. For a three dimensional topology of 32x64x16 
-                          use [32, 64, 16]. 
-    potentialRadius:      This parameter determines the extent of the input 
-                          that each column can potentially be connected to. 
-                          This can be thought of as the input bits that
-                          are visible to each column, or a 'receptiveField' of 
-                          the field of vision. A large enough value will result 
-                          in the 'global coverage', meaning that each column 
-                          can potentially be connected to every input bit. This 
-                          parameter defines a square (or hyper square) area: a 
-                          column will have a max square potential pool with 
-                          sides of length 2 * potentialRadius + 1. 
-    potentialPct:         The percent of the inputs, within a column's
-                          potential radius, that a column can be connected to. 
-                          If set to 1, the column will be connected to every 
-                          input within its potential radius. This parameter is 
-                          used to give each column a unique potential pool when 
-                          a large potentialRadius causes overlap between the 
-                          columns. At initialization time we choose 
-                          ((2*potentialRadius + 1)^(# inputDimensions) * 
-                          potentialPct) input bits to comprise the column's
-                          potential pool.
-    globalInhibition:     If true, then during inhibition phase the winning 
-                          columns are selected as the most active columns from 
-                          the region as a whole. Otherwise, the winning columns 
-                          are selected with resepct to their local 
-                          neighborhoods. using global inhibition boosts 
-                          performance x60.
-    localAreaDensity:     The desired density of active columns within a local
-                          inhibition area (the size of which is set by the
-                          internally calculated inhibitionRadius, which is in
-                          turn determined from the average size of the 
-                          connected potential pools of all columns). The 
-                          inhibition logic will insure that at most N columns 
-                          remain ON within a local inhibition area, where N = 
-                          localAreaDensity * (total number of columns in 
-                          inhibition area).
-    numActivePerInhArea:  An alternate way to control the density of the active
-                          columns. If numActivePerInhArea is specified then
-                          localAreaDensity must less than 0, and vice versa. 
-                          When using numActivePerInhArea, the inhibition logic 
-                          will insure that at most 'numActivePerInhArea' 
-                          columns remain ON within a local inhibition area (the 
-                          size of which is set by the internally calculated
-                          inhibitionRadius, which is in turn determined from 
-                          the average size of the connected receptive fields of 
-                          all columns). When using this method, as columns 
-                          learn and grow their effective receptive fields, the
-                          inhibitionRadius will grow, and hence the net density
-                          of the active columns will *decrease*. This is in
-                          contrast to the localAreaDensity method, which keeps
-                          the density of active columns the same regardless of
-                          the size of their receptive fields.
-    stimulusThreshold:    This is a number specifying the minimum number of
-                          synapses that must be on in order for a columns to
-                          turn ON. The purpose of this is to prevent noise 
-                          input from activating columns. Specified as a percent 
-                          of a fully grown synapse.
-    synPermInactiveDec:   The amount by which an inactive synapse is 
-                          decremented in each round. Specified as a percent of 
-                          a fully grown synapse.
-    synPermActiveInc:     The amount by which an active synapse is incremented 
-                          in each round. Specified as a percent of a
-                          fully grown synapse.
-    synPermActiveSharedDec: The amount by which to decrease the permanence of 
-                          an active synapse which is connected to another 
-                          column that is active at the same time. Specified as 
-                          a percent of a fully grown synapse.
-    synPermOrphanDec:     The amount by which to decrease the permanence of an 
-                          active synapse on a column which has high overlap 
-                          with the input, but was inhibited (an "orphan" 
-                          column).
-    synPermConnected:     The default connected threshold. Any synapse whose
-                          permanence value is above the connected threshold is
-                          a "connected synapse", meaning it can contribute to
-                          the cell's firing.
-    minPctOvlerapDutyCycle: A number between 0 and 1.0, used to set a floor on
-                          how often a column should have at least
-                          stimulusThreshold active inputs. Periodically, each
-                          column looks at the overlap duty cycle of
-                          all other column within its inhibition radius and 
-                          sets its own internal minimal acceptable duty cycle 
-                          to: minPctDutyCycleBeforeInh * max(other columns' 
-                          duty cycles).
-                          On each iteration, any column whose overlap duty 
-                          cycle falls below this computed value will  get
-                          all of its permanence values boosted up by
-                          synPermActiveInc. Raising all permanences in response
-                          to a sub-par duty cycle before  inhibition allows a
-                          cell to search for new inputs when either its
-                          previously learned inputs are no longer ever active,
-                          or when the vast majority of them have been 
-                          "hijacked" by other columns.
-    minPctActiveDutyCycle: A number between 0 and 1.0, used to set a floor on
-                          how often a column should be activate.
-                          Periodically, each column looks at the activity duty 
-                          cycle of all other columns within its inhibition 
-                          radius and sets its own internal minimal acceptable 
-                          duty cycle to:
-                            minPctDutyCycleAfterInh *
-                            max(other columns' duty cycles).
-                          On each iteration, any column whose duty cycle after
-                          inhibition falls below this computed value will get
-                          its internal boost factor increased.
-    dutyCyclePeriod:      The period used to calculate duty cycles. Higher
-                          values make it take longer to respond to changes in
-                          boost or synPerConnectedCell. Shorter values make it
-                          more unstable and likely to oscillate.
-
-#### Machine Learning/AI Ideas and CLA
+### Machine Learning/AI Ideas and CLA
 
 :::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
 
