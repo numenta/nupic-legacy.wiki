@@ -31,7 +31,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
         - [Spatial Pooler](wiki/Spatial-Pooler)
         - [Temporal Pooler](wiki/Temporal-Pooler)
         - [CLA Classifier](wiki/CLA-Classifier)
-    - [CLA for ML and AI Researchers](/wiki/CLA-for-ML-AI-Researchers)
+    - [CLA for ML and AI Researchers](wiki/CLA-for-ML-AI-Researchers)
 - Other Stuff
     - [Data Sets](wiki/Data-Sets-for-NuPIC)
     - [Road Map](wiki/Road-Map)
