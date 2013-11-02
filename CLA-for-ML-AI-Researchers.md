@@ -152,4 +152,18 @@ It is called “variable” because the memory to maintain prior context is allo
 
 
 #### Machine Learning/AI Ideas and CLA
-(ML/AI -> CLA)
+
+:::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
+
+What should go in this area?
+
+This is a glossary of common ML/AI terms and strategies. Researchers should be able to see if and how these ideas appear in NuPIC by reading through this glossary.
+
+For each term:
+* There should be a very brief definition of the term. (The assumption is that readers will be familiar with these terms, however there can be several ways a given term is used so this is a great place to disambiguate)
+* Similar terms or strategies in CLA should be discussed.
+    * Links to NuPIC documentation, or code that explore this idea further.
+* If this idea is NOT IMPLEMENTED in CLA. Note that explicitly.
+* If this idea is NOT APPLICABLE to CLA. Note that explicitly.
+
+:::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
