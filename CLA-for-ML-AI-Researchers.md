@@ -1,8 +1,8 @@
 # Introduction
 
-CLA was developed largely in isolation from the traditional Machine Learning and Artificial Intelligence communities. 
+CLA was developed largely in isolation from the traditional Machine Learning and Artificial Intelligence communities. This document should help members of those communities understand and evaluate CLA as well as give CLA enthusiasts a reference back into the traditional literature.
 
-This document has three goals:
+Specifically this document has three goals:
 
 1. Bridge the terminology gap between CLA and other approaches.
 2. Highlight novel components of CLA researchers might integrate into their work. 
