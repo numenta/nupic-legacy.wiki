@@ -23,7 +23,7 @@ Available howtos for Running NuPIC on:
 * [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
 
-## FAQ
+## Installation FAQ
 
 ### Build failure - cannot find glibtoolize
 
