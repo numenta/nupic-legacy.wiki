@@ -305,6 +305,8 @@ If the input to an HTM region is organized as a 2D array of bits, then the recep
 #### Sparse Distributed Representation (SDR)
 **TODO** representation comprised of many bits in which a small percentage are active and where no single bit is sufficient to convey meaning 
 
+Kanerva - http://en.wikipedia.org/wiki/Sparse_distributed_memory
+
 #### Spatial Pooler
 **TODO**
 
