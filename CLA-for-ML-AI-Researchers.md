@@ -9,8 +9,20 @@ Specifically this document has three goals:
 3. Highlight ideas from conventional approaches that CLA developers might want to use to extend CLA.
 
 #### CLA Terminology Explained
-(CLA -> ML/AI)
+
+:::::::::::::::::::::::::::::::::::META::::::::::::::::::::::::::::::::::
+What should go in this area?
+
+Think about this as a CLA -> ML/AI dictionary.
+
+Terms, concepts and strategies that appear in CLA documentation, presentations, or code should be listed here.
+
+For each term:
+* The closest term or strategy in the traditional community should be briefly discussed.
+* The distinction between the CLA term and the traditional term should be carefully noted.
+* Links to other documentation, or code that explore this idea further.
+
+:::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
 #### Machine Learning/AI Ideas and CLA
 (ML/AI -> CLA)
-
