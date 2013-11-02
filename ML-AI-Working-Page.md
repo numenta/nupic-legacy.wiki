@@ -24,6 +24,9 @@ Feature
 Feature vector
 **TODO**
 
+Input Layer
+**TODO**
+
 Hidden Layer
 **TODO**
 
@@ -56,7 +59,6 @@ Deep Learning
 
 Back propagation
 
-
 Maxout
 
 Weights / Parameters
@@ -87,4 +89,4 @@ Neuron Types
 
 -- Logistic
 
--- 
+-- Rectified
