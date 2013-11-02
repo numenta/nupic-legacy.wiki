@@ -1,4 +1,4 @@
-# Introduction
+### Introduction
 
 CLA was developed largely in isolation from the traditional Machine Learning and Artificial Intelligence communities. This document should help members of those communities understand and evaluate CLA as well as give CLA enthusiasts a reference back into the traditional literature.
 
