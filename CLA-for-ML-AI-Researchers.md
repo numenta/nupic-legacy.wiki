@@ -9,8 +9,8 @@ Specifically this document has three goals:
 3. Highlight ideas from conventional approaches that developers might want to use to extend CLA.
 
 #### CLA Terminology Explained
-(CLA -> ML)
+(CLA -> ML/AI)
 
-#### Machine Learning Ideas and CLA
-(ML -> CLA)
+#### Machine Learning/AI Ideas and CLA
+(ML/AI -> CLA)
 
