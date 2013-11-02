@@ -67,14 +67,24 @@ Dropout
 
 Training
 
+-- Batch
+
 -- Mini batches
 
 -- Online
 
 -- Offline
 
+-- Epochs
+
 Error
 
 Sequence Mining
 
 Adverse Event Prediction
+
+Neuron Types
+
+-- Logistic
+
+-- 
