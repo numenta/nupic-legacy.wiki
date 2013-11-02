@@ -23,6 +23,12 @@ Available howtos for Running NuPIC on:
 * [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
 
+## FAQ
+
+### Build failure - cannot find glibtoolize
+
+Make sure libtoolize is installed. On OS X, simply run `brew install libtoolize`.
+
 ## Next Steps
 
 * Read about the [Online Prediction Framework](Online-Prediction-Framework)
