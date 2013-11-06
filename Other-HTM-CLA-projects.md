@@ -19,4 +19,5 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 
 ## Papers
 * [HTM\CLA for pattern recognition](http://dr.archives.pdx.edu/xmlui/bitstream/handle/psu/7090/Price_psu_0180E_10306.pdf?sequence=1)
+
 ## Websites, ML and other
