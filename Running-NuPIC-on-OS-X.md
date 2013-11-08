@@ -1,5 +1,5 @@
 1. Ensure you have Python **2.6**
-2. Install _brew_ (http://mxcl.github.io/homebrew/)
+2. Install _brew_ (https://github.com/mxcl/homebrew)
 3. Then run steps:
    1. `brew update`
    2. `brew install autoconf automake libtool`
