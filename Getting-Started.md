@@ -17,7 +17,7 @@
 See the [installation instructions](https://github.com/numenta/nupic/blob/master/README.md#installation).
 
 Available howtos for Running NuPIC on: 
-* [Linux](Running-NuPIC-on-Ubuntu)
+* [Linux](Install-Nupic-on-ubuntu-13.04)
 * [Mac OSX](Running-NuPIC-on-OS-X)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
