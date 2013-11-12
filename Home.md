@@ -10,7 +10,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
 
 - [Getting Started](wiki/Getting-Started)
 - Development Processes
-    - [Issue Tracker](https://issues.numenta.org)
+    - [Issue Tracker](https://github.com/numenta/nupic/issues)
     - [Agile Planning](wiki/Agile-Planning)
     - [Contributor Model](wiki/Contributor-Model)
     - [Developer Workflow](wiki/Developer-workflow)
