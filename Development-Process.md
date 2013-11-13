@@ -29,3 +29,6 @@ By following the guidelines above, the release history of the project SHALL be a
 - The Contributor MAY tag an issue as "[ready](https://github.com/numenta/nupic/issues?labels=ready)" after making a pull request for the issue.
 - Reviewer SHOULD ask for improvements to incorrect patches and SHOULD reject incorrect patches if the Contributor does not respond constructively.
 - Any Contributor who has value judgments on a correct patch SHOULD express these via their own patches.
+
+
+* Much of the content for the page was borrowed from the [0MQ Collective Code Construction Contract](http://rfc.zeromq.org/spec:22).
