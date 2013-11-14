@@ -18,6 +18,6 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (java)
 
 ## Papers
-* [HTM\CLA for pattern recognition](http://dr.archives.pdx.edu/xmlui/bitstream/handle/psu/7090/Price_psu_0180E_10306.pdf?sequence=1)
+* [HTM\CLA for pattern recognition](http://pdxscholar.library.pdx.edu/open_access_etds/202/)
 
 ## Websites, ML and other
