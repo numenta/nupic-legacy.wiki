@@ -10,7 +10,8 @@ This page details the proper process for submitting code into the NuPIC codebase
 
 - Modularize your contributions into small packages.
 - Include detailed commit messages.
-- Pull requests should address one ticket item only.
+- Pull requests should only address one issue in the issue tracker.
+- Discuss ➡ Log ➡ Patch ➡ Review
 
 ## 1. Define the proposed change
 
