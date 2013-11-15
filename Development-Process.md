@@ -4,7 +4,7 @@
 
 * * * 
 
-This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place! Before diving in, you should review our [Developer Workflow](Developer-Workflow) and sign the [contributor license](http://numenta.org/licenses/cl/).
+This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place!
 
 ## General Guidelines
 
@@ -31,7 +31,7 @@ Before working on anything, you should have an issue logged. This is where you'l
 
 ### 2.1 Fork the repository
 
-We don't do any work on topic branches in NuPIC. There is only one branch, and that's `master`. Once you've forked NuPIC, you can create as many topic branches on your local checkout as you like. That's probably where you'll do most of your work.
+We don't do any work on topic branches in NuPIC. There is only one branch, and that's `master`. Once you've forked NuPIC, you can create as many topic branches on your local checkout as you like. That's probably where you'll do most of your work. This process is described in detail on the [Developer Workflow](Developer-Workflow) wiki page.
 
 ### 2.2 Create a pull request
 
