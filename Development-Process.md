@@ -12,7 +12,7 @@ This page details the proper process for submitting code into the NuPIC codebase
 - Include detailed commit messages.
 - Pull requests should address one ticket item only.
 
-### Defining the proposed change
+### Define the proposed change
 
 We don't like to see pull requests pop up with no explanation. So if one does, we'll generally close it and ask the author to describe the proposed new feature or bugfix to the community.
 
@@ -26,7 +26,7 @@ If the community doesn't understand your proposal, or disagrees with the directi
 
 Before working on anything, you should have an issue logged. This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
 
-### Doing the work
+### Do the work
 
 #### Fork the repository
 
@@ -44,4 +44,8 @@ Once you think your pull request is ready to be merged, tag it as "[ready](https
 
 Soon, a Reviewer will probably come along to look at your work. It's their job to ask for improvements to incorrect patches, and will reject your patch if you don't respond constructively. Reviewers are there to keep the standards of the project in place, so don't take offense to someone asking you to adhere to our coding standards or add more test coverage. 
 
-If another Contributor disagrees with your implementation of the patch, they might express that by submitting a pull request to your patch with changes. Now it's your job to review their changes. If you like their changes, you can merge that PR into yours. This is how we improve each others' code and collaborate for a better project. 
+If another Contributor disagrees with your implementation of the patch, they might express that by submitting a pull request to your patch with changes. Now it's your job to review their changes. If you like their changes, you can merge that PR into yours. This is how we improve each others' code and collaborate for a better project.
+
+## Prosper!
+
+Not just you, for contributing to an awesome open source machine intelligence platform, but the entire NuPIC community for working towards a common goal. :)
