@@ -4,31 +4,44 @@
 
 * * * 
 
-This page details the proper process for submitting code into the NuPIC codebase. 
+This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place! 
 
-> Change on the project SHALL be governed by the pattern of accurately identifying problems and applying minimal, accurate solutions to these problems.
+### General Guidelines
+
+- Modularize your contributions into small packages.
+- Include detailed commit messages.
+- Pull requests should address one ticket item only.
 
 ### Defining the proposed change
 
-- The user SHOULD seek consensus on the accuracy of their observation, and the value of solving the problem, using the [NuPIC mailing list](http://numenta.org/lists).
-- To initiate changes, a user SHOULD log an issue on the project Platform issue tracker.
-- The user SHOULD write the issue by describing the problem they face or observe.
-- Users SHALL NOT log feature requests, ideas, suggestions, or any solutions to problems that are not explicitly documented and provable.
+We don't like to see pull requests pop up with no explanation. So if one does, we'll generally close it and ask the author to describe the proposed new feature or bugfix to the community.
 
-By following the guidelines above, the release history of the project SHALL be a list of meaningful issues logged and solved.
+#### Discuss your proposal
+
+If you have a feature you'd like to add to NuPIC, that's great! But before you rush off and start coding, you really should discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
+
+If the community doesn't understand your proposal, or disagrees with the direction you're going, it might not be a good topic to tackle (and there is less of a chance it will get merged into master).
+
+#### Log an [issue](https://github.com/numenta/nupic/issues)
+
+Before working on anything, you should have an issue logged. This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
 
 ### Doing the work
 
-- To work on an issue, a Contributor SHALL fork the project repository and then work on their forked repository.
-- To submit a patch, a Contributor SHALL create a Platform pull request back to the project that references the originating issue using [keywords in commit messages or pull request descriptions](https://help.github.com/articles/closing-issues-via-commit-messages).
-- A Contributor SHALL NOT commit changes directly to the project.
-- To discuss a patch, people MAY comment on the Platform pull request, on the commit, or elsewhere. (Major discussions about the validity of the initial idea should have been vetted on the [NuPIC mailing list](http://numenta.org/lists).)
-- To accept or reject a patch, a Reviewer SHALL use the Platform interface.
-- Reviewers SHALL NOT accept their own patches.
-- Reviewers SHALL merge correct patches rapidly.
-- The Contributor MAY tag an issue as "[ready](https://github.com/numenta/nupic/issues?labels=ready)" after making a pull request for the issue.
-- Reviewer SHOULD ask for improvements to incorrect patches and SHOULD reject incorrect patches if the Contributor does not respond constructively.
-- Any Contributor who has value judgments on a correct patch SHOULD express these via their own patches.
+#### Fork the repository
 
+We don't do any work on topic branches in NuPIC. There is only one branch, and that's `master`. Once you've forked NuPIC, you can create as many topic branches on your local checkout as you like. That's probably where you'll do most of your work.
 
-> Much of the content for the page was borrowed from the [0MQ Collective Code Construction Contract](http://rfc.zeromq.org/spec:22).
+#### Create a pull request
+
+Contributors should never push their changes directly into the project.
+
+To submit a patch, create a pull request back to the project that references the originating issue using [keywords in commit messages or pull request descriptions](https://help.github.com/articles/closing-issues-via-commit-messages).
+
+To discuss a patch, people may comment on the pull request, on the commit, or elsewhere. (Major discussions about the validity of the initial idea should have been vetted on the [NuPIC mailing list](http://numenta.org/lists), however.)
+
+Once you think your pull request is ready to be merged, tag it as "[ready](https://github.com/numenta/nupic/issues?labels=ready)". This will indicate to Reviewers that your PR is prepared for master. If you fail to mark your PR as `ready`, we might forget to look at it in a timely fashion. 
+
+Soon, a Reviewer will probably come along to look at your work. It's their job to ask for improvements to incorrect patches, and will reject your patch if you don't respond constructively. Reviewers are there to keep the standards of the project in place, so don't take offense to someone asking you to adhere to our coding standards or add more test coverage. 
+
+If another Contributor disagrees with your implementation of the patch, they might express that by submitting a pull request to your patch with changes. Now it's your job to review their changes. If you like their changes, you can merge that PR into yours. This is how we improve each others' code and collaborate for a better project. 
