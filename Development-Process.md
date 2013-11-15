@@ -6,33 +6,33 @@
 
 This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place! 
 
-### General Guidelines
+## General Guidelines
 
 - Modularize your contributions into small packages.
 - Include detailed commit messages.
 - Pull requests should address one ticket item only.
 
-### Define the proposed change
+## Define the proposed change
 
 We don't like to see pull requests pop up with no explanation. So if one does, we'll generally close it and ask the author to describe the proposed new feature or bugfix to the community.
 
-#### Discuss your proposal
+### Discuss your proposal
 
 If you have a feature you'd like to add to NuPIC, that's great! But before you rush off and start coding, you really should discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
 
 If the community doesn't understand your proposal, or disagrees with the direction you're going, it might not be a good topic to tackle (and there is less of a chance it will get merged into master).
 
-#### Log an [issue](https://github.com/numenta/nupic/issues)
+### Log an [issue](https://github.com/numenta/nupic/issues)
 
 Before working on anything, you should have an issue logged. This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
 
-### Do the work
+## Do the work
 
-#### Fork the repository
+### Fork the repository
 
 We don't do any work on topic branches in NuPIC. There is only one branch, and that's `master`. Once you've forked NuPIC, you can create as many topic branches on your local checkout as you like. That's probably where you'll do most of your work.
 
-#### Create a pull request
+### Create a pull request
 
 Contributors should never push their changes directly into the project.
 
