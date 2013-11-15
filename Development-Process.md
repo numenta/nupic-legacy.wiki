@@ -4,7 +4,7 @@
 
 * * * 
 
-This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place! Before diving in, you should review our [developer workflow](wiki/Developer-workflow) and sign the [contributor license](http://numenta.org/licenses/cl/).
+This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place! Before diving in, you should review our [Developer Workflow](Developer-Workflow) and sign the [contributor license](http://numenta.org/licenses/cl/).
 
 ## General Guidelines
 
