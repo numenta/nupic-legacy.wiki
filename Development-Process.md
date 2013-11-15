@@ -12,27 +12,27 @@ This page details the proper process for submitting code into the NuPIC codebase
 - Include detailed commit messages.
 - Pull requests should address one ticket item only.
 
-## Define the proposed change
+## 1. Define the proposed change
 
 We don't like to see pull requests pop up with no explanation. So if one does, we'll generally close it and ask the author to describe the proposed new feature or bugfix to the community.
 
-### Discuss your proposal
+### 1.1 Discuss your proposal
 
 If you have a feature you'd like to add to NuPIC, that's great! But before you rush off and start coding, you really should discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
 
 If the community doesn't understand your proposal, or disagrees with the direction you're going, it might not be a good topic to tackle (and there is less of a chance it will get merged into master).
 
-### Log an [issue](https://github.com/numenta/nupic/issues)
+### 1.2 Log an [issue](https://github.com/numenta/nupic/issues)
 
 Before working on anything, you should have an issue logged. This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
 
-## Do the work
+## 2. Do the work
 
-### Fork the repository
+### 2.1 Fork the repository
 
 We don't do any work on topic branches in NuPIC. There is only one branch, and that's `master`. Once you've forked NuPIC, you can create as many topic branches on your local checkout as you like. That's probably where you'll do most of your work.
 
-### Create a pull request
+### 2.2 Create a pull request
 
 Contributors should never push their changes directly into the project.
 
@@ -46,6 +46,6 @@ Soon, a Reviewer will probably come along to look at your work. It's their job t
 
 If another Contributor disagrees with your implementation of the patch, they might express that by submitting a pull request to your patch with changes. Now it's your job to review their changes. If you like their changes, you can merge that PR into yours. This is how we improve each others' code and collaborate for a better project.
 
-## Prosper!
+## 3. Prosper!
 
 Not just you, for contributing to an awesome open source machine intelligence platform, but the entire NuPIC community for working towards a common goal. :)
