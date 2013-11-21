@@ -6,8 +6,9 @@ I get a lot of corrections and updates for <http://numenta.org> from the communi
 
 1.  Fork [NuPIC](https://github.com/numenta/nupic)
 
-    The source code for numenta.org is within the `gh-pages` branch of the NuPIC repo: <https://github.com/numenta/nupic/tree/gh-pages>. So you're going to need to create your own fork of NuPIC and checkout the `gh-pages` branch. 
+    The source code for numenta.org is within the `gh-pages` branch of the NuPIC repo: <https://github.com/numenta/nupic/tree/gh-pages>. So you're going to need to create your own fork of NuPIC and checkout the `gh-pages` branch. Here are some instructions once you've forked:
 
+        git clone git@github.com:<your-github-username>/nupic.git
         git checkout gh-pages
 
 1. Create a local branch of `gh-pages` with your changes
@@ -16,9 +17,9 @@ I get a lot of corrections and updates for <http://numenta.org> from the communi
 
         git checkout -b my-site-work
 
-3. Make your changes
+1. Make your changes
 
-4. Run the site locally
+1. Run the site locally
 
     Before you submit any changes, you need to ensure that everything builds and runs properly locally. If you submit changes that break things, the page will not build on Github Pages and won't be deployed to <http://numenta.org>.
 
@@ -28,11 +29,17 @@ I get a lot of corrections and updates for <http://numenta.org> from the communi
 
     Navigate to <http://localhost:4000> to see the site running.
 
-5. Create a PR **against the `gh-pages` branch**
+1. Create a Pull Request **against the `gh-pages` branch**
 
-6. Wait for approval
+    After you've committed your changes to your working branch, you'll need to push your changes into a remote branch before creating a PR.
 
-7. Ensure your changes are live
+        git push origin my-site-work
+
+    Then browse to your Github fork to create a PR from your branch. You're fork should be at `https://github.com/<your-github-username>/nupic/tree/gh-pages`. See [instructions on creating pull requests in Github](https://help.github.com/articles/using-pull-requests).
+
+1. Wait for approval
+
+1. Ensure your changes are live
 
     Once the PR has been merged into `gh-pages`, you should see your changes on <http://numenta.org> within 10 minutes (usually much faster).
 
