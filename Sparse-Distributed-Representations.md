@@ -4,7 +4,7 @@ Sparse Distributed Representations are binary representations of data comprised 
 
 ### Similarity
 
-Shared bits between two representations indicate semantic similarity because the bits in SDRs each have semantic meaning.  More shared bits means more semantic similarity.  Here are two representations with some shared semantics, indicated by the shared bits:
+Shared bits between two representations indicate semantic similarity because the bits in SDRs each have semantic meaning.  More shared bits means more semantic similarity.  Here are two representations with some shared semantic meaning, indicated by the shared bits:
 
 ```
 0100000000000000000000010000000000000000000000000000000000000000010000..........01000
@@ -52,4 +52,4 @@ SDRs are inherently fault-tolerant for the same reason that subsampling works.  
 
 Dense representations use a small number of bits and typically assign values to all, or most, of the combinations of 1's and 0's.  ASCII, for instance, encodes text characters in eight bits.  Each combination of the bits has a specific value assigned to it.
 
-Dense representations are very high capacity and thus good for storing large amounts of data.  But they do not share many of the properties of SDRs.  They are not fault tolerant as flipping a single bit will result in a completed different value with potentially no shared semantics.
+Dense representations are very high capacity and thus good for storing large amounts of data.  But they do not share many of the properties of SDRs.  They are not fault tolerant as flipping a single bit will result in a completed different value with potentially no shared semantic meaning.
