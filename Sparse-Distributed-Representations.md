@@ -53,3 +53,7 @@ SDRs are inherently fault-tolerant for the same reason that subsampling works.  
 Dense representations use a small number of bits and typically assign values to all, or most, of the combinations of 1's and 0's.  ASCII, for instance, encodes text characters in eight bits.  Each combination of the bits has a specific value assigned to it.
 
 Dense representations are very high capacity and thus good for storing large amounts of data.  But they do not share many of the properties of SDRs.  They are not fault tolerant as flipping a single bit will result in a completed different value with potentially no shared semantic meaning.
+
+
+> ### External Resources
+> [Focus: Sparse Distributed Representations](http://inbits.com/nupic-machine-intelligence/focus-sparse-distributed-representations/) (Fergal Byrne)
