@@ -19,5 +19,8 @@ You can then **pull** changes made online or via other peoples cloned repositori
 Then in the root of your cloned copy run `gollum` which will run a webserver on http://127.0.0.1:4567.  Note that the page content shown reflects 
 the latest committed values for each file.  If you want to see what your latest changes would look like you need to `git commit` locally before you run`gollum`.
 
+# Adding Images
 
+You can only add resource files to the wiki with a local checkout. Place your files in the `images/` folder, and reference them like this:
 
+    ![alternate text](images/your-file.png)
