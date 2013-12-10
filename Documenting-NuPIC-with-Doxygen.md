@@ -1,1 +1,1 @@
-How to document NuPIC, coming soon.
+NuPIC uses [Doxygen](http://doxygen.org) for API documentation.
