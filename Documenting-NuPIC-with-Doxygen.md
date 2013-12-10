@@ -1,1 +1,59 @@
-NuPIC uses [Doxygen](http://doxygen.org) for API documentation.
+NuPIC uses [Doxygen](http://doxygen.org) for API documentation. Doxygen uses a [`Doxyfile`](https://github.com/numenta/nupic/blob/master/Doxyfile) to define the parameters of the documentation build, which includes what files will be indexed and how the source code will be processed.
+
+## Adding new files to the documentation
+
+The NuPIC Doxyfile is currently configured by whitelisting those files which should be indexed and turned into documentation. For example, as of 10-Dec-2013, the following files are being processed into documentation:
+
+    INPUT                  = py/nupic/research/__init__.py \
+                             py/nupic/research/TP10X2.py \
+                             py/nupic/research/TPTrivial.py \
+                             py/nupic/research/TP.py
+
+To add a new file to be documented, simply add it to this list of `INPUT` files. 
+
+## Documenting code within comments
+
+There are extensive instructions for commenting code on the [Doxygen website](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html), but here are some highlights and useful tips. Doxygen provides [special commands](http://www.stack.nl/~dimitri/doxygen/manual/commands.html) for denoting things such as method parameters, return values, and referencing other properties of code.
+
+Here is an example of the docstring within the python code for the `Segment` class in [TP.py](https://github.com/numenta/nupic/blob/master/py/nupic/research/TP.py):
+
+    def dutyCycle(self, active=False, readOnly=False):
+      """Compute/update and return the positive activations duty cycle of
+      this segment. This is a measure of how often this segment is
+      providing good predictions.
+
+      @param active   True if segment just provided a good prediction
+      
+      @param readOnly If True, compute the updated duty cycle, but don't change
+                 the cached value. This is used by debugging print statements.
+
+      @returns The duty cycle, a measure of how often this segment is
+      providing good predictions.
+
+      **NOTE:** This method relies on different schemes to compute the duty cycle
+      based on how much history we have. In order to support this tiered
+      approach **IT MUST BE CALLED ON EVERY SEGMENT AT EACH DUTY CYCLE TIER**
+      (@ref dutyCycleTiers).
+
+      When we don't have a lot of history yet (first tier), we simply return
+      number of positive activations / total number of iterations
+
+      After a certain number of iterations have accumulated, it converts into
+      a moving average calculation, which is updated only when requested
+      since it can be a bit expensive to compute on every iteration (it uses
+      the pow() function).
+
+      The duty cycle is computed as follows:
+
+          dc[t] = (1-alpha) * dc[t-1] + alpha * value[t]
+
+      If the value[t] has been 0 for a number of steps in a row, you can apply
+      all of the updates at once using:
+
+          dc[t] = (1-alpha)^(t-lastT) * dc[lastT]
+
+      We use the alphas and tiers as defined in @ref dutyCycleAlphas and
+      @ref dutyCycleTiers.
+      """
+
+Method parameters are specified with the `@param` annotation. Return values are specified with `@returns`. Other parts of the code are reference with links when the `@ref` annotation is used. You can also use Markdown within the docstring for formatting. 
