@@ -56,4 +56,8 @@ Here is an example of the docstring within the python code for the `Segment` cla
       @ref dutyCycleTiers.
       """
 
+This produces HTML that displays something like this (styles may change):
+
+![HTML example of rendered documentation](images/doc-example.png)
+
 Method parameters are specified with the `@param` annotation. Return values are specified with `@returns`. Other parts of the code are reference with links when the `@ref` annotation is used. You can also use Markdown within the docstring for formatting. 
