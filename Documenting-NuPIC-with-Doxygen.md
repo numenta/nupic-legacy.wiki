@@ -82,4 +82,4 @@ Method parameters are specified with the [`@param`](http://www.stack.nl/~dimitri
 
 ## Running a local doc build
 
-You can see instructions on running a local build in [`DOCS.md`](https://github.com/numenta/nupic/blob/master/DOCS.md).
+Before submitting a pull request with documentation changes, please be sure to run a local doc build against the NuPIC codebase to ensure the docs you've created are rendering proplerly in HTML. You can see instructions on running a local build in [`DOCS.md`](https://github.com/numenta/nupic/blob/master/DOCS.md).
