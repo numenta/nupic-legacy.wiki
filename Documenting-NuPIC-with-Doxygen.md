@@ -15,6 +15,24 @@ To add a new file to be documented, simply add it to this list of `INPUT` files.
 
 There are extensive instructions for commenting code on the [Doxygen website](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html), but here are some highlights and useful tips. Doxygen provides [special commands](http://www.stack.nl/~dimitri/doxygen/manual/commands.html) for denoting things such as method parameters, return values, and referencing other properties of code.
 
+### Python
+
+Python code must be documented within a `"""` triple quoted multiline comment, just like normal.
+
+    """ 
+    ... text ...
+    """
+
+### C++
+
+C++ should be documented inside a Javadoc-style multiline comment:
+
+    /**
+     * ... text ...
+     */
+
+## Example
+
 Here is an example of the docstring within the python code for the `Segment` class in [TP.py](https://github.com/numenta/nupic/blob/master/py/nupic/research/TP.py):
 
     def dutyCycle(self, active=False, readOnly=False):
@@ -60,4 +78,8 @@ This produces HTML that displays something like this (styles may change):
 
 ![HTML example of rendered documentation](images/doc-example.png)
 
-Method parameters are specified with the `@param` annotation. Return values are specified with `@returns`. Other parts of the code are reference with links when the `@ref` annotation is used. You can also use Markdown within the docstring for formatting. 
+Method parameters are specified with the [`@param`](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdparam) annotation. Return values are specified with [`@returns`](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdreturns). Other parts of the code are reference with links when the [`@ref`](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdref) annotation is used. You can also use Markdown within the docstring for formatting. 
+
+## Running a local doc build
+
+You can see instructions on running a local build in [`DOCS.md`](https://github.com/numenta/nupic/blob/master/DOCS.md).
