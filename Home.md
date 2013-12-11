@@ -2,8 +2,6 @@
 
 > See <http://numenta.org> for details (especially this [introductory blog post](http://numenta.org/news/2013/06/03/introducing-nupic.html) by Numenta's founder, Jeff Hawkins).
 
-The documentation in this wiki is a bit unorganized at the moment, because we're growing it quite organically. Currently, there are docs about our open source development process, as well as docs around the code within NuPIC. There may also be theoretical documentation soon about HTM and CLA.
-
 [Here's](https://github.com/numenta/nupic/wiki/Editing-Wiki-Offline) how to edit this wiki offline.
 
 ## Table of Contents
