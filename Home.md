@@ -17,6 +17,7 @@ The documentation in this wiki is a bit unorganized at the moment, because we're
     - [Contribution Standards](wiki/Contribution-Standards)
     - [External Libraries](wiki/External-Libraries)
 - Code Docs
+    - [NuPIC API Docs](http://numenta.org/docs/) (**incomplete**)
     - [Online Prediction Framework](wiki/Online-Prediction-Framework)
     - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
     - modelParams
