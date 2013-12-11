@@ -1,3 +1,5 @@
+We need help documenting NuPIC! Please see the [Documentation Priority Listing](wiki/Documentation-Priority-Listing) if you're interested in helping.
+
 NuPIC API docs are hosted on <http://numenta.org/docs/>.
 
 NuPIC uses [Doxygen](http://doxygen.org) for API documentation. Doxygen uses a [`Doxyfile`](https://github.com/numenta/nupic/blob/master/Doxyfile) to define the parameters of the documentation build, which includes what files will be indexed and how the source code will be processed.
