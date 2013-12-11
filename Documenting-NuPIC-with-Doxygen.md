@@ -1,4 +1,4 @@
-We need help documenting NuPIC! Please see the [Documentation Priority Listing](wiki/Documentation-Priority-Listing) if you're interested in helping.
+We need help documenting NuPIC! Please see the [Documentation Priority Listing](https://github.com/numenta/nupic/wiki/Documentation-Priority-Listing) if you're interested in helping.
 
 NuPIC API docs are hosted on <http://numenta.org/docs/>.
 
