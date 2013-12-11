@@ -14,13 +14,14 @@
     - [Developer Workflow](wiki/Developer-workflow)
     - [Contribution Standards](wiki/Contribution-Standards)
     - [External Libraries](wiki/External-Libraries)
+    - [Documenting Code](wiki/Documenting-NuPIC-with-Doxygen)
 - Code Docs
     - [NuPIC API Docs](http://numenta.org/docs/) (**incomplete**)
     - [Online Prediction Framework](wiki/Online-Prediction-Framework)
-    - [OPF Code Review](https://github.com/numenta/nupic/wiki/OPF-Code-Review-%2829-Aug-2011%29/)
+    - [OPF Code Review](wiki/OPF-Code-Review-%2829-Aug-2011%29/)
     - modelParams
     - [Spatial Classification](wiki/Spatial-Classification)
-    - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
+    - [NuPIC Architecture] (wiki/NuPIC-Architecture)
     - [Running Swarms](wiki/Running-Swarms)
     - [The Swarming Algorithm](wiki/Swarming-Algorithm)
 - Theory
@@ -35,7 +36,7 @@
 - Other Stuff
     - [Data Sets](wiki/Data-Sets-for-NuPIC)
     - [Road Map](wiki/Road-Map)
-    - [Other CLA Projects](https://github.com/numenta/nupic/wiki/Other-HTM-CLA-projects)
+    - [Other CLA Projects](wiki/Other-HTM-CLA-projects)
 - Research Areas
     - [Natural Language Processing](wiki/Natural-Language-Processing)
     - [Vision](wiki/Vision:-Object-Recognition-Using-NuPIC)
