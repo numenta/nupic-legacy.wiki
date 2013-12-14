@@ -27,7 +27,7 @@ Available howtos for Running NuPIC on:
 
 ### Build failure - cannot find glibtoolize
 
-Make sure libtoolize is installed. On OS X, simply run `brew install libtoolize`.
+Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) if you don't have it, then run `brew install libtool`.
 
 ## Next Steps
 
