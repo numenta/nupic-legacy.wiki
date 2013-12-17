@@ -19,7 +19,7 @@
         1. `sudo pip install -r external/common/requirements.txt`
 
 
-### OS X 10.8 and older
+### OS X 10.8 Mountain Lion and older
 
 Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
 
