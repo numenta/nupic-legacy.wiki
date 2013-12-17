@@ -19,6 +19,15 @@
         1. `sudo pip install -r external/common/requirements.txt`
 
 
+### OS X 10.8 and older
+
+Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
+
+Apple switched to LLVM with OS X 10.9, so some compilier modification may be expected on older versions.
+
+For specific help with older versions, please consult the history of this wiki page, and try the mailing list archives.
+
+
 ### XCode project support
 
 There's an effort to enable building as an XCode project.
