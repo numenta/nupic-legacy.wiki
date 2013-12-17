@@ -1,4 +1,4 @@
-## OS X 10.9 Mavericks (17 Dec 2013)
+### OS X 10.9 Mavericks (17 Dec 2013)
 
 1. Install: 
     1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
@@ -11,7 +11,7 @@
     1. `*sudo* pip install -r external/common/requirements.txt`
 
 
-## XCode project support
+### XCode project support
 
 There's an effort to enable building as an XCode project.
 TODO: Convert email thread below into this wiki page
