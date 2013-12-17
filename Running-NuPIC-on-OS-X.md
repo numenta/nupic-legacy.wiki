@@ -18,6 +18,7 @@
     1. Make sure to use **sudo** when installing pip requirements:
         1. `sudo pip install -r external/common/requirements.txt`
 
+**Brev to expand details on specific working versions of python, c, etc, etc, here soon.**
 
 ### OS X 10.8 Mountain Lion and older
 
