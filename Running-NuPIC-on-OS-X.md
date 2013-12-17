@@ -21,16 +21,14 @@
 
 ### OS X 10.8 Mountain Lion and older
 
-Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
-
-Apple switched to LLVM with OS X 10.9, so some compilier modification may be expected on older versions.
-
-For specific help with older versions, please consult the history of this wiki page, and try the mailing list archives.
+* Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
+* Apple switched to LLVM with OS X 10.9, so some compilier modification may be expected on older versions.
+* For specific help with older versions, please consult the history of this wiki page, and try the mailing list archives.
 
 
 ### XCode project support
 
-There's an effort to enable building as an XCode project.
-TODO: Convert email thread below into this wiki page
+* There's an effort to enable building as an XCode project.
+* TODO: Convert email thread below into this wiki page
+* http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-August/000789.html
 
-http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-August/000789.html
