@@ -1,14 +1,21 @@
 ### OS X 10.9 Mavericks (17 Dec 2013)
 
 1. Install: 
-    1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
-    1. OS X 10.9 Mavericks *Updates*
-1. Install [XCode](https://itunes.apple.com/us/app/xcode/id497799835) + [Updates] + Command Line Tools (`xcode-select --install`)
-1. Install [homebrew](http://brew.sh/) and [pip](http://www.pip-installer.org/en/latest/installing.html)
-1. `brew upgrade`
-1. `brew install automake`
-1. Follow [README]() instructions, with one exception:
-    1. `*sudo* pip install -r external/common/requirements.txt`
+    1. OS:
+        1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
+        1. OS Updates
+    1. Dev Tools:
+        1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835)
+        1. XCode Updates
+        1. Command Line Tools (`xcode-select --install`)
+    1. Package Managers
+        1. [homebrew](http://brew.sh/)
+        1. [pip](http://www.pip-installer.org/en/latest/installing.html)
+    1. Packages
+        1. `brew upgrade`
+        1. `brew install automake`
+1. Follow [README]() instructions, but make sure to use *sudo* when installing pip requirements:
+    1. `sudo pip install -r external/common/requirements.txt`
 
 
 ### XCode project support
