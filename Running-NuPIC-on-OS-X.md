@@ -2,7 +2,7 @@
 
 1. Install: 
     1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
-    1. [OS X 10.9 Mavericks Updates]
+    1. OS X 10.9 Mavericks *Updates*
 1. Install [XCode](https://itunes.apple.com/us/app/xcode/id497799835) + [Updates] + Command Line Tools (`xcode-select --install`)
 1. Install [homebrew](http://brew.sh/) and [pip](http://www.pip-installer.org/en/latest/installing.html)
 1. `brew upgrade`
