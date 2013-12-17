@@ -21,6 +21,7 @@
 
 ### OS X 10.8 Mountain Lion and older
 
+* If having troubles, try: https://github.com/numenta/nupic-darwin64
 * Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
 * Apple switched to LLVM with OS X 10.9, so some compilier modification may be expected on older versions.
 * For specific help with older versions, please consult the history of this wiki page, and try the mailing list archives.
