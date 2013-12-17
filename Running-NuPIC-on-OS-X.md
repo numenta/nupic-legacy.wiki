@@ -14,8 +14,9 @@
     1. Packages
         1. `brew upgrade`
         1. `brew install automake`
-1. Follow [README]() instructions, but make sure to use *sudo* when installing pip requirements:
-    1. `sudo pip install -r external/common/requirements.txt`
+1. Follow [README]() instructions, with one exception:
+    1. Make sure to use **sudo** when installing pip requirements:
+        1. `sudo pip install -r external/common/requirements.txt`
 
 
 ### XCode project support
