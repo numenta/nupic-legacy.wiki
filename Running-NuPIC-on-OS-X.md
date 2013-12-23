@@ -4,7 +4,7 @@
 
 Updated: 23 Dec 2013
 
-1. Install: 
+#### 1. Install: 
     1. OS:
         1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
         1. OS Updates
@@ -19,6 +19,8 @@ Updated: 23 Dec 2013
     1. Packages
         1. `brew upgrade`
         1. `brew install automake`
+
+#### 2. Build:
 1. Follow [NuPIC build instructions README](https://github.com/numenta/nupic/blob/master/README.md), with one exception:
     1. Make sure to use **sudo** when installing pip requirements:
         1. `sudo pip install -r external/common/requirements.txt`
