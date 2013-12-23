@@ -1,5 +1,7 @@
 # OS X 10.9 Mavericks
 
+### Fresh Install Instructions
+
 Updated: 23 Dec 2013
 
 1. Install: 
@@ -20,11 +22,12 @@ Updated: 23 Dec 2013
 1. Follow [NuPIC build instructions README](https://github.com/numenta/nupic/blob/master/README.md), with one exception:
     1. Make sure to use **sudo** when installing pip requirements:
         1. `sudo pip install -r external/common/requirements.txt`
-1. Verify Versions (Optional)
-    1. `python -V`
-    1. `pip -V`
 
-**Brev to expand details on specific working versions of python, c, etc, etc, here soon.**
+### Versions
+* `python -V`
+    * `2.7.5`
+* `pip -V`
+
 
 # OS X 10.8 Mountain Lion and older
 
