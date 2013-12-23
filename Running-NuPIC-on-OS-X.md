@@ -24,12 +24,14 @@ Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/ma
 * Make sure to use **sudo** when installing pip requirements:
     * `sudo pip install -r external/common/requirements.txt`
 
-### Software Versions
-    $ python -V
-    2.7.5
+### Versions
+    Python 2.7.5
 
-    $ pip -V
-    1.4.1
+    pip 1.4.1 from /Library/Python/2.7/site-packages (python 2.7)
+
+    Apple LLVM version 5.0 (clang-500.2.79) (based on LLVM 3.3svn)
+    Target: x86_64-apple-darwin13.0.0
+    Thread model: posix
 
 
 # Mac OS X 10.8 Mountain Lion and older
