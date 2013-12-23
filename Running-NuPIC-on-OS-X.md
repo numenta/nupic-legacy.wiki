@@ -15,9 +15,12 @@
     1. Packages
         1. `brew upgrade`
         1. `brew install automake`
-1. Follow NuPIC [README](https://github.com/numenta/nupic/blob/master/README.md) instructions, with one exception:
+1. Follow NuPIC [README](https://github.com/numenta/nupic/blob/master/README.md) build instructions, with one exception:
     1. Make sure to use **sudo** when installing pip requirements:
         1. `sudo pip install -r external/common/requirements.txt`
+1. Verify Versions (Optional)
+    1. `python -V`
+    1. `pip -V`
 
 **Brev to expand details on specific working versions of python, c, etc, etc, here soon.**
 
