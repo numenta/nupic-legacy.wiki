@@ -20,8 +20,9 @@ Updated: 23 Dec 2013
 
 ### Build
 Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/master/README.md), with one exception:
-1. Make sure to use **sudo** when installing pip requirements:
-    1. `sudo pip install -r external/common/requirements.txt`
+
+* Make sure to use **sudo** when installing pip requirements:
+    * `sudo pip install -r external/common/requirements.txt`
 
 ### Software Versions
     $ python -V
