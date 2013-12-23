@@ -1,7 +1,5 @@
 # OS X 10.9 Mavericks
 
-### Fresh Install Instructions
-
 Updated: 23 Dec 2013
 
 ### Fresh Install 
