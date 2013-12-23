@@ -33,10 +33,13 @@ Updated: 23 Dec 2013
 
 # OS X 10.8 Mountain Lion and older
 
-* If having troubles, try: https://github.com/numenta/nupic-darwin64
+* If having troubles, try: 
+    * https://github.com/numenta/nupic-darwin64
+    * [Previous version of this page](https://github.com/numenta/nupic/wiki/Running-NuPIC-on-OS-X/d7e4c9bd7fb8afc4b18a6b819f974000cd8e14b4)
+    * Search the [mailing list archives](http://numenta.org/lists/) for more info
 * Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
 * Apple switched to LLVM with OS X 10.9, so some compilier modification may be expected on older versions.
-* For specific help with older versions, please consult the history of this wiki page, and try the mailing list archives.
+
 
 
 # XCode project support
