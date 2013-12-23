@@ -5,20 +5,20 @@
 Updated: 23 Dec 2013
 
 #### 1. Install: 
-    1. OS:
-        1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
-        1. OS Updates
-    1. Dev Tools:
-        1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835)
-        1. XCode Updates
-        1. Command Line Tools (OS X Mavericks) for XCode
-            1. **XCode** > **Open Developer Tool** > **More Developer Tools**
-    1. Package Managers
-        1. [homebrew](http://brew.sh/)
-        1. [pip](http://www.pip-installer.org/en/latest/installing.html)
-    1. Packages
-        1. `brew upgrade`
-        1. `brew install automake`
+1. OS:
+    1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
+    1. OS Updates
+1. Dev Tools:
+    1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835)
+    1. XCode Updates
+    1. Command Line Tools (OS X Mavericks) for XCode
+        1. **XCode** > **Open Developer Tool** > **More Developer Tools**
+1. Package Managers
+    1. [homebrew](http://brew.sh/)
+    1. [pip](http://www.pip-installer.org/en/latest/installing.html)
+1. Packages
+    1. `brew upgrade`
+    1. `brew install automake`
 
 #### 2. Build:
 1. Follow [NuPIC build instructions README](https://github.com/numenta/nupic/blob/master/README.md), with one exception:
