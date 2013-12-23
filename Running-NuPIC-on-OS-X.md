@@ -8,7 +8,7 @@
         1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835)
         1. XCode Updates
         1. XCode Command Line Tools
-            1. *XCode* > *Open Developer Tool* > *More Developer Tools*)
+            1. **XCode** > **Open Developer Tool** > **More Developer Tools**
     1. Package Managers
         1. [homebrew](http://brew.sh/)
         1. [pip](http://www.pip-installer.org/en/latest/installing.html)
