@@ -1,4 +1,4 @@
-# OS X 10.9 Mavericks
+# Mac OS X 10.9 Mavericks
 
 Updated: 23 Dec 2013
 
@@ -23,7 +23,7 @@ Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/ma
 1. Make sure to use **sudo** when installing pip requirements:
     1. `sudo pip install -r external/common/requirements.txt`
 
-### Versions
+### Software Versions
     $ python -V
     2.7.5
 
@@ -31,7 +31,7 @@ Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/ma
     1.4.1
 
 
-# OS X 10.8 Mountain Lion and older
+# Mac OS X 10.8 Mountain Lion and older
 
 * If having troubles, try: 
     * https://github.com/numenta/nupic-darwin64
