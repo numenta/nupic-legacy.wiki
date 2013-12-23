@@ -7,7 +7,7 @@
     1. Dev Tools:
         1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835)
         1. XCode Updates
-        1. Command Line Tools (`xcode-select --install`)
+        1. XCode Command Line Tools (Xcode > Open Developer Tool > More Developer Tools)
     1. Package Managers
         1. [homebrew](http://brew.sh/)
         1. [pip](http://www.pip-installer.org/en/latest/installing.html)
@@ -33,4 +33,3 @@
 * There's an effort to enable building as an XCode project.
 * TODO: Convert email thread below into this wiki page
 * http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-August/000789.html
-
