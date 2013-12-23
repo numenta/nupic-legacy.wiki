@@ -1,4 +1,6 @@
-## OS X 10.9 Mavericks (17 Dec 2013)
+# OS X 10.9 Mavericks
+
+Updated: 23 Dec 2013
 
 1. Install: 
     1. OS:
@@ -24,7 +26,7 @@
 
 **Brev to expand details on specific working versions of python, c, etc, etc, here soon.**
 
-## OS X 10.8 Mountain Lion and older
+# OS X 10.8 Mountain Lion and older
 
 * If having troubles, try: https://github.com/numenta/nupic-darwin64
 * Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
@@ -32,7 +34,7 @@
 * For specific help with older versions, please consult the history of this wiki page, and try the mailing list archives.
 
 
-## XCode project support
+# XCode project support
 
 * There's an effort to enable building as an XCode project.
 * TODO: Convert email thread below into this wiki page
