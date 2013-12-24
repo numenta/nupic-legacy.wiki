@@ -25,10 +25,13 @@ Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/ma
     * `sudo pip install -r external/common/requirements.txt`
 
 ### Versions
+    $ python -V
     Python 2.7.5
 
+    $ pip -V
     pip 1.4.1 from /Library/Python/2.7/site-packages (python 2.7)
 
+    $ clang -v
     Apple LLVM version 5.0 (clang-500.2.79) (based on LLVM 3.3svn)
     Target: x86_64-apple-darwin13.0.0
     Thread model: posix
