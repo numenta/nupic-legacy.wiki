@@ -16,7 +16,7 @@ Updated: 23 Dec 2013
     1. [pip](http://www.pip-installer.org/en/latest/installing.html)
 1. Packages
     1. `brew upgrade`
-    1. `brew install automake`
+    1. `brew install automake libtool`
 
 ### Build
 Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/master/README.md), with one exception:
