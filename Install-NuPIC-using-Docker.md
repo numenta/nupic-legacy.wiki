@@ -12,22 +12,30 @@ Pull Allan's Docker:
 sudo docker pull allanino/nupic
 ```
 
-To build the image:
+Get the Dockerfile recipe from Github:
+```
+wget "https://raw.github.com/allanino/docker-nupic/master/Dockerfile" Dockerfile
+```
+
+Build the image from the Dockerfile:
 ```
 sudo docker build -t="allanino/nupic" .
 ```
-
+### Test it out
 Run the Python unit tests:
 
     sudo docker run allanino/nupic /bin/bash -c "cd /usr/bin/nta/eng/;./bin/run_tests.sh"
 
 Run the C++ tests:
-
-    sudo docker run allanino/nupic /bin/bash -c "/usr/bin/nta/eng/bin/htmtest"
-    sudo docker run allanino/nupic /bin/bash -c "/usr/bin/nta/eng/bin/testeverything"
+```
+sudo docker run allanino/nupic /bin/bash -c "/usr/bin/nta/eng/bin/htmtest"
+sudo docker run allanino/nupic /bin/bash -c "/usr/bin/nta/eng/bin/testeverything"
+```
 
 Run the hotgym example:
-
-    sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
-
-    sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+```
+sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
+```
+```
+sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+```
