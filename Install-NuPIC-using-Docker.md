@@ -2,9 +2,13 @@ One of the biggest challenges of getting NuPIC up and running is managing depend
 
 Allan Costa, a member of the NuPIC community built a Dockerfile which we are currently using: https://github.com/allanino/docker-nupic
 
-## Installing on Ubuntu (Precise 12.04 and Raring 13.04)
-### Install Docker
-Install Docker by following the instructions found here: http://docs.docker.io/en/latest/installation/ubuntulinux/
+## Install Docker
+
+### Installing on Ubuntu (Precise 12.04 and Raring 13.04)
+Install Docker on Ubuntu by following the instructions found here: http://docs.docker.io/en/latest/installation/ubuntulinux/
+
+### Installing on OSX and Linux distros other than Ubuntu:
+For OSX and other Linux distros, you will need to use VirtualBox and Vagrant to run a virtual machine that in turn runs Docker. Install Docker on OSX by following the instructions found here: http://docs.docker.io/en/latest/installation/vagrant/
 
 ### Install NuPIC from Allan's Docker repository:
 Pull Allan's Docker:
