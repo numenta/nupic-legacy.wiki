@@ -27,7 +27,7 @@ Build the image from the Dockerfile:
 ```
 sudo docker build -t="allanino/nupic" .
 ```
-### Test it out
+## Test it out
 Run the Python unit tests:
 
     sudo docker run allanino/nupic /bin/bash -c "cd /usr/bin/nta/eng/;./bin/run_tests.sh"
