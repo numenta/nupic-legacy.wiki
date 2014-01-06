@@ -4,7 +4,7 @@ Allan Costa, a member of the NuPIC community built a Dockerfile which we are cur
 
 ## Installing on Ubuntu (Precise 12.04 and Raring 13.04)
 
-* Install Docker by following the instructions found here: http://docs.docker.io/en/latest/installation/ubuntulinux/
+Install Docker by following the instructions found here: http://docs.docker.io/en/latest/installation/ubuntulinux/
 
 ### Install NuPIC from Allan's Docker repository:
 Pull Allan's Docker:
