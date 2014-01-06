@@ -45,3 +45,8 @@ sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/example
 ```
 sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
 ```
+To access the Docker container via shell:
+```
+sudo docker run -i -t allanino/nupic /bin/bash
+```
+After running the command above, you will be inside the allanino/nupic Docker container. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
