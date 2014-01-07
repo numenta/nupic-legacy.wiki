@@ -11,19 +11,8 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Task List (currently being updated)
 
-- [CI and Build Improvements](Road-Map#ci-and-build-improvements)
 - [Introduce Proper Versioning Strategy](Road-Map#introduce-proper-versioning-strategy)
 - [Continuous Test Reporting and Archiving](Road-Map#continuous-test-reporting-and-archiving)
-
-### CI and Build Improvements
-
-**Status:** Open
-
-**Tasks:**
-
-- [Travis shouldn't require merging master when it changes](https://issues.numenta.org/browse/NPC-229) [Sprint 4]
-- [Test / Build Index view for archived artifacts](https://issues.numenta.org/browse/NPC-334) [Sprint 4]
-- ~~[build artifacts are archived by SHA, not travis build number](https://issues.numenta.org/browse/NPC-326)~~
 
 ### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
 
