@@ -1,32 +1,49 @@
 # Mac OS X 10.9 Mavericks
 
-Updated: 23 Dec 2013
+Updated: 7 Jan 2014
 
-### Fresh Install 
+### Fresh Install
+For a simple build with the code straight from GitHub, you will need the following:
+
 1. OS:
-    1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567)
-    1. OS Updates
+    1. [OS X 10.9 Mavericks](https://itunes.apple.com/us/app/os-x-mavericks/id675248567) - for older Macs, this is a free upgrade and generally fairly painless
 1. Dev Tools:
-    1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835)
-    1. XCode Updates
+    1. [XCode](https://itunes.apple.com/us/app/xcode/id497799835) - version 5 or later
     1. Command Line Tools (OS X Mavericks) for XCode
-        1. **XCode** > **Open Developer Tool** > **More Developer Tools**
+        1. **XCode** > **Open Developer Tool** > **More Developer Tools** or `xcode-select --install`
 1. Package Managers
     1. [homebrew](http://brew.sh/)
-    1. [pip](http://www.pip-installer.org/en/latest/installing.html)
-1. Packages
-    1. `brew upgrade`
-    1. `brew install automake libtool`
+    1. Make sure your brew is healthy and up to date with
+      * `brew update`
+      * `brew doctor` (and fix any issues)
+1. Shell environment variable configuration in your ~/.profile file (or other file loaded by your shell). Eg,
+```
+  # Installation path
+  export NTA=~/dev/nupic/nta/eng
+  # Target source/repo path. Defaults to $PWD
+  export NUPIC=~/dev/nupic
+  # Convenience variable for temporary build files
+  export BUILDDIR=/tmp/ntabuild
+  # Number of jobs to run in parallel (optional)
+  export MK_JOBS=3
+  # Set up the rest of the necessary env variables. Must be done after
+  # setting $NTA.
+  source $NUPIC/env.sh
+```
+  [More info](https://github.com/numenta/nupic/blob/master/README.md#installation)
+1. Install and configure packages (python package includes pip)
+    1. `brew install automake libtool freetype python `
+    1. `ln -s /usr/local/include/freetype2 /usr/local/include/freetype`
+1. Install Python libraries using pip
+    1. `sudo pip install -r $NUPIC/external/common/requirements.txt` (NOTE: be sure to do with sudo)
 
 ### Build
-Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/master/README.md), with one exception:
-
-* Make sure to use **sudo** when installing pip requirements:
-    * `sudo pip install -r external/common/requirements.txt`
+1. `$NUPIC/build.sh`
+1. [Test it out!](https://github.com/numenta/nupic/tree/master#try-it-out)
 
 ### Versions
     $ python -V
-    Python 2.7.5
+    Python 2.7.5 or 2.7.6
 
     $ pip -V
     pip 1.4.1 from /Library/Python/2.7/site-packages (python 2.7)
@@ -39,16 +56,18 @@ Follow basic [NuPIC build instructions](https://github.com/numenta/nupic/blob/ma
 
 # Mac OS X 10.8 Mountain Lion and older
 
-* If having troubles, try: 
-    * https://github.com/numenta/nupic-darwin64
-    * [Previous version of this page](https://github.com/numenta/nupic/wiki/Running-NuPIC-on-OS-X/d7e4c9bd7fb8afc4b18a6b819f974000cd8e14b4)
-    * Search the [mailing list archives](http://numenta.org/lists/) for more info
+The C++ build relies on compiler flags which were added in XCode 5. XCode 5 requires OS X 10.9 Mavericks. Updating to Mavericks and XCode 5 is by far the easiest way to build NuPIC.
+
+If you do want to try with pre-Mavericks XCode, these links may help:
+  * https://github.com/numenta/nupic-darwin64
+  * [Previous version of this page](https://github.com/numenta/nupic/wiki/Running-NuPIC-on-OS-X/d7e4c9bd7fb8afc4b18a6b819f974000cd8e14b4)
+  * Search the [mailing list archives](http://numenta.org/lists/) for more info
+
 * Notes:
     * Python versions:
         * Previous combinations of OS X and NuPIC required Python 2.6, and did not work with Python 2.7.
     * Compiler:
-        * Apple changed core compiler features with OS X 10.9, so some compilier modification may be expected on older versions.
-
+        * Apple changed core compiler features with OS X 10.9, so some compiler / make file modification are required for older versions.
 
 # XCode project support
 
