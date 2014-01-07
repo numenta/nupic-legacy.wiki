@@ -11,39 +11,9 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Task List (currently being updated)
 
-- [Manage External Dependencies Better](Road-Map#manage-external-dependencies-better)
-- [Numenta.org Content Reorg](Road-Map#numentaorg-content-reorg)
 - [CI and Build Improvements](Road-Map#ci-and-build-improvements)
 - [Introduce Proper Versioning Strategy](Road-Map#introduce-proper-versioning-strategy)
 - [Continuous Test Reporting and Archiving](Road-Map#continuous-test-reporting-and-archiving)
-
-### Manage External Dependencies Better
-
-**Status:** Stalled
-
-**Description:** We are not so sure that any of the tickets below are truly valid anymore. Initially, because internal Grok projects were a bit non-standard and packaged up all their external dependencies, NuPIC was also doing the same thing. All the tickets below were artifacts of that situation. Because internal Grok processes are changing due to new development, we will likely be able to safely rely on a `requirements.txt` and a packaging tool like `setuptools` and `pip` to install these dependencies properly in any environment. In this case, all the tickets below become moot. 
-
-**Tasks:**
-- [Modular design, remove static libs](https://issues.numenta.org/browse/NPC-120) **[Blocked]**
-- [Create a build script that assumes dependencies are already installed](https://issues.numenta.org/browse/NPC-305)
-- [Document linux64 and darwin64 python environment usage](https://issues.numenta.org/browse/NPC-316)
-- [Remove external dependencies from NuPIC repo](https://issues.numenta.org/browse/NPC-308) **[Blocked]**
-- ~~[Create virtualenv repo for darwin64](https://issues.numenta.org/browse/NPC-304)~~
-- ~~[Create virtualenv repo for linux64](https://issues.numenta.org/browse/NPC-303)~~
-- [Switch Travis CI to use externals repo](https://issues.numenta.org/browse/NPC-306) **[Blocked]**
-
-### [Numenta.org Content Reorg](https://issues.numenta.org/browse/NPC/component/10006)
-
-**Status:** Stalled
-
-**Description:** See [Watcher ⟹ Builder Obstacles](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy#watcher--builder-obstacles-1)
-
-**Tasks:**
-- [New numenta.org landing page focused towards Watchers](https://issues.numenta.org/browse/NPC-288) [In Progress]
-- [New NuPIC website page with emphasis on Watchers](https://issues.numenta.org/browse/NPC-291) [In Progress]
-- [New CLA page on numenta.org](https://issues.numenta.org/browse/NPC-289) [In Progress]
-- [New page on numenta.org focusing on defining the importance of the CLA and NuPIC](https://issues.numenta.org/browse/NPC-292) [In Progress]
-- [FAQ page needs to be fully populated and categorized](https://issues.numenta.org/browse/NPC-287) [Sprint 4]
 
 ### CI and Build Improvements
 
