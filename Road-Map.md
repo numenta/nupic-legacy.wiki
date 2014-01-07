@@ -9,32 +9,13 @@ One important way to increase the number of productive developers of NuPIC is to
 
 The following prioritized list of tangible tasks represent the direction the NuPIC team plans on driving our project over the next quarter.
 
-## Task List, as of Sept 2013
+## Task List (currently being updated)
 
-- [Hackathon NLP Focus](Road-Map#hackathon-nlp-focus)
 - [Manage External Dependencies Better](Road-Map#manage-external-dependencies-better)
 - [Numenta.org Content Reorg](Road-Map#numentaorg-content-reorg)
 - [CI and Build Improvements](Road-Map#ci-and-build-improvements)
 - [Introduce Proper Versioning Strategy](Road-Map#introduce-proper-versioning-strategy)
 - [Continuous Test Reporting and Archiving](Road-Map#continuous-test-reporting-and-archiving)
-
-### Hackathon NLP Focus 
-
-**Status:** In Progress
-
-**Description:** Prepare tools, documentation, and guidance for the upcoming Hackathon Nov 2-3.
-
-**Tasks:**
-- Prepare docs
-  - ~~[Construct Hackathon wiki on NLP Tools available](https://issues.numenta.org/browse/NPC-383)~~
-  - ~~[Expand existing NLP domain wiki to include some detailed guidance and instructions](https://issues.numenta.org/browse/NPC-384)~~
-- Prepare tools
-  - [normalized sdr encoder](https://issues.numenta.org/browse/NPC-382)
-  - ?
-- [NLP Baseline for comparison](https://issues.numenta.org/browse/NPC-385) [In Progress]
-- [Anomaly detection guidance](https://issues.numenta.org/browse/NPC-386)
-- [General word corpus](https://issues.numenta.org/browse/NPC-387) [In Progress]
-- [Find best way of feeding word SDRs into CLA](https://issues.numenta.org/browse/NPC-388)
 
 ### Manage External Dependencies Better
 
