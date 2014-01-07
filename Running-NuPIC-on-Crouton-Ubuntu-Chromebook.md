@@ -1,6 +1,7 @@
 ### Overview
 * Crouton is for running Ubuntu on a Chromebook and switching between the environments
-* Note this is not a dual-boot solution, it creates a chroot environment
+  * Note this is not a dual-boot solution, it creates a chroot environment
+  * For installation of Crouton, reference: http://github.com/dnschneid/crouton/
 * Platform: Samsung Chromebook (1.7 GHz), Linux 3.4, ARMv7 Architecture, Crouton Version (Ubuntu Precise 12.04) 
 
 ### Additional Packages by Terminal
