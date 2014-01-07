@@ -6,11 +6,16 @@ Allan Costa, a member of the NuPIC community built a Dockerfile which we are cur
 
 ## Install Docker
 
-### Installing on Ubuntu (Precise 12.04 and Raring 13.04)
+#### Installing on Ubuntu (Precise 12.04 and Raring 13.04)
 Install Docker on Ubuntu by following the instructions found here: http://docs.docker.io/en/latest/installation/ubuntulinux/
 
-### Installing on OSX and Linux distros other than Ubuntu:
-For OSX and other Linux distros, you will need to use VirtualBox and Vagrant to run a virtual machine that in turn runs Docker. Install Docker on OSX by following the instructions found here: http://docs.docker.io/en/latest/installation/vagrant/
+#### Installing on OSX and Linux distros other than Ubuntu:
+For OSX and other Linux distros, you will need to use VirtualBox, Vagrant, and Git to run a virtual machine that in turn runs Docker. Install Docker on OSX by following the instructions found here: http://docs.docker.io/en/latest/installation/vagrant/
+
+#### Installing on Windows
+For Windows, you will need VirtualBox, Vagrant, Git, and an SSH client such as PuTTY. Follow the instructions found here: http://docs.docker.io/en/latest/installation/windows/
+
+For the commands below, you will need to enter these through your SSH client.
 
 ## Install NuPIC from Allan's Docker repository:
 Pull Allan's Docker:
