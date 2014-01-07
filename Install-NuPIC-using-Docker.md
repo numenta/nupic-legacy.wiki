@@ -17,8 +17,7 @@ For Windows, you will need VirtualBox, Vagrant, Git, and an SSH client such as P
 
 For the commands below, you will need to enter these through your SSH client.
 
-## Install NuPIC from Allan's Docker repository:
-Pull Allan's Docker:
+## Pull the NuPIC Docker image
 ```
 sudo docker pull allanino/nupic
 ```
