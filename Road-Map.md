@@ -39,25 +39,15 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - [Trend report on build duration](https://issues.numenta.org/browse/NPC-336)
 
 ## Backlog of Upcoming Issues
-- Automated API documentation
 - Pure C++ implementation
 - Language bindings for arbitrary languages
 - Language-independent serialization format
 - Backwards-compatibility promise for future 1.X.X releases
-- (Maybe) Windows supported
+- Windows support
 - Builds and tests in all major environments
 - [Extensible experiment framework](https://issues.numenta.org/browse/NPC-123)
-- [No external dependencies](https://issues.numenta.org/browse/NPC-120) (modularity)
 - Clean up extension interfaces
-- [Automatic documentation created and published on each build](https://issues.numenta.org/browse/NPC-54)
 - [NuPIC is installable with pip](https://issues.numenta.org/browse/NPC-56)
 - Implement other standard ML algorithms as OPF models
 - Create standard benchmarks for CLA model vs other models
 - Create new encoders and metrics
-
-
-## Completed Issues
-- [C++ Spatial Pooler Implementation](https://issues.numenta.org/issues/?jql=labels%20%3D%20%22spatial-pooler-c%2B%2B%22)
-- Swarming
-- [Build Archives](https://issues.numenta.org/browse/NPC-148)
-- [Python 2.7](https://issues.numenta.org/browse/NPC-121)
