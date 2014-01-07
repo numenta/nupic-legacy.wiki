@@ -12,7 +12,7 @@ Install Docker on Ubuntu by following the instructions found here: http://docs.d
 ### Installing on OSX and Linux distros other than Ubuntu:
 For OSX and other Linux distros, you will need to use VirtualBox and Vagrant to run a virtual machine that in turn runs Docker. Install Docker on OSX by following the instructions found here: http://docs.docker.io/en/latest/installation/vagrant/
 
-### Install NuPIC from Allan's Docker repository:
+## Install NuPIC from Allan's Docker repository:
 Pull Allan's Docker:
 ```
 sudo docker pull allanino/nupic
