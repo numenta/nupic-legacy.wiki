@@ -18,10 +18,10 @@ For a simple build with the code straight from GitHub, you will need the followi
       * `brew doctor` (and fix any issues)
 1. Shell environment variable configuration in your ~/.profile file (or other file loaded by your shell). Eg,
 ```
-  # Installation path
-  export NTA=~/dev/nupic/nta/eng
-  # Target source/repo path. Defaults to $PWD
+  # Target source/repo path (where you cloned the repo). Defaults to $PWD
   export NUPIC=~/dev/nupic
+  # NTA installation path
+  export NTA=$NUPIC/nta/eng
   # Convenience variable for temporary build files
   export BUILDDIR=/tmp/ntabuild
   # Number of jobs to run in parallel (optional)
