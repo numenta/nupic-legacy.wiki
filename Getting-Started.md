@@ -23,6 +23,7 @@ Available howtos for Running NuPIC on:
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
+* [Crouton (Ubuntu), Chromebook] (Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
 ## Installation FAQ
 
