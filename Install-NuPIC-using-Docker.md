@@ -17,16 +17,6 @@ Pull Allan's Docker:
 ```
 sudo docker pull allanino/nupic
 ```
-
-Get the Dockerfile recipe from Github:
-```
-wget "https://raw.github.com/allanino/docker-nupic/master/Dockerfile" Dockerfile
-```
-
-Build the image from the Dockerfile:
-```
-sudo docker build -t="allanino/nupic" .
-```
 ## Test it out
 Run the Python unit tests:
 
