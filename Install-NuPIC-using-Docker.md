@@ -44,3 +44,27 @@ To access the Docker container via shell:
 sudo docker run -i -t allanino/nupic /bin/bash
 ```
 After running the command above, you will be inside the allanino/nupic Docker container. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
+
+## Build Your Own Docker Image
+If you would like to build your own Docker image, you can do that too. You will need to get the Dockerfile from Github: https://github.com/allanino/docker-nupic
+
+Assuming you have Vagrant installed already with a VM that has Docker installed, follow these steps:
+
+```
+vagrant up
+```
+```
+vagrant ssh
+```
+Install Git to clone the Dockerfile, or alternatively just download the file using wget:
+```
+wget https://raw.github.com/allanino/docker-nupic/master/Dockerfile Dockerfile
+```
+```
+sudo docker build .
+```
+Docker should build the image from the Dockerfile. Note: you may need to increase the RAM for your VM in order for this to work. Once this is done, run `docker images` to see a list of IDs of recent images. The most recent one will be your NuPIC image. For example, let's say that your image ID is `aaaeeefff666`. You can interact with your image in this way:
+```
+sudo docker run -i -t aaaeeefff666 /bin/bash
+```
+You will now be logged into the freshly built Docker image containing NuPIC and all of it's dependencies. 
