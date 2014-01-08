@@ -67,4 +67,4 @@ Docker should build the image from the Dockerfile. Note: you may need to increas
 ```
 sudo docker run -i -t aaaeeefff666 /bin/bash
 ```
-You will now be logged into the freshly built Docker image containing NuPIC and all of it's dependencies. 
+You will now be logged into the freshly built Docker image containing NuPIC and all of its dependencies. 
