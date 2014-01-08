@@ -13,13 +13,13 @@ We don't like to see pull requests pop up with no explanation. So if one does, w
 
 ### 1.1 Discuss your proposal
 
-If you have a feature you'd like to add to NuPIC, that's great! But before you rush off and start coding, you really should discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
+If you have a feature you'd like to add to NuPIC, that's great! To increase the chances it will be merged into master, it's a good idea to build some community support and discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. If you have code to reference, keep this on your on fork until you feel there is enough support and feedback to submit a pull request. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
 
-If the community doesn't understand your proposal, or disagrees with the direction you're going, it might not be a good topic to tackle (and there is less of a chance it will get merged into master).
+If the community doesn't understand your proposal, or disagrees with the direction you're going there is less of a chance it will get merged into master.
 
 ### 1.2 Log an [issue](https://github.com/numenta/nupic/issues)
 
-Before working on anything, you should have an issue logged. This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
+This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
 
 ## 2. Do the work
 
