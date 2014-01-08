@@ -11,6 +11,7 @@
     - [Issue Tracker](https://github.com/numenta/nupic/issues)
     - [Agile Planning](https://github.com/numenta/nupic/wiki/Agile-Planning)
     - [Contributor Model](https://github.com/numenta/nupic/wiki/Contributor-Model)
+    - [Development Process](https://github.com/numenta/nupic/wiki/Development-process)
     - [Developer Workflow](https://github.com/numenta/nupic/wiki/Developer-workflow)
     - [Contribution Standards](https://github.com/numenta/nupic/wiki/Contribution-Standards)
     - [External Libraries](https://github.com/numenta/nupic/wiki/External-Libraries)
