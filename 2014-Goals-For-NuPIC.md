@@ -10,6 +10,8 @@ concrete API with docs
 
 easy install, easy build
 
+separation of concerns (core algos vs encoders vs classifiers vs OPF, etc.)
+
 ## Transportability
 
 c++ core
