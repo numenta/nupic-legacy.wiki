@@ -1,5 +1,7 @@
 ## Usability
 
+New users of NuPIC should be able to get NuPIC built (or installed) with tests passing and sample apps running within 30 minutes. They should have ample examples of usage for them to either generate or convert data into NuPIC input and proper model parameters that produce appropriate predictions and/or anomaly detection within 6 hours.
+
 #### Samples
 - compelling sample use case(s) for NuPIC, with clear documentation and instructions for running
 - input and output are clear
