@@ -6,7 +6,7 @@ samples
 
 documentation
 
-api
+concrete API with docs
 
 easy install, easy build
 
