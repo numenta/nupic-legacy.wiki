@@ -14,11 +14,11 @@ separation of concerns (core algos vs encoders vs classifiers vs OPF, etc.)
 
 ## Transportability
 
-c++ core
+nupic core that can run in different runtimes, given language bindings
 
 common serialization format
 
-binary distributions
+canned binary distributions
 
 ## Hierarchy
 
