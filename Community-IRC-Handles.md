@@ -1,0 +1,15 @@
+Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general discussion) and [#nupic-hackers](irc://irc.freenode.net/nupic-hackers) (for NuPIC development, build status, PRs, etc.).
+
+<table><tbody>
+<tr><th>Name</th><th>Handle</th></tr>
+<tr><td>Matt Taylor</td><td>rhyolight</td></tr>
+<tr><td>Christopher L. Simons</td><td>sproc or clsimons</td></tr>
+<tr><td>Chris Jernigan</td><td>synaesthetik</td></tr>
+<tr><td>Kevin Martin Jose</td><td>lonesword</td></tr>
+<tr><td>Chetan Surpur</td><td>chetan51</td></tr>
+<tr><td>Jeff Fohl</td><td>jfohl</td></tr>
+<tr><td>Fergal Byrne</td><td>fergalbyrne</td></tr>
+<tr><td>Erik Blas</td><td>rava</td></tr>
+<tr><td>Allan Inocêncio de Souza Costa</td><td>allanino</td></tr>
+<!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
+</tbody></table>
