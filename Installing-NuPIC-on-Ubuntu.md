@@ -18,7 +18,7 @@ You'll need the following packages, which are easily installed with `apt-get`:
 - python-dev
 - python-numpy
 - libtool
-- automake 
+- automake
 - g++
 
     sudo apt-get install python-pip python-dev python-numpy libtool automake g++
