@@ -69,6 +69,11 @@ This is just an example. Some trial-and-error may be needed before you remove al
     ./run_tests.sh 
 
 
+
+* * *
+
+> Old Version (soon gone)
+
 * * *
 
 This was tested on a fresh [Precise Pangolin](http://releases.ubuntu.com/precise/) 64bit install. It assumes you have nothing except what was installed along with the Ubuntu ISO.
