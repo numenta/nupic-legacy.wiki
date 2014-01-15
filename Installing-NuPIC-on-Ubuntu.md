@@ -10,7 +10,15 @@
 
 ## Install required packages
 
-    sudo apt-get install python-dev git python-pip automake libtool libssl-dev g++
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++
+
+- `git`: for cloning the NuPIC repository
+- `python-dev`: python development tools
+- `python-pip`: for python package installation of required NuPIC python dependencies
+- `automake`: for C++ build
+- `libtool`: GNU tool for creating portable compiled binaries
+- `libssl-dev`: encryption libraries
+- `g++`: GNU C++ compiler
 
 ## Clone the NuPIC repo
 
