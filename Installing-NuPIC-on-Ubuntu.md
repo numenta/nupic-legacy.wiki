@@ -14,12 +14,15 @@ We're going to clone NuPIC into `$HOME/nupic` and NuPIC-Linux64 into `$HOME/nupi
 ## Install Require System Dependencies
 
 You'll need the following packages, which are easily installed with `apt-get`:
+
 - python-pip
 - python-dev
 - python-numpy
 - libtool
 - automake
 - g++
+
+You can install them all in one command:
 
     sudo apt-get install python-pip python-dev python-numpy libtool automake g++
 
