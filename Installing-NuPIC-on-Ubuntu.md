@@ -24,6 +24,8 @@
 
     git clone https://github.com/numenta/nupic.git
 
+This will create a `nupic` directory containing the NuPIC source code.
+
 ## Set up your `.bashrc`
 
     echo "
@@ -33,6 +35,11 @@
     export MK_JOBS=3
     source ${NUPIC}/env.sh" >> ~/.bashrc
     source ~/.bashrc 
+
+- `NTA`: binaries end up here
+- `NUPIC`: NuPIC checkout location
+- `BUILDDIR`: temporary location for build files
+- `MK_JOBS`: optional number of jobs to run during build process
 
 ## Use Pip to install required Python modules
 
