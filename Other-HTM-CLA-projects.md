@@ -15,7 +15,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [OCodeHtm](http://github.com/neural5torm/OCodeHtm) (C#)
 * [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, C#, nice GUI)
 * [cla](https://github.com/gilsho/cla) (python)
-* [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (java)
+* [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
 
 ## Papers
 * [HTM\CLA for pattern recognition](http://pdxscholar.library.pdx.edu/open_access_etds/202/)
