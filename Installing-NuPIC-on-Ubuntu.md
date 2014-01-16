@@ -47,8 +47,8 @@ This command might fail on some systems, because pip will attempt to uninstall p
 
 If you want to manually remove system python packages, you can usually do so pretty easily. Here is an example. If you have `dateutil` already installed on your system, pip will attempt to uninstall it from `/usr/lib/python2.7/dist-packages/dateutil` (or wherever it is installed on your system). This will fail because pip was not executed with `sudo` (you don't want to do this). You'll see a permissions error regarding the path the pip cannot remove. This package can be easily removed so the installation process can continue.
 
-    sudo rm -f /usr/lib/python2.7/dist-packages/dateutil
-    sudo rm -f /usr/lib/python2.7/dist-packages/python_dateutil-1.5.egg-info
+    sudo rm -rf /usr/lib/python2.7/dist-packages/dateutil
+    sudo rm -rf /usr/lib/python2.7/dist-packages/python_dateutil-1.5.egg-info
 
 This is just an example. Some trial-and-error may be needed before you remove all traces of the offending package. After you've removed the package, run `pip install --user -r $NUPIC/external/common/requirements.txt` again. Repeat this procedure for any other system packages the block installation.
 
