@@ -1,9 +1,3 @@
-* * *
-
-> Work in Progress
-
-* * *
-
 > This was tested on a fresh [Precise Pangolin](http://releases.ubuntu.com/precise/) 64bit install. It assumes you have nothing except what was installed along with the Ubuntu ISO.
 
 ## Update `apt-get`
