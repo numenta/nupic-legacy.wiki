@@ -26,12 +26,12 @@ This will create a `nupic` directory containing the NuPIC source code.
 
 ## Set up your `.bashrc`
 
-    echo "
+    echo '
     export NTA=${HOME}/nta/eng
     export NUPIC=${HOME}/nupic
     export BUILDDIR=/tmp/ntabuild
     export MK_JOBS=3
-    source ${NUPIC}/env.sh" >> ~/.bashrc
+    source ${NUPIC}/env.sh' >> ~/.bashrc
     source ~/.bashrc 
 
 - `NTA`: binaries end up here
