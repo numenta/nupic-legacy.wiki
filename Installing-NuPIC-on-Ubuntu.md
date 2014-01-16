@@ -66,15 +66,15 @@ The GNU compiler is very strict, so you'll see a lot of warnings in the stdout f
 
 ## Run C++ tests
 
-Now that the C++ and tests are compiled, you can run C++ tests. There are 
+Now that the C++ and tests are compiled, you can run C++ tests. The `htmtest` runs a simple test against the Network API.
 
     $NTA/bin/htmtest
 
-This test should end with 
+This test should end with: 
 
     -- ALL TESTS PASSED --
 
-This test suite takes a bit longer:
+The `testeverything` program has all C++ tests bundled, and will run them all.
 
     $NTA/bin/testeverything
 
