@@ -37,7 +37,7 @@ This will create a `nupic` directory containing the NuPIC source code.
 - `NTA`: binaries end up here
 - `NUPIC`: NuPIC checkout location
 - `BUILDDIR`: temporary location for build files
-- `MK_JOBS`: optional number of jobs to run during build process
+- `MK_JOBS`: optional number of jobs to run during build process (rule of thumb is number of cores available plus one)
 
 ## Use Pip to install required Python modules
 
