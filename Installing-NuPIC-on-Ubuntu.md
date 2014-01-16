@@ -3,6 +3,7 @@
 ## Update `apt-get`
 
     sudo apt-get update
+    sudo apt-get upgrade # optional
 
 ## Install required packages
 
