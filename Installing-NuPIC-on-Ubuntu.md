@@ -17,7 +17,7 @@ These may already be installed, depending on your system.
     sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++
 
 - `git`: for cloning the NuPIC repository
-- `python-dev`: python development tools
+- `python-dev`: to get Python headers for compiling C++ with SWIG
 - `python-pip`: for python package installation of required NuPIC python dependencies
 - `automake`: for C++ build
 - `libtool`: GNU tool for creating portable compiled binaries
