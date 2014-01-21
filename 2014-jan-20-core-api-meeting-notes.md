@@ -28,53 +28,50 @@
 
 ## C++ Core Extraction
 
-Some things that currently exist in python code should eventually be translated into `nupic-core` as pure C++:
-- current "temporal pooler" code in python algorithms
-- core encoders: some of them are general enough to exist within `nupic-core`, and will likely be reused by many client projects.
-- CLA Model, currently in python
-
-- Users can provide their own TP or SP in whatever language they wish
-- High-level and Low-level APIs
-  - Network API: high level
-  - Direct TP/SP API: low level
-- Should support "Flow Based Programming" model
-  - Anyone can create their own client code
-
-Would be very straightforward to extract C++ core now
-- temporal pooler would still be in python
-- more complex because of dependency issues
-- how do we update CI and define a passing build
-- Python codebase will still need to compile nupic-core
-- Could be done in a few days
-- nta dir has all C++ (the core)
-- python bindings are in lang/py
+### Current "core"
 
 C++ Core currently contains:
 - support routines (sparce matrix libs, os timers, etc.)
 - spacial pooler (still some indiscrepancies between python and C++)
 - Network API (Link, Region, etc.)
 
-Encoders
+Some things that currently exist in python code should eventually be translated into `nupic-core` as pure C++:
+- current "temporal pooler" code in python algorithms
+- core encoders: some of them are general enough to exist within `nupic-core`, and will likely be reused by many client projects.
+- CLA Model, currently in python
+
+### Details of the Initial Extraction
+- temporal pooler would still be in python
+- build system would be more complex because of dependency issues
+  - how do we update CI and define a passing build?
+  - python codebase (`nupic`) will still need to compile `nupic-core` and run integration tests against it
+- `nupic-core` needs its own set of tests around the official API
+- Could be done in a few days
+- curent `nta` dir has all C++ (the core)
+- python bindings are in `lang/py`
+- nupic-core needs its own set of tests
+
+> Link to graphic coming soon.
+
+### `nupic-core` Extensibility
+
+Users can provide their own TP or SP in whatever language they wish.
+
+## `nupic-core` API
+
+There will be both a "high-level" and "low-level" API for `nupic-core`. At the high level, users will be able to define their own Network with the Network API. But for users who don't require hierarchy, there will also be a lower-level API with direct access to CLA components like SP and TP.
+
+This API should support use-cases of the entire community, including distributed computiation and flow-based programming models. Anyone should be able to create their own `nupic-core` client in C++, or create language bindings for different runtimes.
+
+## Encoders
 - Want to enable users to write their own encoders in whatever language they want
 - Regions are pluggable (can write in language of choice as long as bindings exist)
-- Many are very specialized and don't below in nupic-core
+- Many encoders are very specialized and don't belong in `nupic-core`
 - Regions work in a self-discover fashion
 - Encoders must be hard-coded in an init file currently
 - Scott wants to allow importing encoders to pass into nupic-core instead of a discovery system
 
-Technical Details of Extraction
-1. Create new repo called `nupic-core`
-2. git fork nupic
-3. push new fork into nupic-core
-  - we want to try to keep history in both repos, but decrease repo size for nupic-core (we don't want the externals history, for example, and we can remove it)
-
-Repercussions of the split
-- do we need a code freeze?
-- need to identify new CI process
-- nupic-core needs its own set of tests
-- nupic-python must build nupic-core and run its own tests
-
-Serialization
+## Serialization
 - Currently the python client pickles it and saves to disk, which is included in checkpoint
 - Network can be saved (network.save()), which calls each Region's save routine
   - Each Region is responsible for its own serialization / deserialization
@@ -83,13 +80,13 @@ Serialization
 - Longer term, we need a language-agnostic serialization format within nupic-core
 - As long as a Network is serialized using standard encoders included in nupic-core, it should be transportable. If user provides custom encoders, it will not be transportable.
 
-CMake
+## CMake
 - Would make the build simpler
 - Like a meta-make
 - Creates different developer environments
 
 
-Name changes
+## Name changes
 Before we solidify the nupic-core API, we should use this opportunity to make name changes.
 - Temporal Pooler might be renamed
 - Region in Network API might change
