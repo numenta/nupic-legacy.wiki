@@ -11,9 +11,9 @@
 1. Split `nupic` into two repositories
   - `nupic-core`
   - `nupic`
-2. Update `nupic` build process to checkout and build `nupic-core` as a dependency
-  - update CI to accomodate these changes
-  - decide what a passing build is by these new standards
+2. Update `nupic` build process to accommodate these changes
+  - checkout and build `nupic-core` as a dependency
+  - decide what a passing build means by these new standards
 
 ![NuPIC today](images/nupic-core-extraction-step1.jpg)
 
