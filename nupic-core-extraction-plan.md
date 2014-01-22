@@ -47,4 +47,4 @@ Translate necessary components from `nupic-python-client` into `nupic-core`:
 
 ![NuPIC today](images/nupic-core-extraction-step4.jpg)
 
-This will not change the `nupic-core` API.
+This will not change the `nupic-core` API.  This step could be done in parallel with the other steps above.
