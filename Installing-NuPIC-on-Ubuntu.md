@@ -27,6 +27,8 @@ This will create a `nupic` directory containing the NuPIC source code.
 
 ## Set up your `.bashrc`
 
+You only need to do this once. 
+
     echo '
     export NTA=${HOME}/nta/eng
     export NUPIC=${HOME}/nupic
