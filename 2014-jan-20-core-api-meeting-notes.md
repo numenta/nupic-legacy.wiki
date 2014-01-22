@@ -24,21 +24,23 @@
 
 ## `nupic-core` Defined
 
-`nupic-core` should contain only C++ code, and will eventually contain all the algorithms within NuPIC. It must has as few dependencies as possible (boost is one that will be hard to do without). There must be a high bar for code changes within this repository, as it will be the central engine of NuPIC, and any changes (no matter how insignificant) could have an impact on the performance of the CLA.
+CLA as a technology is applicable to many industries and problem domains. The goal of nupic-core is to support as large a set of possible environments, languages, and platforms as possible. As such, `nupic-core` should contain only C++ code. It will contain reference implementations of the core algorithms within NuPIC. It should have as few external dependencies as possible (apr and boost are two that we rely on today). There will be a high bar for code changes within this repository, as it will be the central engine of NuPIC, and any changes (no matter how insignificant) could have an impact on the performance of the CLA.
+
+`nupic-core` will be designed so that language bindings for other languages can be created easily. `nupic-core` itself though will not contain these bindings.
 
 ## C++ Core Extraction
 
 ### Current "core"
 
 C++ Core currently contains:
-- support routines (sparce matrix libs, os timers, etc.)
-- spacial pooler (still some indiscrepancies between python and C++)
-- Network API (Link, Region, etc.)
+- support routines (sparse matrix libs, os independent code (such as a timer class), etc.)
+- reference spatial pooler implementation
+- Network API (Link, Region, etc.). [These are described here](https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
 
 Some things that currently exist in python code should eventually be translated into `nupic-core` as pure C++:
-- current "temporal pooler" code in python algorithms
+- reference "temporal pooler" implementation
 - core encoders: some of them are general enough to exist within `nupic-core`, and will likely be reused by many client projects.
-- CLA Model, currently in python
+- OPF and CLA Model (??), currently in python
 
 ### Details of the Initial Extraction
 - temporal pooler would still be in python
@@ -59,7 +61,7 @@ Users can provide their own TP or SP in whatever language they wish.
 
 ## `nupic-core` API
 
-There will be both a "high-level" and "low-level" API for `nupic-core`. At the high level, users will be able to define their own Network with the Network API. But for users who don't require hierarchy, there will also be a lower-level API with direct access to CLA components like SP and TP.
+There will be both a "high-level" and "low-level" API for `nupic-core`. At the high level, users will be able to define their own Network with the Network API. But for users who don't require hierarchy or don't want to use the Network API, there will also be a lower-level API with direct access to CLA components like SP and TP.
 
 This API should support use-cases of the entire community, including distributed computiation and flow-based programming models. Anyone should be able to create their own `nupic-core` client in C++, or create language bindings for different runtimes.
 
@@ -72,10 +74,10 @@ This API should support use-cases of the entire community, including distributed
 - Scott wants to allow importing encoders to pass into nupic-core instead of a discovery system
 
 ## Serialization
-- Currently the python client pickles it and saves to disk, which is included in checkpoint
 - Network can be saved (network.save()), which calls each Region's save routine
   - Each Region is responsible for its own serialization / deserialization
-  - PyRegion's implementation pickles as described below
+  - Currently the PyRegion implementation pickles itself
+
 - Region implementation must define serialization
 - Longer term, we need a language-agnostic serialization format within nupic-core
 - As long as a Network is serialized using standard encoders included in nupic-core, it should be transportable. If user provides custom encoders, it will not be transportable.
@@ -84,7 +86,7 @@ This API should support use-cases of the entire community, including distributed
 - Would make the build simpler
 - Like a meta-make
 - Creates different developer environments
-
+- We want to consider switching the build system to be CMake based
 
 ## Name changes
 Before we solidify the nupic-core API, we should use this opportunity to make name changes.
