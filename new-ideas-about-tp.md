@@ -4,12 +4,11 @@ When working on the new temporal pooling mechanism I had further insights that l
  
 First a little background.  The CLA consists of three components.
  
-1) Spatial Pooler
-This converts a sparse distributed input into a new SDR with a fixed number of bits and a relatively fixed sparseness.  Each bit output by the SP corresponds to a column of cells.
-2) Sequence memory
-The CLA sequence memory learns sequences of SDRs.
-3) Temporal Pooler
-The TP forms a stable representation over sequences.
+1. **Spatial Pooler**: This converts a sparse distributed input into a new SDR with a fixed number of bits and a relatively fixed sparseness.  Each bit output by the SP corresponds to a column of cells.
+
+1. **Sequence memory**: The CLA sequence memory learns sequences of SDRs.  
+
+1. **Temporal Pooler**: The TP forms a stable representation over sequences.
  
 (Unfortunately we got into the habit of using the term “temporal pooler” for both the sequence memory and temporal pooling proper.  In this document temporal pooling will only refer to forming stable representations over a sequence of patterns.)
  
@@ -19,8 +18,10 @@ In both these cases cells remain active for multiple distinct feedforward input 
  
 Of course, a single cell cannot learn to recognize an entire face.  This requires a hierarchy where each level in the hierarchy is temporal pooling.  But the idea is the same.
  
-New Idea Number 1
-Temporal pooling occurs between layers of cells, not just between regions.
+### New Idea Number 1
+
+<u>Temporal pooling occurs between layers of cells, not just between regions.</u>
+
 In On Intelligence I wrote that temporal pooling occurs between regions in the cortical hierarchy.  As you ascend the hierarchy from region 1 to region 2, region 2 forms a stable representation of the changing patterns in region 1.  Conversely, when a stable pattern in region 2 projects back to region 1 it invokes sequences of patterns in region 1.
  
 ![Diagram 1](images/new_tp_1.png)
@@ -47,11 +48,14 @@ I am not going to go through exactly how I believe layer 4 works here.  I will d
  
 This concept of layer 4 and layer 3 modeling different aspects of an input stream requires temporal pooling between layers, not just between regions.
  
-New Idea Number 2
-Temporal Pooling is a superset of Spatial Pooling.
+### New Idea Number 2
+
+<u>Temporal Pooling is a superset of Spatial Pooling.</u>
+
 You might have noticed in the diagram above I labeled the first operation of a layer of cells “Spatial/Temporal Pooling”.  It took me a long time to realize that temporal pooling is exactly the same as spatial pooling with one exception.  With temporal pooling we want the cells in a column to stay active longer so they learn to recognize multiple input patterns over time.
  
-Both SP and TP do the following.
+Both SP and TP do the following:
+
 - Receive as input a sequence of SDRs.
 - Use a competitive process to learn a set of common spatial patterns in the input sequence.
 - Assign a column of cells to be active for each spatial pattern in the set.
@@ -61,8 +65,10 @@ The trick to making temporal pooling work is the following.  When the input to t
  
 It is easy to do this in software, but how might this happen with real neurons?  (If you don’t care about the biology you might want to skip the next section.)
  
-New Idea Number 3
-Temporal pooling uses metabotropic synapses to distinguish predicted vs. non-predicted inputs.
+### New Idea Number 3
+
+<u>Temporal pooling uses metabotropic synapses to distinguish predicted vs. non-predicted inputs.</u>
+
 One of the key requirements of temporal pooling is that we only want to do it when a sequence is  being correctly predicted.  For example, we don’t want to form a stable representation of a sequence of random transitions.
  
 The old TP mechanism, the one in the white paper, proposed that a cell would learn to fire longer and longer in advance by predicting further back in time.  In this way a cell would stay active as long as the sequence was predictable. There were several problems with this method that I couldn’t resolve.
