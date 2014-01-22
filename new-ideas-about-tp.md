@@ -23,13 +23,13 @@ New Idea Number 1
 Temporal pooling occurs between layers of cells, not just between regions.
 In On Intelligence I wrote that temporal pooling occurs between regions in the cortical hierarchy.  As you ascend the hierarchy from region 1 to region 2, region 2 forms a stable representation of the changing patterns in region 1.  Conversely, when a stable pattern in region 2 projects back to region 1 it invokes sequences of patterns in region 1.
  
-                        
+![Diagram 1](images/new_tp_1.png)
  
 In this diagram the blue dots represent SDRs and the row of dots represents a sequence of SDRs over time.
  
 I now believe that temporal pooling is also occurring between layers of cells within a region.  The canonical feedforward flow of information in a cortical region is from layer 4 to layer 3 then to layer 4 of the next higher region.  Layer 4 also projects to layer 5 and then to layer 6.  For now I will restrict my comments to layers 4 and 3 although I believe layers 5 and 6 are using the same basic mechanism.  Here is what I think is happening in layers 4 and 3.
  
-                             
+![Diagram 2](images/new_tp_2.png)
  
 Why have two layers of sequence memory, 4 and 3, in a region?  What is the difference between layer 4 and layer 3?
  
