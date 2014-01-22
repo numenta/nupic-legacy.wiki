@@ -31,6 +31,11 @@ Split `nupic` into two repositories:
 - `nupic-python`: contains only Python language bindings
 - `nupic-python-client`: contains OPF, encoders, etc. used by Grok
 
+Update CI process to accommodate three repositories
+- Does a `nupic-core` change trigger builds for all repos synchronously?
+- How does the bindings repo include the core?
+- How does the python client include the bindings?
+
 ![NuPIC today](images/nupic-core-extraction-step3.jpg)
 
 ## Step 4
