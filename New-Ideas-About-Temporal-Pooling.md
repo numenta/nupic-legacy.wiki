@@ -1,3 +1,5 @@
+> Discussion about this text is on the [nupic-discuss](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-January/002662.html) mailing list.
+
 Temporal Pooling, or TP, was described in the HTM/CLA whitepaper.  However, the mechanism I proposed for TP always had problems (both biological and theoretical).  It was close but we could never get it to work cleanly.  I now have a new proposal for how temporal pooling works.  It is more elegant and more powerful.  I have not worked through all the details yet, but several people asked to hear my current thinking on this so that is what this email is about.
 
 When working on the new temporal pooling mechanism I had further insights that led me to a better understanding of why the cortex has multiple layers of cells and how they interact.  This is a major extension of HTM theory and I will also briefly describe that.  The new ideas on temporal pooling and cortical layers in this email are untested; please consider them as speculative and unproven.
