@@ -1,7 +1,7 @@
 > This meeting was called to discuss moving forward with an extraction of the "core" NuPIC API C++ codebase from the current `nupic` repository, which was the [#1 request of the NuPIC community when polled](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-January/002527.html).
 
 ## Goals of the Meeting
-- Define technical tasks required for extraction of 
+- Define technical tasks required for defining and extracting core components within NuPIC
 - Concrete, tangible tasks for the advancement of the API and the extraction of nupic-core
 
 ## In Attendance
