@@ -16,21 +16,22 @@ For a simple build with the code straight from GitHub, you will need the followi
     1. Make sure your brew is healthy and up to date with
       * `brew update`
       * `brew doctor` (and fix any issues)
-1. Shell environment variable configuration in your ~/.profile file (or other file loaded by your shell). Eg,
-```
-  # Target source/repo path (where you cloned the repo). Defaults to $PWD
-  export NUPIC=~/dev/nupic
-  # NTA installation path
-  export NTA=$NUPIC/nta/eng
-  # Convenience variable for temporary build files
-  export BUILDDIR=/tmp/ntabuild
-  # Number of jobs to run in parallel (optional)
-  export MK_JOBS=3
-  # Set up the rest of the necessary env variables. Must be done after
-  # setting $NTA.
-  source $NUPIC/env.sh
-```
-  [More info](https://github.com/numenta/nupic/blob/master/README.md#installation)
+1. Shell environment variable configuration in your ~/.profile file (or other file loaded by your shell):
+
+        # Target source/repo path (where you cloned the repo). Defaults to $PWD
+        export NUPIC=~/dev/nupic
+        # NTA installation path
+        export NTA=$NUPIC/nta/eng
+        # Convenience variable for temporary build files
+        export BUILDDIR=/tmp/ntabuild
+        # Number of jobs to run in parallel (optional)
+        export MK_JOBS=3
+        # Set up the rest of the necessary env variables. Must be done after
+        # setting $NTA.
+        source $NUPIC/env.sh
+
+    [More info](https://github.com/numenta/nupic/blob/master/README.md#installation)
+
 1. Install and configure packages (python package includes pip)
     1. `brew install automake libtool freetype python `
     1. `ln -s /usr/local/include/freetype2 /usr/local/include/freetype`
