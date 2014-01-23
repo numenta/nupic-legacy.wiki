@@ -1,6 +1,6 @@
 # Mac OS X 10.9 Mavericks
 
-Updated: 7 Jan 2014
+Updated: 23 Jan 2014
 
 ### Fresh Install
 For a simple build with the code straight from GitHub, you will need the following:
@@ -36,7 +36,7 @@ For a simple build with the code straight from GitHub, you will need the followi
     1. `brew install automake libtool freetype python `
     1. `ln -s /usr/local/include/freetype2 /usr/local/include/freetype`
 1. Install Python libraries using pip
-    1. `sudo pip install -r $NUPIC/external/common/requirements.txt` (NOTE: be sure to do with sudo)
+    1. `sudo pip install -r $NUPIC/external/common/requirements.txt` (NOTE: be sure to do with sudo, and if using pip 1.5 or later, specify `--allow-all-external --allow-unverified PIL --allow-unverified psutil` in the CLI arguments to pip)
 
 ### Build
 1. `$NUPIC/build.sh`
