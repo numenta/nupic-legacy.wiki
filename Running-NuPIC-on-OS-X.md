@@ -57,9 +57,7 @@ For a simple build with the code straight from GitHub, you will need the followi
 
     $ pip -V
     pip 1.4.1 from /Library/Python/2.7/site-packages (python 2.7)
-
-OR
-
+      OR
     pip 1.5.1 from /Library/Python/2.7/site-packages/pip-1.5.1-py2.7.egg (python 2.7)
 
     $ clang -v
