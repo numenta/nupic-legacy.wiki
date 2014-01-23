@@ -32,15 +32,21 @@ For a simple build with the code straight from GitHub, you will need the followi
 
     [More info](https://github.com/numenta/nupic/blob/master/README.md#installation)
 
-1. Install and configure packages (python package includes pip)
-    1. `brew install automake libtool freetype python `
-    1. `ln -s /usr/local/include/freetype2 /usr/local/include/freetype`
+1. Install and configure packages
+
+    brew install automake libtool`
+
+1. Install pip
+
+    sudo easy_install pip
+
 1. Install Python libraries using pip
-    1. `sudo pip install -r $NUPIC/external/common/requirements.txt` (NOTE: be sure to do with sudo, and if using pip 1.5 or later, specify `--allow-all-external --allow-unverified PIL --allow-unverified psutil` in the CLI arguments to pip)
 
-        If using pip 1.5 or later:
+        sudo pip install -r $NUPIC/external/common/requirements.txt`
 
-            sudo pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r $NUPIC/external/common/requirements.txt
+    If using pip 1.5 or later:
+
+        sudo pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r $NUPIC/external/common/requirements.txt
 
 ### Build
 1. `$NUPIC/build.sh`
