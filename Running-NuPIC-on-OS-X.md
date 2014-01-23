@@ -51,11 +51,16 @@ For a simple build with the code straight from GitHub, you will need the followi
 1. [Test it out!](https://github.com/numenta/nupic/tree/master#try-it-out)
 
 ### Versions
+
     $ python -V
     Python 2.7.5 or 2.7.6
 
     $ pip -V
     pip 1.4.1 from /Library/Python/2.7/site-packages (python 2.7)
+
+OR
+
+    pip 1.5.1 from /Library/Python/2.7/site-packages/pip-1.5.1-py2.7.egg (python 2.7)
 
     $ clang -v
     Apple LLVM version 5.0 (clang-500.2.79) (based on LLVM 3.3svn)
