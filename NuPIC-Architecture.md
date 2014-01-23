@@ -1,5 +1,7 @@
 ### Network Engine Architecture
 
+> Incomplete API docs are [here](http://numenta.org/docs/namespacenta.html).
+
 ### 1	Introduction
 
 The Numenta Platform for Intelligent Computing (NuPIC) allows programmers to design, create, train, test and deploy Hierarchical Temporary Memory (HTM) technology. As described in the NuPIC 2 Overview document, NuPIC consists of a Network Engine library along with layered software including examples and frameworks. Core HTM functionality is provided by the Network Engine, which can create and manipulate HTM Networks. 
