@@ -1,7 +1,5 @@
 # Mac OS X 10.9 Mavericks
 
-Updated: 23 Jan 2014
-
 ### Fresh Install
 For a simple build with the code straight from GitHub, you will need the following:
 
