@@ -38,6 +38,10 @@ For a simple build with the code straight from GitHub, you will need the followi
 1. Install Python libraries using pip
     1. `sudo pip install -r $NUPIC/external/common/requirements.txt` (NOTE: be sure to do with sudo, and if using pip 1.5 or later, specify `--allow-all-external --allow-unverified PIL --allow-unverified psutil` in the CLI arguments to pip)
 
+        If using pip 1.5 or later:
+
+            sudo pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r $NUPIC/external/common/requirements.txt
+
 ### Build
 1. `$NUPIC/build.sh`
 1. [Test it out!](https://github.com/numenta/nupic/tree/master#try-it-out)
