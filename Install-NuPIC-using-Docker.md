@@ -2,7 +2,7 @@ One of the biggest challenges of getting NuPIC up and running is managing depend
 
 Because Docker uses Linux containers, Docker will only run on Linux. However, other operating systems can create virtual machines to host Linux, which in turn will host the Docker container. We will show the steps for setting up NuPIC on Ubuntu and OSX below. Docker is only officially supported on Ubuntu, but Docker should also work on the following Linux distributions: Arch, Gentoo, and Fedora.
 
-Allan Costa, a member of the NuPIC community built a Dockerfile which we are currently using: https://github.com/allanino/docker-nupic
+Allan Costa, a member of the NuPIC community built a Dockerfile which we are currently using: https://github.com/numenta/docker-nupic
 
 ## Install Docker
 
