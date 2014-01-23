@@ -34,7 +34,7 @@ For a simple build with the code straight from GitHub, you will need the followi
 
 1. Install and configure packages
 
-        brew install automake libtool`
+        brew install automake libtool
 
 1. Install pip
 
@@ -42,7 +42,7 @@ For a simple build with the code straight from GitHub, you will need the followi
 
 1. Install Python libraries using pip
 
-        sudo pip install -r $NUPIC/external/common/requirements.txt`
+        sudo pip install -r $NUPIC/external/common/requirements.txt
 
     If using pip 1.5 or later:
 
