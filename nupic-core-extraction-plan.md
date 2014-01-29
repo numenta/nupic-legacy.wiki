@@ -6,18 +6,56 @@
 
 ![NuPIC today](images/nupic-core-extraction-goal.jpg)
 
-## Step 1
+## Step 1: Initial Split
+
+Summary of initiatives:
 
 1. Split `nupic` into two repositories
-  - `nupic-core`
+  - `nupic.core`
   - `nupic`
 2. Update `nupic` build process to accommodate these changes
-  - checkout and build `nupic-core` as a dependency
+  - checkout and build `nupic.core` as a dependency
   - decide what a passing build means by these new standards
 
 ![NuPIC today](images/nupic-core-extraction-step1.jpg)
 
-`nupic-core` will contain only C++ code with minimal dependencies. `nupic` will contain everything else currently within `nupic`.
+`nupic.core` will contain only C++ code with minimal dependencies. `nupic` will contain everything else currently within `nupic`.
+
+### Tasks:
+- Clean up existing build script [#583](https://github.com/numenta/nupic/issues/583)
+- Remove all python traces from nupic in preparation for nupic.core [#584](https://github.com/numenta/nupic/issues/584)
+- Create nupic.core repository in github [#585](https://github.com/numenta/nupic/issues/585)
+- Ensure all C++ tests pass within new core c-only project [#586](https://github.com/numenta/nupic/issues/586)
+- Remove C++ code from nupic repository and add nupic.core dependency [#587](https://github.com/numenta/nupic/issues/587)
+- Ensure nupic python tests pass after nupic.core dependency has been added [#588](https://github.com/numenta/nupic/issues/588)
+- Run nupic.core build and tests in Travis-CI [#589](https://github.com/numenta/nupic/issues/589)
+- Create a mechanism to update the nupic.core dependency from nupic with every push to nupic.core master [#590](https://github.com/numenta/nupic/issues/590)
+
+These issues have dependencies defined in the issue tracking system. It is clear there are two parallel paths that can be executed simultaneously:
+
+       #583
+         ^
+         |
+        / \
+       /   \
+      |     |
+      |     |
+    #585  #584
+      ^     ^
+      |     |
+      |     |
+    #587  #586
+      ^     ^
+      |     |
+      |     |
+    #588  #589
+      ^     ^
+      |     |
+      |     |
+       \   /
+        \ /
+         |
+       #590
 
 ## Step 2
 
