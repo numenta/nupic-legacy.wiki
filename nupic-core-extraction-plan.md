@@ -6,7 +6,7 @@
 
 ![NuPIC today](images/nupic-core-extraction-goal.jpg)
 
-## Step 1: Initial Split
+# Step 1: Initial Split
 
 Work for this step is scheduled for [Sprint 15](https://github.com/numenta/nupic/issues?direction=desc&milestone=9&state=open).
 
@@ -60,26 +60,34 @@ These issues have dependencies defined in the issue tracking system. It is clear
          |
        #590
 
-## Step 2
+# Step 2
+
+Work for this step has not been scheduled yet.
+
+### Summary of initiatives:
 
 Define, document, and publish official API for `nupic-core`. Once the API is official, the community can provide additional language bindings.
 
 ![NuPIC today](images/nupic-core-extraction-step2.jpg)
 
-## Step 3
+# Step 3
 
-Split `nupic` into two repositories:
-- `nupic-python`: contains only Python language bindings
-- `nupic-python-client`: contains OPF, encoders, etc. used by Grok
+Work for this step has not been scheduled yet.
 
-Update CI process to accommodate three repositories
-- Does a `nupic-core` change trigger builds for all repos synchronously?
-- How does the bindings repo include the core?
-- How does the python client include the bindings?
+### Summary of initiatives:
+
+1. Split `nupic` into two repositories:
+  - `nupic-python`: contains only Python language bindings
+  - `nupic-python-client`: contains OPF, encoders, etc. used by Grok
+
+1. Update CI process to accommodate three repositories
+  - Does a `nupic-core` change trigger builds for all repos synchronously?
+  - How does the bindings repo include the core?
+  - How does the python client include the bindings?
 
 ![NuPIC today](images/nupic-core-extraction-step3.jpg)
 
-## Step 4
+# Step 4
 
 Translate necessary components from `nupic-python-client` into `nupic-core`:
 - temporal pooler
