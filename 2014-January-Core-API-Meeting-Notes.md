@@ -53,7 +53,7 @@ Some things that currently exist in python code should eventually be translated 
 - python bindings are in `lang/py`
 - nupic-core needs its own set of tests
 
-See [NuPIC Core Extraction Plan](NuPIC-Core-Extraction-Plan) for details.
+See [NuPIC Core Extraction Plan](NuPIC.Core-Extraction-Plan) for details.
 
 ### `nupic-core` Extensibility
 
