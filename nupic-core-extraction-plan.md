@@ -8,7 +8,9 @@
 
 ## Step 1: Initial Split
 
-Summary of initiatives:
+Work for this step is scheduled for [Sprint 15](https://github.com/numenta/nupic/issues?direction=desc&milestone=9&state=open).
+
+### Summary of initiatives:
 
 1. Split `nupic` into two repositories
   - `nupic.core`
