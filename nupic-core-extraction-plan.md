@@ -30,10 +30,11 @@ Summary of initiatives:
 - Ensure nupic python tests pass after nupic.core dependency has been added [#588](https://github.com/numenta/nupic/issues/588)
 - Run nupic.core build and tests in Travis-CI [#589](https://github.com/numenta/nupic/issues/589)
 - Create a mechanism to update the nupic.core dependency from nupic with every push to nupic.core master [#590](https://github.com/numenta/nupic/issues/590)
+- Document the proposed directory structure for nupic.core and nupic [#591](https://github.com/numenta/nupic/issues/591)
 
 These issues have dependencies defined in the issue tracking system. It is clear there are two parallel paths that can be executed simultaneously:
 
-       #583
+       #583          #591
          ^
          |
         / \
