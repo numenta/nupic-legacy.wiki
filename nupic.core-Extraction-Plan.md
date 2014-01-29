@@ -2,9 +2,26 @@
 
 ![NuPIC today](images/nupic-core-extraction-today.jpg)
 
+- One repo: [`nupic`](https://github.com/numenta/nupic)
+- primary interface: python
+  - all examples are python
+  - all tutorials are python
+- underlying C++ interface that no one uses
+- C++ is compiled with SWIG with python bindings
+
 ## The Goal
 
 ![NuPIC today](images/nupic-core-extraction-goal.jpg)
+
+- `nupic.core` contains all C++
+  - all algorithms are implemented in C++
+  - complete API documentation
+  - tutorials for direct usage of C++ API with C++ client
+  - tutorial for creating language bindings
+- python binding and client created from `nupic` project python code
+  - community is responsible for creating bindings and clients in other environments
+- undecided whether language bindings and clients will be combined or in different repos
+- undecided naming scheme for bindings and clients, but we should provide guidance with python
 
 # Step 1: Initial Split
 
