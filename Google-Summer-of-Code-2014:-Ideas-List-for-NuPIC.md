@@ -1,4 +1,4 @@
-This is a list of ideas for projects students could attempt with NuPIC for [Google Summer of Codde 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
+This is a list of ideas for projects students could attempt with NuPIC for [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
 
 ### Idea #1
 
