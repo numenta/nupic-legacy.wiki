@@ -14,6 +14,27 @@ A repository on Github called `nupic.c++` that contains the basic client with in
 - C++
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-### Idea #2
+### Create a language binding for [`nupic.core`](https://github.com/numenta/nupic.core)
 
-Et cetera. 
+> TODO: Add description.
+
+#### Expected Outcome
+
+> TODO
+
+#### Knowledge Prerequisite
+
+> TODO
+
+### Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
+
+> TODO: Add description.
+
+#### Expected Outcome
+
+> TODO
+
+#### Knowledge Prerequisite
+
+> TODO
+
