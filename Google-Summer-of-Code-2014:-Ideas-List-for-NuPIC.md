@@ -38,16 +38,18 @@ A repository on Github called `nupic.c++` that contains the basic client with in
 
 > TODO
 
-### Implement the new temporal pooling as suggested by Jeff and apply the modified Nupic to action recognition in videos
+### Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified Nupic to action recognition in videos
 
-Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that, in my opinion, the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none has the support for temporal pooling. Nupic with temporal pooling support does have the potential to overcome those two challenges.
+Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none has the support for temporal pooling. Nupic with temporal pooling support does have the potential to overcome those two challenges.
 
 #### Expected Outcome
 
-If temporal pooling works, I expect Nupic will be able to achieve better results than the current state-of-the-art.
+If temporal pooling works, Nupic should be able to achieve better results than the current state-of-the-art.
 
 #### Knowledge Prerequisite
 
 - C++
 - Computer vision
 - Machine Learning
+- Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
+- Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
