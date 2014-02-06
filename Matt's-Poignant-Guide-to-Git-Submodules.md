@@ -33,27 +33,28 @@ Add a new remote to point to the upstream remote location.
 
 If you traverse back up to the parent repository and do `git status`, there should be no changes because you've only touched git configuration at this point.
 
-### Checkout a working branch on your fork and do good things
+### Checkout a working branch on your submodule fork and do good things
 
-You can't make any changes without a branch, but you can create a new branch from the detached HEAD state easily enough.
+You can't make any changes without a branch, but you can create a new branch from the detached HEAD state easily enough. From within the submodule:
 
     git checkout -b work-branch
 
-From within the submodule, do your work as you would normally. Make the changes you need to make and commit them in a local working branch.
+Do your work within the submodule as you would normally. Make the changes you need to make and commit them in a local working branch.
 
 You are changing the code in place, so all changes you make will be used by the parent project. 
 
 ### Checkout a working branch within the parent repo for simultaneous work
 
-While you are changing the submodule, you can also make changes to the parent project. When you switch branches within the parent project, the submodule will not change. So you need to create different branches within the submodule the correspond to different branch work you're going in the parent.
+While you are changing the submodule, you can also make changes to the parent project. When you switch branches within the parent project, the submodule will not change (it will always stay pointing to the same branch). So you need to create different branches within the submodule the correspond to different branches work you're going in the parent.
 
-### Always Commit changes to the submodule first
+### Always commit changes to the submodule first
 
 Once the submodule work is ready, you should push that code to a remote branch and create a PR normally. Once the PR is merged into the master branch, you can checkout `master` from within the submodule, which will contain your PR changes after the merge.
 
-Now go back to the parent module, and you should see that the submodule has been modified (because it is not at head of `master` instead of detached and pointing to the origin SHA when work began). This is fine, because you're ready to push your changes to the parent project as well as reference the new submodule SHA at tip of `master`. Simply add the submodule with your commit.
+Now go back to the parent module, and you should see that the submodule has been modified (because it is now at head of `master` instead of pointing to the origin SHA when work began). This is fine, because you're ready to push your changes to the parent project as well as reference the new submodule SHA at tip of `master`. Simply add the submodule with your commit.
 
     git add nta
-    git commit -m "Updating to use newest nupic.core"
+    git add your-other-changes
+    git commit -m "Updating to use newest nupic.core and associated local code changes"
 
 Then push this to the parent's remote branch and the build should run in Travis to confirm everything is working properly. 
