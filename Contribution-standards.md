@@ -9,7 +9,7 @@ You should always run the unit tests before making commits.  If modifying C++ co
 
 ## Lint
 
-Please use Pylint with the included configuration file in `$NUPIC/qa/shared_data/pylintrc`.  We do not currently have lint set up for the C++ code (feel free to add it!).
+Please use Pylint with the included configuration file in `$NUPIC/py/pylintrc`.  This will be picked up by Pylint when you run Pylint in `$NUPIC/py` or any subdirectory. We do not currently have lint set up for the C++ code (feel free to add it!).
 
 ## Git Hooks
 
