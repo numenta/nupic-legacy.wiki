@@ -31,7 +31,7 @@ From within the `nta` directory (which is the `nupic.core` submodule) update the
 
 Add a new remote to point to the upstream remote location.
 
-    git remote add upstream git@github.com:numenta/nupic.core.git
+    git remote add upstream https://github.com/numenta/nupic.git
 
 If you traverse back up to the parent repository and do `git status`, there should be no changes because you've only touched git configuration at this point.
 
