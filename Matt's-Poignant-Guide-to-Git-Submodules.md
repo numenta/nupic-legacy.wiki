@@ -1,5 +1,7 @@
 The `nupic` project is temporarily attached to `nupic.core` through a [git submodule](http://git-scm.com/docs/git-submodule). This makes changing code within these two repositories more complicated. This is a guide to doing it by editing the submodule in place within the parent repository.
 
+This workflow allows you to do all your work from within the submodule and keep it there still attached to the parent repository.
+
 ## Editing submodule in place
 
 ### Update the submodule
