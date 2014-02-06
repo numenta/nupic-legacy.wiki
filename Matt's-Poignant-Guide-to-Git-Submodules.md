@@ -22,7 +22,7 @@ And you'll see a redirection to the git config for this submodule within the par
 
 This means that you can create remotes, branches, etc. within the submodule and blow it all away by removing it entirely and re-initializing it without losing information about your branches and remotes.
 
-From within the `nta` directory (which is the `nupic.core` submodule, update the `origin` remote to point to your fork.
+From within the `nta` directory (which is the `nupic.core` submodule) update the `origin` remote to point to your fork.
 
     cd nta
     git remote set-url origin git@github.com:YOUR_USERNAME/nupic.core.git
