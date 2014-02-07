@@ -2,8 +2,6 @@ This is a list of ideas for projects students could attempt with NuPIC for [Goog
 
 ## C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
 
-#### Description
-
 Create a C++ client that uses the `nupic.core` API. The client should provide some usability enhancements for specific use-cases like streaming data from files and printing predictions to stdout or plotting them. This task does not require creating language bindings.
 
 #### Expected Outcome
@@ -48,13 +46,13 @@ An API for NuPIC in the target lanuage the addresses a specific use-case of NuPI
 - Use-case for the client
 - Understanding of the [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-## Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified Nupic to action recognition in videos
+## Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
 
-Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none has the support for temporal pooling. Nupic with temporal pooling support does have the potential to overcome those two challenges.
+Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none has the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
 
 #### Expected Outcome
 
-If temporal pooling works, Nupic should be able to achieve better results than the current state-of-the-art.
+If temporal pooling works, NuPIC should be able to achieve better results than the current state-of-the-art.
 
 #### Knowledge Prerequisite
 
@@ -63,3 +61,36 @@ If temporal pooling works, Nupic should be able to achieve better results than t
 - Machine Learning
 - Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
 - Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
+
+##NuPIC demo
+
+NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks really a good demo to show off its abilities.
+
+A good demo could focus on NuPIC's differences from other machine learning technologies such as adapting to streaming data. Or it could just be cool. Look at the past [hackathon projects](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html) for ideas.
+
+This is a fairly open ended project which can be adapted to the expertise of the student
+
+#### Expected Outcome
+
+One or more working demo applications to impress new users and help them understand what NuPIC can do.
+
+#### Knowledge Prerequisite
+
+- Knowledge of the strengths/features of NuPIC/CLA
+- Familiarity with the NuPIC code base, or willingness to become familiar
+
+##Tools for visualizing and understanding the algorithm behind NuPIC
+
+The algorithm underlying NuPIC (the Cortical Learning Algorithm) is powerful and has a lot of potential. However it is still in development and currently it is complex to understand; making it hard to both develop and use.
+
+This project would look to implement a faster way to get an understanding of the CLA. Such a thing could include visualizations, interactive control and ease of experimenting. Something along with the ideas of Bret Victor - http://worrydream.com/LadderOfAbstraction/
+
+#### Expected Outcome
+
+A set of tools or an environment for experimentation to help understand how the CLA behaves.
+
+#### Knowledge Prerequisite
+
+- A good knowledge and understanding of the current CLA ([CLA White Paper](http://numenta.org/cla-white-paper.html))
+- Familiarity with the NuPIC code base
+
