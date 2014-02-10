@@ -76,8 +76,9 @@
 ## Community of Data Nerds
 
 - [https://groups.google.com/forum/#!forum/get-theinfo](http://goo.gl/rRKynn)
- 
 HN - '[T]he best way to find data sets. They are a bunch of data hoarders who can help you'
+
+- http://opendata.stackexchange.com/ - StackExchange site to find data sets
  
 ## Dataset Articles / Presentation
  
