@@ -74,8 +74,8 @@
 - Factual - http://www.factual.com/ - Factual has constantly evolving data on thousands of topics
  
 ## Community of Data Nerds
- 
-- https://groups.google.com/forum/#!forum/get-theinfo
+
+- [https://groups.google.com/forum/#!forum/get-theinfo](http://goo.gl/rRKynn)
  
 HN - '[T]he best way to find data sets. They are a bunch of data hoarders who can help you'
  
