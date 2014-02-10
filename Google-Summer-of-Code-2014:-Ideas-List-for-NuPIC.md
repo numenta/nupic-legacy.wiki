@@ -30,15 +30,15 @@ A library in a programming language of your choice that gives access to the comp
 
 - `nupic.core` API
 - Experience with C++ language bindings (or a willingness to learn)
-- Working knowledge of target language
+- Working knowledge of the target language
 
 ## Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
 
-Once a lanuguage binding exists for a particular environment, client libraries can be created that use the binding. The client should use the language binding and provide its own API for a specific use-case or domain. One example of a current client is the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework) in python.
+Once a language binding exists for a particular environment, client libraries can be created that use the binding. The client should use the language binding and provide its own API for a specific use-case or domain. One example of a current client is the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework) in python.
 
 #### Expected Outcome
 
-An API for NuPIC in the target lanuage the addresses a specific use-case of NuPIC, or a specific domain in which NuPIC could be used (NLP or streaming data, for example).
+An API for NuPIC in the target language the addresses a specific use-case of NuPIC, or a specific domain in which NuPIC could be used (NLP or streaming data, for example).
 
 #### Knowledge Prerequisite
 
@@ -48,7 +48,7 @@ An API for NuPIC in the target lanuage the addresses a specific use-case of NuPI
 
 ## Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
 
-Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none has the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
+Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none have the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
 
 #### Expected Outcome
 
@@ -62,13 +62,13 @@ If temporal pooling works, NuPIC should be able to achieve better results than t
 - Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
 - Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
 
-##NuPIC demo
+## NuPIC demo
 
-NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks really a good demo to show off its abilities.
+NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks a really good demonstration application to show off its abilities.
 
 A good demo could focus on NuPIC's differences from other machine learning technologies such as adapting to streaming data. Or it could just be cool. Look at the past [hackathon projects](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html) for ideas.
 
-This is a fairly open ended project which can be adapted to the expertise of the student
+This is a fairly open ended project which can be adapted to the expertise of the student.
 
 #### Expected Outcome
 
@@ -79,11 +79,11 @@ One or more working demo applications to impress new users and help them underst
 - Knowledge of the strengths/features of NuPIC/CLA
 - Familiarity with the NuPIC code base, or willingness to become familiar
 
-##Tools for visualizing and understanding the algorithm behind NuPIC
+## Tools for visualizing and understanding the algorithm behind NuPIC
 
 The algorithm underlying NuPIC (the Cortical Learning Algorithm) is powerful and has a lot of potential. However it is still in development and currently it is complex to understand; making it hard to both develop and use.
 
-This project would look to implement a faster way to get an understanding of the CLA. Such a thing could include visualizations, interactive control and ease of experimenting. Something along with the ideas of Bret Victor - http://worrydream.com/LadderOfAbstraction/
+This project would look to implement a faster way to get an understanding of the CLA. Such a thing could include visualizations, interactive control and ease of experimenting. Something along with the ideas of Bret Victor - http://worrydream.com/LadderOfAbstraction/. There currently exists a tool called [Cerebro](https://github.com/numenta/nupic.cerebro) (here's a [video introduction](http://www.youtube.com/watch?v=WQWU1K5tE5o)) for some visualization, but it could be enhanced or replaced with a better tool.
 
 #### Expected Outcome
 
