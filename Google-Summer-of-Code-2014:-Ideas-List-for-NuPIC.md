@@ -98,7 +98,7 @@ A set of tools or an environment for experimentation to help understand how the 
 
 - General Background:
 Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
-Background Specific to the task:
+- Background Specific to the task:
 Nupic.core has a networking component written in C++. This is the management code that sets up a graph of components, then executes them. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers.
 
 - Goal:
