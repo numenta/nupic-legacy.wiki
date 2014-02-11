@@ -98,15 +98,16 @@ A set of tools or an environment for experimentation to help understand how the 
 
 - General Background:
 Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
+
 - Background Specific to the task:
-Nupic.core has a graph component manager written in C++. It manages execution of the components. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers.
+Nupic.core has a graph component manager written in C++. It manages execution of the components. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers and are setup at compile time.
 
 - Goal:
-  These bounded buffer links should be _implicit_ to the linking of components. Components should know what type of link they need (2D or 3D) at runtime. Secondly these components should be able to talk over the TCP/IP networks via sockets.
+  These bounded buffer links should be _implicit_ to the linking of components. At no point does one mention a link(edge). All one does is say the output of this component goes to the input of that component. Components should know what type of link they need (2D or 3D) at _runtime_. Secondly these components should be able to talk over TCP/IP networks via sockets.
 
 #### Expected Outcome
 
-The component network class is no longer part of `nupic.core` and no longer used. Components may talk to each other without explicitly mentioning the types of links, and will communicate via sockets. Link information is determined at runtime and is setup implicitly. 
+The graph component manager class is no longer part of `nupic.core` and is no longer used. Components may talk to each other without explicitly mentioning the types of links, and will communicate via sockets. Link information is determined at runtime and links are implicitly. 
 
 #### Knowledge Prerequisite
 - C++
