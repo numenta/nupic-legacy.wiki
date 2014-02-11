@@ -1,6 +1,6 @@
 This is a list of ideas for projects students could attempt with NuPIC for [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
 
-## C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
+# C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 Create a C++ client that uses the `nupic.core` API. The client should provide some usability enhancements for specific use-cases like streaming data from files and printing predictions to stdout or plotting them. This task does not require creating language bindings.
 
@@ -12,7 +12,7 @@ A repository on Github called `nupic.c++` that contains the basic client with in
 - C++
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-## Create a language binding for [`nupic.core`](https://github.com/numenta/nupic.core)
+# Create a language binding for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 As described in our [core extraction plan](https://github.com/numenta/nupic/wiki/NuPIC.Core-Extraction-Plan), `nupic.core` will support language bindings. This is an opportunity to create a language binding for NuPIC in your favorite development environment.
 
@@ -32,7 +32,7 @@ A library in a programming language of your choice that gives access to the comp
 - Experience with C++ language bindings (or a willingness to learn)
 - Working knowledge of the target language
 
-## Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
+# Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 Once a language binding exists for a particular environment, client libraries can be created that use the binding. The client should use the language binding and provide its own API for a specific use-case or domain. One example of a current client is the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework) in python.
 
@@ -46,7 +46,7 @@ An API for NuPIC in the target language the addresses a specific use-case of NuP
 - Use-case for the client
 - Understanding of the [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-## Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
+# Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
 
 Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none have the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
 
@@ -62,7 +62,7 @@ If temporal pooling works, NuPIC should be able to achieve better results than t
 - Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
 - Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
 
-## NuPIC demo
+# NuPIC demo
 
 NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks a really good demonstration application to show off its abilities.
 
@@ -79,7 +79,7 @@ One or more working demo applications to impress new users and help them underst
 - Knowledge of the strengths/features of NuPIC/CLA
 - Familiarity with the NuPIC code base, or willingness to become familiar
 
-## Tools for visualizing and understanding the algorithm behind NuPIC
+# Tools for visualizing and understanding the algorithm behind NuPIC
 
 The algorithm underlying NuPIC (the Cortical Learning Algorithm) is powerful and has a lot of potential. However it is still in development and currently it is complex to understand; making it hard to both develop and use.
 
