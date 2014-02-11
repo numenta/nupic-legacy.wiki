@@ -96,7 +96,7 @@ Before submitting a pull request with documentation changes, please be sure to r
 
 - [doxypy](http://code.foosel.org/doxypy)
   - must exist at `/usr/local/bin/doxypy.py`, which is where the Doxygen config expects it to exist.
-- [Doxygen](www.doxygen.org)
+- [Doxygen](http://www.doxygen.org)
 
 ### Usage
 
