@@ -94,3 +94,22 @@ A set of tools or an environment for experimentation to help understand how the 
 - A good knowledge and understanding of the current CLA ([CLA White Paper](http://numenta.org/cla-white-paper.html))
 - Familiarity with the NuPIC code base
 
+# Refactor [`nupic.core`](https://github.com/numenta/nupic.core) so that it behaves more like flow based programming components or Lego pieces that can be snapped together.
+
+- General Background:
+Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
+Background Specific to the task:
+Nupic.core has a networking component written in C++. This is the management code that sets up a graph of components, then executes them. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers.
+
+- Goal:
+  These bounded buffer links should be implicit to the linking of components. Components should know what type of link they need at runtime. Secondly these components should be able to talk over the TCP/IP networks via sockets.
+
+#### Expected Outcome
+
+The component network class is no longer part of `nupic.core` and no longer used. Components may talk to each other without explicitly mentioning the types of links, and will communicate via sockets. Link information is determined at runtime and is setup implicitly. 
+
+#### Knowledge Prerequisite
+- C++
+- Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
+
+
