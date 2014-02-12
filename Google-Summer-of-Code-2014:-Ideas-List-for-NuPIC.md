@@ -114,3 +114,18 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
 
+# Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
+
+- General Background:
+nupic-setup.chef is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for Nupic development.
+
+- Background Specific to the task:
+Basic Chef knowledge, and basic administrative experience with a RedHat based Linux and at least one other Linux flavor (Ubuntu/Debian/Mint and/or Gentoo). Preferably, OS X experience as well.
+
+#### Expected Outcome
+
+An updated nupic-setup.chef cookbook that can be used with chef solo to install Nupic's prerequisites on CentOS, Amazon Linux, and at least one other Linux flavor. 
+
+#### Knowledge Prerequisite
+- Basic Chef
+- Basic system administration skills
