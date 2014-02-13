@@ -129,3 +129,18 @@ An updated nupic-setup.chef cookbook that can be used with chef solo to install 
 #### Knowledge Prerequisite
 - Basic Chef
 - Basic system administration skills
+
+# Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to include live machine tests
+- General Background:
+nupic-setup.chef is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for Nupic development. There are currently no tests to ensure that a machine is still compliant with Nupic's pre-requisites. [Agamotto](https://github.com/GrokSolutions/agamotto) is a Python module that makes it easier to test running systems. We would like to add a test suite that can be installed by nupic-setup.chef so that when users have problems with their Nupic machines they can run the test suite and get a preliminary health check before emailing the list for help.
+
+- Background Specific to the task:
+Basic Python programming skills and basic Chef knowledge.
+
+#### Expected Outcome
+
+A set of [Agamotto](https://github.com/GrokSolutions/agamotto) tests to run on a machine to confirm it is still providing all the prerequisites needed by Nupic.
+#### Knowledge Prerequisite
+- Basic Chef
+- Basic Python
+- Basic system administration skills
