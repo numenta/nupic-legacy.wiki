@@ -1,6 +1,6 @@
 This is a list of ideas for projects students could attempt with NuPIC for [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
 
-For more information about NuPIC and what it's about see [numenta.org](numenta.org).
+For more information about NuPIC and what it's about see [numenta.org](http://numenta.org).
 
 # C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
 
