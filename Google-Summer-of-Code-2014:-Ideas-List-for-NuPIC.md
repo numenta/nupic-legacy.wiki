@@ -146,3 +146,20 @@ A set of [Agamotto](https://github.com/GrokSolutions/agamotto) tests to run on a
 - Basic Chef
 - Basic Python
 - Basic system administration skills
+
+# Implement performance benchmarks for NuPIC
+- General Background:
+We would like to add a set of Python scripts that characterize the speed and scalability of NuPIC and the algorithms under various situations.   Ideally we would also implement C++ benchmarks.
+
+- Background Specific to the task:
+Basic Python skills
+Basic C++ programming skills for C++ benchmarks.
+
+#### Expected Outcome
+
+A set of platform independent Python scripts that run all the benchmarks and output a performance report.  (Optional) C++ code that runs C++ specific benchmarks and outputs a performance report.
+
+#### Knowledge Prerequisite
+- Python skills
+- Basic familiarity with the CLA algorithms will be helpful but not required.
+- C++ skills required for implementing C++ benchmarks.
