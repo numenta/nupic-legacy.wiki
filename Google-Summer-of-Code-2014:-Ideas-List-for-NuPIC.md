@@ -1,5 +1,7 @@
 This is a list of ideas for projects students could attempt with NuPIC for [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014).
 
+For more information about NuPIC and what it's about see [numenta.org](numenta.org).
+
 # C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 Create a C++ client that uses the `nupic.core` API. The client should provide some usability enhancements for specific use-cases like streaming data from files and printing predictions to stdout or plotting them. This task does not require creating language bindings.
