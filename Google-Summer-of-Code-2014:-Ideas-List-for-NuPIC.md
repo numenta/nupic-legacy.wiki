@@ -81,7 +81,7 @@ One or more working demo applications to impress new users and help them underst
 - Knowledge of the strengths/features of NuPIC/CLA
 - Familiarity with the NuPIC code base, or willingness to become familiar
 
-# 6. Tools for visualizing and understanding the algorithm behind NuPIC
+# 6. Create tools for visualizing and understanding the algorithm behind NuPIC
 
 The algorithm underlying NuPIC (the Cortical Learning Algorithm) is powerful and has a lot of potential. However it is still in development and currently it is complex to understand; making it hard to both develop and use.
 
