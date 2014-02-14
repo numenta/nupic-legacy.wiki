@@ -163,3 +163,25 @@ A set of platform independent Python scripts that run all the benchmarks and out
 - Python skills
 - Basic familiarity with the CLA algorithms will be helpful but not required.
 - C++ skills required for implementing C++ benchmarks.
+
+# Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
+
+The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
+
+Example ML algorithms to compare could be: SVMs, (recurrent)NN, echo-state NN, LTST-mem (long-term short-term memory), HMMs, Rule-based- forests of classification trees, anomaly detection, ...
+
+Interesting datasets could be: the "Iris dataset" (classification, 100 features), sequence mining datasets, "shopping cart" analyzis data, signal predictions (medical, financial,..); possible with more work even extending NuPIC to domains it does not cover yet (vision data)-> digit recognition,...
+
+#### Expected Outcome
+
+Repository with code that allows to run NuPIC and the other ML algorithms (can use existing libraries) on chosen datasets. 
+
+Time needs to be taken to select appropriate ML algo for given datasets, tune both CLA and other ML algorithm for "best" results on given domain, and evaulate the results. 
+
+Summary of the experiments in a form of a wiki page or a paper (pdf). 
+
+#### Knowledge Prerequisite
+
+- good knowledge of Artificial Intelligence/Machine Learning to be able to choose appropriate datasets, and best algorithms, tune them and interpret results
+- basic programming needed to implement the experiments
+- (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
