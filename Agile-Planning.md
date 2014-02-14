@@ -42,3 +42,4 @@ This meeting is for planning the upcoming sprint.
 1. Open PR review
 1. Close current sprint
 1. Plan tasks for upcoming sprint
+1. Retrospective
