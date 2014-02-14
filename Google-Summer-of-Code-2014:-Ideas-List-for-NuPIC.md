@@ -193,18 +193,18 @@ Provide performance of running the hierarchical CLA.
 - medium Python (to write tests and examples)
 - knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-# Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
+# 13. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
 
 This is more of a research idea. As HTM/CLA is a very strongly nature-human neocortex inspired model, it would be interesting to evaluate (theoretically and on practical real data) its capability to communicate with real (human, wet, biological) neural networks. This could be very interesting for medical/"cyborg" research. 
 
 #### Expected Outcome
 
-- provide capability to operate between two different neur. networks models (CLA-spiking NNS) - an encoder (?)
-- model the communication between CLA and "biologically complex, accurate NNs" (SNNs, other advanced architectures, proj. BlueBrain) artificial NN models
+- provide capability to operate between two different neural networks models (CLA-spiking NNS) - an encoder (?)
+- model the communication between CLA and "biologically complex, accurate NNs" (SNNs, other advanced architectures, project BlueBrain) artificial NN models
 - model ability of CLA to process biologically obtained (from a neural field brain probe) data
 - write a paper about the research
 
-#### Knowledge Prerequisities
+#### Knowledge Prerequisites
 
 - strong background in AI and biology
 - good knowledge of HTM/CLA theory
