@@ -185,3 +185,20 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 - good knowledge of Artificial Intelligence/Machine Learning to be able to choose appropriate datasets, and best algorithms, tune them and interpret results
 - basic programming needed to implement the experiments
 - (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
+
+
+
+# Implement, document and evaluate hierarchical CLAs in NuPIC
+
+Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
+
+#### Expected Outcome
+
+Submit (and have it reviewed and accepted) PRs to NuPIC that implement support for forming hierarchies of CLAs (some older code already present in NuPIC), provide documentation and examples of hierarchical CLAs. 
+Provide performance of running the hierarchical CLA. 
+
+#### Knowledge Prerequisities
+
+- good C++ programming (to review and optionaly finalize code for hierarchies)
+- medium Python (to write tests and examples)
+- knowledge of the HTM/CLA theory (Whitepaper)
