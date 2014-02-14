@@ -2,7 +2,7 @@ This is a list of ideas for projects students could attempt with NuPIC for [Goog
 
 For more information about NuPIC and what it's about see [numenta.org](http://numenta.org).
 
-# C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
+# 1. C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 Create a C++ client that uses the `nupic.core` API. The client should provide some usability enhancements for specific use-cases like streaming data from files and printing predictions to stdout or plotting them. This task does not require creating language bindings.
 
@@ -14,7 +14,7 @@ A repository on Github called `nupic.c++` that contains the basic client with in
 - C++
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-# Create a language binding for [`nupic.core`](https://github.com/numenta/nupic.core)
+# 2. Create a language binding for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 As described in our [core extraction plan](https://github.com/numenta/nupic/wiki/NuPIC.Core-Extraction-Plan), `nupic.core` will support language bindings. This is an opportunity to create a language binding for NuPIC in your favorite development environment.
 
@@ -34,7 +34,7 @@ A library in a programming language of your choice that gives access to the comp
 - Experience with C++ language bindings (or a willingness to learn)
 - Working knowledge of the target language
 
-# Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
+# 3. Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 Once a language binding exists for a particular environment, client libraries can be created that use the binding. The client should use the language binding and provide its own API for a specific use-case or domain. One example of a current client is the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework) in python.
 
@@ -48,7 +48,7 @@ An API for NuPIC in the target language the addresses a specific use-case of NuP
 - Use-case for the client
 - Understanding of the [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-# Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
+# 4. Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
 
 Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none have the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
 
@@ -64,7 +64,7 @@ If temporal pooling works, NuPIC should be able to achieve better results than t
 - Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
 - Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
 
-# NuPIC demo
+# 5. Create a compelling NuPIC demo
 
 NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks a really good demonstration application to show off its abilities.
 
@@ -81,7 +81,7 @@ One or more working demo applications to impress new users and help them underst
 - Knowledge of the strengths/features of NuPIC/CLA
 - Familiarity with the NuPIC code base, or willingness to become familiar
 
-# Tools for visualizing and understanding the algorithm behind NuPIC
+# 6. Tools for visualizing and understanding the algorithm behind NuPIC
 
 The algorithm underlying NuPIC (the Cortical Learning Algorithm) is powerful and has a lot of potential. However it is still in development and currently it is complex to understand; making it hard to both develop and use.
 
@@ -96,7 +96,9 @@ A set of tools or an environment for experimentation to help understand how the 
 - A good knowledge and understanding of the current CLA ([CLA White Paper](http://numenta.org/cla-white-paper.html))
 - Familiarity with the NuPIC code base
 
-# Refactor [`nupic.core`](https://github.com/numenta/nupic.core) so that it behaves more like flow based programming components or Lego pieces that can be snapped together.
+# 7. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
+
+So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
 
 - General Background:
 Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
@@ -116,7 +118,7 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
 
-# Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
+# 8. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
 
 - General Background:
 nupic-setup.chef is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for Nupic development.
@@ -132,7 +134,7 @@ An updated nupic-setup.chef cookbook that can be used with chef solo to install 
 - Basic Chef
 - Basic system administration skills
 
-# Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to include live machine tests
+# 9. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to include live machine tests
 - General Background:
 nupic-setup.chef is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for Nupic development. There are currently no tests to ensure that a machine is still compliant with Nupic's pre-requisites. [Agamotto](https://github.com/GrokSolutions/agamotto) is a Python module that makes it easier to test running systems. We would like to add a test suite that can be installed by nupic-setup.chef so that when users have problems with their Nupic machines they can run the test suite and get a preliminary health check before emailing the list for help.
 
@@ -147,7 +149,7 @@ A set of [Agamotto](https://github.com/GrokSolutions/agamotto) tests to run on a
 - Basic Python
 - Basic system administration skills
 
-# Implement performance benchmarks for NuPIC
+# 10. Implement performance benchmarks for NuPIC
 - General Background:
 We would like to add a set of Python scripts that characterize the speed and scalability of NuPIC and the algorithms under various situations.   Ideally we would also implement C++ benchmarks.
 
@@ -164,7 +166,7 @@ A set of platform independent Python scripts that run all the benchmarks and out
 - Basic familiarity with the CLA algorithms will be helpful but not required.
 - C++ skills required for implementing C++ benchmarks.
 
-# Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
+# 11. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
 
 The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
 
@@ -186,9 +188,7 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 - basic programming needed to implement the experiments
 - (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
 
-
-
-# Implement, document and evaluate hierarchical CLAs in NuPIC
+# 12. Implement, document and evaluate hierarchical CLAs in NuPIC
 
 Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
 
