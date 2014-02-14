@@ -1,3 +1,5 @@
+* * *
+
 ## NuPIC Today
 
 ![NuPIC today](images/nupic-core-extraction-today.jpg)
