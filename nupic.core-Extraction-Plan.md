@@ -25,7 +25,13 @@
 
 # Step 1: Initial Split
 
-Work for this step is scheduled for [Sprint 15](https://github.com/numenta/nupic/issues?direction=desc&milestone=9&state=open).
+Work for this step is scheduled for:
+- Sprint 15:
+  - [nupic work](https://github.com/numenta/nupic/issues?direction=desc&milestone=9&state=open)
+  - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=1&page=1&state=open)
+- Sprint 16:
+  - [nupic work](https://github.com/numenta/nupic/issues?milestone=10&state=open)
+  - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=2&state=open)
 
 ### Summary of initiatives:
 
