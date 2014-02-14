@@ -41,6 +41,8 @@ Work for this step is scheduled for:
 2. ~~Update `nupic` build process to accommodate these changes~~
   - ~~checkout and build `nupic.core` as a dependency~~
   - ~~decide what a passing build means by these new standards~~
+3. Establish an independent `nupic.core` build process
+  - have `nupic` start using the `nupic.core` build instead of building it itself
 
 ![NuPIC today](images/nupic-core-extraction-step1.jpg)
 
@@ -64,6 +66,7 @@ Work for this step is scheduled for:
 - Implement new directory structures
   - for nupic [nupic #624](https://github.com/numenta/nupic/issues/624)
   - for nupic.core [nupic.core #15](https://github.com/numenta/nupic.core/issues/15)
+- Switch `nupic` to use the `nupic.core` build system [nupic #625](https://github.com/numenta/nupic/issues/625)
 
 # Step 2
 
