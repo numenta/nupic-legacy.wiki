@@ -100,14 +100,10 @@ A set of tools or an environment for experimentation to help understand how the 
 
 So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
 
-- General Background:
-Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
-
-- Background Specific to the task:
+- **General Background**: Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
+- **Background Specific to the task**:
 Nupic.core has a graph component manager written in C++. It manages execution of the components. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers and are setup at compile time.
-
-- Goal:
-  These bounded buffer links should be _implicit_ to the linking of components. At no point does one mention a link(edge). All one does is say the output of this component goes to the input of that component. Components should know what type of link they need (2D or 3D) at _runtime_. Secondly these components should be able to talk over TCP/IP networks via sockets.
+- **Goal**: These bounded buffer links should be _implicit_ to the linking of components. At no point does one mention a link(edge). All one does is say the output of this component goes to the input of that component. Components should know what type of link they need (2D or 3D) at _runtime_. Secondly these components should be able to talk over TCP/IP networks via sockets.
 
 #### Expected Outcome
 
@@ -117,14 +113,11 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 - C++
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-
 # 8. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
 
-- General Background:
-nupic-setup.chef is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for Nupic development.
+- **General Background**: [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for NuPIC development.
 
-- Background Specific to the task:
-Basic Chef knowledge, and basic administrative experience with a RedHat based Linux and at least one other Linux flavor (Ubuntu/Debian/Mint and/or Gentoo). Preferably, OS X experience as well.
+- **Background Specific to the task**: Basic Chef knowledge, and basic administrative experience with a RedHat based Linux and at least one other Linux flavor (Ubuntu/Debian/Mint and/or Gentoo). Preferably, OS X experience as well.
 
 #### Expected Outcome
 
@@ -135,25 +128,22 @@ An updated nupic-setup.chef cookbook that can be used with chef solo to install 
 - Basic system administration skills
 
 # 9. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to include live machine tests
-- General Background:
-nupic-setup.chef is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for Nupic development. There are currently no tests to ensure that a machine is still compliant with Nupic's pre-requisites. [Agamotto](https://github.com/GrokSolutions/agamotto) is a Python module that makes it easier to test running systems. We would like to add a test suite that can be installed by nupic-setup.chef so that when users have problems with their Nupic machines they can run the test suite and get a preliminary health check before emailing the list for help.
+- **General Background**: [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for NuPIC development. There are currently no tests to ensure that a machine is still compliant with NuPIC's pre-requisites. [Agamotto](https://github.com/GrokSolutions/agamotto) is a Python module that makes it easier to test running systems. We would like to add a test suite that can be installed by nupic-setup.chef so that when users have problems with their NuPIC machines they can run the test suite and get a preliminary health check before emailing the list for help.
 
-- Background Specific to the task:
-Basic Python programming skills and basic Chef knowledge.
+- **Background Specific to the task**: Basic Python programming skills and basic Chef knowledge.
 
 #### Expected Outcome
 
 A set of [Agamotto](https://github.com/GrokSolutions/agamotto) tests to run on a machine to confirm it is still providing all the prerequisites needed by Nupic.
+
 #### Knowledge Prerequisite
 - Basic Chef
 - Basic Python
 - Basic system administration skills
 
 # 10. Implement performance benchmarks for NuPIC
-- General Background:
-We would like to add a set of Python scripts that characterize the speed and scalability of NuPIC and the algorithms under various situations.   Ideally we would also implement C++ benchmarks.
-
-- Background Specific to the task:
+- **General Background**: We would like to add a set of Python scripts that characterize the speed and scalability of NuPIC and the algorithms under various situations.   Ideally we would also implement C++ benchmarks.
+- **Background Specific to the task**:
 Basic Python skills
 Basic C++ programming skills for C++ benchmarks.
 
@@ -172,13 +162,13 @@ The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuP
 
 Example ML algorithms to compare could be: SVMs, (recurrent)NN, echo-state NN, LTST-mem (long-term short-term memory), HMMs, Rule-based- forests of classification trees, anomaly detection, ...
 
-Interesting datasets could be: the "Iris dataset" (classification, 100 features), sequence mining datasets, "shopping cart" analyzis data, signal predictions (medical, financial,..); possible with more work even extending NuPIC to domains it does not cover yet (vision data)-> digit recognition,...
+Interesting datasets could be: the "Iris dataset" (classification, 100 features), sequence mining datasets, "shopping cart" analysis data, signal predictions (medical, financial,..); possible with more work even extending NuPIC to domains it does not cover yet (vision data)-> digit recognition,...
 
 #### Expected Outcome
 
 Repository with code that allows to run NuPIC and the other ML algorithms (can use existing libraries) on chosen datasets. 
 
-Time needs to be taken to select appropriate ML algo for given datasets, tune both CLA and other ML algorithm for "best" results on given domain, and evaulate the results. 
+Time needs to be taken to select appropriate ML algorithm for given datasets, tune both CLA and other ML algorithm for "best" results on given domain, and evaluate the results. 
 
 Summary of the experiments in a form of a wiki page or a paper (pdf). 
 
@@ -197,8 +187,8 @@ Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the sta
 Submit (and have it reviewed and accepted) PRs to NuPIC that implement support for forming hierarchies of CLAs (some older code already present in NuPIC), provide documentation and examples of hierarchical CLAs. 
 Provide performance of running the hierarchical CLA. 
 
-#### Knowledge Prerequisities
+#### Knowledge Prerequisites
 
-- good C++ programming (to review and optionaly finalize code for hierarchies)
+- good C++ programming (to review and optionally finalize code for hierarchies)
 - medium Python (to write tests and examples)
-- knowledge of the HTM/CLA theory (Whitepaper)
+- knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
