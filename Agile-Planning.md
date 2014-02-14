@@ -7,17 +7,19 @@
 ## Key Concepts
 
 1. Two week sprints
-1. ~~Daily Scrum~~
+1. Daily Scrum Email
 1. Sprint Planning Meetings
 1. Weekly PR merges (Thursday)
 
-## Daily Scrum
+## Daily Scrum Email
 
-> We currently don't have a daily scrum established for the open source community. This is something to aspire to in the future, once we grow a bit.
+We do scrums via email to the [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list. It contains:
 
-The daily scrum is a short progress review for sprint participants. Each person should explain briefly what they accomplished during the previous working day, and what they plan on working on today. If they are blocked from completing any tasks for any reason, he/she should explain the problem and allow the rest of the team to decide if anyone is in a position to unblock them.
+- What I accomplished yesterday
+- What I'm planning to work on today
+- What is currently blocking me from getting things done (blockers)
 
-We will also review the current build status and any new PRs that have been created within the past day.
+If you are blocked from completing any tasks for any reason, please explain the problem and allow the rest of the team to decide if anyone is in a position to unblock them. If no one has sent a daily scrum email to the list, just post a new message entitled "Daily Scrum - <date>" and others can respond to that email with their scrum tasks.
 
 ### Agenda
 
@@ -35,5 +37,8 @@ This meeting is for planning the upcoming sprint.
 ### Agenda
 
 1. Previous sprint review
-1. Backlog review
+  - review closed tickets
+  - move open issues into next sprint or backlog
 1. Open PR review
+1. Close current sprint
+1. Plan tasks for upcoming sprint
