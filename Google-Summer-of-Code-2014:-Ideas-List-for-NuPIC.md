@@ -66,6 +66,8 @@ If temporal pooling works, NuPIC should be able to achieve better results than t
 - Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
 - Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
 
+**Mentor**: Chetan Surpur
+
 # 5. Create a compelling NuPIC demo
 
 NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks a really good demonstration application to show off its abilities.
