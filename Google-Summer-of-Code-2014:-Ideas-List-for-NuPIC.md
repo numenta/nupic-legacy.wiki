@@ -48,6 +48,8 @@ An API for NuPIC in the target language the addresses a specific use-case of NuP
 - Use-case for the client
 - Understanding of the [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
+**Mentor**: Matt Taylor
+
 # 4. Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
 
 Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none have the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
@@ -80,6 +82,8 @@ One or more working demo applications to impress new users and help them underst
 
 - Knowledge of the strengths/features of NuPIC/CLA
 - Familiarity with the NuPIC code base, or willingness to become familiar
+
+**Mentor**: Matt Taylor
 
 # 6. Create tools for visualizing and understanding the algorithm behind NuPIC
 
@@ -140,6 +144,8 @@ A set of [Agamotto](https://github.com/GrokSolutions/agamotto) tests to run on a
 - Basic Chef
 - Basic Python
 - Basic system administration skills
+
+**Mentor**: Joe Block
 
 # 10. Implement performance benchmarks for NuPIC
 - **General Background**: We would like to add a set of Python scripts that characterize the speed and scalability of NuPIC and the algorithms under various situations.   Ideally we would also implement C++ benchmarks.
@@ -210,4 +216,3 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 - good knowledge of HTM/CLA theory
 - (medium) programming needed to conduct the experiments
 - proactive attitude (to obtain the data, etc)
-
