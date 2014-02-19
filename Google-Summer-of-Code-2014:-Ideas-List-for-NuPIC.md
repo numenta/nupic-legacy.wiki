@@ -164,6 +164,8 @@ A set of platform independent Python scripts that run all the benchmarks and out
 - Basic familiarity with the CLA algorithms will be helpful but not required.
 - C++ skills required for implementing C++ benchmarks.
 
+**Mentor**: Subutai Ahmad
+
 # 11. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
 
 The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
