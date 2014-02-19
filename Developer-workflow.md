@@ -2,13 +2,11 @@ This tutorial explains Numenta's developer workflow for making and submitting co
 
 ## Branch Information
 
-Development occurs on branches. If you are contributing to the project, you should fork the repository and create a "feature branch" for your work. Once you have it complete, create a pull request against the `master` branch.
+We have only one branch: `master`. Development occurs on developer branches. If you are contributing to the project, you should fork the repository and create a "feature branch" for your work. Once you have it complete, create a pull request against the `master` branch.
 
   * `master`: (Read-only) Do not commit directly into this branch. **All code in this branch has built and fully passed all unit tests and should be stable.**
 
-  * `gh-pages`: The [Github Pages](http://pages.github.com) branch, which builds <http://numenta.org>.
-
-All other branches are considered simply feature branches. It is preferred that all feature branches exist within forked repositories, not within the NuPIC repo itself. Only committers with push access may create branches on the NuPIC repository, so the normal flow for outside contributions involves a feature branch on a local fork.
+All other branches are considered simply feature branches, which exist within forked repositories, not within the NuPIC repo itself. Only committers with push access may create branches on the NuPIC repository, so the normal flow for outside contributions involves a feature branch on a local fork.
 
 > We don't currently deal with release branches. These will potentially be added in the future as this project matures.
 
