@@ -119,6 +119,8 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 - C++
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
+**Mentor**: Stewart Mackenzie
+
 # 8. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
 
 - **General Background**: [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for NuPIC development.
