@@ -102,26 +102,7 @@ A set of tools or an environment for experimentation to help understand how the 
 - A good knowledge and understanding of the current CLA ([CLA White Paper](http://numenta.org/cla-white-paper.html))
 - Familiarity with the NuPIC code base
 
-# 7. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
-
-So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
-
-- **General Background**: Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
-- **Background Specific to the task**:
-Nupic.core has a graph component manager written in C++. It manages execution of the components. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers and are setup at compile time.
-- **Goal**: These bounded buffer links should be _implicit_ to the linking of components. At no point does one mention a link(edge). All one does is say the output of this component goes to the input of that component. Components should know what type of link they need (2D or 3D) at _runtime_. Secondly these components should be able to talk over TCP/IP networks via sockets.
-
-#### Expected Outcome
-
-The graph component manager class is no longer part of `nupic.core` and is no longer used. Components may talk to each other without explicitly mentioning the types of links, and will communicate via sockets. Link information is determined at runtime and links are implicitly. 
-
-#### Knowledge Prerequisite
-- C++
-- Read [CLA White Paper](http://numenta.org/cla-white-paper.html)
-
-**Mentor**: Stewart Mackenzie
-
-# 8. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
+# 7. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to support non-CentOS systems
 
 - **General Background**: [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for NuPIC development.
 
@@ -137,7 +118,7 @@ An updated nupic-setup.chef cookbook that can be used with chef solo to install 
 
 **Mentor**: Joe Block
 
-# 9. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to include live machine tests
+# 8. Update the [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) repo to include live machine tests
 - **General Background**: [nupic-setup.chef](https://github.com/numenta/nupic-setup.chef) is a Chef cookbook that updates CentOS 6.* or Amazon Linux machines to have all the pre-requisites for NuPIC development. There are currently no tests to ensure that a machine is still compliant with NuPIC's pre-requisites. [Agamotto](https://github.com/GrokSolutions/agamotto) is a Python module that makes it easier to test running systems. We would like to add a test suite that can be installed by nupic-setup.chef so that when users have problems with their NuPIC machines they can run the test suite and get a preliminary health check before emailing the list for help.
 
 - **Background Specific to the task**: Basic Python programming skills and basic Chef knowledge.
@@ -153,7 +134,7 @@ A set of [Agamotto](https://github.com/GrokSolutions/agamotto) tests to run on a
 
 **Mentor**: Joe Block
 
-# 10. Implement performance benchmarks for NuPIC
+# 9. Implement performance benchmarks for NuPIC
 - **General Background**: We would like to add a set of Python scripts that characterize the speed and scalability of NuPIC and the algorithms under various situations.   Ideally we would also implement C++ benchmarks.
 - **Background Specific to the task**:
 Basic Python skills
@@ -170,7 +151,7 @@ A set of platform independent Python scripts that run all the benchmarks and out
 
 **Mentor**: Subutai Ahmad
 
-# 11. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
+# 10. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
 
 The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
 
@@ -192,7 +173,7 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 - basic programming needed to implement the experiments
 - (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
 
-# 12. Implement, document and evaluate hierarchical CLAs in NuPIC
+# 11. Implement, document and evaluate hierarchical CLAs in NuPIC
 
 Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
 
@@ -207,7 +188,7 @@ Provide performance of running the hierarchical CLA.
 - medium Python (to write tests and examples)
 - knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-# 13. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
+# 12. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
 
 This is more of a research idea. As HTM/CLA is a very strongly nature-human neocortex inspired model, it would be interesting to evaluate (theoretically and on practical real data) its capability to communicate with real (human, wet, biological) neural networks. This could be very interesting for medical/"cyborg" research. 
 
