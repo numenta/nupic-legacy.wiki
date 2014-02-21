@@ -188,7 +188,7 @@ Provide performance of running the hierarchical CLA.
 - medium Python (to write tests and examples)
 - knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
-**Mentor:** Marek Otahal (@breznak)
+**Mentor:** Marek Otahal (~breznak)
 
 # 12. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
 
