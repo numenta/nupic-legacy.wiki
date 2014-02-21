@@ -24,6 +24,7 @@ Some interesting target languages are:
 - .net
 - ruby
 - ROS
+- Matlab
 
 #### Expected Outcome
 
