@@ -211,3 +211,24 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 - good knowledge of HTM/CLA theory
 - (medium) programming needed to conduct the experiments
 - proactive attitude (to obtain the data, etc)
+
+
+# 13. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
+
+So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
+
+- **General Background**: Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
+- **Background Specific to the task**:
+Nupic.core has a graph component manager written in C++. It manages execution of the components. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers and are setup at compile time.
+- **Goal**: These bounded buffer links should be _implicit_ to the linking of components. At no point does one mention a link(edge). All one does is say the output of this component goes to the input of that component. Components should know what type of link they need (2D or 3D) at _runtime_. Secondly these components should be able to talk over TCP/IP networks via sockets (preferably use ROS for that).
+
+#### Expected Outcome
+
+The graph component manager class is no longer part of `nupic.core` and is no longer used. Components may talk to each other without explicitly mentioning the types of links, and will communicate via sockets/ROS. Link information is determined at runtime. The components can be used separatedly, with a mix of "other components" and for all sorts for connections. 
+
+#### Knowledge Prerequisite
+- C++
+- (ROS)
+- Read [CLA White Paper](http://numenta.org/cla-white-paper.html) 
+
+**Mentor:** Marek Otahal (~breznak)
