@@ -23,6 +23,7 @@ Some interesting target languages are:
 - javascript
 - .net
 - ruby
+- ROS
 
 #### Expected Outcome
 
@@ -33,6 +34,8 @@ A library in a programming language of your choice that gives access to the comp
 - `nupic.core` API
 - Experience with C++ language bindings (or a willingness to learn)
 - Working knowledge of the target language
+
+**Mentor:** Marek Otahal (~breznak)
 
 # 3. Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
 
