@@ -10,7 +10,7 @@ As of March 2012, Numenta software requires Python 2.6.7.
 
 ## Pylint
 
-The NuPIC installation should put `pylint` on your path and you should create a symbolic link at `~/.pylintrc` that points to `$NUPIC/qa/shared_data/pylintrc`.  The pylint command enforces many of the style guidelines from this document and PEP8.
+The NuPIC installation should put `pylint` on your path and you should create a symbolic link at `~/.pylintrc` that points to `$NUPIC/py/pylintrc`.  The pylint command enforces many of the style guidelines from this document and PEP8.
 
 # File Layout
 
