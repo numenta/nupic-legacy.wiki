@@ -177,6 +177,8 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 - basic programming needed to implement the experiments
 - (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
 
+**Mentor:** from dept. Cybernetics, CTU
+
 # 11. Implement, document and evaluate hierarchical CLAs in NuPIC
 
 Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
@@ -211,6 +213,8 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 - good knowledge of HTM/CLA theory
 - (medium) programming needed to conduct the experiments
 - proactive attitude (to obtain the data, etc)
+
+**Mentor:** from dept. Cybernetics, CTU
 
 
 # 13. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
