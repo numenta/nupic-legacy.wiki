@@ -9,11 +9,21 @@ There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-o
 1. Download and install [Virtual Box](https://www.virtualbox.org/). 4.3.0 is known to work with Vagrant 1.3.5 on OS X 10.9 Mavericks as of 2013-10-23.
 1. Download and install [Vagrant](http://vagrantup.com) one of the following ways (on your host OS):
     - download and install from the [Vagrant website](http://downloads.vagrantup.com/tags/v1.3.5)
-    - if you run Vagrant in Windows, you can run vagrant via MINGW32 or Cygwin. Ignore the .bat file and run the regular vagrant script if you are using Windows
+    - if you run Vagrant in Windows, you can run vagrant via MINGW32 or Cygwin. Alternately, there's a .bat file that works directly from Windows, but you'll want to be careful when handling line endings if checking out NuPIC from Windows and then running it from the VM
     - Do not `sudo gem install vagrant` on *nix or Mac OS X: the rubygems repositories have an old version of vagrant which can't deal with the `nupic` box file, so you'll do best to download the binary from the above link.
-    
 1. Make a directory to run Vagrant and cd into that directory
-    - By default, this directory will be mounting in the VM as /vagrant and the .bashrc in the VM is set up to use /vagrant as the NuPIC repo location.  Both of these can be modified but the easiest setup is to `vagrant init` from the NuPIC repo.
+    - The default .bashrc configuration assumes that the NuPIC repo is located on the VM at "/vagrant". By default, your host machine's Vagrant directory will be shared to the VM as "/vagrant". So it's most convenient if you use a NuPIC repo as your Vagrant directory. (but these paths can be modified if you want)
+      - If you're on Unix, simply run: `git clone https://github.com/numenta/nupic.git`
+      - If you're on Windows, you need to avoid git's auto-conversion to DOSfiles, since you'll be running these files inside of a Linux VM. If you're cool with modifying your global settings, run:  
+            `git config --global core.autocrlf false`  
+            `git clone https://github.com/numenta/nupic.git`  
+        or if you want to preserve your global settings, run:  
+            `md nupic`  
+            `cd nupic`  
+            `git init`  
+            `git config core.autocrlf false`  
+            `git remote add origin https://github.com/numenta/nupic.git`  
+            `git pull origin master`
 1. `vagrant init` : This will create `Vagrantfile` in the directory.
 1. Edit `Vagrantfile`:
   - change line 10: `config.vm.box = "base"` to `config.vm.box = "nupic"`
@@ -25,11 +35,8 @@ There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-o
   - brings up the VM locally
   - __*may take a long time*__, depending on your internet connection
 1. The default settings in `Vagrantfile` will make any files inside the current directory accessible from within the vm in the `/vagrant` directory
-1. Expose NuPIC codebase to the vagrant instance
-  - If you have the codebase checkout out, you can copy or move it into the current directory (soft links won't work)
-  - If you don't, are on Unix, and have Github with command line integration installed on your machine, simply run: `git clone https://github.com/numenta/nupic.git`.
-  - If you are on Windows, and have Github CLI, run this command prior to the clone command: `git config core.autocrlf false`. This prevents files from being converted to DOS format. To apply globally to all future Git clones, add the 'global' parameter: `git config --global core.autocrlf false`. Then, run `git clone https://github.com/numenta/nupic.git`.
-1. Connect to the VM: `vagrant ssh`. On Windows, follow [the instructions here](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html) for using Putty and PuttyGen.
+1. Expose NuPIC codebase to the vagrant instance. If you used your repo as the Vagrant directory, then you've already completed this step. Otherwise, move / copy your repo into the Vagrant folder, or follow instructions above to check out from Github
+1. Connect to the VM: `vagrant ssh`. On Windows, follow [the instructions here](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html) for using Putty and PuttyGen, though you may have an SSH client available if Git is in your %PATH%
 
 After connecting, you will be in the `/home/vagrant` directory on the virtual machine. Change directories to `/vagrant` directory, which should contain the NuPIC codebase. Follow the directions in the [README.md](https://github.com/numenta/nupic/blob/master/README.md) from here, and everything should run swimmingly.
 
