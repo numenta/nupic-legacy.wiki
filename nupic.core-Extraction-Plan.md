@@ -34,6 +34,9 @@ Work for this step is scheduled for:
 - Sprint 16:
   - [nupic work](https://github.com/numenta/nupic/issues?milestone=10&state=open)
   - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=2&state=open)
+- Sprint 17:
+  - [nupic work](https://github.com/numenta/nupic/issues?milestone=11&state=open)
+  - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=3&state=open)
 
 ### Summary of initiatives:
 
@@ -59,10 +62,11 @@ Work for this step is scheduled for:
 - ~~Create a mechanism to update the nupic.core dependency from nupic with every push to nupic.core master [#590](https://github.com/numenta/nupic/issues/590)~~
 - Document the proposed directory structure for nupic.core and nupic [#591](https://github.com/numenta/nupic/issues/591)
 - Establish independent nupic.core build process [nupic.core #4](https://github.com/numenta/nupic.core/issues/4)
-- Update nupic build to CMake [nupic #647](https://github.com/numenta/nupic/issues/647)
-  - Travis runs cmake builds in clang & gcc
-  - Update README build instructions for cmake
-  - Deprecates `build.sh` process in favor of cmake
+- ~~Update nupic build to CMake [nupic #647](https://github.com/numenta/nupic/issues/647)~~
+  - ~~Travis runs cmake builds in clang & gcc~~
+  - ~~Update README build instructions for cmake~~
+  - ~~Deprecates `build.sh` process in favor of cmake~~
+- Remove old build process and artifacts from nupic [nupic #673](https://github.com/numenta/nupic/issues/673)
 - Run nupic.core build and tests in Travis-CI [nupic.core #5](https://github.com/numenta/nupic.core/issues/5)
 - Ensure all C++ tests pass within new core c-only project [nupic.core #9](https://github.com/numenta/nupic.core/issues/9)
 - Implement new directory structures
