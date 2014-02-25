@@ -74,19 +74,36 @@ Work for this step is scheduled for:
   - for nupic.core [nupic.core #15](https://github.com/numenta/nupic.core/issues/15)
 - Switch `nupic` to use the `nupic.core` build system [nupic #625](https://github.com/numenta/nupic/issues/625)
 
-# Step 2
+# Step 2: Prepare for `nupic.core` release
 
-Work for this step has not been scheduled yet.
+In order to provide a stable `nupic.core` for developers to program language bindings and clients against, we need to have a stable `v1.0` release. Requirements for a stable release are defined below.
 
-### Summary of initiatives:
+### Requirements
 
-Define, document, and publish official API for `nupic-core`. Once the API is official, the community can provide additional language bindings.
+The following requirements do not affect each other and can be worked upon simultaneously.
+
+#### 1. Define API with Tests
+
+To ensure backwards-compatibility, a new test suite must be created for `nupic.core` that exercises all public API endpoints. These tests do not need to be extensive functional tests, but they do need to validate the signatures of the endpoints (both input and output) and assert basic expectations about the structure of the public API. **This test suite MUST cover all classes and functions that are expected to be a part of the API.**
+
+![NuPIC today](images/nupic-core-extraction-step3.jpg)
+
+The API tests exist to establish a contract that can be run in the CI pipeline that will identify breaking API changes in future pull requests. It also makes it obvious for reviewers when a PR modifies an API tests that backwards compatibility is intentionally being broken. 
+
+#### 2. Consolidate All CLA Algorithms in `nupic.core`
+
+`nupic.core` MUST contain all CLA algorithms before it can be released, simply because it is incomplete otherwise. 
 
 ![NuPIC today](images/nupic-core-extraction-step2.jpg)
 
-# Step 3
+The following necessary components must be translated from Python in `nupic` into C++ in `nupic-core`:
+- current "temporal pooler" (sequence memory)
+- CLA model
+- General encoders (?)
 
-Work for this step has not been scheduled yet.
+This should not change the `nupic-core` API defined by the API tests.
+
+# Step 3: Create python language binding and client library
 
 ### Summary of initiatives:
 
@@ -99,15 +116,4 @@ Work for this step has not been scheduled yet.
   - How does the bindings repo include the core?
   - How does the python client include the bindings?
 
-![NuPIC today](images/nupic-core-extraction-step3.jpg)
-
-# Step 4
-
-Translate necessary components from `nupic-python-client` into `nupic-core`:
-- temporal pooler
-- CLA model
-- General encoders (?)
-
 ![NuPIC today](images/nupic-core-extraction-step4.jpg)
-
-This will not change the `nupic-core` API.  This step could be done in parallel with the other steps above.
