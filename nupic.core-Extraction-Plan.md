@@ -103,6 +103,10 @@ The following necessary components must be translated from Python in `nupic` int
 
 This should not change the `nupic.core` API defined by the API tests.
 
+#### 3. Remove Unused Code From `nupic.core`
+
+Identify and remove unused code.
+
 # Step 3: Release `nupic.core-v1.0`
 
 Creating a stable release fork for `nupic.core` is essential for client programmers to create tools for running NuPIC in different environments. 
