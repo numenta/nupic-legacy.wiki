@@ -96,14 +96,22 @@ The API tests exist to establish a contract that can be run in the CI pipeline t
 
 ![NuPIC today](images/nupic-core-extraction-step2.jpg)
 
-The following necessary components must be translated from Python in `nupic` into C++ in `nupic-core`:
+The following necessary components must be translated from Python in `nupic` into C++ in `nupic.core`:
 - current "temporal pooler" (sequence memory)
 - CLA model
 - General encoders (?)
 
 This should not change the `nupic-core` API defined by the API tests.
 
-# Step 3: Create python language binding and client library
+# Step 3: Release `nupic.core-v1.0`
+
+Creating a stable release fork for `nupic.core` is essential for client programmers to create tools for running NuPIC in different environments. 
+
+We'll discuss options for the mechanics of this work on the nupic-hackers mailing list at the appropriate time and fill this section in with the results.
+
+# Step 4: Create python language binding and client library
+
+Work on this step can be done immediately after Step 1 above is complete. Steps 2/3 above are not prerequisites.
 
 ### Summary of initiatives:
 
@@ -112,7 +120,7 @@ This should not change the `nupic-core` API defined by the API tests.
   - `nupic-python-client`: contains OPF, encoders, etc. used by Grok
 
 1. Update CI process to accommodate three repositories
-  - Does a `nupic-core` change trigger builds for all repos synchronously?
+  - Does a `nupic.core` change trigger builds for all repos synchronously?
   - How does the bindings repo include the core?
   - How does the python client include the bindings?
 
