@@ -98,8 +98,6 @@ The API tests exist to establish a contract that can be run in the CI pipeline t
 
 The following necessary components must be translated from Python in `nupic` into C++ in `nupic.core`:
 - current "temporal pooler" (sequence memory)
-- CLA model
-- General encoders (?)
 
 This should not change the `nupic.core` API defined by the API tests.
 
