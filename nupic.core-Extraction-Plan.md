@@ -101,7 +101,7 @@ The following necessary components must be translated from Python in `nupic` int
 - CLA model
 - General encoders (?)
 
-This should not change the `nupic-core` API defined by the API tests.
+This should not change the `nupic.core` API defined by the API tests.
 
 # Step 3: Release `nupic.core-v1.0`
 
@@ -111,13 +111,15 @@ We'll discuss options for the mechanics of this work on the nupic-hackers mailin
 
 # Step 4: Create python language binding and client library
 
+Our first official client library will be a conversion of `nupic` into `nupic-py` (bindings) and `nupic-py-client` (OPF client). This will be a functional example of how to create a client for other programmers of bindings and clients.  
+
 Work on this step can be done immediately after Step 1 above is complete. Steps 2/3 above are not prerequisites.
 
 ### Summary of initiatives:
 
 1. Split `nupic` into two repositories:
-  - `nupic-python`: contains only Python language bindings
-  - `nupic-python-client`: contains OPF, encoders, etc. used by Grok
+  - `nupic-py`: contains only Python language bindings
+  - `nupic-py-client`: contains OPF, encoders, etc. used by Grok
 
 1. Update CI process to accommodate three repositories
   - Does a `nupic.core` change trigger builds for all repos synchronously?
