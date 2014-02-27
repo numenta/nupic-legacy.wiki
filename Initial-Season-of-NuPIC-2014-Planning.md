@@ -1,0 +1,28 @@
+This page is for the initial planning of the First Annual Season of NuPIC (SoN), as suggested by [Pradeepto Kumar Bhattacharya on the mailing list](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-February/003057.html).
+
+Initially, this page contains brainstorming by the NuPIC community to come up with plans to implement the first SoN in 2014. Anyone interested in helping with the plan may edit this page.
+
+## Official documentation
+- Should contain detailed description of the program, instructions for registration, etc.
+- numenta.org/son.html?
+
+## Promotion
+- Blog post on numenta.org
+- Social media
+- Cross promotion with other OS projects?
+
+## Idea list
+- Like we did for [GSoC Idea List](Google-Summer-of-Code-2014:-Ideas-List-for-NuPIC), but specific for SoN 2014.
+- Mentors must be assigned, or else the idea is thrown out.
+
+## Applications
+- We'll need a way for interested participants to submit a proposal or pick an idea. This should be an online form.
+- Applications should have a review process and deadline for entry.
+- Application review team
+
+## Mentorship
+- Detailed list of responsibilities of mentors.
+
+## Perks for participants
+- Certificates
+- T-Shirts
