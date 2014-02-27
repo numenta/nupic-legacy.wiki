@@ -14,6 +14,11 @@ Initially, this page contains brainstorming by the NuPIC community to come up wi
 - Social media
 - Cross promotion with other OS projects?
 
+## Communications
+- All participants will be remote, so there are questions about how we keep everyone up-to-date.
+- Hangouts? Live streams? Tutorials?
+- new ML for SoN?
+
 ## Idea list
 - Like we did for [GSoC Idea List](Google-Summer-of-Code-2014:-Ideas-List-for-NuPIC), but specific for SoN 2014.
 - Mentors must be assigned, or else the idea is thrown out.
