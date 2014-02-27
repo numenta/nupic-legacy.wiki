@@ -31,6 +31,9 @@ Initially, this page contains brainstorming by the NuPIC community to come up wi
 ## Mentorship
 - Detailed list of responsibilities of mentors.
 
+## Volunteers:
+- Jeff Fohl (tooling, web content, wiki)
+
 ## Perks for participants
 - Certificates
 - T-Shirts
