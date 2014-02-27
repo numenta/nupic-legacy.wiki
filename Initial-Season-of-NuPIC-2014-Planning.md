@@ -6,6 +6,9 @@ Initially, this page contains brainstorming by the NuPIC community to come up wi
 - Should contain detailed description of the program, instructions for registration, etc.
 - numenta.org/son.html?
 
+## Timeframe
+- Decide on the start date and duration of SoN.
+
 ## Promotion
 - Blog post on numenta.org
 - Social media
