@@ -16,6 +16,10 @@ List of things potential participants will need some experience with for conside
 - some necessary API
 - some particular technology that must be used
 
+#### Difficulty
+
+Beginner, intermediate, expert?
+
 **Mentor:** Name and Github username of mentor.
 
 * * *
