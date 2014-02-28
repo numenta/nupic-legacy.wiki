@@ -32,3 +32,38 @@ Beginner, intermediate, expert?
 - add your name here
 - if you're interested in 
 - working on this idea
+
+
+## IDEA
+
+If CLA could be used in layers, with higher order representations being more stable, it may be cool. One thought :suppose we have 3 layers of CLA. The lowest [1] middle [2] and topmost [3].
+If there is a sentence "How are you"  . CLA [1] would get a sequence H-O-W  A-R-E  Y-O-U .
+CLA[1] will have three patterns symbolizing three letters "H" "O" "W" for first word "HOW". Every cell in CLA[1]would have connections with 'n' random cells in CLA[2] which is higher to CLA[1]. Neurons have lot of connections anyways. Every ON cell in CLA[1] would excite all of its connected cells in CLA[2] putting them in a prediction state. So a pattern "H" "O" "W"  will "together" create many predictive cells in CLA[2]. with local inhibition we choose 'g' number of cells in CLA[2] to represent the word "HOW" as whole. Connections between these 'g' cells and those ON in CLA[1] is strengthened so next time they predict better. Same goes with other two sequences- "A" -"R"-"E" & "Y"-"O"-"U".
+
+Now CLA[2] would have 3 patterns each for a word "HOW" "ARE" "YOU".  Each of these 3 patterns would have 'g' ON cells. Again every cell in every CLA would have connections to 'n' random cells in the higher CLA. ON cells in CLA[2] would excite cells in CLA[3] and local inhibition can choose highest firing 'g' cells to represent the sequence at higher level.
+
+So now we would have the whole sentence "HOW ARE YOU" represented in CLA[3] by 'g' number of cells. Even when letters input on CLA[1] change quickly [ H O W A R E Y O U] CLA[3] will be stable. There can also be connections from cells in CLA[1] to CLA[3] for direct prediction. I have read such things somewhere in neuroscience.
+
+**ASSOCIATIVE MEMORY** ::  cortex layer 1 has long horizontal connections.!!
+Three similar CLA blocks lined parallel to the ones described above. These are for answering a question asked.Initially while learning, we answer the question ourself. Suppose the answer to "HOW are you" is as you predicted " I am fine".let These parallel CLA's be named answer_CLA.
+Here we have 3 layers too. so answer_CLA[1],answer_CLA[2] & answer_CLA[3]. answer_CLA[[3] being the Topmost. While learning, when we provide an input "I AM FINE" to this parallel line of answer_CLA it goes in the similar way through answer_CLA[1] as "HOW ARE YOU" goes through CLA[1]. 
+At the top in answer_CLA[3] we have a group of cells representing "I AM FINE". 
+these ON cells in answer_CLA[3] are connected with ON cells in CLA[3].  So next time there is a question " HOW ARE YOU" , we would have a prediction "I am fine".
+
+## EXPECTED OUTCOME:
+
+We can have a program that talks back to us in the way humans do, probably. It may pass the Turing test. We cannot say it understands the language, because for that it needs to be able to express itself in that language and ask questions, but I imagine this would be theoretically more satisfying. This Algorithm is not application specific. answer_CLA could also be trained to make voluntary eye movements, if the visual input is decoded in a way. It could be used in more motor movements driven by input as mentioned by Jeff Hawkins. If eyes know where they are going to move, then first line of CLA would predict what its going to see, or how the input will change !! like If it knows the answer "I AM FINE" it can predict the question "HOW ARE YOU". May be language is an expression of feelings, and if in future we can prototype an Amygdala, or just classify good, bad, happy etc. it might do better.
+
+## Prerequisite:
+
+Passion for Brain Intelligence
+
+## Difficulty:
+
+Extremely Interesting
+
+## Proposed by:
+ Aseem Hegshetye  axh118830@utdallas.edu
+
+## Interested Parties:
+Aseem Hegshetye
