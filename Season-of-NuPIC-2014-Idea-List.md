@@ -34,7 +34,7 @@ Beginner, intermediate, expert?
 - working on this idea
 
 
-## IDEA
+##2. IDEA
 
 If CLA could be used in layers, with higher order representations being more stable, it may be cool. One thought :suppose we have 3 layers of CLA. The lowest [1] middle [2] and topmost [3].
 If there is a sentence "How are you"  . CLA [1] would get a sequence H-O-W  A-R-E  Y-O-U .
