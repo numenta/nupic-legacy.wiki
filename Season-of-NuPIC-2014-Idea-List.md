@@ -1,6 +1,6 @@
 * * *
 
-Please add your ideas below following the Idea Template at the bottom. If you are interested in working on one of the ideas below, please add your name to the *Interested Parties* section of the idea. If you add an idea yourself, please note yourself in the *Proposed by* section. It is okay for the originator of an idea to also be involved in the implementation of the idea. For ideas to be approved, they must be assigned a mentor. 
+Please add your ideas below following the [Idea Template](#wiki-1-idea-template) at the bottom. If you are interested in working on one of the ideas below, please add your name to the *Interested Parties* section of the idea. If you add an idea yourself, please note yourself in the *Proposed by* section. It is okay for the originator of an idea to also be involved in the implementation of the idea. For ideas to be approved, they must be assigned a mentor. 
 
 See the [GSoC Idea List](https://github.com/numenta/nupic/wiki/Google-Summer-of-Code-2014:-Ideas-List-for-NuPIC) for some examples.
 
