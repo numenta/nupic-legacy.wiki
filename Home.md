@@ -25,6 +25,7 @@
     - [NuPIC Architecture] (https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
     - [Running Swarms](https://github.com/numenta/nupic/wiki/Running-Swarms)
     - [The Swarming Algorithm](https://github.com/numenta/nupic/wiki/Swarming-Algorithm)
+    - [NuPIC API: A bird's eye view](https://github.com/numenta/nupic/wiki/NuPIC-API---A-bird's-eye-view)
 - Theory
     - [Sparse Distributed Representations](https://github.com/numenta/nupic/wiki/Sparse-Distributed-Representations)
     - [Cortical Learning Algorithm](https://github.com/numenta/nupic/wiki/Cortical-Learning-Algorithm)
