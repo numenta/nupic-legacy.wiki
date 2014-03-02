@@ -23,7 +23,8 @@ There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-o
             `git init`  
             `git config core.autocrlf false`  
             `git remote add origin https://github.com/numenta/nupic.git`  
-            `git pull origin master`
+            `git branch --set-upstream-to=origin/master master`  
+            `git pull`  
 1. `vagrant init` : This will create `Vagrantfile` in the directory.
 1. Edit `Vagrantfile`:
   - change line 10: `config.vm.box = "base"` to `config.vm.box = "nupic"`
