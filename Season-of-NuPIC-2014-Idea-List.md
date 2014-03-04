@@ -86,8 +86,8 @@ OPF ( nupic Online Prediction Framework)
 ####Difficulty :
 Intermediate
 
-##**Mentor :**
+**Mentor :**
 
-##**Proposed by : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
+**Proposed by : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
 
-##**Interested parties : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
+**Interested parties : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
