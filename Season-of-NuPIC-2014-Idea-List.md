@@ -88,6 +88,10 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 - basic programming needed to implement the experiments
 - (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
 
+#### Difficulty
+
+Mid (up to hard) -- depends on how much work you want to devote to fine-tuning the algorithms and how many (new, difficult) domains you want to conquer. Personally I think it would be possible (even suitable) to have more students working on this idea - either on different domains/algorithms, or even on same (independently) and comparing results. 
+
 **Mentor:** from dept. Cybernetics, CTU
 
 **Proposed by:** Marek Otahal (~breznak)
@@ -108,6 +112,10 @@ Provide performance of running the hierarchical CLA.
 - good C++ programming (to review and optionally finalize code for hierarchies)
 - medium Python (to write tests and examples)
 - knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
+
+#### Difficulty
+
+- medium (largely depends on state of hierarchies in NuPIC, which to find out is part of the task)
 
 **Mentor:** Marek Otahal (~breznak)
 
@@ -133,6 +141,9 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 - (medium) programming needed to conduct the experiments
 - proactive attitude (to obtain the data, etc)
 
+#### Difficulty
+
+
 **Mentor:** from dept. Cybernetics, CTU
 
 **Proposed by:** Marek Otahal (~breznak)
@@ -157,6 +168,8 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 - C++
 - (ROS)
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html) 
+
+#### Difficulty
 
 **Mentor:** Marek Otahal (~breznak)
 
