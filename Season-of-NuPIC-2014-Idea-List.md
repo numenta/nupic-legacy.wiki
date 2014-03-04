@@ -6,35 +6,7 @@ See the [GSoC Idea List](https://github.com/numenta/nupic/wiki/Google-Summer-of-
 
 * * *
 
-# 1. Idea Template
-
-General description of the idea in 1-3 short paragraphs.
-
-#### Expected Outcome
-
-What is expected for this idea to be considered complete?
-
-#### Knowledge Prerequisite
-
-List of things potential participants will need some experience with for consideration.
-
-- some programming language
-- some necessary API
-- some particular technology that must be used
-
-#### Difficulty
-
-Beginner, intermediate, expert?
-
-**Mentor:** Name and Github username of mentor (could also include email address or other contact info).
-**Proposed by:** Name and contact info of person proposing idea.
-**Interested Parties:**
-- add your name here
-- if you're interested in 
-- working on this idea
-
-
-##2. IDEA
+# 1. ~~IDEA~~ (Please name this idea properly)
 
 If CLA could be used in layers, with higher order representations being more stable, it may be cool. One thought :suppose we have 3 layers of CLA. The lowest [1] middle [2] and topmost [3].
 If there is a sentence "How are you"  . CLA [1] would get a sequence H-O-W  A-R-E  Y-O-U .
@@ -50,40 +22,42 @@ Here we have 3 layers too. so answer_CLA[1],answer_CLA[2] & answer_CLA[3]. answe
 At the top in answer_CLA[3] we have a group of cells representing "I AM FINE". 
 these ON cells in answer_CLA[3] are connected with ON cells in CLA[3].  So next time there is a question " HOW ARE YOU" , we would have a prediction "I am fine".
 
-## EXPECTED OUTCOME:
+#### Expected Outcome
 
 We can have a program that talks back to us in the way humans do, probably. It may pass the Turing test. We cannot say it understands the language, because for that it needs to be able to express itself in that language and ask questions, but I imagine this would be theoretically more satisfying. This Algorithm is not application specific. answer_CLA could also be trained to make voluntary eye movements, if the visual input is decoded in a way. It could be used in more motor movements driven by input as mentioned by Jeff Hawkins. If eyes know where they are going to move, then first line of CLA would predict what its going to see, or how the input will change !! like If it knows the answer "I AM FINE" it can predict the question "HOW ARE YOU". May be language is an expression of feelings, and if in future we can prototype an Amygdala, or just classify good, bad, happy etc. it might do better.
 
-## Prerequisite:
+#### Knowledge Prerequisite
 
-Passion for Brain Intelligence
+> Please list technological knowledge prerequisites
 
-## Difficulty:
+- ~~Passion for Brain Intelligence~~
 
-Extremely Interesting
+#### Difficulty
 
-## Proposed by:
- Aseem Hegshetye  axh118830@utdallas.edu
+~~Extremely Interesting~~ (not a proper difficulty level)
 
-## Interested Parties:
-Aseem Hegshetye
+**Mentor:** Name and Github username of mentor (could also include email address or other contact info).
 
-##3. Simple AI for games using nupic
+**Proposed by:** Aseem Hegshetye  axh118830@utdallas.edu
+
+**Interested Parties:**
+- Aseem Hegshetye
+
+# 2. Simple AI for games using nupic
+
 1)The AI for classic game of [pong](http://www.ponggame.org/) can be trained using nupic. Every point on the game screen can be represented in terms of x and y coordinates. Using appropriate encoders, this information can be converted into an input vector. An input vector is sent to the OPF everytime the ball strikes an edge. Multistep prediction can be used to determine the location where the ball will hit the left/right edge and the paddle can be moved to the appropriate position.
 
 2)If the temporal pooler can be used effectively, it would be possible to feed a sequence of arrow key presses to nupic indicating the keys pressed by a human player while playing a racing simulation. The exact sequence of arrow key presses would be different every time the player races that particular track. With some learning, nupic should be able to reproduce the set of sequences to successfully navigate the vehicle through a particular track.
 
-####Expected Outcome :
+#### Expected Outcome
 A pong game where the computer player can defend properly and/or a program that can learn how to navigate a vehicle through a particular track for a racing simulation.
 
-####Knowledge prerequisite :
-Python
+#### Knowledge prerequisite
+- Python
+- Pygame/any 2D graphics API in python (if implementing AI for pong)
+- OPF (nupic Online Prediction Framework)
 
-Pygame/any 2D graphics API in python (if implementing AI for pong)
-
-OPF ( nupic Online Prediction Framework)
-
-####Difficulty :
+#### Difficulty
 Intermediate
 
 **Mentor :**
@@ -92,7 +66,7 @@ Intermediate
 
 **Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com)
 
-# 4. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
+# 3. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
 
 The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
 
@@ -115,10 +89,12 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 - (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
 
 **Mentor:** from dept. Cybernetics, CTU
-**Proposed by:** ~breznak
-**Interested parties:** ~breznak
 
-# 5. Implement, document and evaluate hierarchical CLAs in NuPIC
+**Proposed by:** Marek Otahal (~breznak)
+
+**Interested parties:** Marek Otahal (~breznak)
+
+# 4. Implement, document and evaluate hierarchical CLAs in NuPIC
 
 Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
 
@@ -134,10 +110,12 @@ Provide performance of running the hierarchical CLA.
 - knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
 
 **Mentor:** Marek Otahal (~breznak)
-**Proposed by:** ~breznak
+
+**Proposed by:** Marek Otahal (~breznak)
+
 **Interested parties:**
 
-# 6. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
+# 5. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
 
 This is more of a research idea. As HTM/CLA is a very strongly nature-human neocortex inspired model, it would be interesting to evaluate (theoretically and on practical real data) its capability to communicate with real (human, wet, biological) neural networks. This could be very interesting for medical/"cyborg" research. 
 
@@ -156,11 +134,13 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 - proactive attitude (to obtain the data, etc)
 
 **Mentor:** from dept. Cybernetics, CTU
-**Proposed by:** ~breznak
-**Interested parties:** ~breznak
+
+**Proposed by:** Marek Otahal (~breznak)
+
+**Interested parties:** Marek Otahal (~breznak)
 
 
-# 13. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
+# 6. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
 
 So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
 
@@ -179,5 +159,39 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 - Read [CLA White Paper](http://numenta.org/cla-white-paper.html) 
 
 **Mentor:** Marek Otahal (~breznak)
+
 **Proposed by:** Stewart Mackenzie
+
 **Interested parties:**
+
+
+* * *
+
+# 1. Idea Template
+
+General description of the idea in 1-3 short paragraphs.
+
+#### Expected Outcome
+
+What is expected for this idea to be considered complete?
+
+#### Knowledge Prerequisite
+
+List of things potential participants will need some experience with for consideration.
+
+- some programming language
+- some necessary API
+- some particular technology that must be used
+
+#### Difficulty
+
+Beginner, intermediate, expert?
+
+**Mentor:** Name and Github username of mentor (could also include email address or other contact info).
+
+**Proposed by:** Name and contact info of person proposing idea.
+
+**Interested Parties:**
+- add your name here
+- if you're interested in 
+- working on this idea
