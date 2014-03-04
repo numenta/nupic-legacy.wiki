@@ -88,6 +88,6 @@ Intermediate
 
 **Mentor :**
 
-**Proposed by : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
+**Proposed by :** Kevin Martin Jose (youcancallmekevin@gmail.com)
 
-**Interested parties : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
+**Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com)
