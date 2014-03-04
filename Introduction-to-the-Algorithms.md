@@ -1,0 +1,1 @@
+Please someone turn [this](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-March/003120.html) into a wiki page at least. 
