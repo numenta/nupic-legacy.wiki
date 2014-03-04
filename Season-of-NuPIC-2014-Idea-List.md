@@ -178,6 +178,47 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 **Interested parties:**
 
 
+
+# 7. Demonstrate core properties of the SpatialPooler
+
+The goal of this project is to explore core properties of the spatial pooler, and demonstrate these to the community. The student would write code for each experiment plus detailed documentation describing it. 
+
+Here are some core properties and questions to explore:
+
+* Impact of similar inputs: how does the output change as inputs have varying levels of similarity?
+* Impact of noise: how does the output change as you add noise?
+* Capacity of SpatialPooler: how many distinct patterns can the spatial pooler represent accurately?
+* Trained vs an untrained SpatialPooler: how do the SDR’s differ?
+* Impact of changing various parameters such as number of columns, sparsity and increment/decrement ratios.
+* Training two fields (e.g. using two encoders) where the fields have varying levels of correlation
+* Demonstrate boosting
+* Spatial pooling with 2D inputs
+
+#### Expected Outcome
+
+* Working code + documentation that potentially becomes part of NuPIC
+* Graphs and figures
+* Maybe a video presentation
+* If the person is ambitious and does a nice job of the writeup, it could potentially be submitted for publication somewhere.
+
+#### Knowledge Prerequisite
+
+* Knowledge of Python+Numpy or C++
+* Good programming skills
+* Basic background in probability or statistics will be very helpful
+
+#### Difficulty
+
+Intermediate level. The person will need to develop a very deep understanding of the SpatialPooler as described in the white paper, plus the impact of various parameters.
+
+**Mentor:** Subutai Ahmad (subutaiahmad, subutai@numenta.org)
+
+**Proposed by:** Subutai Ahmad
+
+**Interested Parties:**
+- add your name here
+- if you're interested in 
+- working on this idea
 * * *
 
 # 1. Idea Template
