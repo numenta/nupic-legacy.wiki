@@ -33,6 +33,7 @@ Initially, this page contains brainstorming by the NuPIC community to come up wi
 
 ## Volunteers:
 - Jeff Fohl (tooling, web content, wiki)
+- breznak (mentoring, applicant, wiki)
 
 ## Perks for participants
 - Certificates
