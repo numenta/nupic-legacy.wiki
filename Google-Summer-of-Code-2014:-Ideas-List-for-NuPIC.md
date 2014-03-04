@@ -2,6 +2,8 @@ This is a list of ideas for projects students could attempt with NuPIC for [Goog
 
 For more information about NuPIC and what it's about see [numenta.org](http://numenta.org).
 
+For further reference, [Google's response to our GSoC 2014 application](https://www.mail-archive.com/nupic@lists.numenta.org/msg02515.html) and things to improve. 
+
 # 1. C++ Client for [`nupic.core`](https://github.com/numenta/nupic.core)
 
 Create a C++ client that uses the `nupic.core` API. The client should provide some usability enhancements for specific use-cases like streaming data from files and printing predictions to stdout or plotting them. This task does not require creating language bindings.
