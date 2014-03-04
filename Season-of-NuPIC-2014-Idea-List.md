@@ -67,3 +67,24 @@ Extremely Interesting
 
 ## Interested Parties:
 Aseem Hegshetye
+
+##3. Simple AI for games using nupic
+1)The AI for classic game of [pong](http://www.ponggame.org/) can be trained using nupic. Every point on the game screen can be represented in terms of x and y coordinates. Using appropriate encoders, this information can be converted into an input vector. An input vector is sent to the OPF everytime the ball strikes an edge. Multistep prediction can be used to determine the location where the ball will hit the left/right edge and the paddle can be moved to the appropriate position.
+
+2)If the temporal pooler can be used effectively, it would be possible to feed a sequence of arrow key presses to nupic indicating the keys pressed by a human player while playing a racing simulation. The exact sequence of arrow key presses would be different every time the player races that particular track. With some learning, nupic should be able to reproduce the set of sequences to successfully navigate the vehicle through a particular track.
+
+####Expected Outcome :
+A pong game where the computer player can defend properly and/or a program that can learn how to navigate a vehicle through a particular track for a racing simulation.
+
+####Knowledge prerequisite :
+Python
+Pygame/any 2D graphics API in python (if implementing AI for pong)
+OPF ( nupic Online Prediction Framework)
+
+####Difficulty :
+Intermediate
+
+**Mentor :**
+
+**Proposed by : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
+**Interested parties : ** Kevin Martin Jose (youcancallmekevin@gmail.com)
