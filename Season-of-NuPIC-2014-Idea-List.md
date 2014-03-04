@@ -91,3 +91,93 @@ Intermediate
 **Proposed by :** Kevin Martin Jose (youcancallmekevin@gmail.com)
 
 **Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com)
+
+# 4. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
+
+The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
+
+Example ML algorithms to compare could be: SVMs, (recurrent)NN, echo-state NN, LTST-mem (long-term short-term memory), HMMs, Rule-based- forests of classification trees, anomaly detection, ...
+
+Interesting datasets could be: the "Iris dataset" (classification, 100 features), sequence mining datasets, "shopping cart" analysis data, signal predictions (medical, financial,..); possible with more work even extending NuPIC to domains it does not cover yet (vision data)-> digit recognition,...
+
+#### Expected Outcome
+
+Repository with code that allows to run NuPIC and the other ML algorithms (can use existing libraries) on chosen datasets. 
+
+Time needs to be taken to select appropriate ML algorithm for given datasets, tune both CLA and other ML algorithm for "best" results on given domain, and evaluate the results. 
+
+Summary of the experiments in a form of a wiki page or a paper (pdf). 
+
+#### Knowledge Prerequisite
+
+- good knowledge of Artificial Intelligence/Machine Learning to be able to choose appropriate datasets, and best algorithms, tune them and interpret results
+- basic programming needed to implement the experiments
+- (optional) medium C++/Python programming for extending NuPIC on new domains (vision, ..)
+
+**Mentor:** from dept. Cybernetics, CTU
+**Proposed by:** ~breznak
+**Interested parties:** ~breznak
+
+# 5. Implement, document and evaluate hierarchical CLAs in NuPIC
+
+Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
+
+#### Expected Outcome
+
+Submit (and have it reviewed and accepted) PRs to NuPIC that implement support for forming hierarchies of CLAs (some older code already present in NuPIC), provide documentation and examples of hierarchical CLAs. 
+Provide performance of running the hierarchical CLA. 
+
+#### Knowledge Prerequisites
+
+- good C++ programming (to review and optionally finalize code for hierarchies)
+- medium Python (to write tests and examples)
+- knowledge of the HTM/CLA theory [CLA White Paper](http://numenta.org/cla-white-paper.html)
+
+**Mentor:** Marek Otahal (~breznak)
+**Proposed by:** ~breznak
+**Interested parties:**
+
+# 6. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
+
+This is more of a research idea. As HTM/CLA is a very strongly nature-human neocortex inspired model, it would be interesting to evaluate (theoretically and on practical real data) its capability to communicate with real (human, wet, biological) neural networks. This could be very interesting for medical/"cyborg" research. 
+
+#### Expected Outcome
+
+- provide capability to operate between two different neural networks models (CLA-spiking NNS) - an encoder (?)
+- model the communication between CLA and "biologically complex, accurate NNs" (SNNs, other advanced architectures, project BlueBrain) artificial NN models
+- model ability of CLA to process biologically obtained (from a neural field brain probe) data
+- write a paper about the research
+
+#### Knowledge Prerequisites
+
+- strong background in AI and biology
+- good knowledge of HTM/CLA theory
+- (medium) programming needed to conduct the experiments
+- proactive attitude (to obtain the data, etc)
+
+**Mentor:** from dept. Cybernetics, CTU
+**Proposed by:** ~breznak
+**Interested parties:** ~breznak
+
+
+# 13. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
+
+So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
+
+- **General Background**: Nupic consists of three main parts. Encoders, regions and classifiers (henceforth named components). Encoders are like our sensory organs, regions are the layers in the brain and the classifier essentially gives meaning to the streams of data.
+- **Background Specific to the task**:
+Nupic.core has a graph component manager written in C++. It manages execution of the components. One needs to _explicitly_ specify the types of links between components (2D or 3D). Each of these links are bounded buffers and are setup at compile time.
+- **Goal**: These bounded buffer links should be _implicit_ to the linking of components. At no point does one mention a link(edge). All one does is say the output of this component goes to the input of that component. Components should know what type of link they need (2D or 3D) at _runtime_. Secondly these components should be able to talk over TCP/IP networks via sockets (preferably use ROS for that).
+
+#### Expected Outcome
+
+The graph component manager class is no longer part of `nupic.core` and is no longer used. Components may talk to each other without explicitly mentioning the types of links, and will communicate via sockets/ROS. Link information is determined at runtime. The components can be used separatedly, with a mix of "other components" and for all sorts for connections. 
+
+#### Knowledge Prerequisite
+- C++
+- (ROS)
+- Read [CLA White Paper](http://numenta.org/cla-white-paper.html) 
+
+**Mentor:** Marek Otahal (~breznak)
+**Proposed by:** Stewart Mackenzie
+**Interested parties:**
