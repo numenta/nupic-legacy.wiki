@@ -219,6 +219,7 @@ Intermediate level. The person will need to develop a very deep understanding of
 - add your name here
 - if you're interested in 
 - working on this idea
+
 * * *
 
 # 1. Idea Template
