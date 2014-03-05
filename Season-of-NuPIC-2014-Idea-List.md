@@ -65,7 +65,7 @@ Intermediate
 
 **Proposed by :** Kevin Martin Jose (youcancallmekevin@gmail.com)
 
-**Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com)
+**Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com), Chirag Mirani (chiragmirani@gmail.com)
 
 # 3. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
 
