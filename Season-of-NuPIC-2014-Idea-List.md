@@ -6,7 +6,7 @@ See the [GSoC Idea List](https://github.com/numenta/nupic/wiki/Google-Summer-of-
 
 * * *
 
-# 1. ~~IDEA~~ (Please name this idea properly)
+# 1. Hierarchical Implementation of the CLA
 
 If CLA could be used in layers, with higher order representations being more stable, it may be cool. One thought :suppose we have 3 layers of CLA. The lowest [1] middle [2] and topmost [3].
 If there is a sentence "How are you"  . CLA [1] would get a sequence H-O-W  A-R-E  Y-O-U .
@@ -27,14 +27,15 @@ these ON cells in answer_CLA[3] are connected with ON cells in CLA[3].  So next 
 We can have a program that talks back to us in the way humans do, probably. It may pass the Turing test. We cannot say it understands the language, because for that it needs to be able to express itself in that language and ask questions, but I imagine this would be theoretically more satisfying. This Algorithm is not application specific. answer_CLA could also be trained to make voluntary eye movements, if the visual input is decoded in a way. It could be used in more motor movements driven by input as mentioned by Jeff Hawkins. If eyes know where they are going to move, then first line of CLA would predict what its going to see, or how the input will change !! like If it knows the answer "I AM FINE" it can predict the question "HOW ARE YOU". May be language is an expression of feelings, and if in future we can prototype an Amygdala, or just classify good, bad, happy etc. it might do better.
 
 #### Knowledge Prerequisite
-
-> Please list technological knowledge prerequisites
-
-- ~~Passion for Brain Intelligence~~
+Already knowing or a willingness to learn the following:
+Nupic 
+Python
+Neuroscience is a plus
 
 #### Difficulty
-
-~~Extremely Interesting~~ (not a proper difficulty level)
+For a rookie it can be moderate.
+It can be difficult to people not interested in building intelligent algorithms. 
+I mostly classify things as interesting and boring. This to me is extremely interesting. 
 
 **Mentor:** Name and Github username of mentor (could also include email address or other contact info).
 
