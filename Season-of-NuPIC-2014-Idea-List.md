@@ -28,9 +28,9 @@ We can have a program that talks back to us in the way humans do, probably. It m
 
 #### Knowledge Prerequisite
 Already knowing or a willingness to learn the following:
-Nupic 
-Python
-Neuroscience is a plus
+* Nupic 
+*  Python
+* Neuroscience is a plus
 
 #### Difficulty
 For a rookie it can be moderate.
