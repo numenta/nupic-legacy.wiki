@@ -1,6 +1,9 @@
 - There’s a simple example of using the temporal pooler directly here:
  - [hello_tp.py](https://github.com/numenta/nupic/blob/master/examples/tp/hello_tp.py)
 
+- Here is an example of using the spatial pooler directly: 
+ - [spviewer](https://github.com/iandanforth/spviewer)
+
 - Kevin is also working on a simple example of using the spatial pooler. 
  - The issue with the conversation is here: [issues/654](https://github.com/numenta/nupic/issues/654)
  - His current working code is here: [helloworld.py](https://github.com/lonesword/nupichelloworld/blob/master/helloworld.py)
