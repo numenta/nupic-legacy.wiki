@@ -12,7 +12,7 @@
  <dd>April 14 - May 1</dd>
 <dt><a href="Season-of-NuPIC#wiki-4-coding">Coding</a></dt>
  <dd>May 1 - August 11</dd>
-<dt>Mid-Term Progress Report Due</dt>
+<dt><a href="Season-of-NuPIC#wiki-mid-term-progress-report">Mid-Term Progress Report Due</u></dt>
  <dd>June 15</dd>
 <dt><a href="Season-of-NuPIC#wiki-5-project-reports">Project Reports Due</a></dt>
  <dd>August 18</dd>
