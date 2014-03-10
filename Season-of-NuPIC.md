@@ -40,6 +40,10 @@ After coding is complete, each student (with the help of their mentor) will subm
 
 Numenta will produce a complete report of the success of the entire Season on the numenta.org [blog](http://numenta.org/blog), with links to each student's report for posterity. 
 
+### <u>Mid-Term Progress Report</u>
+
+TODO
+
 ### <u>Roles in SoN</u>
 
 All participants of SoN, no matter the role they play, are volunteers.
