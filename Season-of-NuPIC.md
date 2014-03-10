@@ -16,11 +16,11 @@ There are several phases of the SoN program.
 
 During the first phase, and before student application is open, the NuPIC community converges to create an "Idea List" for the upcoming Season. This idea list contains tasks that need to be solved, features the community would like to see added to NuPIC, and/or orthogonal projects that relate to the NuPIC universe. This idea list is moderated by SoN staff. For an example, see the [2014 idea list](Season-of-NuPIC-2014-Idea-List).
 
-All ideas must have a [mentor](#Mentors) assigned before it can be accepted. 
+All ideas must have a [mentor](#mentors) assigned before it can be accepted. 
 
 #### 2. Student Application
 
-During this 1-2 week phase, students are expected to complete an application form with some personal information and details about their proposal. They may propose to work on an idea defined in the [idea list](#1-Ideas), or they may choose to propose an original idea. 
+During this 1-2 week phase, students are expected to complete an application form with some personal information and details about their proposal. They may propose to work on an idea defined in the [idea list](#1-ideas), or they may choose to propose an original idea. 
 
 These applications will be reviewed by the SoN staff and approved or denied in a timely fashion. Students may only submit one proposal. Many students may be chosen to work on one idea from the idea list during the Season and expected to cooperate on the development.
 
