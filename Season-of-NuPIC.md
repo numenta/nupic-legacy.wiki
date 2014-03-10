@@ -62,4 +62,4 @@ As with all Numenta-sponsored events, our [standard code of conduct](http://nume
 
 ### <u>SoN History</u>
 
-- 2014 (in progress)
+- [2014](Season-of-NuPIC-2014) (in progress)
