@@ -1,14 +1,14 @@
-### What is SoN?
+### <u>What is SoN?</u>
 
 Season of NuPIC (SoN) was originally proposed as an alternative for [Google's Summer of Code](http://www.google-melange.com/) after NuPIC was rejected as a mentoring organization for the program in 2014. The idea is to conform to a similar format as GSoC, where Numenta is the only mentoring organization, and interested parties did not have to be students in order to participate. 
 
 Season of NuPIC takes place during the summer months of the Northern Hemisphere, typically during March and September.
 
-### Incentive
+### <u>Incentive</u>
 
 Students who successfully take part in SoN receive a certificate of participation in the program, signed by senior Numenta personnel. They will also receive a few modest gifts related to NuPIC, including a T-shirt and other shwag.
 
-### Phases of SoN
+### <u>Phases of SoN</u>
 
 There are several phases of the SoN program. 
 
@@ -40,7 +40,7 @@ After coding is complete, each student (with the help of their mentor) will subm
 
 Numenta will produce a complete report of the success of the entire Season on the numenta.org [blog](http://numenta.org/blog), with links to each student's report for posterity. 
 
-### Roles in SoN
+### <u>Roles in SoN</u>
 
 All participants of SoN, no matter the role they play, are volunteers.
 
@@ -56,10 +56,10 @@ Mentors are trusted people within the NuPIC community who volunteer their time t
 
 Some individuals within the NuPIC community are chosen to help administer the SoN program. These staffers help set up each Season, moderate the [idea list](#1-ideas), and review student applications. 
 
-### Code of Conduct
+### <u>Code of Conduct</u>
 
 As with all Numenta-sponsored events, our [standard code of conduct](http://numenta.org/code.html) applies.
 
-### SoN History
+### <u>SoN History</u>
 
 - 2014 (in progress)
