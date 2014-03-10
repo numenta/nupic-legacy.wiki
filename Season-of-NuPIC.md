@@ -24,6 +24,22 @@ During this 1-2 week phase, students are expected to complete an application for
 
 These applications will be reviewed by the SoN staff and approved or denied in a timely fashion. Students may only submit one proposal. Many students may be chosen to work on one idea from the idea list during the Season and expected to cooperate on the development.
 
+#### 3. Community Bonding
+
+For 2-4 weeks before coding starts, the NuPIC community invites all students accepted into the current SoN program to join us on our mailing lists and IRC channel. We continue our business-as-usual, but hope to see some extra conversation, questions, and discussion from SoN students.
+
+#### 4. Coding
+
+During this time, students should be involved in designing, implementing, and debugging their proposals with the guidance of their mentors and the rest of the NuPIC community. This period will last between 2-3 months, and includes a "mid-term" progress report from each mentor reporting back to the SoN Staff. 
+
+#### 5. Project Reports
+
+After coding is complete, each student (with the help of their mentor) will submit a report of his/her progress, which references any completed work, pull requests (whether merged or not), documentation, wiki pages, features, etc. they have accomplished during the Season.
+
+#### 6. Post-Mortem Report
+
+Numenta will produce a complete report of the success of the entire Season on the numenta.org [blog](http://numenta.org/blog), with links to each student's report for posterity. 
+
 ### Roles in SoN
 
 All participants of SoN, no matter the role they play, are volunteers.
