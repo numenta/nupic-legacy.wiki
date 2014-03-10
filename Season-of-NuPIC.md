@@ -54,7 +54,7 @@ Mentors are trusted people within the NuPIC community who volunteer their time t
 
 #### Staff
 
-Some individuals within the NuPIC community are chosen to help administer the SoN program. These staffers help set up each Season, moderate the [idea list](#1-Ideas), and review student applications. 
+Some individuals within the NuPIC community are chosen to help administer the SoN program. These staffers help set up each Season, moderate the [idea list](#1-ideas), and review student applications. 
 
 ### Code of Conduct
 
