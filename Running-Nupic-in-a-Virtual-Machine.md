@@ -2,6 +2,8 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 
 There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-on-Amazon-EC2)
 
+Another option is completely preset [1-click VM image](https://github.com/numenta/nupic/wiki/Running-Nupic-in-a-Virtual-Machine#wiki-preset-vm-image)
+
 # Vagrant method
 
 ## Instructions
