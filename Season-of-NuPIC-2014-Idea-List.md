@@ -223,6 +223,51 @@ Intermediate level. The person will need to develop a very deep understanding of
 
 * * *
 
+
+# 8. (Re)introduce reconstruction to NuPIC
+
+The aim of this project is to allow `top-down` flow of information in all separate parts of NuPIC (encoders, spatial pooler, temporal pooler). To illustrate that image the input of CLA 'A' gets encoded as `0011111000`. With reconstruction we should be able to insert a pattern P=`0011111000` (or slightly modified `0011.11000`) on the top of the region, follow the existing weights (top-down flow) and produce `input that most likely produced pattern P`. 
+
+Challenges and current state:
+
+* Very useful for number of experiments with separate parts of CLA
+* Some interested parties (rightfully) say it's not 100% how it biologically works, however it also "kind of" is how it works (top-down propagation of information)
+* Allows us to replace functionality of `Classifier` 
+* Once there has been this functionality, so maybe it can be resurrected from Git, or taken as inspiration
+* Could be done in either (best both) parts of C++ and Python code
+* Q: Noisy patterns can produce invalid inputs, eg: A->`0011`, B->`1100`; `0110`=??
+* Q: Temporal pooler could be tricky with the predictive cells (horizontal activations)
+
+#### Expected Outcome
+
+* Working code + documentation that becomes part of NuPIC
+* Potentially a comparison with existing Classifier
+* Maybe a video presentation
+* FAME :)
+
+#### Knowledge Prerequisite
+
+* Knowledge Python and/or C++
+* Good programming skills
+* Good skills with Git could be useful
+* Communicative and active, willing to discuss edge-cases with people on ML
+* Knowledge of principles of the CLA (Whitepaper) and functionality of internal parts
+
+#### Difficulty
+
+Intermediate level. The person will need basic understanding how the key parts of CLA function (encoder, SP, TP) (according to the Whitepaper) and very good knowledge how the work internally (both in principle and code-wise). There are more people interested in achieving this goal, so you can be sure to receive good attention and help when working on this. 
+
+**Mentor:** Marek Otahal (breznak, markotahal@gmail.com)
+
+**Proposed by:** Marek Otahal
+
+**Interested Parties:**
+- add your name here if you're interested in  working on this idea
+
+PS: Of all the ideas I could be mentoring, this one would be my favorite. 
+
+* * *
+
 # 1. Idea Template
 
 General description of the idea in 1-3 short paragraphs.
