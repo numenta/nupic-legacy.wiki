@@ -2,6 +2,8 @@ Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you 
 
 There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-on-Amazon-EC2)
 
+# Vagrant method
+
 ## Instructions
 
 > These instructions are **detailed**, but they are not very hard to accomplish. Don't be intimidated by the number of steps. :)
@@ -74,3 +76,86 @@ To be able to dynamically set CPU and RAM by setting environment variables, add 
     end
 
 Please note that this does no sanity checking, it hands your settings off to VirtualBox and lets it deal with them.
+
+
+# Preset VM image
+
+This is really a `1-click and run` method, but the download is 6GB. 
+
+Works for Virtualbox, VM Player or any other virtualization solution (Win, Linux, OSX). It's a prepared Ubuntu (13.04) with all the NuPIC repositories (and some more), development tools and Netbeans IDE (tuned for C++/Python development), also contains ROS packages. 
+
+Download: 
+
+## Details 
+
+NuPIC development platform on Ubuntu 13.04 64bit, 
+
+### Features 
+
+* installed NuPIC (core HTM CLA)
+* Cerebro (CLA visualisation and debugging)
+* swarming (parameter tuning for Nupic)
+* Netbeans IDE with C++/Python support
+* all dependencies for devel (python 2.6,2.7, gcc 4.7, git)
+* XChat IRC (set to #nupic channel)
+* cppcheck
+* ROS (robotic OS)
+
+---
+all tested and working out-of-the box
+
+### CHANGE:
+ 
+as a user, you can tune these settings: 
+
+* change you name & email in git (for commits under your name)
+* change nick on IRC (so we're not all 'nupic' ;) )
+* in VM settings, you can allocate more RAM/CPUs (but this is a sane default)
+* in VM settings, set up shared folders
+
+..happy hacking! ;)
+
+---
+
+### Changelog: 
+
+#### == 3/11/2014 ==
+* updated NuPIC to the new repo structure - nupic.core (C++ core) and nupic (python base)
+* updated system and ROS packages
+* Netbeans updated to 7.4 (installed locally, not from a PPA repository, updates happen through netbeans IDE)
+* started the README
+* added some (not complete) 3rd-party repos
+
+#### == 9/17/2013 == 
+* initial release of the VM
+
+
+
+### FAQ:
+
+Q: Why Ubuntu 13.04 (when 13.10 is the most recent stable) 
+
+A: Because of ROS packages are for 13.04 only so far. 
+
+
+### DIRECTORY STRUCTURE: 
+
+...what you see here :)
+
+	~/nupic-soure -- NuPIC repo (python, most code)
+	~/nupic.core  -- C++ core of NuPIC, requirement for nupic
+	~/nupic.cerebro -- visualization tool for CLA
+	~/nupic-linux64 -- python dependencies for NuPIC, not required as all are preinstalled here for you
+	~/nupic-3rdparty -- unofficial repos with (useful) projects
+	--  breznak-nupic  -- some of my not mainline branches (ROS, utility,..)
+	--  breznak-alife  -- research of autonomous agents with CLA
+	--  chetan-linguist -- text learning/generation app, NLP
+	--  nupic-fluent   --  NLP platform with CEPT!
+	--  hackathon1:
+		- ravaa/predipic -- IR sensor predictions
+		- karchie	 -- prediction charting
+		- tobedetermined/streamingweather -- weather predictions
+		- spurdy/cpu	-- predicting CPU usage
+		- snikolov/song -- song learning & predictions
+	--  hackathon2
+	
