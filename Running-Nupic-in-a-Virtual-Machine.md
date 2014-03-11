@@ -86,7 +86,7 @@ This is really a `1-click and run` method, but the download is 6GB.
 
 Works for Virtualbox, VM Player or any other virtualization solution (Win, Linux, OSX). It's a prepared Ubuntu (13.04) with all the NuPIC repositories (and some more), development tools and Netbeans IDE (tuned for C++/Python development), also contains ROS packages. 
 
-Download: 
+**Download:** [https://mega.co.nz/#!vkBH0CZA!Kr5LgbBBh-d3LQnyFHA5evXiE25dFcG8nlqLn6Vf61c](https://mega.co.nz/#!vkBH0CZA!Kr5LgbBBh-d3LQnyFHA5evXiE25dFcG8nlqLn6Vf61c) 
 
 ## Details 
 
