@@ -6,68 +6,12 @@ See the [GSoC Idea List](https://github.com/numenta/nupic/wiki/Google-Summer-of-
 
 * * *
 
-# 1. Hierarchical Implementation of the CLA
+# <u>Approved Ideas</u>
 
-If CLA could be used in layers, with higher order representations being more stable, it may be cool. One thought :suppose we have 3 layers of CLA. The lowest [1] middle [2] and topmost [3].
-If there is a sentence "How are you"  . CLA [1] would get a sequence H-O-W  A-R-E  Y-O-U .
-CLA[1] will have three patterns symbolizing three letters "H" "O" "W" for first word "HOW". Every cell in CLA[1]would have connections with 'n' random cells in CLA[2] which is higher to CLA[1]. Neurons have lot of connections anyways. Every ON cell in CLA[1] would excite all of its connected cells in CLA[2] putting them in a prediction state. So a pattern "H" "O" "W"  will "together" create many predictive cells in CLA[2]. with local inhibition we choose 'g' number of cells in CLA[2] to represent the word "HOW" as whole. Connections between these 'g' cells and those ON in CLA[1] is strengthened so next time they predict better. Same goes with other two sequences- "A" -"R"-"E" & "Y"-"O"-"U".
+These ideas have mentors assigned to them. There is a better chance that student proposals will be accepted if implementing an approved idea. 
 
-Now CLA[2] would have 3 patterns each for a word "HOW" "ARE" "YOU".  Each of these 3 patterns would have 'g' ON cells. Again every cell in every CLA would have connections to 'n' random cells in the higher CLA. ON cells in CLA[2] would excite cells in CLA[3] and local inhibition can choose highest firing 'g' cells to represent the sequence at higher level.
 
-So now we would have the whole sentence "HOW ARE YOU" represented in CLA[3] by 'g' number of cells. Even when letters input on CLA[1] change quickly [ H O W A R E Y O U] CLA[3] will be stable. There can also be connections from cells in CLA[1] to CLA[3] for direct prediction. I have read such things somewhere in neuroscience.
-
-**ASSOCIATIVE MEMORY** ::  cortex layer 1 has long horizontal connections.!!
-Three similar CLA blocks lined parallel to the ones described above. These are for answering a question asked.Initially while learning, we answer the question ourself. Suppose the answer to "HOW are you" is as you predicted " I am fine".let These parallel CLA's be named answer_CLA.
-Here we have 3 layers too. so answer_CLA[1],answer_CLA[2] & answer_CLA[3]. answer_CLA[[3] being the Topmost. While learning, when we provide an input "I AM FINE" to this parallel line of answer_CLA it goes in the similar way through answer_CLA[1] as "HOW ARE YOU" goes through CLA[1]. 
-At the top in answer_CLA[3] we have a group of cells representing "I AM FINE". 
-these ON cells in answer_CLA[3] are connected with ON cells in CLA[3].  So next time there is a question " HOW ARE YOU" , we would have a prediction "I am fine".
-
-#### Expected Outcome
-
-We can have a program that talks back to us in the way humans do, probably. It may pass the Turing test. We cannot say it understands the language, because for that it needs to be able to express itself in that language and ask questions, but I imagine this would be theoretically more satisfying. This Algorithm is not application specific. answer_CLA could also be trained to make voluntary eye movements, if the visual input is decoded in a way. It could be used in more motor movements driven by input as mentioned by Jeff Hawkins. If eyes know where they are going to move, then first line of CLA would predict what its going to see, or how the input will change !! like If it knows the answer "I AM FINE" it can predict the question "HOW ARE YOU". May be language is an expression of feelings, and if in future we can prototype an Amygdala, or just classify good, bad, happy etc. it might do better.
-
-#### Knowledge Prerequisite
-Already knowing or a willingness to learn the following:
-* Nupic 
-*  Python
-* Neuroscience is a plus
-
-#### Difficulty
-For a rookie it can be moderate.
-It can be difficult to people not interested in building intelligent algorithms. 
-I mostly classify things as interesting and boring. This to me is extremely interesting. 
-
-**Mentor:** Name and Github username of mentor (could also include email address or other contact info).
-
-**Proposed by:** Aseem Hegshetye  axh118830@utdallas.edu
-
-**Interested Parties:**
-- Aseem Hegshetye
-
-# 2. Simple AI for games using nupic
-
-1)The AI for classic game of [pong](http://www.ponggame.org/) can be trained using nupic. Every point on the game screen can be represented in terms of x and y coordinates. Using appropriate encoders, this information can be converted into an input vector. An input vector is sent to the OPF everytime the ball strikes an edge. Multistep prediction can be used to determine the location where the ball will hit the left/right edge and the paddle can be moved to the appropriate position.
-
-2)If the temporal pooler can be used effectively, it would be possible to feed a sequence of arrow key presses to nupic indicating the keys pressed by a human player while playing a racing simulation. The exact sequence of arrow key presses would be different every time the player races that particular track. With some learning, nupic should be able to reproduce the set of sequences to successfully navigate the vehicle through a particular track.
-
-#### Expected Outcome
-A pong game where the computer player can defend properly and/or a program that can learn how to navigate a vehicle through a particular track for a racing simulation.
-
-#### Knowledge prerequisite
-- Python
-- Pygame/any 2D graphics API in python (if implementing AI for pong)
-- OPF (nupic Online Prediction Framework)
-
-#### Difficulty
-Intermediate
-
-**Mentor :**
-
-**Proposed by :** Kevin Martin Jose (youcancallmekevin@gmail.com)
-
-**Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com), Chirag Mirani (chiragmirani@gmail.com)
-
-# 3. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
+# 1. Benchmark NuPIC CLA with other Machine Learning techniques on standard datasets
 
 The HTM/CLA theory is a novel approach to machine learning (ML) and even the NuPIC implementation is still developing rapidly. To gain more interest from the academia, and for potential users, it is important to evaluate real performance of NuPIC CLA (*) with other (the best, most commonly used) ML algorithms being used, and know performance on the standard datasets. 
 
@@ -99,7 +43,8 @@ Mid (up to hard) -- depends on how much work you want to devote to fine-tuning t
 
 **Interested parties:** Marek Otahal (~breznak)
 
-# 4. Implement, document and evaluate hierarchical CLAs in NuPIC
+
+# 2. Implement, document and evaluate hierarchical CLAs in NuPIC
 
 Hierarchies of CLAs play an integral role in the HTM/CLA theory. However the state of implementation in NuPIC is currently incomplete. The task would be to explore the existing C++ (Link) code we have, finalize it, and provide documentation and examples of creating and running hierarchies of CLA, provide some benchmarks of performance. 
 
@@ -124,7 +69,8 @@ Provide performance of running the hierarchical CLA.
 
 **Interested parties:**
 
-# 5. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
+
+# 3. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
 
 This is more of a research idea. As HTM/CLA is a very strongly nature-human neocortex inspired model, it would be interesting to evaluate (theoretically and on practical real data) its capability to communicate with real (human, wet, biological) neural networks. This could be very interesting for medical/"cyborg" research. 
 
@@ -152,7 +98,7 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 **Interested parties:** Marek Otahal (~breznak)
 
 
-# 6. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
+# 4. Refactor [`nupic.core`](https://github.com/numenta/nupic.core) for a [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) model
 
 So that it behaves more like flow based programming components or Lego pieces that can be snapped together.
 
@@ -179,8 +125,7 @@ The graph component manager class is no longer part of `nupic.core` and is no lo
 **Interested parties:**
 
 
-
-# 7. Demonstrate core properties of the SpatialPooler
+# 5. Demonstrate core properties of the SpatialPooler
 
 The goal of this project is to explore core properties of the spatial pooler, and demonstrate these to the community. The student would write code for each experiment plus detailed documentation describing it. 
 
@@ -221,10 +166,8 @@ Intermediate level. The person will need to develop a very deep understanding of
 - if you're interested in 
 - working on this idea
 
-* * *
 
-
-# 8. (Re)introduce reconstruction to NuPIC
+# 6. (Re)introduce reconstruction to NuPIC
 
 The aim of this project is to allow `top-down` flow of information in all separate parts of NuPIC (encoders, spatial pooler, temporal pooler). To illustrate that image the input of CLA 'A' gets encoded as `0011111000`. With reconstruction we should be able to insert a pattern P=`0011111000` (or slightly modified `0011.11000`) on the top of the region, follow the existing weights (top-down flow) and produce `input that most likely produced pattern P`. 
 
@@ -265,6 +208,79 @@ Intermediate level. The person will need basic understanding how the key parts o
 - add your name here if you're interested in  working on this idea
 
 PS: Of all the ideas I could be mentoring, this one would be my favorite. 
+
+
+# <u>UnApproved Ideas</u>
+
+These ideas **do not** have mentors assigned to them. Students may still create proposals based on these ideas, but there is a smaller chance they will be accepted because no mentors have assigned themselves to the ideas.
+
+# 1. Hierarchical Implementation of the CLA
+
+If CLA could be used in layers, with higher order representations being more stable, it may be cool. One thought :suppose we have 3 layers of CLA. The lowest [1] middle [2] and topmost [3].
+If there is a sentence "How are you"  . CLA [1] would get a sequence H-O-W  A-R-E  Y-O-U .
+CLA[1] will have three patterns symbolizing three letters "H" "O" "W" for first word "HOW". Every cell in CLA[1]would have connections with 'n' random cells in CLA[2] which is higher to CLA[1]. Neurons have lot of connections anyways. Every ON cell in CLA[1] would excite all of its connected cells in CLA[2] putting them in a prediction state. So a pattern "H" "O" "W"  will "together" create many predictive cells in CLA[2]. with local inhibition we choose 'g' number of cells in CLA[2] to represent the word "HOW" as whole. Connections between these 'g' cells and those ON in CLA[1] is strengthened so next time they predict better. Same goes with other two sequences- "A" -"R"-"E" & "Y"-"O"-"U".
+
+Now CLA[2] would have 3 patterns each for a word "HOW" "ARE" "YOU".  Each of these 3 patterns would have 'g' ON cells. Again every cell in every CLA would have connections to 'n' random cells in the higher CLA. ON cells in CLA[2] would excite cells in CLA[3] and local inhibition can choose highest firing 'g' cells to represent the sequence at higher level.
+
+So now we would have the whole sentence "HOW ARE YOU" represented in CLA[3] by 'g' number of cells. Even when letters input on CLA[1] change quickly [ H O W A R E Y O U] CLA[3] will be stable. There can also be connections from cells in CLA[1] to CLA[3] for direct prediction. I have read such things somewhere in neuroscience.
+
+**ASSOCIATIVE MEMORY** ::  cortex layer 1 has long horizontal connections.!!
+Three similar CLA blocks lined parallel to the ones described above. These are for answering a question asked.Initially while learning, we answer the question ourself. Suppose the answer to "HOW are you" is as you predicted " I am fine".let These parallel CLA's be named answer_CLA.
+Here we have 3 layers too. so answer_CLA[1],answer_CLA[2] & answer_CLA[3]. answer_CLA[[3] being the Topmost. While learning, when we provide an input "I AM FINE" to this parallel line of answer_CLA it goes in the similar way through answer_CLA[1] as "HOW ARE YOU" goes through CLA[1]. 
+At the top in answer_CLA[3] we have a group of cells representing "I AM FINE". 
+these ON cells in answer_CLA[3] are connected with ON cells in CLA[3].  So next time there is a question " HOW ARE YOU" , we would have a prediction "I am fine".
+
+#### Expected Outcome
+
+We can have a program that talks back to us in the way humans do, probably. It may pass the Turing test. We cannot say it understands the language, because for that it needs to be able to express itself in that language and ask questions, but I imagine this would be theoretically more satisfying. This Algorithm is not application specific. answer_CLA could also be trained to make voluntary eye movements, if the visual input is decoded in a way. It could be used in more motor movements driven by input as mentioned by Jeff Hawkins. If eyes know where they are going to move, then first line of CLA would predict what its going to see, or how the input will change !! like If it knows the answer "I AM FINE" it can predict the question "HOW ARE YOU". May be language is an expression of feelings, and if in future we can prototype an Amygdala, or just classify good, bad, happy etc. it might do better.
+
+#### Knowledge Prerequisite
+Already knowing or a willingness to learn the following:
+* Nupic 
+*  Python
+* Neuroscience is a plus
+
+#### Difficulty
+For a rookie it can be moderate.
+It can be difficult to people not interested in building intelligent algorithms. 
+I mostly classify things as interesting and boring. This to me is extremely interesting. 
+
+**Mentor:** 
+
+**Proposed by:** Aseem Hegshetye  axh118830@utdallas.edu
+
+**Interested Parties:**
+- Aseem Hegshetye
+
+
+# 2. Simple AI for games using nupic
+
+1)The AI for classic game of [pong](http://www.ponggame.org/) can be trained using nupic. Every point on the game screen can be represented in terms of x and y coordinates. Using appropriate encoders, this information can be converted into an input vector. An input vector is sent to the OPF everytime the ball strikes an edge. Multistep prediction can be used to determine the location where the ball will hit the left/right edge and the paddle can be moved to the appropriate position.
+
+2)If the temporal pooler can be used effectively, it would be possible to feed a sequence of arrow key presses to nupic indicating the keys pressed by a human player while playing a racing simulation. The exact sequence of arrow key presses would be different every time the player races that particular track. With some learning, nupic should be able to reproduce the set of sequences to successfully navigate the vehicle through a particular track.
+
+#### Expected Outcome
+A pong game where the computer player can defend properly and/or a program that can learn how to navigate a vehicle through a particular track for a racing simulation.
+
+#### Knowledge prerequisite
+- Python
+- Pygame/any 2D graphics API in python (if implementing AI for pong)
+- OPF (nupic Online Prediction Framework)
+
+#### Difficulty
+Intermediate
+
+**Mentor :**
+
+**Proposed by :** Kevin Martin Jose (youcancallmekevin@gmail.com)
+
+**Interested parties :** Kevin Martin Jose (youcancallmekevin@gmail.com), Chirag Mirani (chiragmirani@gmail.com)
+
+
+
+* * *
+
+Please use the template below when adding new ideas to the list
 
 * * *
 
