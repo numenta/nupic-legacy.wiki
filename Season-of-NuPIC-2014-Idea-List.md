@@ -118,7 +118,7 @@ Provide performance of running the hierarchical CLA.
 
 - medium (largely depends on state of hierarchies in NuPIC, which to find out is part of the task)
 
-**Mentor:** Marek Otahal (~breznak)
+**Mentors:** Marek Otahal (~breznak), Scott Purdy (~scottpurdy)
 
 **Proposed by:** Marek Otahal (~breznak)
 
