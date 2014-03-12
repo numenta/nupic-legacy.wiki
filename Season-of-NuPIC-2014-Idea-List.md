@@ -210,6 +210,36 @@ Intermediate level. The person will need basic understanding how the key parts o
 PS: Of all the ideas I could be mentoring, this one would be my favorite. 
 
 
+# 7. Anomaly Detection Example Application
+
+Numenta's commercial product, Grok, focuses on the anomaly detection capabilities of NuPIC. But there are no decent examples of setting up and using NuPIC specifically for anomaly detection. The addition of a sample application that showcases NuPIC's powerful anomaly detection would be useful for potential users interested in using that feature. 
+
+#### Expected Outcome
+
+A new sample application within NuPIC that sets up model parameters and input specifically for anomaly detection against an input data set. The data set should be easily accessible and/or checked into the codebase. The app should be well-documented with a README.md explaining the goal of the application and the concepts involved. The application should run from the command line and somehow identify anomalies in the input data as it receives them. 
+
+Bonus points for using a freely available public data stream for input.
+
+#### Knowledge Prerequisite
+
+List of things potential participants will need some experience with for consideration.
+
+- Python
+- Documentation skillz
+- An eye for usability and explanation
+
+#### Difficulty
+
+Beginner
+
+**Mentor:** Matthew Taylor ([rhyolight](http://github.com/rhyolight))
+
+**Proposed by:** Matthew Taylor ([rhyolight](http://github.com/rhyolight))
+
+**Interested Parties:**
+- 
+
+
 # <u>UnApproved Ideas</u>
 
 These ideas **do not** have mentors assigned to them. Students may still create proposals based on these ideas, but there is a smaller chance they will be accepted because no mentors have assigned themselves to the ideas.
