@@ -6,4 +6,3 @@ No. We consider you a "student" of NuPIC.
 
 The only requirements are a willingness to put some time in and some
 experience of the subject matter so you can help guide students.
-
