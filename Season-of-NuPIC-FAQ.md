@@ -1,6 +1,6 @@
 ### Do I have to be enrolled in school to participate as a student?
 
-No. 
+No. We consider you a "student" of NuPIC.
 
 ### What qualifications to mentors need to have?
 
