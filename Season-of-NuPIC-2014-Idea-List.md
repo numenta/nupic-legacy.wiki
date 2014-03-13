@@ -239,6 +239,34 @@ Beginner
 **Interested Parties:**
 - 
 
+# 8. Create a compelling NuPIC demo
+
+NuPIC is currently fairly new to open source and one of its aims for this year is to attract new users. However it currently lacks a really good demonstration application to show off its abilities.
+
+A good demo could focus on NuPIC's differences from other machine learning technologies such as adapting to streaming data. Or it could just be cool. Look at the past [hackathon projects](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html) for ideas.
+
+This is a fairly open ended project which can be adapted to the expertise of the student.
+
+#### Expected Outcome
+
+One or more working demo applications to impress new users and help them understand what NuPIC can do.
+
+#### Knowledge Prerequisite
+
+- An ability to code
+- Knowledge of the strengths/features of NuPIC/CLA
+- Familiarity with the NuPIC code base, or willingness to become familiar
+
+#### Difficulty
+
+Beginner - Intermediate
+
+**Mentor:** Chetan Surpur ([csurpur](http://github.com/csurpur))
+
+**Proposed by:** Matthew Taylor ([rhyolight](http://github.com/rhyolight))
+
+**Interested Parties:**
+- 
 
 # <u>UnApproved Ideas</u>
 
