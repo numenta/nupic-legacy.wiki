@@ -237,7 +237,6 @@ Beginner
 **Proposed by:** Matthew Taylor ([rhyolight](http://github.com/rhyolight))
 
 **Interested Parties:**
-- 
 
 # 8. Create a compelling NuPIC demo
 
@@ -266,7 +265,6 @@ Beginner - Intermediate
 **Proposed by:** Matthew Taylor ([rhyolight](http://github.com/rhyolight))
 
 **Interested Parties:**
-- 
 
 # <u>UnApproved Ideas</u>
 
