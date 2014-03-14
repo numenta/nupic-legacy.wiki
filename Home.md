@@ -35,6 +35,7 @@
         - [CLA Classifier](https://github.com/numenta/nupic/wiki/CLA-Classifier)
     - [CLA for ML and AI Researchers](https://github.com/numenta/nupic/wiki/CLA-for-ML-AI-Researchers)
         - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
+    - [Papers on CLA and HTM](https://github.com/numenta/nupic/wiki/Papers-on-CLA-and-HTM)
 - Other Stuff
     - [Data Sets](https://github.com/numenta/nupic/wiki/Data-Sets-for-NuPIC)
     - [Road Map](https://github.com/numenta/nupic/wiki/Road-Map)
