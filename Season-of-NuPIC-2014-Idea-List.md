@@ -37,7 +37,7 @@ Summary of the experiments in a form of a wiki page or a paper (pdf).
 
 Mid (up to hard) -- depends on how much work you want to devote to fine-tuning the algorithms and how many (new, difficult) domains you want to conquer. Personally I think it would be possible (even suitable) to have more students working on this idea - either on different domains/algorithms, or even on same (independently) and comparing results. 
 
-**Mentor:** from dept. Cybernetics, CTU, Chetan Surpur
+**Mentor:** from dept. Cybernetics, CTU, Chetan Surpur ([csurpur](http://github.com/csurpur))
 
 **Proposed by:** Marek Otahal (~breznak)
 
@@ -91,7 +91,7 @@ This is more of a research idea. As HTM/CLA is a very strongly nature-human neoc
 #### Difficulty
 
 
-**Mentor:** from dept. Cybernetics, CTU, Chetan Surpur ([csurpur](http://github.com/csurpur))
+**Mentor:** from dept. Cybernetics, CTU
 
 **Proposed by:** Marek Otahal (~breznak)
 
