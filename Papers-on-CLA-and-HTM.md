@@ -2,7 +2,7 @@
 
 ## Spatial Pooling
 
-- [Evaluating Sparse Codes on Handwritten Digits](http://link.springer.com/chapter/10.1007/978-3-319-03680-9_40)
+- [Evaluating Sparse Codes on Handwritten Digits](http://www.ict.griffith.edu.au/~johnt/publications/AI2013.pdf)
 - [Augmented Spatial Pooling](http://www.ict.griffith.edu.au/~johnt/publications/AI2011.pdf) (superseded by Evaluating Sparse Codes on Handwritten Digits)
 
 # HTM
