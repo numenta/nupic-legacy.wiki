@@ -85,9 +85,13 @@ import shutil
 from nupic.frameworks.opf.modelfactory import ModelFactory
 from nupic.swarming import permutations_runner
 
+# Run the swarm.
 permutations_runner.runPermutations(['search_def.json', '--maxWorkers=8', '--overwrite'])
+# Copy the model_params.py file the swarm created into the working directory.
 shutil.copyfile('model_0/model_params.py', 'model_params.py')
+# Import the new model_params so they can be used in this script.
 import model_params
+# Create a new model using the params.
 model = ModelFactory.create(model_params.MODEL_PARAMS)
 ```
 
