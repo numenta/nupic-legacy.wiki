@@ -65,6 +65,32 @@ The result of the swarm is a model with the best discovered parameters. The dire
     python $NTA/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
 
 
+## Running a Swarm Programmatically
+
+You don't have to use the `OpfRunExperiment.py` command line script to run models after a swarm. It can also be done programmatically. Running the swarm can be accomplished by importing the `permutations_runner` as shown below:
+
+```
+from nupic.swarming import permutations_runner
+
+permutations_runner.runPermutations(['search_def.json', '--maxWorkers=8', '--overwrite'])
+```
+
+The command line arguments you would have used when calling `run_swarm.py` must be specified in an array to the `runPermutations()` function. 
+
+Once the swarm has completed, it will produce a `model_0/model_params.py` file. This file can be moved into the working directory and imported after the swarm has run in order to start NuPIC with the model parameters created by the swarm.
+
+```
+import shutil
+
+from nupic.frameworks.opf.modelfactory import ModelFactory
+from nupic.swarming import permutations_runner
+
+permutations_runner.runPermutations(['search_def.json', '--maxWorkers=8', '--overwrite'])
+shutil.copyfile('model_0/model_params.py', 'model_params.py')
+import model_params
+model = ModelFactory.create(model_params.MODEL_PARAMS)
+```
+
 ## Specifying a Swarm
 
 There are two major pieces of input required to define a swarm: 
