@@ -5,3 +5,41 @@ Conversations are occurring in several places right now:
 - https://github.com/numenta/nupic/issues/624
 - https://github.com/numenta/nupic/issues/591
 - https://github.com/numenta/nupic.core/pull/33
+
+## Current Structure (as of March 21, 2014)
+
+### `nupic`
+
+```
+.
+├── bin
+├── build_system
+├── conf
+├── docs
+├── examples
+├── external
+├── githooks
+├── lang
+├── nta (nupic.core)
+├── py
+├── qa
+└── tests
+```
+
+### `nupic.core`
+
+```
+.
+├── algorithms
+├── apps
+├── docs
+├── engine
+├── math
+├── ntypes
+├── os
+├── regions
+├── test
+├── testeverything.out
+├── types
+└── utils
+```
