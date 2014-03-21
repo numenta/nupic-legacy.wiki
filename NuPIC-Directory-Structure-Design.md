@@ -52,8 +52,8 @@ Conversations are occurring in several places right now:
 
 ### `nupic.py`
 
-Python bindings (does not exist yet). Will be extracted from `nupic`. 
+Python bindings (does not exist yet). Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
 
 ### `nupic.opf`
 
-Python OPF client (does not exist yet). Will be extracted from `nupic`. 
+Python OPF client (does not exist yet). Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
