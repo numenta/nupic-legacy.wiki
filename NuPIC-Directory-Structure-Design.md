@@ -43,3 +43,17 @@ Conversations are occurring in several places right now:
 ├── types
 └── utils
 ```
+
+## Proposed Structure
+
+### `nupic`
+
+### `nupic.core`
+
+### `nupic.py`
+
+Python bindings (does not exist yet). Will be extracted from `nupic`. 
+
+### `nupic.opf`
+
+Python OPF client (does not exist yet). Will be extracted from `nupic`. 
