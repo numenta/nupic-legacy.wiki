@@ -44,9 +44,7 @@ Conversations are occurring in several places right now:
 └── utils
 ```
 
-## Proposed Structure
-
-### `nupic`
+## Proposed Structure (Short Term)
 
 ### `nupic.core`
 
@@ -67,8 +65,12 @@ Conversations are occurring in several places right now:
 ```
 ### `nupic.py`
 
-Python bindings (does not exist yet). Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
+Python bindings. Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
 
-### `nupic.opf`
+Python algorithm implementations. Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
 
-Python OPF client (does not exist yet). Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
+Python OPF client. Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
+
+## Proposed Structure (Long Term)
+
+TBD. This is the "pie in the sky" vision of NuPIC we want to aspire to, but we haven't all agreed to this vision yet, so we continue to focus on the short term structure. 
