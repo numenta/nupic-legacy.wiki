@@ -50,6 +50,21 @@ Conversations are occurring in several places right now:
 
 ### `nupic.core`
 
+```
+|-- doc
+|-- external
+|-- src
+    |-- main
+    |─- test
+        |-- htmtest (a single test with basic operations of a htm)
+        |-- testeverything (unit tests)
+    |-- examples
+|-- build
+    |-- scripts
+    |─- release ('nupic.core.a' library)
+        |─- bin 
+        |─- lib 
+```
 ### `nupic.py`
 
 Python bindings (does not exist yet). Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
