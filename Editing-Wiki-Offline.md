@@ -8,7 +8,7 @@ You can then **pull** changes made online or via other peoples cloned repositori
 
 # Install Github/gollum 
 
-* Install gollum: `gem install gollum`
+* Install gollum: `gem install gollum` (you may need to `brew install icu4c` or `apt-get install libicu-dev`)
 * Install Markdown support: `gem install rdiscount`
 
 ## Running Gollum
