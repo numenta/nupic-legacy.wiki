@@ -1,3 +1,5 @@
+If you haven't already, please peruse <http://numenta.org> for details about NuPIC, the CLA, and the Numenta Mission.
+
 > For a high-level introduction to what NuPIC is and why it exists, see [this YouTube video](http://www.youtube.com/watch?v=5r1vZ1ymrQE) of our presentation at OSCON from July, 2013.
 
 ## Getting the code (read-only)
