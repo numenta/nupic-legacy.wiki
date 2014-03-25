@@ -26,4 +26,4 @@ Don't get into an editing war with someone! If you find yourself going back and 
 
 ## Editing the Sidebar
 
-The Sidebar is the block of links on the right side of the page. This is another heavily-moderated wiki page, so think before you edit it. You can edit it [here](https://github.com/numenta/nupic/wiki/_Sidebar). There is also a [Header](https://github.com/numenta/nupic/wiki/_Header), but it does not seem to be supported by the Github wiki, although it is supported by Gollum.
+The Sidebar is the block of links on the right side of the page. This is another heavily-moderated wiki page, so think before you edit it. You can edit it [here](_Sidebar). There is also a [Header](_Header), but it does not seem to be supported by the Github wiki, although it is supported by Gollum.
