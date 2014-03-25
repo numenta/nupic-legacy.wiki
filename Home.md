@@ -1,10 +1,4 @@
-# Numenta Platform for Intelligent Computing Wiki
-
-> See <http://numenta.org> for details (especially this [introductory blog post](http://numenta.org/news/2013/06/03/introducing-nupic.html) by Numenta's founder, Jeff Hawkins).
-
-[Here's](https://github.com/numenta/nupic/wiki/Editing-Wiki-Offline) how to edit this wiki offline.
-
-## Table of Contents
+## Wiki Table of Contents
 
 - [Getting Started](wiki/Getting-Started)
 - Development Processes
