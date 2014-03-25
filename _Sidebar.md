@@ -1,6 +1,5 @@
-## Test Sidebar
+### Quick Nav
 
-- One
-- Two
-- Three
+- [Numenta.org](http://numenta.org)
+- [Getting Started](Getting-Started)
 
