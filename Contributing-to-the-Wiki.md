@@ -6,7 +6,7 @@ If you are making major changes, you might want to take this work offline and pu
 
 ## Table of Contents
 
-The official TOC for this wiki is the (Home)[Home] page. Here, wiki pages are categorized and listed in order of importance, but not necessarily for a newbie coming to NuPIC. The TOC is just a reference page, and should contain the most useful pages. If you create a page and think it should be added to the TOC, you might want to ask our [mailing list](http://numenta.org/lists) first. This page is highly moderated by us, and we strive to keep it clean and simple. 
+The official TOC for this wiki is the [Home](Home) page. Here, wiki pages are categorized and listed in order of importance, but not necessarily for a newbie coming to NuPIC. The TOC is just a reference page, and should contain the most useful pages. If you create a page and think it should be added to the TOC, you might want to ask our [mailing list](http://numenta.org/lists) first. This page is highly moderated by us, and we strive to keep it clean and simple. 
 
 ## The Getting Started Page
 
