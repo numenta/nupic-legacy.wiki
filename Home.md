@@ -2,7 +2,7 @@
 
 This is the official wiki for the *Numenta Platform for Intelligent Computing*, or **NuPIC**. For information about NuPIC, Numenta, and the Cortical Learning Algorithm, please go to <http://numenta.org>.
 
-Please use the navigation sidebar on the right to begin navigating through our site. You can view [all wiki pages](_pages), a categorized [Table of Contents](Home), or start with the [Getting Started](Getting-Started) wiki page.
+Please use the navigation sidebar on the right to begin navigating through our site. You can view [all wiki pages](_pages), a categorized [Table of Contents](Table-of-Contents), or start with the [Getting Started](Getting-Started) wiki page.
 
 #### Questions?
 
