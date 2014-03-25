@@ -1,7 +1,7 @@
 **Quick Navigation**
 
 * [Start Here](https://github.com/numenta/nupic/wiki/Welcome-to-NuPIC)
-* [Table of Contents](https://github.com/numenta/nupic/wiki/Home)
+* [**Table of Contents**](https://github.com/numenta/nupic/wiki/Home)
 * [Getting Started](https://github.com/numenta/nupic/wiki/Getting-Started)
 * [Core Extraction Plan](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan)
 * [Intro to the Algorithms](https://github.com/numenta/nupic/wiki/Introduction-to-the-Algorithms)
