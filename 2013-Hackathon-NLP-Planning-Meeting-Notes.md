@@ -9,7 +9,7 @@
 
 ## Current Tools
 
-- [retina text to sdr mapping file](numenta.org/resources/hackathon/Retina.txt)
+- [retina text to sdr mapping file](http://numenta.org/resources/hackathon/Retina.txt)
 - [cept api for word-to-sdr mapping](https://cept.3scale.net/docs)
   - [pycept python client](https://github.com/numenta/pycept)
 - [linguist project](https://github.com/chetan51/linguist) for feeding letters into nupic
