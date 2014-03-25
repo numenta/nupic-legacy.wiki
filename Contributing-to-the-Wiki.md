@@ -20,6 +20,6 @@ If you think you've created something useful for others, point it out on the [nu
 
 ## Editing Existing Pages
 
-If you find a typo or grammatical error, please fix it! If you are making considerable changes (especially deletions!), you might want to take your change suggestion to one of our [mailing lists](http://numenta.org/lists) first. Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
+If you find a typo or grammatical error on *any page*, please fix it! If you are making considerable changes (especially deletions!), you might want to take your change suggestion to one of our [mailing lists](http://numenta.org/lists) first. Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
 
 Don't get into an editing war with someone! If you find yourself going back and forth making incompatible changes with another wiki author, please contact them and discuss the issue offline before deciding how to proceed. If you need more community involvement, make your plea to the [mailing list](http://numenta.org/lists).
