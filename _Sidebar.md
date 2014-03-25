@@ -10,4 +10,4 @@
 - [SoN Ideas](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List)
 - [Swarming](https://github.com/numenta/nupic/wiki/Running-Swarms)
 
-**Please read [Contributing to the Wiki](Contributing-to-the-Wiki) before editing any wiki pages.**
+**Please read [https://github.com/numenta/nupic/wiki/Contributing to the Wiki](Contributing-to-the-Wiki) before editing any wiki pages.**
