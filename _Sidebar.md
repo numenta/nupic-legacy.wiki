@@ -1,5 +1,5 @@
-* [Start Here](Welcome-to-NuPIC)
-* [*Table of Contents*](Home)
+* [Start Here](Home)
+* [*Table of Contents*](Table-of-Contents)
 * [Getting Started](Getting-Started)
 * [Core Extraction Plan](nupic.core-Extraction-Plan)
 * [Intro to the Algorithms](Introduction-to-the-Algorithms)
