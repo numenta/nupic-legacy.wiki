@@ -1,5 +1,3 @@
-## Wiki Table of Contents
-
 - [Getting Started](wiki/Getting-Started)
 - Development Processes
     - [Issue Tracker](https://github.com/numenta/nupic/issues)
