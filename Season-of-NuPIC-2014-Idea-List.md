@@ -266,6 +266,32 @@ Beginner - Intermediate
 
 **Interested Parties:**
 
+# 9. Investigate Theano for use in the CLA algorithms
+
+[Theano](http://deeplearning.net/software/theano/) is a Python library for use in deep learning software, that offers GPU-accelerated sparse matrix operations. Investigate whether it would improve the CLA algorithms, including the spatial pooler and temporal pooler, and if so, implement optimized versions of the algorithms using Theano.
+
+#### Expected Outcome
+
+An analysis of Theano for use with implementations of the CLA, and maybe source code for optimized CLA algorithms using Theano.
+
+#### Knowledge Prerequisite
+
+List of things potential participants will need some experience with for consideration.
+
+- Python
+- Understanding the CLA algorithms
+- A willingness to experiment with Theano
+
+#### Difficulty
+
+Intermediate
+
+**Mentor:** Chetan Surpur ([csurpur](http://github.com/csurpur))
+
+**Proposed by:** Chetan Surpur ([csurpur](http://github.com/csurpur))
+
+**Interested Parties:**
+
 # <u>UnApproved Ideas</u>
 
 These ideas **do not** have mentors assigned to them. Students may still create proposals based on these ideas, but there is a smaller chance they will be accepted because no mentors have assigned themselves to the ideas.
