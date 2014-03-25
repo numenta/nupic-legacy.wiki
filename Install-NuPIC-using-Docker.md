@@ -2,7 +2,9 @@ One of the biggest challenges of getting NuPIC up and running is managing depend
 
 Because Docker uses Linux containers, Docker will only run on Linux. However, other operating systems can create virtual machines to host Linux, which in turn will host the Docker container. We will show the steps for setting up NuPIC on Ubuntu and OSX below. Docker is only officially supported on Ubuntu, but Docker should also work on the following Linux distributions: Arch, Gentoo, and Fedora.
 
-Allan Costa, a member of the NuPIC community built a Dockerfile which we are currently using: https://github.com/numenta/docker-nupic
+Allan Costa, a member of the NuPIC community built a [Dockerfile](https://github.com/numenta/nupic/blob/master/Dockerfile) which we are currently using. 
+
+We keep an image built from that Dockerfile in Docker index under the repository `numenta/nupic`. We try to keep that image updated, but it is not guaranteed to be so, as currently this process is manually done (we are aware of Docker trusted build feature, but it cannot handle git submodules yet). In this way, if you need an image with the latest updates, you can build one yourself following the instructions below.
 
 ## Install Docker
 
@@ -19,34 +21,34 @@ For the commands below, you will need to enter these through your SSH client.
 
 ## Pull the NuPIC Docker image
 ```
-sudo docker pull allanino/nupic
+sudo docker pull numenta/nupic
 ```
 ## Test it out
 Run the Python unit tests:
 
-    sudo docker run allanino/nupic /bin/bash -c "cd /usr/bin/nta/eng/;./bin/run_tests.sh"
+    sudo docker run numenta/nupic /bin/bash -c "cd /usr/bin/nta/eng/;./bin/run_tests.sh"
 
 Run the C++ tests:
 ```
-sudo docker run allanino/nupic /bin/bash -c "/usr/bin/nta/eng/bin/htmtest"
-sudo docker run allanino/nupic /bin/bash -c "/usr/bin/nta/eng/bin/testeverything"
+sudo docker run numenta/nupic /bin/bash -c "/usr/bin/nta/eng/bin/htmtest"
+sudo docker run numenta/nupic /bin/bash -c "/usr/bin/nta/eng/bin/testeverything"
 ```
 
 Run the hotgym example:
 ```
-sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
+sudo docker run numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
 ```
 ```
-sudo docker run allanino/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+sudo docker run numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
 ```
 To access the Docker container via shell:
 ```
-sudo docker run -i -t allanino/nupic /bin/bash
+sudo docker run -i -t numenta/nupic /bin/bash
 ```
-After running the command above, you will be inside the allanino/nupic Docker container. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
+After running the command above, you will be inside the Docker container running `numenta/nupic`. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
 
 ## Build Your Own Docker Image
-If you would like to build your own Docker image, you can do that too. You will need to get the Dockerfile from Github: https://github.com/numenta/docker-nupic
+If you would like to build your own Docker image, you can do that too. You will need to get the [Dockerfile](https://github.com/numenta/nupic/blob/master/Dockerfile) from Github. 
 
 Assuming you have Vagrant installed already with a VM that has Docker installed, follow these steps:
 
@@ -58,7 +60,7 @@ vagrant ssh
 ```
 Install Git to clone the Dockerfile, or alternatively just download the file using wget:
 ```
-wget https://raw.github.com/numenta/docker-nupic/master/Dockerfile Dockerfile
+wget https://raw.github.com/numenta/nupic/master/Dockerfile Dockerfile
 ```
 ```
 sudo docker build .
