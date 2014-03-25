@@ -1,6 +1,5 @@
 ### Quick Navigation
 
-- [Numenta.org](http://numenta.org)
 - [Table of Contents](Home)
 - [Getting Started](Getting-Started)
 - [Core Extraction Plan](nupic.core-Extraction-Plan)
