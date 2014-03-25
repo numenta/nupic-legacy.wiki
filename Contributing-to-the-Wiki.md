@@ -23,3 +23,7 @@ If you think you've created something useful for others, point it out on the [nu
 If you find a typo or grammatical error on *any page*, please fix it! If you are making considerable changes (especially deletions!), you might want to take your change suggestion to one of our [mailing lists](http://numenta.org/lists) first. Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
 
 Don't get into an editing war with someone! If you find yourself going back and forth making incompatible changes with another wiki author, please contact them and discuss the issue offline before deciding how to proceed. If you need more community involvement, make your plea to the [mailing list](http://numenta.org/lists).
+
+## Editing the Sidebar
+
+The Sidebar is the block of links on the right side of the page. This is another heavily-moderated wiki page, so think before you edit it. You can edit it [here](https://github.com/numenta/nupic/wiki/_Sidebar). There is also a [Header](https://github.com/numenta/nupic/wiki/_Header), but it does not seem to be supported by the Github wiki, although it is supported by Gollum.
