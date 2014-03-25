@@ -1,4 +1,4 @@
-### Quick Nav
+### Quick Navigation
 
 - [Numenta.org](http://numenta.org)
 - [Table of Contents](Home)
