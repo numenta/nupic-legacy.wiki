@@ -4,4 +4,8 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
 Please use the navigation sidebar on the right to begin navigating through our site. You can view [all wiki pages](_pages), a categorized [Table of Contents](Home), or start with the [Getting Started](Getting-Started) wiki page.
 
-If you have questions regarding NuPIC, this wiki, or the [Numenta org on Github](http://github.com/numenta) and its projects, please contact <help@numenta.org>.
+#### Questions?
+
+The best place by far to send general questions about NuPIC is our [nupic-discuss](http://numenta.org/lists) mailing list. There are several hundred subscribers to this list with an interest in NuPIC technologies.
+
+If you have other questions regarding this wiki or the [Numenta org on Github](http://github.com/numenta) and its projects, please contact <help@numenta.org>.
