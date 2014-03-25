@@ -1,3 +1,5 @@
+NuPIC is currently undergoing a major refactoring, with the goal of extracting a C++ "core" that contains all CLA algorithms. This will provide a core repository so other language bindings can be created aside from Python. The extraction plan for this refactoring is detailed below and kept up-to-date by [Matt Taylor](http://github.com/rhyolight).
+
 * * *
 
 ## NuPIC Today
