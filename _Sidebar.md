@@ -1,5 +1,4 @@
-**Quick Navigation**
-
+#### Quick Navigation
 * [Start Here](https://github.com/numenta/nupic/wiki/Welcome-to-NuPIC)
 * [*Table of Contents*](https://github.com/numenta/nupic/wiki/Home)
 * [Getting Started](https://github.com/numenta/nupic/wiki/Getting-Started)
