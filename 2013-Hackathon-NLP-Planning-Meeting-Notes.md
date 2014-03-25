@@ -1,4 +1,4 @@
-> On Friday, Sep 15, a planning meeting was held to help decide the direction for the [Natural Language Processing (NLP) focus](https://github.com/numenta/nupic/wiki/Road-Map#hackathon-nlp-focus) of the upcoming 2013 Fall Hackathon. Following is the agenda for the meeting, and meeting notes. Also in attendance during the meeting were Francisco Webber, Fergal Byrne, Jeff Hawkins, Subutai Ahmad, and Matt Taylor. A partial [video of this meeting is available on YouTube](http://www.youtube.com/watch?v=qX5LST8MrzE).
+> On Friday, Sep 15, a planning meeting was held to help decide the direction for the [Natural Language Processing (NLP) focus](Road-Map#hackathon-nlp-focus) of the upcoming 2013 Fall Hackathon. Following is the agenda for the meeting, and meeting notes. Also in attendance during the meeting were Francisco Webber, Fergal Byrne, Jeff Hawkins, Subutai Ahmad, and Matt Taylor. A partial [video of this meeting is available on YouTube](http://www.youtube.com/watch?v=qX5LST8MrzE).
 
 # Meeting Agenda
 

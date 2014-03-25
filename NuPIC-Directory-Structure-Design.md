@@ -65,11 +65,11 @@ Conversations are occurring in several places right now:
 ```
 ### `nupic.py`
 
-Python bindings. Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
+Python bindings. Will be extracted from `nupic` in [step 4 of the extraction](nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
 
-Python algorithm implementations. Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
+Python algorithm implementations. Will be extracted from `nupic` in [step 4 of the extraction](nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
 
-Python OPF client. Will be extracted from `nupic` in [step 4 of the extraction](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
+Python OPF client. Will be extracted from `nupic` in [step 4 of the extraction](nupic.core-Extraction-Plan#step-4-create-python-language-binding-and-client-library). 
 
 ## Proposed Structure (Long Term)
 

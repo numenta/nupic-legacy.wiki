@@ -1,4 +1,4 @@
-We need help documenting NuPIC! Please see the [Documentation Priority Listing](https://github.com/numenta/nupic/wiki/Documentation-Priority-Listing) if you're interested in helping.
+We need help documenting NuPIC! Please see the [Documentation Priority Listing](Documentation-Priority-Listing) if you're interested in helping.
 
 NuPIC API docs are hosted on <http://numenta.org/docs/>.
 
@@ -6,7 +6,7 @@ NuPIC uses [Doxygen](http://doxygen.org) for API documentation. Doxygen uses a [
 
 ## Doc Publishing is Automated
 
-Every time new commits are pushed to the `master` branch of NuPIC, a new doc build runs and publishes results to <http://numenta.org/docs/>. All you have to do is update the docs as described below and create a pull request as described in our [Developer Workflow](https://github.com/numenta/nupic/wiki/Developer-workflow). Once it gets merged, your doc changes will be live.
+Every time new commits are pushed to the `master` branch of NuPIC, a new doc build runs and publishes results to <http://numenta.org/docs/>. All you have to do is update the docs as described below and create a pull request as described in our [Developer Workflow](Developer-workflow). Once it gets merged, your doc changes will be live.
 
 ## Adding new files to the documentation
 

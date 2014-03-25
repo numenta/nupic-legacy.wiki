@@ -2,7 +2,7 @@ This page provides some guidance to code reviewers of the initial OPF implementa
  
 ## Changes from the Initial Draft of the OPF Architecture Overview Document
  
-The primary change from the [OPF Architecture overview document](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework) is that OPF Controller's responsibilities were moved to the "Worker Shell" (e.g., OpfRunExperiment, Grok Hypersearch/Production worker).  In particular, this concerns ownership of the main control loop: the Worker Shell will now read input records (when and from wherever it deems appropriate) and simply push one record at-a-time into the model via OpfExperiment class instead of having OPF pull the records via its own loop.  This change provides more flexibility to the Worker Shell (in terms of how it manages its input/output data streams) and simplifies OPF.
+The primary change from the [OPF Architecture overview document](Online-Prediction-Framework) is that OPF Controller's responsibilities were moved to the "Worker Shell" (e.g., OpfRunExperiment, Grok Hypersearch/Production worker).  In particular, this concerns ownership of the main control loop: the Worker Shell will now read input records (when and from wherever it deems appropriate) and simply push one record at-a-time into the model via OpfExperiment class instead of having OPF pull the records via its own loop.  This change provides more flexibility to the Worker Shell (in terms of how it manages its input/output data streams) and simplifies OPF.
  
  
 ## OPF Directories and Modules

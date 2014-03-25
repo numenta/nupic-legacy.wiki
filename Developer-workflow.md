@@ -24,7 +24,7 @@ Our model involves feature branches and pull requests. Once a pull request has b
 ![Our developer workflow branching strategy](images/workflow1.jpg)
 
    1. Create a feature branch off `master` to house atomic code changes.
-   1. Satisfy the contribution requirements (see [NuPIC Contribution Standards](https://github.com/numenta/nupic/wiki/Contribution-Standards)).
+   1. Satisfy the contribution requirements (see [NuPIC Contribution Standards](Contribution-Standards)).
    1. Push changes to your fork (or remote branch).
    1. Submit a pull request from your fork or branch to the `master` branch for review.
    1. Allow PR Validation to complete
@@ -36,7 +36,7 @@ All changes should continue to be made on the feature branch; that way the pull 
 
 ### Happy Path
 
-If a contributor adheres to our [contribution standards](https://github.com/numenta/nupic/wiki/Contribution-Standards), the PR validation should run successfully. This validation includes:
+If a contributor adheres to our [contribution standards](Contribution-Standards), the PR validation should run successfully. This validation includes:
 
 - [Travis-CI](https://travis-ci.org/numenta/nupic) build
 - Confirmation that author is on our list of [contributors](http://numenta.org/licenses/cl/contributors.html)

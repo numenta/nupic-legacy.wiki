@@ -18,7 +18,7 @@ A repository on Github called `nupic.c++` that contains the basic client with in
 
 # 2. Create a language binding for [`nupic.core`](https://github.com/numenta/nupic.core)
 
-As described in our [core extraction plan](https://github.com/numenta/nupic/wiki/NuPIC.Core-Extraction-Plan), `nupic.core` will support language bindings. This is an opportunity to create a language binding for NuPIC in your favorite development environment.
+As described in our [core extraction plan](NuPIC.Core-Extraction-Plan), `nupic.core` will support language bindings. This is an opportunity to create a language binding for NuPIC in your favorite development environment.
 
 Some interesting target languages are:
 - java
@@ -42,7 +42,7 @@ A library in a programming language of your choice that gives access to the comp
 
 # 3. Create a new client library for [`nupic.core`](https://github.com/numenta/nupic.core)
 
-Once a language binding exists for a particular environment, client libraries can be created that use the binding. The client should use the language binding and provide its own API for a specific use-case or domain. One example of a current client is the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework) in python.
+Once a language binding exists for a particular environment, client libraries can be created that use the binding. The client should use the language binding and provide its own API for a specific use-case or domain. One example of a current client is the [Online Prediction Framework](Online-Prediction-Framework) in python.
 
 #### Expected Outcome
 
@@ -56,7 +56,7 @@ An API for NuPIC in the target language the addresses a specific use-case of NuP
 
 **Mentor**: Matt Taylor
 
-# 4. Implement the [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
+# 4. Implement the [new temporal pooling](New-Ideas-About-Temporal-Pooling) and apply the modified NuPIC to action recognition in videos
 
 Action recognition in videos is a very difficult problem in computer vision and machine learning. Some of the reasons are that the current state-of-the-art approaches are unable to make use of the sequential structures of videos as well as none have the support for temporal pooling. NuPIC with temporal pooling support does have the potential to overcome those two challenges.
 
@@ -70,7 +70,7 @@ If temporal pooling works, NuPIC should be able to achieve better results than t
 - Computer vision
 - Machine Learning
 - Read (and understand) [CLA White Paper](http://numenta.org/cla-white-paper.html)
-- Read (and understand) [new temporal pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
+- Read (and understand) [new temporal pooling](New-Ideas-About-Temporal-Pooling)
 
 **Mentor**: Chetan Surpur
 

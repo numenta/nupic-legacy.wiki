@@ -28,7 +28,7 @@ If you are blocked from completing any tasks for any reason, please explain the 
 
 ## Pre Sprint Planning Tasks
 
-The Scrum Master must [plan ahead](https://github.com/numenta/nupic/wiki/Pre-Sprint-Planning-Tasks).
+The Scrum Master must [plan ahead](Pre-Sprint-Planning-Tasks).
 
 ## Sprint Planning Meeting
 

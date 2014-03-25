@@ -20,7 +20,7 @@ Initially, this page contains brainstorming by the NuPIC community to come up wi
 - new ML for SoN?
 
 ## [Idea list](Season-of-NuPIC-2014-Idea-List)
-- Like we did for [GSoC Idea List](https://github.com/numenta/nupic/wiki/Google-Summer-of-Code-2014:-Ideas-List-for-NuPIC), but specific for SoN 2014.
+- Like we did for [GSoC Idea List](Google-Summer-of-Code-2014:-Ideas-List-for-NuPIC), but specific for SoN 2014.
 - Mentors must be assigned, or else the idea is thrown out.
 
 ## Applications

@@ -72,7 +72,7 @@ The C++ build relies on compiler flags which were added in XCode 5. XCode 5 requ
 
 If you do want to try with pre-Mavericks XCode, these links may help:
   * https://github.com/numenta/nupic-darwin64
-  * [Previous version of this page](https://github.com/numenta/nupic/wiki/Running-NuPIC-on-OS-X/d7e4c9bd7fb8afc4b18a6b819f974000cd8e14b4)
+  * [Previous version of this page](Running-NuPIC-on-OS-X/d7e4c9bd7fb8afc4b18a6b819f974000cd8e14b4)
   * Search the [mailing list archives](http://numenta.org/lists/) for more info
 
 * Notes:

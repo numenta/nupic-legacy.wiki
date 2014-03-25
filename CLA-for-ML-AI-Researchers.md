@@ -21,8 +21,8 @@ This should be a short, high level description of CLA using mainline terminology
 
 ### CLA Glossary
 
-[Glossary Working Page](https://github.com/numenta/nupic/wiki/CLA-Glossary-for-ML)
+[Glossary Working Page](CLA-Glossary-for-ML)
 
 ### Machine Learning/AI Ideas and CLA
 
-[ML/AI Working Page](https://github.com/numenta/nupic/wiki/ML-AI-Working-Page)
+[ML/AI Working Page](ML-AI-Working-Page)

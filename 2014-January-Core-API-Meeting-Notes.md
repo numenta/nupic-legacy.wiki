@@ -35,7 +35,7 @@ CLA as a technology is applicable to many industries and problem domains. The go
 C++ Core currently contains:
 - support routines (sparse matrix libs, os independent code (such as a timer class), etc.)
 - reference spatial pooler implementation
-- Network API (Link, Region, etc.). [These are described here](https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
+- Network API (Link, Region, etc.). [These are described here](NuPIC-Architecture)
 
 Some things that currently exist in python code should eventually be translated into `nupic-core` as pure C++:
 - reference "temporal pooler" implementation

@@ -1,1 +1,1 @@
-Moved: https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan
+Moved: nupic.core-Extraction-Plan
