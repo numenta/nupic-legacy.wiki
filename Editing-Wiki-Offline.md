@@ -2,10 +2,7 @@ The Github wiki is implemented using [gollum](https://github.com/gollum/gollum#r
 
 # Clone Wiki
 
-1. Click on [Wiki](https://github.com/numenta/nupic/wiki)
-2. Click on [Git Access](https://github.com/numenta/nupic/wiki/_access)
-3. Copy **writable** git location.
-4. Clone the location like `git clone git@github.com:numenta/nupic.wiki.git`
+    git clone git@github.com:numenta/nupic.wiki.git
 
 You can then **pull** changes made online or via other peoples cloned repositories and **push** your work back to the central site.
 
