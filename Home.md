@@ -56,7 +56,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     <tr>
     <td>
         <a href="Contributing-to-NuPIC">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/nupic-hackers.png"/>
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/contributing.png"/>
         </a>
     </td>
     <td>
