@@ -33,7 +33,7 @@ WORK IN PROGRESS
     <a href="NuPIC-Hackers"><img src="images/icons/right-arrow.png"/></a>
   </td>
   <td>
-    <a href="NuPIC-Hackers"><strong>Contributing to NuPIC</strong></a>
+    <a href="Contributing-to-NuPIC"><strong>Contributing to NuPIC</strong></a>
   </td>
 </tr>
 </table>
