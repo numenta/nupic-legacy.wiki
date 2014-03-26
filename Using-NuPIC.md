@@ -2,6 +2,13 @@
 WORK IN PROGRESS
 * * *
 
+- [Tutorials](#tutorials)
+- [Code Examples](#code-examples)
+- [Preparing Data](#preparing-data)
+- [Creating Models](#creating-models)
+- [Streaming Data](#streaming-data)
+- [Analyzing Results](#analyzing-results)
+
 ## Tutorials
 
 ### [Predicting Sine Waves with NuPIC ](http://www.youtube.com/watch?v=KuFfm3ncEwI)
@@ -46,7 +53,7 @@ NuPIC contains an [example of feeding CPU data](https://github.com/numenta/nupic
 
 ## Streaming Data
 
-### Analyzing Results
+## Analyzing Results
 
 
 <table>
