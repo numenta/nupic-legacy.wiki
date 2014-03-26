@@ -49,6 +49,10 @@ WORK IN PROGRESS
     </tr>
 </table>
 
+* * *
+WORK IN PROGRESS
+* * *
+
 #### Questions?
 
 The best place by far to send general questions about NuPIC is our [nupic-discuss](http://numenta.org/lists) mailing list. There are several hundred subscribers to this list with an interest in NuPIC technologies.
