@@ -32,6 +32,8 @@ WORK IN PROGRESS
 
 ### Types of Models
 
+### Model Parameters
+
 ## Starting NuPIC
 
 ## Streaming Data
