@@ -41,8 +41,7 @@ First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [m
 <table>
 <tr>
   <td>
-    <h3>Previous Step:</h3>
-    <a href="CLA-and-HTM-Theory">CLA / HTM Theory</a>
+    <a href="CLA-and-HTM-Theory"><strong>CLA / HTM Theory</strong></a>
   </td>
   <td>
     <a href="CLA-and-HTM-Theory"><img src="images/icons/left-arrow.png"/></a>
@@ -54,8 +53,7 @@ First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [m
     <a href="Using-NuPIC"><img src="images/icons/right-arrow.png"/></a>
   </td>
   <td>
-    <h3>Next Step:</h3>
-    <a href="Using-NuPIC">Using NuPIC</a>
+    <a href="Using-NuPIC"><strong>Using NuPIC</strong></a>
   </td>
 </tr>
 </table>
