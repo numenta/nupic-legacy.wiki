@@ -7,10 +7,10 @@ So you want to be a NuPIC Hacker? There will be links here to help you get invol
 <table>
 <tr>
   <td>
-    <a href="Using-NuPIC"><strong>Using NuPIC</strong></a>
+    <a href="Learning-NuPIC"><strong>Learning NuPIC</strong></a>
   </td>
   <td>
-    <a href="Using-NuPIC"><img src="images/icons/left-arrow.png"/></a>
+    <a href="Learning-NuPIC"><img src="images/icons/left-arrow.png"/></a>
   </td>
   <td>
     <a href="Home"><img src="images/icons/home.png"/></a>
