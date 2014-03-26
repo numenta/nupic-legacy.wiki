@@ -10,6 +10,7 @@
             </td>
             <td>
                  <h3>CLA / HTM Theory</h3>
+                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </td>
             </tr>
         </table>
@@ -22,6 +23,7 @@
             </td>
             <td>
                  <h3>Installing and Building</h3>
+                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </td>
             </tr>
         </table>
@@ -36,6 +38,7 @@
             </td>
             <td>
                  <h3>Using NuPIC</h3>
+                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </td>
             </tr>
         </table>
@@ -48,6 +51,7 @@
             </td>
             <td>
                  <h3>NuPIC Hackers</h3>
+                 <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
             </td>
             </tr>
         </table>
