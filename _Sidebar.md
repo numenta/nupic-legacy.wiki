@@ -4,7 +4,6 @@
   * [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC)
   * [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC)
 * [Table of Contents](https://github.com/numenta/nupic/wiki/Table-of-Contents)
-* [Getting Started](https://github.com/numenta/nupic/wiki/Getting-Started)
 * [Core Extraction Plan](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan)
 * [Intro to the Algorithms](https://github.com/numenta/nupic/wiki/Introduction-to-the-Algorithms)
 * [Temporal Pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
