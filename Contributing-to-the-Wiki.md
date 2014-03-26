@@ -4,9 +4,13 @@ Thanks for helping us populate this wiki with useful information about NuPIC! Th
 
 If you are making major changes, you might want to take this work offline and push it all at once. Luckily, this wiki is powered by git and gollum, so offline editing is easy. You can [read about how to do it here](Editing-Wiki-Offline). There are some things you can only do when offline, like adding images, sidebars, headers, and footers. 
 
-## Table of Contents
+## The [Home](Home) Page
 
-The official TOC for this wiki is the [Home](Home) page. Here, wiki pages are categorized and listed in order of importance, but not necessarily for a newbie coming to NuPIC. The TOC is just a reference page, and should contain the most useful pages. If you create a page and think it should be added to the TOC, you might want to ask our [mailing list](http://numenta.org/lists) first. This page is highly moderated by us, and we strive to keep it clean and simple. 
+This is the first page users will see when they come to the wiki, so it needs to be simple, clear, concise, and pleasing to the eye. Because of these reasons, it is heavily moderated. Please don't make changes to this page unless you have approval from someone who has recently edited the page.
+
+## [Table of Contents](Table-of-Contents)
+
+Here, wiki pages are categorized and listed in order of importance, but not necessarily for a newbie coming to NuPIC. The TOC is just a reference page, and should contain the most useful pages. If you create a page and think it should be added to the TOC, you might want to ask our [mailing list](http://numenta.org/lists) first. This page is highly moderated by us, and we strive to keep it clean and simple. 
 
 ## The Getting Started Page
 
