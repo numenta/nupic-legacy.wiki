@@ -37,7 +37,6 @@ Separate instructions are available for Running NuPIC on:
 
 First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
 
-* * *
 
 <table>
 <tr>
