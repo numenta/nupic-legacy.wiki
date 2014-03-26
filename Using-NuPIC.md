@@ -21,8 +21,7 @@ WORK IN PROGRESS
 <table>
 <tr>
   <td>
-    <h3>Previous Step:</h3>
-    <a href="Installing-and-Building-NuPIC">Installing and Building NuPIC</a>
+    <a href="Installing-and-Building-NuPIC"><strong>Installing and Building NuPIC</strong></a>
   </td>
   <td>
     <a href="Installing-and-Building-NuPIC"><img src="images/icons/left-arrow.png"/></a>
@@ -34,8 +33,7 @@ WORK IN PROGRESS
     <a href="NuPIC-Hackers"><img src="images/icons/right-arrow.png"/></a>
   </td>
   <td>
-    <h3>Next Step:</h3>
-    <a href="NuPIC-Hackers">Contributing to NuPIC</a>
+    <a href="NuPIC-Hackers"><strong>Contributing to NuPIC</strong></a>
   </td>
 </tr>
 </table>
