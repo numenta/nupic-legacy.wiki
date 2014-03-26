@@ -14,6 +14,10 @@ Rahul Agarwal, a former-Numenta engineer, gave a great introduction to some of t
 
 Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at our [2013 Fall Hackathon](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html). He discussed an interesting property of SDR's affecting temporal pooling and hierarchies. The interactive session included a lot of Q&A. [Slides](http://numenta.org/resources/hackathon/2013-10/November_2013_hackathon_subutai.pdf).
 
+#### [Sensory-motor Integration in HTM Theory](http://www.youtube.com/watch?v=ZFazR5yqesk)
+
+The neocortex generates most of our high level behavior and every region in the neocortex has some form of motor output.  In this talk I will describe what we know about how the cortex generates behavior and how behavior fits within the framework of Hierarchical Temporal Memory theory.  Although we don't yet have a comprehensive theory of how the neocortex generates behavior we do understand several of the major components giving us hope that a comprehensive theory may be reachable in the near future.
+
 ### Wiki Pages About Theory
 
 - [Cortical Learning Algorithm](Cortical-Learning-Algorithm)
