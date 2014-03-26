@@ -1,4 +1,10 @@
-## RegionTest failure
+- [RegionTest failure](#regiontest-failure)
+- [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
+- [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
+
+* * *
+
+#### RegionTest failure
 
 Build error:
 
@@ -13,7 +19,7 @@ This happens when there's a problem in linking the right version of python durin
 
 You may need to `apt-get install python-devel` or whatever the right ubuntu package is for the python development libs.
 
-## $NTA cannot be the same as $NUPIC
+#### $NTA cannot be the same as $NUPIC
 
 Build error:
 ```
@@ -27,3 +33,7 @@ Solution: unset the `$NTA` variable.
     export NTA=
 
 If you have a `.bashrc` or `.bash_profile` script that is setting `$NTA`, edit it and remove that export.
+
+#### Build failure - cannot find glibtoolize
+
+Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) if you don't have it, then run `brew install libtool`.
