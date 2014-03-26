@@ -18,6 +18,8 @@ This is a good tutorial for complete NuPIC newbies. It walks through setting up 
 
 ### CPU Usage
 
+NuPIC contains an [example of feeding CPU data](https://github.com/numenta/nupic/tree/master/examples/opf/clients/cpu) into the [OPF](Online-Prediction-Framework), but it is currently missing a decent [README](https://github.com/numenta/nupic/issues/749).
+
 ### Spatial Pooling
 
 ### Temporal Pooling
