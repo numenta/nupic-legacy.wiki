@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Home](wiki/Home)
 * [Table of Contents](Table-of-Contents)
 * [Getting Started](Getting-Started)
 * [Core Extraction Plan](nupic.core-Extraction-Plan)
