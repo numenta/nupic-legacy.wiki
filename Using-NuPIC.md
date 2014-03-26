@@ -29,9 +29,15 @@ NuPIC contains an [example of feeding CPU data](https://github.com/numenta/nupic
 
 ### Spatial Pooling
 
+NuPIC contains an [example of feeding data](https://github.com/numenta/nupic/tree/master/examples/sp) directly into the [Spatial Pooler](Spatial-Pooler), but it is currently missing a decent [README](https://github.com/numenta/nupic/issues/739).
+
 ### Temporal Pooling
 
+NuPIC contains several [examples of feeding data](https://github.com/numenta/nupic/tree/master/examples/tp) directly into the [Temporal Pooler](Temporal-Pooler). 
+
 ### Audio Stream
+
+Try this [interesting example](https://github.com/numenta/nupic/tree/master/examples/audiostream) of using NuPIC to analyze an audio stream from your computer's microphone.
 
 ## Preparing Data
 
