@@ -2,28 +2,38 @@
 
 <table>
     <tr>
-        <td>
-            R1C1
-        </td>
-        <td>
-            R1C2
-        </td>
+    <td>
+        <table>
+            <tr>
+            <td>
+                <img src="images/icons/nupic-theory.png"/>
+            </td>
+            <td>
+                 <h3>CLA / HTM Theory</h3>
+            </td>
+            </tr>
+        </table>
+    </td>
+    <td>
+        <table>
+            <tr>
+            <td>
+                <img src="images/icons/building-nupic.png"/>
+            </td>
+            <td>
+                 <h3>Installing and Building</h3>
+            </td>
+            </tr>
+        </table>
+    </td>
     </tr>
     <tr>
-        <td>
-            R2C1
-        </td>
-        <td>
-            R2C2
-        </td>
-    </tr>
-    <tr>
-        <td>
-            R3C1
-        </td>
-        <td>
-            R3C2
-        </td>
+    <td>
+        Using NuPIC
+    </td>
+    <td>
+        NuPIC Hackers
+    </td>
     </tr>
 </table>
 
