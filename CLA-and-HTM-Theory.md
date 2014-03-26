@@ -8,19 +8,19 @@ We have several mailing list for the NuPIC community, one of which is dedicated 
 
 #### [CLA Basics Video](http://www.youtube.com/watch?v=z6r3ekreRzY)
 
-![CLA Basics Video](http://img.youtube.com/vi/z6r3ekreRzY/default.jpg)
+[![CLA Basics Video](http://img.youtube.com/vi/z6r3ekreRzY/hqdefault.jpg)](http://www.youtube.com/watch?v=z6r3ekreRzY)
 
 Rahul Agarwal, a former-Numenta engineer, gave a great introduction to some of the basics behind the CLA and its implementation within NuPIC. This is a great primer for anyone interested in learning more about how the neocortex works, as well as how it is implemented in NuPIC. 
 
 #### [CLA Deep Dive](http://www.youtube.com/watch?v=QBs-2_wl_JM)
 
-![CLA Deep Dive](http://img.youtube.com/vi/QBs-2_wl_JM/default.jpg)
+[![CLA Deep Dive](http://img.youtube.com/vi/QBs-2_wl_JM/hqdefault.jpg)]((http://www.youtube.com/watch?v=QBs-2_wl_JM))
 
 Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at our [2013 Fall Hackathon](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html). He discussed an interesting property of SDR's affecting temporal pooling and hierarchies. The interactive session included a lot of Q&A. [Slides](http://numenta.org/resources/hackathon/2013-10/November_2013_hackathon_subutai.pdf).
 
 #### [Sensory-motor Integration in HTM Theory](http://www.youtube.com/watch?v=ZFazR5yqesk)
 
-![Sensory-motor Integration in HTM Theory](http://img.youtube.com/vi/ZFazR5yqesk/default.jpg)
+![Sensory-motor Integration in HTM Theory](http://img.youtube.com/vi/ZFazR5yqesk/hqdefault.jpg)
 
 The neocortex generates most of our high level behavior and every region in the neocortex has some form of motor output.  In this talk I will describe what we know about how the cortex generates behavior and how behavior fits within the framework of Hierarchical Temporal Memory theory.  Although we don't yet have a comprehensive theory of how the neocortex generates behavior we do understand several of the major components giving us hope that a comprehensive theory may be reachable in the near future.
 
