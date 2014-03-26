@@ -1,5 +1,5 @@
-- [Where can I ask for help?](#Where-can-i-ask-for-help?)
-- [I am having build problems!](#I-am-having-build-problems!)
+- [Where can I ask for help?](#where-can-i-ask-for-help)
+- [I am having build problems!](#i-am-having-build-problems)
 
 * * *
 
