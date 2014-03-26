@@ -42,12 +42,12 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </tr>
     <tr>
     <td>
-        <a href="NuPIC-Hackers">
+        <a href="Contributing-to-NuPIC">
             <img src="https://github.com/numenta/nupic/wiki/images/icons/nupic-hackers.png"/>
         </a>
     </td>
     <td>
-         <h3><a href="NuPIC-Hackers">NuPIC Hackers</a></h3>
+         <h3><a href="Contributing-to-NuPIC">Contributing to NuPIC</a></h3>
          <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
     </td>
     </tr>
