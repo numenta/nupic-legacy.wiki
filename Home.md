@@ -4,7 +4,7 @@
         <img src="http://numenta.org/images/numenta-icon128.png"/>
     </td>
     <td>
-         <h3>NuPIC <em>Wiki</em></h3>
+         <h3>NuPIC Wiki</h3>
     </td>
     </tr>
 </table>
