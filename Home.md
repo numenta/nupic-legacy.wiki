@@ -36,10 +36,10 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </tr>
     <tr>
     <td>
-        <img src="images/icons/nupic-hackers.png"/>
+        <a href="NuPIC-Hackers"><img src="images/icons/nupic-hackers.png"/></a>
     </td>
     <td>
-         <h3>NuPIC Hackers</h3>
+         <a href="NuPIC-Hackers"><h3>NuPIC Hackers</h3></a>
          <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
     </td>
     </tr>
