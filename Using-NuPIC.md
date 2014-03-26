@@ -2,18 +2,39 @@
 WORK IN PROGRESS
 * * *
 
-### Prep Your Data
+## Tutorials
 
-### Swarming
+### Sine Waves
+
+### Hot Gym
+
+## Code Examples
+
+### CPU Usage
+
+### Spatial Pooling
+
+### Temporal Pooling
+
+### Audio Stream
+
+## Preparing Data
+
+### Available Data Sets
+
+### Temporal Data
+
+## Swarming
+
 - [Running Swarms](Running-Swarms)
 
-### Creating Models
+## Creating Models
 
-#### Types of Models
+### Types of Models
 
-### Starting NuPIC
+## Starting NuPIC
 
-### Streaming Data
+## Streaming Data
 
 ### Analyzing Results
 
