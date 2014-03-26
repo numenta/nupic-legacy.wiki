@@ -1,8 +1,6 @@
 So you've read [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) and the [CLA White Paper](http://numenta.org/cla-white-paper.html), and you're still itching to get more details about cortical learning algorithms, hierarchical temporal memory, sequence memory, spatial pooling, and sparse distributed representations? This is the right page for you.
 
-### Resources
-
-#### The NuPIC-Theory Mailing List
+### The NuPIC-Theory Mailing List
 
 We have several mailing list for the NuPIC community, one of which is dedicated entirely to the theory behind NuPIC. If you have questions about the theory, or just want to lurk and read others discuss it, you can sign up for the [nupic-theory mailing list here](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org). Jeff Hawkins is a regular poster on this list, so you can ask him questions about his ideas and he might answer as he has the time.
 
@@ -15,3 +13,15 @@ Rahul Agarwal, a former-Numenta engineer, gave a great introduction to some of t
 #### [CLA Deep Dive](http://www.youtube.com/watch?v=QBs-2_wl_JM)
 
 Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at our [2013 Fall Hackathon](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html). He discussed an interesting property of SDR's affecting temporal pooling and hierarchies. The interactive session included a lot of Q&A. [Slides](http://numenta.org/resources/hackathon/2013-10/November_2013_hackathon_subutai.pdf).
+
+### Wiki Pages About Theory
+
+- [Sparse Distributed Representations](Sparse-Distributed-Representations)
+- [Cortical Learning Algorithm](Cortical-Learning-Algorithm)
+  - [Encoders](Encoders)
+  - [Spatial Pooler](Spatial-Pooler)
+  - [Temporal Pooler](Temporal-Pooler)
+  - [CLA Classifier](CLA-Classifier)
+- [CLA for ML and AI Researchers](CLA-for-ML-AI-Researchers)
+  - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
+- [Papers on CLA and HTM](Papers-on-CLA-and-HTM)
