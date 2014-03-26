@@ -68,6 +68,22 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </tr>
 </table>
 
+# Other Areas
+<table>
+    <tr>
+    <td>
+        <a href="NuPIC-Community">
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/nupic-community.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="NuPIC-Community">NuPIC Community</a></h3>
+         <p>Wiki pages created for and maintained by the NuPIC Community of users and developers.</p>
+    </td>
+    </tr>
+
+</table>
+
 #### Questions?
 
 First, take a look through our [Frequently Asked Questions](FAQ) page.
