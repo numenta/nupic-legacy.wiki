@@ -6,9 +6,42 @@ WORK IN PROGRESS
 
 We have several mailing list for the NuPIC community, one of which is general discussion of NuPIC, which includes installation and build questions. If you have questions about getting NuPIC up-and-running, or just want to lurk and read others discuss it, you can sign up for the [nupic-discuss mailing list here](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org). This is the most active mailing list, and you should get a response to your question soon.
 
-### Get the Code
+## Get the code
 
-### Build the Code
+### Read-Only
+
+If you're only interested in using NuPIC, do this.
+
+* Follow the [Github instructions](https://help.github.com/articles/set-up-git) to set up git.
+* Clone the repository: `git clone https://github.com/numenta/nupic.git`
+
+### For Potential Contributors
+
+If you think you might contribute code back to NuPIC, do this.
+
+* Create a [Github account](https://github.com/) if you don't have one already.
+* Install [git](http://git-scm.com/).
+* [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
+* Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
+
+## NuPIC Installation
+
+First, see the [installation instructions](https://github.com/numenta/nupic/blob/master/README.md#installation).
+
+Separate instructions are available for Running NuPIC on: 
+* [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
+* [Linux](Install-Nupic-on-ubuntu-13.04)
+* [Mac OSX](Running-NuPIC-on-OS-X)
+* [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
+* [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
+* [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
+* [Crouton (Ubuntu), Chromebook] (Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
+
+## Installation FAQ
+
+### Build failure - cannot find glibtoolize
+
+Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) if you don't have it, then run `brew install libtool`.
 
 * * *
 
