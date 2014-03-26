@@ -1,4 +1,13 @@
-### Numenta Platform for Intelligent Computing
+<table>
+    <tr>
+    <td>
+        <img src="http://numenta.org/images/numenta-icon128.png"/>
+    </td>
+    <td>
+         <h3>Numenta Platform for Intelligent Computing <em>Wiki</em></h3>
+    </td>
+    </tr>
+</table>
 
 This is the official wiki for the *Numenta Platform for Intelligent Computing*, or **NuPIC**. For information about NuPIC, Numenta, and the Cortical Learning Algorithm, please go to <http://numenta.org>.
 
