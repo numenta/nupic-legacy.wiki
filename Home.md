@@ -6,10 +6,10 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
     <tr>
     <td>
-        <img src="images/icons/nupic-theory.png"/>
+        <a href="CLA-and-HTM-Theory"><img src="images/icons/nupic-theory.png"/></a>
     </td>
     <td>
-         <h3>CLA / HTM Theory</h3>
+         <h3><a href="CLA-and-HTM-Theory">CLA / HTM Theory</a></h3>
          <p>Learn about the Cortical Learning Algorithm, spatial pooling, sequence memory, etc.</p>
 
     </td>
