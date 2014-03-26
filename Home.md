@@ -68,7 +68,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </tr>
 </table>
 
-# Other Areas
+## Other Topics
 <table>
     <tr>
     <td>
