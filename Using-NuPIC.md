@@ -17,7 +17,6 @@ WORK IN PROGRESS
 
 ### Analyzing Results
 
-* * *
 
 <table>
 <tr>
