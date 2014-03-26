@@ -1,4 +1,8 @@
 * [Home](https://github.com/numenta/nupic/wiki/Home)
+  * [CLA / HTM Theory](https://github.com/numenta/nupic/wiki/CLA-and-HTM-Theory)
+  * [Installing and Building](https://github.com/numenta/nupic/wiki/Installing-and-Building-NuPIC)
+  * [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC)
+  * [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/NuPIC-Hackers)
 * [Table of Contents](https://github.com/numenta/nupic/wiki/Table-of-Contents)
 * [Getting Started](https://github.com/numenta/nupic/wiki/Getting-Started)
 * [Core Extraction Plan](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan)
