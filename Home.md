@@ -10,7 +10,7 @@ WORK IN PROGRESS
 
     <tr>
     <td>
-        <a href="CLA-and-HTM-Theory"><img src="images/icons/nupic-theory.png"/></a>
+        <a href="CLA-and-HTM-Theory"><img src="https://raw.githubusercontent.com/wiki/numenta/nupic/images/icons/nupic-theory.png"/></a>
     </td>
     <td>
          <h3><a href="CLA-and-HTM-Theory">CLA / HTM Theory</a></h3>
@@ -21,7 +21,7 @@ WORK IN PROGRESS
 
     <tr>
     <td>
-        <a href="Installing-and-Building-NuPIC"><img src="images/icons/building-nupic.png"/></a>
+        <a href="Installing-and-Building-NuPIC"><img src="https://raw.githubusercontent.com/wiki/numenta/nupic/images/icons/building-nupic.png"/></a>
     </td>
     <td>
          <a href="Installing-and-Building-NuPIC"><h3>Installing and Building</h3></a>
@@ -31,7 +31,7 @@ WORK IN PROGRESS
 
     <tr>
     <td>
-        <a href="Using-NuPIC"><img src="images/icons/using-nupic.png"/></a>
+        <a href="Using-NuPIC"><img src="https://raw.githubusercontent.com/wiki/numenta/nupic/images/icons/using-nupic.png"/></a>
     </td>
     <td>
          <a href="Using-NuPIC"><h3>Using NuPIC</h3></a>
@@ -40,7 +40,7 @@ WORK IN PROGRESS
     </tr>
     <tr>
     <td>
-        <a href="NuPIC-Hackers"><img src="images/icons/nupic-hackers.png"/></a>
+        <a href="NuPIC-Hackers"><img src="https://raw.githubusercontent.com/wiki/numenta/nupic/images/icons/nupic-hackers.png"/></a>
     </td>
     <td>
          <a href="NuPIC-Hackers"><h3>NuPIC Hackers</h3></a>
