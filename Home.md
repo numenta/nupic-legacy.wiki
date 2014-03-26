@@ -40,6 +40,19 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
          <p>Prep your data, swarm to find the best model parameters, and stream it into NuPIC to get predictions and anomaly scores.</p>
     </td>
     </tr>
+
+    <tr>
+    <td>
+        <a href="Learning-NuPIC">
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/learn.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Learning-NuPIC">Learning NuPIC</a></h3>
+         <p>Dive into the NuPIC codebase and find out where the algorithms are implemented, how they work, and how to twiddle with them.</p>
+    </td>
+    </tr>
+
     <tr>
     <td>
         <a href="Contributing-to-NuPIC">
