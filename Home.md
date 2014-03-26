@@ -32,7 +32,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     <tr>
     <td>
         <a href="Using-NuPIC">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/using-nupic.png"/>
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/use-nupic.png"/>
         </a>
     </td>
     <td>
