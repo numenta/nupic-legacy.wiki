@@ -47,7 +47,7 @@ The neocortex generates most of our high level behavior and every region in the 
     <a href="Installing-and-Building-NuPIC"><img src="images/icons/right-arrow.png"/></a>
   </td>
   <td>
-    <a href="Installing-and-Building-NuPIC">Installing and Building NuPIC</a>
+    <a href="Installing-and-Building-NuPIC"><strong>Installing and Building NuPIC</strong></a>
   </td>
 </tr>
 </table>
