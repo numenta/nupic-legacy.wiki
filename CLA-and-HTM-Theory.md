@@ -37,7 +37,6 @@ The neocortex generates most of our high level behavior and every region in the 
   - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
 - [Community-Provided Content about CLA/HTM](http://numenta.org/community-content.html)
 
-* * *
 
 <table>
 <tr>
