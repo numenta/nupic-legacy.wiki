@@ -17,10 +17,10 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
     <tr>
     <td>
-        <img src="images/icons/building-nupic.png"/>
+        <a href="Installing-and-Building-NuPIC"><img src="images/icons/building-nupic.png"/></a>
     </td>
     <td>
-         <h3>Installing and Building</h3>
+         <a href="Installing-and-Building-NuPIC"><h3>Installing and Building</h3></a>
          <p>Find help downloading, building, and running NuPIC in different environments.</p>
     </td>
     </tr>
