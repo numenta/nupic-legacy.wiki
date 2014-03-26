@@ -24,4 +24,4 @@ Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at ou
   - [CLA Classifier](CLA-Classifier)
 - [CLA for ML and AI Researchers](CLA-for-ML-AI-Researchers)
   - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
-- [Papers on CLA and HTM](Papers-on-CLA-and-HTM)
+- [Community-Provided Content about CLA/HTM](http://numenta.org/community-content.html)
