@@ -12,5 +12,5 @@
 <dt>Term 1</dt>
 <dd>Def 1</dd>
 <dt>Term 2</dt>
-<dd>Def 3</dd>
+<dd>Def 2</dd>
 </dl>
