@@ -27,10 +27,10 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
     <tr>
     <td>
-        <img src="images/icons/using-nupic.png"/>
+        <a href="Using-NuPIC"><img src="images/icons/using-nupic.png"/></a>
     </td>
     <td>
-         <h3>Using NuPIC</h3>
+         <a href="Using-NuPIC"><h3>Using NuPIC</h3></a>
          <p>Prep your data, swarm to find the best model parameters, and stream it into NuPIC to get predictions and anomaly scores.</p>
     </td>
     </tr>
