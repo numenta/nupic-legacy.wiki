@@ -47,6 +47,8 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
 
 ### Available Data Sets
 
+[Data Sets for NuPIC](Data-Sets-for-NUPIC)
+
 ### Temporal Data
 
 ## Swarming
