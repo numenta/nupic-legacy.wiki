@@ -39,6 +39,10 @@ NuPIC contains several [examples of feeding data](https://github.com/numenta/nup
 
 Try this [interesting example](https://github.com/numenta/nupic/tree/master/examples/audiostream) of using NuPIC to analyze an audio stream from your computer's microphone.
 
+### Swarming Examples for Sine Waves
+
+Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.subutai/tree/master/swarm_examples) that swarm against various input data sets based on sine wave data. 
+
 ## Preparing Data
 
 ### Available Data Sets
