@@ -29,10 +29,28 @@
     </tr>
     <tr>
     <td>
-        Using NuPIC
+        <table>
+            <tr>
+            <td>
+                <img src="images/icons/using-nupic.png"/>
+            </td>
+            <td>
+                 <h3>Using NuPIC</h3>
+            </td>
+            </tr>
+        </table>
     </td>
     <td>
-        NuPIC Hackers
+        <table>
+            <tr>
+            <td>
+                <img src="images/icons/nupic-hackers.png"/>
+            </td>
+            <td>
+                 <h3>NuPIC Hackers</h3>
+            </td>
+            </tr>
+        </table>
     </td>
     </tr>
 </table>
