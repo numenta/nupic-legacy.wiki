@@ -30,10 +30,10 @@ WORK IN PROGRESS
     <a href="Home"><img src="images/icons/home.png"/></a>
   </td>
   <td>
-    <a href="NuPIC-Hackers"><img src="images/icons/right-arrow.png"/></a>
+    <a href="Learning-NuPIC"><img src="images/icons/right-arrow.png"/></a>
   </td>
   <td>
-    <a href="Contributing-to-NuPIC"><strong>Contributing to NuPIC</strong></a>
+    <a href="Learning-NuPIC"><strong>Learning NuPIC</strong></a>
   </td>
 </tr>
 </table>
