@@ -37,11 +37,9 @@ Separate instructions are available for Running NuPIC on:
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
 * [Crouton (Ubuntu), Chromebook] (Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
-## Installation FAQ
+## Questions?
 
-### Build failure - cannot find glibtoolize
-
-Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) if you don't have it, then run `brew install libtool`.
+First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
 
 * * *
 
