@@ -36,3 +36,15 @@ The neocortex generates most of our high level behavior and every region in the 
 - [CLA for ML and AI Researchers](CLA-for-ML-AI-Researchers)
   - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
 - [Community-Provided Content about CLA/HTM](http://numenta.org/community-content.html)
+
+<table>
+<tr>
+  <td>
+    <a href="Building-and-Installing-NuPIC"><img src="images/icons/right-arrow.png"/></a>
+  </td>
+  <td>
+    <h3>Next Step:</h3>
+    <a href="Building-and-Installing-NuPIC">Building and Installing NuPIC</a>
+  </td>
+</tr>
+</table>
