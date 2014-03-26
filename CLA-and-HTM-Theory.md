@@ -16,12 +16,13 @@ Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at ou
 
 ### Wiki Pages About Theory
 
-- [Sparse Distributed Representations](Sparse-Distributed-Representations)
 - [Cortical Learning Algorithm](Cortical-Learning-Algorithm)
   - [Encoders](Encoders)
   - [Spatial Pooler](Spatial-Pooler)
   - [Temporal Pooler](Temporal-Pooler)
   - [CLA Classifier](CLA-Classifier)
+- [Sparse Distributed Representations](Sparse-Distributed-Representations)
+- [Jeff's New Ideas About Temporal Pooling](New-Ideas-About-Temporal-Pooling)
 - [CLA for ML and AI Researchers](CLA-for-ML-AI-Researchers)
   - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
 - [Community-Provided Content about CLA/HTM](http://numenta.org/community-content.html)
