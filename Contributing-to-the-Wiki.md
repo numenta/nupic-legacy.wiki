@@ -1,5 +1,22 @@
 Thanks for helping us populate this wiki with useful information about NuPIC! This wiki is editable by anyone with a Github account. Before you change anything, here are a few tips about the structure of the wiki itself.
 
+## Help Wanted Markers
+
+The following markers are located within wiki pages that need additional content:
+
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
+If you see them consider it an invitation to jump and and try to provide that content. We welcome your wiki contributions!
+
 ## Making offline changes
 
 If you are making major changes, you might want to take this work offline and push it all at once. Luckily, this wiki is powered by git and gollum, so offline editing is easy. You can [read about how to do it here](Editing-Wiki-Offline). There are some things you can only do when offline, like adding images, sidebars, headers, and footers. 
