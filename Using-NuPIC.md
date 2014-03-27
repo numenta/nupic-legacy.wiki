@@ -65,11 +65,21 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
 </tr>
 </table>
 
-### Available Data Sets
+### Creating CSV Data Files
 
-[Data Sets for NuPIC](Data-Sets-for-NUPIC)
+> TODO
+
+### What Kind of Data Works with NuPIC?
+
+> TODO
+
+### Public Data
+
+There are a myriad of free online [data sets](Data-Sets-for-NUPIC) that could be processed and used as input for NuPIC models. 
 
 ### Temporal Data
+
+> TODO: Explain how to set up temporal data using the proper flags.
 
 ## Swarming
 
