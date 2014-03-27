@@ -4,7 +4,7 @@ Thank you for your interest in helping NuPIC improve and evolve. We are a passio
 
 #### Help Update This Wiki
 
-You don't have to jump in by writing code. The best way to familiarize yourself with the NuPIC ecosystem is to peruse this wiki and inform yourself. If you see content that is missing or incorrect, please [Contribut to the Wiki](Contributing-to-the-Wiki).
+You don't have to jump in by writing code. The best way to familiarize yourself with the NuPIC ecosystem is to peruse this wiki and inform yourself. If you see content that is missing or incorrect, please [Contribute to the Wiki](Contributing-to-the-Wiki).
 
 #### File Bugs
 
