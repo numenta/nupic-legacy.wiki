@@ -1,5 +1,3 @@
-# Let's build a list of other projects, paper, people working on the HTM CLA. 
-
 ## Projects (with sources):
 _if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
 * [openhtm](http://sourceforge.net/p/openhtm) (.NET) `dev moved to nupic; `
