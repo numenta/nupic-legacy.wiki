@@ -77,7 +77,15 @@ modelParams
 <dd>
 <code>dict</code> field. Defines the parameters for the model.
   <dl>
-  <dt>inferenceType</dt><dd>String field. The type of inference that this model will perform. <br> Legal values include <ul><li>TemporalNextStep</li><li>TemporalMultiStep</li></ul></dd>
+  <dt>anomalyParams</dt>
+  <dd>
+    <dl>
+      <dt>anomalyCacheRecords</dt><dd>... can be None</dd>
+      <dt>autoDetectThreshold</dt><dd>... can be None</dd>
+      <dt>autoDetectWaitRecords</dt><dd>... can be None</dd>
+    </dl>
+  </dd>
+  <dt>inferenceType</dt><dd>String field. The type of inference that this model will perform. <br> Legal values include <ul><li>TemporalAnomaly</li><li>TemporalNextStep</li><li>TemporalMultiStep</li></ul></dd>
 
   <dt>sensorParams</dt>
   <dd>
@@ -123,6 +131,7 @@ modelParams
     <dt>globalInhibition</dt><dd>Integer field.</dd>
     <dt>columnCount</dt><dd>Integer field. Controls the number of cell columns in the cortical region. Should be the same number as the temporal pooling.</dd>
     <dt>inputWidth</dt><dd>Integer field.</dd>
+    <dt>maxBoost</dt><dd>Float field.</dd>
     <dt>numActivePerInhArea</dt><dd>Integer field. Controls the maximum number of active colums in the spatial pooling region's output. When there are more columns than the maximum, weaker columns are suppressed.</dd>
     <dt>seed</dt><dd>Integer field.</dd>
     <dt>coincInputPoolPct</dt><dd>Float field. Controls what percent of columns' receptive fields are available for potential synapses. At initialization time, we will choose <code>coincInputPoolPct * (2*coincInputRadius+1)^2</code></dd>
@@ -172,4 +181,3 @@ modelParams
 <dt>trainSPNetOnlyIfRequested</dt><dd>...</dd>
 
 </dl>
-
