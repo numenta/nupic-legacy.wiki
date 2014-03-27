@@ -1,3 +1,14 @@
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    This page needs to be re-organized to match the topics within the <a href="Home">Home</a> page.
+  </td>
+</tr>
+</table>
+
 - [Getting Started](Home)
 - Development Processes
     - [Issue Tracker](https://github.com/numenta/nupic/issues)
