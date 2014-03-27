@@ -4,12 +4,12 @@
   * [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC)
   * [Learning NuPIC](https://github.com/numenta/nupic/wiki/Learning-NuPIC)
   * [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC)
-* [NuPIC Community](https://github.com/numenta/nupic/wiki/NuPIC-Community)
-* [Projects](https://github.com/numenta/nupic/wiki/Projects)
-
-* [Full Table of Contents](https://github.com/numenta/nupic/wiki/Table-of-Contents)
+* [Table of Contents](https://github.com/numenta/nupic/wiki/Table-of-Contents)
 * [Core Extraction Plan](https://github.com/numenta/nupic/wiki/nupic.core-Extraction-Plan)
-
+* [Intro to the Algorithms](https://github.com/numenta/nupic/wiki/Introduction-to-the-Algorithms)
+* [Temporal Pooling](https://github.com/numenta/nupic/wiki/New-Ideas-About-Temporal-Pooling)
+* [NuPIC Architecture](https://github.com/numenta/nupic/wiki/NuPIC-Architecture)
+* [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework)
 * [SoN Ideas](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List)
 * [Swarming](https://github.com/numenta/nupic/wiki/Running-Swarms)
 
