@@ -33,6 +33,8 @@ Separate instructions are available for Running NuPIC on:
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
 * [Crouton (Ubuntu), Chromebook] (Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
+### Details About the [Configuration and Build System](Configuration-and-Build-System)
+
 ## Questions?
 
 First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
