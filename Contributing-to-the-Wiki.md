@@ -15,7 +15,7 @@ The following markers are located within wiki pages that need additional content
 </tr>
 </table>
 
-If you see them consider it an invitation to jump and and try to provide that content. We welcome your wiki contributions!
+If you see one, consider it an invitation to jump and and try to provide that content. We welcome your wiki contributions!
 
 ## Making offline changes
 
