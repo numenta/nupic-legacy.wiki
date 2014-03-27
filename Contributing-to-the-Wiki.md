@@ -33,10 +33,6 @@ This is the first page users will see when they come to the wiki, so it needs to
 
 Here, wiki pages are categorized and listed in order of importance, but not necessarily for a newbie coming to NuPIC. The TOC is just a reference page, and should contain the most useful pages. If you create a page and think it should be added to the TOC, you might want to ask our [mailing list](http://numenta.org/lists) first. This page is highly moderated by us, and we strive to keep it clean and simple. 
 
-## The Getting Started Page
-
-[Getting Started](Getting-Started) is meant to be the first place NuPIC newbies can go when looking for help building, running, and getting familiar with NuPIC. Like the [TOC](Home) page, this is also heavily moderated. Please consider it carefully before making changes to this page. 
-
 ## Creating New Pages
 
 If you find a topic missing from the wiki, please feel free to create a new page. But before you do, search the current wiki to ensure a similar page doesn't already exist. It might be easily for you to update existing content instead of creating new content. 
