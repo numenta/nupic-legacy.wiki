@@ -1,4 +1,4 @@
-Serialization is an import part of NuPIC.  Saving trained models is important for sharing in the community and also for many potential applications.  The important aspects are:
+Serialization is an important part of NuPIC.  Saving trained models is important for sharing in the community and also for many potential applications.  The important aspects are:
 
 * Speed - we want to be able to save to and load from disk as fast as possible.
 * Durability - a model should be completely identical after deserialization to the model that was saved.
