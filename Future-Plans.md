@@ -1,10 +1,10 @@
 <table>
 <tr>
   <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
   </td>
   <td>
-    This document is a <strong>work in progress</strong>! Please be patient while we are redesigning this wiki.
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
   </td>
 </tr>
 </table>
