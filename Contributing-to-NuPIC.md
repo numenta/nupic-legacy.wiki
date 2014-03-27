@@ -1,10 +1,22 @@
-Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. Below are some things you should familiarize yourself with before working on NuPIC. 
+Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. 
 
-### [Development Process](Development-Process)
+### Ways to Contribute
+
+#### Help Update This Wiki
+
+You don't have to jump in by writing code. The best way to familiarize yourself with the NuPIC ecosystem is to peruse this wiki and inform yourself. If you see content that is missing or incorrect, please [Contribut to the Wiki](Contributing-to-the-Wiki).
+
+#### File Bugs
+
+### Protocol and Processes
+
+Below are some things you should familiarize yourself with before working on NuPIC. 
+
+#### [Development Process](Development-Process)
 
 If you have a change you want to make, a bug you'd like to fix, or a new feature to implement, start here. This document will inform you about the process of developing NuPIC.
 
-### [Developer Workflow](Developer-workflow)
+#### [Developer Workflow](Developer-workflow)
 
 Provide technical details about how code changes are vetted, tested, approved, and eventually integrated into the master branch of our repositories.
 
