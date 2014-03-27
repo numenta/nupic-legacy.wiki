@@ -33,11 +33,11 @@ Provide technical details about how code changes are vetted, tested, approved, a
 #### Coding Standards and Guides
 
 - [C Coding Guide](C-Coding-Guide)
-- []()
+- [Python Style Guide](Python-Style-Guide)
+- [Contribution Standards](Contribution-Standards)
 
 ### Other References
 - [Contributor Model](Contributor-Model)
-- [Contribution Standards](Contribution-Standards)
 - [Agile Planning](Agile-Planning)
 - [External Libraries](External-Libraries)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
