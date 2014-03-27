@@ -60,7 +60,7 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
     <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
   </td>
   <td>
-    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="https://github.com/numenta/nupic/wiki/Contributing-to-the-Wiki">help us keep it relevant</a>?
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
   </td>
 </tr>
 </table>
