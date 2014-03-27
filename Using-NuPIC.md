@@ -100,7 +100,11 @@ There are a myriad of free online [data sets](Data-Sets-for-NUPIC) that could be
 
 ### Types of Models
 
+> TODO
+
 ### Model Parameters
+
+> TODO
 
 ## Starting NuPIC
 
