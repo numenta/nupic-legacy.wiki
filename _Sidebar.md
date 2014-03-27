@@ -11,7 +11,8 @@
 
 * * *
 
-* [All NuPIC Repos](NuPIC-Repositories)
+* [NuPIC Code Repositories](https://github.com/numenta/nupic/wiki/NuPIC-Repositories)
+* [Issue Trackers](https://github.com/numenta/nupic/wiki/Issue-Trackers)
 
 * * *
 
