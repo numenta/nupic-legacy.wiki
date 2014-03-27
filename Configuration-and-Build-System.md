@@ -1,3 +1,14 @@
+<table>
+<tr>
+  <td>
+    <img src="images/icons/warning.png"/>
+  </td>
+  <td>
+    This document is <strong>out of date</strong>, but kept here for historical purposes. 
+  </td>
+</tr>
+</table>
+
 # Introduction
 
 This document describes the Numenta software development environment, build system, release structure and automated test system. Its intended audience is engineers who will be using the software development environment and building the software.
