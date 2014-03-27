@@ -41,6 +41,7 @@ Provide technical details about how code changes are vetted, tested, approved, a
 - [Agile Planning](Agile-Planning)
 - [External Libraries](External-Libraries)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
+- [How to update numenta.org](How-to-update-numenta.org)
 
 ### Resources
 - [All NuPIC-related Repositories](NuPIC-Repositories)
