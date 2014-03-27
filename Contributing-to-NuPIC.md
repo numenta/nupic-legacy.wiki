@@ -8,6 +8,13 @@ You don't have to jump in by writing code. The best way to familiarize yourself 
 
 #### File Bugs
 
+#### Document Code
+
+We're missing a lot of documentation. Here are some places to learn about how automatic code documentation works and how to do it:
+
+- [Documenting with Doxygen](Documenting-NuPIC-with-Doxygen)
+- [Documentation Priority Listing](Documentation-Priority-Listing)
+
 If you found a bug, please submit it to the proper [issue tracker](Issue-Trackers). If you don't which issue tracker to use, use the one for [`nupic`](https://github.com/numenta/nupic/issues). 
 
 ### Protocol and Processes
@@ -21,6 +28,11 @@ If you have a change you want to make, a bug you'd like to fix, or a new feature
 #### [Developer Workflow](Developer-workflow)
 
 Provide technical details about how code changes are vetted, tested, approved, and eventually integrated into the master branch of our repositories.
+
+#### Coding Standards and Guides
+
+- [C Coding Guide](C-Coding-Guide)
+- []()
 
 ### Other References
 - [Contributor Model](Contributor-Model)
