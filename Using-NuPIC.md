@@ -1,14 +1,4 @@
-<table>
-<tr>
-  <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
-  </td>
-  <td>
-    This document is a <strong>work in progress</strong>! Please be patient while we are redesigning this wiki.
-  </td>
-</tr>
-</table>
-
+### Table of Contents
 - [Tutorials](#tutorials)
 - [Code Examples](#code-examples)
 - [Preparing Data](#preparing-data)
