@@ -1,6 +1,6 @@
 Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. Below are some things you should familiarize yourself with before working on NuPIC. 
 
-### [Developer Process](Developer-Process)
+### [Development Process](Development-Process)
 
 If you have a change you want to make, a bug you'd like to fix, or a new feature to implement, start here. This document will inform you about the process of developing NuPIC.
 
