@@ -64,6 +64,7 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
   </td>
 </tr>
 </table>
+
 ### Available Data Sets
 
 [Data Sets for NuPIC](Data-Sets-for-NUPIC)
@@ -76,15 +77,58 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
 
 ## Creating Models
 
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
 ### Types of Models
 
 ### Model Parameters
 
 ## Starting NuPIC
 
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
 ## Streaming Data
 
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
 ## Analyzing Results
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
 
 
 <table>
