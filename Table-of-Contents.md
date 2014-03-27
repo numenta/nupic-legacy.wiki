@@ -1,4 +1,4 @@
-- [Getting Started](Getting-Started)
+- [Getting Started](Home)
 - Development Processes
     - [Issue Tracker](https://github.com/numenta/nupic/issues)
     - [Agile Planning](Agile-Planning)
