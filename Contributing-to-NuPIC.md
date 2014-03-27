@@ -8,6 +8,8 @@ You don't have to jump in by writing code. The best way to familiarize yourself 
 
 #### File Bugs
 
+If you found a bug, please submit it to the proper [issue tracker](Issue-Trackers). If you don't which issue tracker to use, use the one for [`nupic`](https://github.com/numenta/nupic/issues). 
+
 #### Document Code
 
 We're missing a lot of documentation. Here are some places to learn about how automatic code documentation works and how to do it:
@@ -15,7 +17,6 @@ We're missing a lot of documentation. Here are some places to learn about how au
 - [Documenting with Doxygen](Documenting-NuPIC-with-Doxygen)
 - [Documentation Priority Listing](Documentation-Priority-Listing)
 
-If you found a bug, please submit it to the proper [issue tracker](Issue-Trackers). If you don't which issue tracker to use, use the one for [`nupic`](https://github.com/numenta/nupic/issues). 
 
 ### Protocol and Processes
 
