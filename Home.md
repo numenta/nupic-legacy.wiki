@@ -38,7 +38,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
         </a>
     </td>
     <td>
-         <h3><a href="Using-NuPIC">Using NuPIC</a> (INCOMPLETE)</h3>
+         <h3><a href="Using-NuPIC">Using NuPIC</a></h3>
          <p>Prep your data, swarm to find the best model parameters, and stream it into NuPIC to get predictions and anomaly scores.</p>
     </td>
     </tr>
@@ -77,7 +77,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
         </a>
     </td>
     <td>
-         <h3><a href="NuPIC-Community">NuPIC Community</a> (INCOMPLETE)</h3>
+         <h3><a href="NuPIC-Community">NuPIC Community</a></h3>
          <p>Wiki pages created for and maintained by the NuPIC Community of users and developers.</p>
     </td>
     </tr>
@@ -89,7 +89,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
         </a>
     </td>
     <td>
-         <h3><a href="Projects">Projects</a> (INCOMPLETE)</h3>
+         <h3><a href="Projects">Projects</a></h3>
          <p>Here lies a collection of projects Numenta and other NuPIC community members have created using NuPIC. There are good examples of NuPIC usage inside.</p>
     </td>
     </tr>
@@ -101,7 +101,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
         </a>
     </td>
     <td>
-         <h3><a href="Future-Plans">Future Plans</a> (INCOMPLETE)</h3>
+         <h3><a href="Future-Plans">Future Plans</a></h3>
          <p>We have big plans for NuPIC. This is just the beginning of machine intelligence for us. Find out how we're planning on evolving NuPIC to be the catalyst for machine intelligence!</p>
     </td>
     </tr>
