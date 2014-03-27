@@ -1,0 +1,50 @@
+### Primary Codebases
+
+#### [`nupic.core`](https://github.com/numenta/nupic.core)
+
+C++ core source code. Currently tied to `nupic`, but not for long. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
+
+#### [`nupic`](https://github.com/numenta/nupic)
+
+Python language bindings and client. Currently contains some CLA algorithms. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
+
+### Supporting Codebases
+
+#### [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64)
+Python distribution for NuPIC on OS X.
+
+#### [`nupic-linux64`](https://github.com/numenta/nupic-linux64)
+Python distribution for NuPIC on 64-bit linux.
+
+#### [`numenta.org`](https://github.com/numenta/numenta.org)
+Website source code for numenta.org.
+
+#### [`nupic.tools`](https://github.com/numenta/nupic.tools)
+Server for tooling around the development process for the NuPIC project.
+
+#### [`nupic.fluent`](https://github.com/numenta/nupic.fluent)
+A platform for building language / NLP-based applications using NuPIC and CEPT.
+
+#### [`nupic.fluent.server`](https://github.com/numenta/nupic.fluent.server)
+A server-based API for interacting with `nupic.fluent`.
+
+#### [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro)
+Visualization webapp for NuPIC
+
+#### [`pycept`](https://github.com/numenta/pycept)
+Cept API client in python.
+
+#### [`nupic.wallboard`](https://github.com/numenta/nupic.wallboard)
+This is a Node.js application used as a one-stop location to view the status of the NuPIC open source project.
+
+#### [`docker-nupic`](https://github.com/numenta/docker-nupic)
+Docker container for NuPIC.
+
+#### [`nupic-setup.chef`](https://github.com/numenta/nupic-setup.chef)
+Set up a machine to build and run NuPIC.
+
+#### [`nupic.documents`](https://github.com/numenta/nupic.documents)
+Source of technical and scientific documents related to NuPIC and the CLA.
+
+#### [`nupic.bots`](https://github.com/numenta/nupic.bots)
+Eggdrop IRC bot configurations.
