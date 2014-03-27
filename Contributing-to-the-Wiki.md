@@ -17,6 +17,10 @@ The following markers are located within wiki pages that need additional content
 
 If you see one, consider it an invitation to jump and and try to provide that content. We welcome your wiki contributions!
 
+## Markdown
+
+This wiki uses [Github-Flavored Markdown](https://help.github.com/articles/github-flavored-markdown). Please make sure your edits are properly formatted and display nicely. 
+
 ## Making offline changes
 
 If you are making major changes, you might want to take this work offline and push it all at once. Luckily, this wiki is powered by git and gollum, so offline editing is easy. You can [read about how to do it here](Editing-Wiki-Offline). There are some things you can only do when offline, like adding images, sidebars, headers, and footers. 
