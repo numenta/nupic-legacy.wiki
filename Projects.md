@@ -17,4 +17,9 @@ Find out more at <http://numenta.org/son>.
 - [Season-of-NuPIC-2014-Idea-List](Season-of-NuPIC-2014-Idea-List)
 - [Season-of-NuPIC-FAQ](Season-of-NuPIC-FAQ)
 
-NLP stuff
+## [Natural Language Processing](Natural-Language-Processing) (NLP)
+- [NLP Tools](NLP-Tools)
+
+## Vision
+
+- [Object Recognition Using NuPIC](Vision:-Object-Recognition-Using-NuPIC)
