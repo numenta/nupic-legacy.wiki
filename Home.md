@@ -1,16 +1,5 @@
 # NuPIC Wiki
 
-<table>
-<tr>
-  <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
-  </td>
-  <td>
-    This document is a <strong>work in progress</strong>! Please be patient while we are redesigning this wiki.
-  </td>
-</tr>
-</table>
-
 This is the official wiki for the *Numenta Platform for Intelligent Computing*, or **NuPIC**. For information about NuPIC, Numenta, and the Cortical Learning Algorithm, please go to <http://numenta.org>.
 
 ## Getting Started With NuPIC
