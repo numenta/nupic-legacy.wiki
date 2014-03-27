@@ -1,17 +1,17 @@
-# This Page is Deprecated
-## Please go to [Home](Home) to Get Started
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    This page has been replaced with the <a href="Home">HOME</a> page. <strong>CONTENT WILL BE REMOVED SOON!</strong>
+  </td>
+</tr>
+</table>
 
-
-* * * 
 * * *
 * * *
 * * *
-* * *
-* * *
-* * *
-> CONTENT BELOW WILL BE REMOVED SOON.
-
-* * * 
 * * *
 * * *
 * * *
