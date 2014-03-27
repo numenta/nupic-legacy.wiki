@@ -2,6 +2,10 @@
 WORK IN PROGRESS
 * * *
 
+- [NuPIC Architecture](NuPIC-Architecture)
+- [Online Prediction Framework](Online-Prediction-Framework)
+- [NuPIC API: A Bird's Eye View](NuPIC-API---A-bird's-eye-view)
+
 <table>
 <tr>
   <td>
