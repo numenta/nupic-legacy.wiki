@@ -94,7 +94,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </tr>
 </table>
 
-#### Questions?
+## Questions?
 
 First, take a look through our [Frequently Asked Questions](FAQ) page.
 
