@@ -3,7 +3,8 @@ WORK IN PROGRESS
 * * *
 
 ### Resources
-- [Issue Tracker](https://github.com/numenta/nupic/issues)
+- [All NuPIC-related Repositories](NuPIC-Repositories)
+- [Issue Trackers](Issue-Trackers)
 - [Travis CI](Travis-CI)
 
 ### Process
