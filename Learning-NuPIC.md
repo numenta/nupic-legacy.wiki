@@ -1,11 +1,9 @@
-* * *
-WORK IN PROGRESS
-* * *
-
 ## Prerequisites for Learning NuPIC
 
 1. Read the [CLA White Paper](http://numenta.org/cla-white-paper.html).
 1. Review content in [NuPIC-Theory](NuPIC-Theory).
+
+## Pages About NuPIC Implementation
 
 - [Intro to the Algorithms](Introduction-to-the-Algorithms)
 - [NuPIC Architecture](NuPIC-Architecture)
