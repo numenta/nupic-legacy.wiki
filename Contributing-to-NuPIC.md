@@ -1,23 +1,24 @@
-* * *
-WORK IN PROGRESS
-* * *
+Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. Below are some things you should familiarize yourself with before working on NuPIC. 
+
+### [Developer Process](Developer-Process)
+
+If you have a change you want to make, a bug you'd like to fix, or a new feature to implement, start here. This document will inform you about the process of developing NuPIC.
+
+### [Developer Workflow](Developer-workflow)
+
+Provide technical details about how code changes are vetted, tested, approved, and eventually integrated into the master branch of our repositories.
+
+### Other References
+- [Contributor Model](Contributor-Model)
+- [Contribution Standards](Contribution-Standards)
+- [Agile Planning](Agile-Planning)
+- [External Libraries](External-Libraries)
+- [Documenting Code](Documenting-NuPIC-with-Doxygen)
 
 ### Resources
 - [All NuPIC-related Repositories](NuPIC-Repositories)
 - [Issue Trackers](Issue-Trackers)
 - [Travis CI](Travis-CI)
-
-### Process
-- [Development Process](Development-process)
-- [Developer Workflow](Developer-workflow)
-- [Contributor Model](Contributor-Model)
-- [Contribution Standards](Contribution-Standards)
-- [Agile Planning](Agile-Planning)
-
-### Other
-- [External Libraries](External-Libraries)
-- [Documenting Code](Documenting-NuPIC-with-Doxygen)
-
 
 <table>
 <tr>
