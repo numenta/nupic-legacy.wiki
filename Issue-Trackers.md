@@ -1,0 +1,17 @@
+Each repository has its own issue tracker in Github. We'd like to provide a consolidated view, but that has not been accomplished yet. In the meantime, here is the list:
+
+- [`nupic.core`](https://github.com/numenta/nupic.core/issues)
+- [`nupic`](https://github.com/numenta/nupic/issues)
+- [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64/issues)
+- [`nupic-linux64`](https://github.com/numenta/nupic-linux64/issues)
+- [`numenta.org`](https://github.com/numenta/numenta.org/issues)
+- [`nupic.tools`](https://github.com/numenta/nupic.tools/issues)
+- [`nupic.fluent`](https://github.com/numenta/nupic.fluent/issues)
+- [`nupic.fluent.server`](https://github.com/numenta/nupic.fluent.server/issues)
+- [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro/issues)
+- [`pycept`](https://github.com/numenta/pycept/issues)
+- [`nupic.wallboard`](https://github.com/numenta/nupic.wallboard/issues)
+- [`docker-nupic`](https://github.com/numenta/docker-nupic/issues)
+- [`nupic-setup.chef`](https://github.com/numenta/nupic-setup.chef/issues)
+- [`nupic.documents`](https://github.com/numenta/nupic.documents/issues)
+- [`nupic.bots`](https://github.com/numenta/nupic.bots/issues)
