@@ -81,6 +81,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
          <p>Wiki pages created for and maintained by the NuPIC Community of users and developers.</p>
     </td>
     </tr>
+
     <tr>
     <td>
         <a href="Projects">
@@ -90,6 +91,18 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     <td>
          <h3><a href="Projects">Projects</a></h3>
          <p>Here lies a collection of projects Numenta and other NuPIC community members have created using NuPIC. There are good examples of NuPIC usage inside.</p>
+    </td>
+    </tr>
+
+    <tr>
+    <td>
+        <a href="Future-Plans">
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/future.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Future-Plans">Future Plans</a></h3>
+         <p>We have big plans for NuPIC. This is just the beginning of machine intelligence for us. Find out how we're planning on evolving NuPIC to be the catalyst for machine intelligence!</p>
     </td>
     </tr>
 </table>
