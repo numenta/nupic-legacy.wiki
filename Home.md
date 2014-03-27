@@ -73,7 +73,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
         </a>
     </td>
     <td>
-         <h3><a href="Contributing-to-NuPIC">Contributing to NuPIC</a> (INCOMPLETE)</h3>
+         <h3><a href="Contributing-to-NuPIC">Contributing to NuPIC</a></h3>
          <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
     </td>
     </tr>
