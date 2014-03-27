@@ -17,10 +17,10 @@ Python distribution for NuPIC on OS X.
 Python distribution for NuPIC on 64-bit linux.
 
 #### [`numenta.org`](https://github.com/numenta/numenta.org)
-Website source code for numenta.org.
+Website source code for <http://numenta.org>.
 
 #### [`nupic.tools`](https://github.com/numenta/nupic.tools)
-Server for tooling around the development process for the NuPIC project.
+Server for tooling around the development process for the NuPIC project. Currently deployed to <http://issues.numenta.org:8081>.
 
 #### [`nupic.fluent`](https://github.com/numenta/nupic.fluent)
 A platform for building language / NLP-based applications using NuPIC and CEPT.
@@ -29,13 +29,13 @@ A platform for building language / NLP-based applications using NuPIC and CEPT.
 A server-based API for interacting with `nupic.fluent`.
 
 #### [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro)
-Visualization webapp for NuPIC
+Visualization webapp for NuPIC.
 
 #### [`pycept`](https://github.com/numenta/pycept)
 Cept API client in python.
 
 #### [`nupic.wallboard`](https://github.com/numenta/nupic.wallboard)
-This is a Node.js application used as a one-stop location to view the status of the NuPIC open source project.
+This is a Node.js application used as a one-stop location to view the status of the NuPIC open source project. Deployed to <http://status.numenta.org>.
 
 #### [`docker-nupic`](https://github.com/numenta/docker-nupic)
 Docker container for NuPIC.
