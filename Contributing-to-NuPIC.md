@@ -2,14 +2,14 @@
 WORK IN PROGRESS
 * * *
 
-So you want to be a NuPIC Hacker? There will be links here to help you get involved. 
-
 - [Issue Tracker](https://github.com/numenta/nupic/issues)
-- [Agile Planning](Agile-Planning)
-- [Contributor Model](Contributor-Model)
+
 - [Development Process](Development-process)
 - [Developer Workflow](Developer-workflow)
+- [Contributor Model](Contributor-Model)
 - [Contribution Standards](Contribution-Standards)
+
+- [Agile Planning](Agile-Planning)
 - [External Libraries](External-Libraries)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
 
