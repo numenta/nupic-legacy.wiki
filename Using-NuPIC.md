@@ -26,7 +26,7 @@ This is a good tutorial for complete NuPIC newbies. It walks through setting up 
 
 ### Hot Gym
 
-> COMING SOON
+> [COMING](https://github.com/numenta/nupic/issues/548) [SOON](https://github.com/numenta/nupic/issues/643)
 
 ## Code Examples
 
@@ -46,11 +46,24 @@ NuPIC contains several [examples of feeding data](https://github.com/numenta/nup
 
 Try this [interesting example](https://github.com/numenta/nupic/tree/master/examples/audiostream) of using NuPIC to analyze an audio stream from your computer's microphone.
 
+### [Other Projects Using NuPIC](Projects)
+
 ### Swarming Examples for Sine Waves
 
 Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.subutai/tree/master/swarm_examples) that swarm against various input data sets based on sine wave data. 
 
 ## Preparing Data
+
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
 
 ### Available Data Sets
 
@@ -64,15 +77,58 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
 
 ## Creating Models
 
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
 ### Types of Models
 
 ### Model Parameters
 
 ## Starting NuPIC
 
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
 ## Streaming Data
 
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
+
 ## Analyzing Results
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
+  </td>
+  <td>
+    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
+  </td>
+</tr>
+</table>
 
 
 <table>
