@@ -11,6 +11,10 @@
 
 * * *
 
+* [All NuPIC Repos](NuPIC-Repositories)
+
+* * *
+
 * [Season of NuPIC](https://github.com/numenta/nupic/wiki/Projects#season-of-nupic)
 
 **Please read [Contributing to the Wiki](https://github.com/numenta/nupic/wiki/Contributing-to-the-Wiki) before editing any wiki pages.**
