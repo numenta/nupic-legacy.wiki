@@ -38,9 +38,9 @@ Try this [interesting example](https://github.com/numenta/nupic/tree/master/exam
 
 ### [Other Projects Using NuPIC](Projects)
 
-### Swarming Examples for Sine Waves
+### Swarming Using Multiple Fields
 
-Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.subutai/tree/master/swarm_examples) that swarm against various input data sets based on sine wave data. 
+Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.subutai/tree/master/swarm_examples).  They demonstrate swarming for prediction and anomaly detection models. The example shows how to use swarming to select between multiple fields and the effect of noise. It uses the same sine wave dataset used in the sine wave tutorial above.
 
 ## Preparing Data
 
