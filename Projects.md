@@ -19,6 +19,7 @@ Find out more at <http://numenta.org/son>.
 
 ## [Natural Language Processing](Natural-Language-Processing) (NLP)
 - [NLP Tools](NLP-Tools)
+- [Linguist](https://github.com/chetan51/linguist), by Chetan Surpur
 
 ## Vision
 
