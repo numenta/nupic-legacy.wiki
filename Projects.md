@@ -18,8 +18,8 @@ Find out more at <http://numenta.org/son>.
 - [Season-of-NuPIC-FAQ](Season-of-NuPIC-FAQ)
 
 ## [Natural Language Processing](Natural-Language-Processing) (NLP)
-- [NLP Tools](NLP-Tools)
-- [Linguist](https://github.com/chetan51/linguist), by Chetan Surpur
+
+- [NLP Projects](NLP-Projects)
 
 ## Vision
 
