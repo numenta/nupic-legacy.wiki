@@ -26,6 +26,12 @@ We're missing a lot of documentation. Here are some places to learn about how au
 
 Below are some things you should familiarize yourself with before working on NuPIC. 
 
+#### [NuPIC Development Tutorial Video](https://www.youtube.com/watch?v=Yc3PKaT1knU)
+
+[![NuPIC Development Tutorial Video](http://img.youtube.com/vi/Yc3PKaT1knU/hqdefault.jpg)](http://www.youtube.com/watch?v=Yc3PKaT1knU)
+
+A beginner's introduction to how we use git, Github, and Travis-CI for NuPIC development. 
+
 #### [Development Process](Development-Process)
 
 If you have a change you want to make, a bug you'd like to fix, or a new feature to implement, start here. This document will inform you about the process of developing NuPIC.
