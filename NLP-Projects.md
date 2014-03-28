@@ -6,9 +6,6 @@ From Chetan Surpur, [details here](http://markmail.org/message/q23zd7nwfwyk3dct)
 ## [Nupic-texts](https://github.com/jtauber/nupic-texts)
 From James Tauber, [details here](http://markmail.org/message/b7bppgdpy2vrllas)
 
-## [Offline word SDRS](offline retina mapping of words) for nupic-texts
-If you don't want to get a CEPT API account, you can download word SDRs for the corpus of text output by `nupic-texts` in this convenient text file, which contains bitmap SDRs for all words for offline processing.
-
 ## [Nupic_nlp](https://github.com/rhyolight/nupic_nlp)
 From Matt Taylor, extracts nouns from the NLTK corpus, converts them to plurals, and downloads SDRs from CEPT into a local cache.
 
