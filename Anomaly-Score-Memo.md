@@ -1,4 +1,3 @@
-[OBSOLETE - Needs Editing]
 
 This technical note describes how the anomaly score is implemented and incorporated into the CLA (Cortical Learning Algorithm).
 
