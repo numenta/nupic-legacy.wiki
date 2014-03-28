@@ -3,9 +3,6 @@ Below are a list of projects using NuPIC for Natural Language Processing.
 ## [Linguist](https://github.com/chetan51/linguist)
 From Chetan Surpur, [details here](http://markmail.org/message/q23zd7nwfwyk3dct).
 
-## [Nupic-texts](https://github.com/jtauber/nupic-texts)
-From James Tauber, [details here](http://markmail.org/message/b7bppgdpy2vrllas)
-
 ## [Nupic_nlp](https://github.com/rhyolight/nupic_nlp)
 From Matt Taylor, extracts nouns from the NLTK corpus, converts them to plurals, and downloads SDRs from CEPT into a local cache.
 
