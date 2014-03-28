@@ -20,6 +20,7 @@ Find out more at <http://numenta.org/son>.
 ## [Natural Language Processing](Natural-Language-Processing) (NLP)
 
 - [NLP Projects](NLP-Projects)
+- [NLP Tools](NLP-Tools)
 
 ## Vision
 
