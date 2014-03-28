@@ -1,5 +1,9 @@
 Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. 
 
+### The NuPIC-Hackers Mailing List
+
+We have several mailing list for the NuPIC community, one of which is dedicated entirely to NuPIC development. This is used for planning and discussion of new features, as well as questions about how to implement them. You can subscribe here: [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org).
+
 ### Ways to Contribute
 
 #### Help Update This Wiki
