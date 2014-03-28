@@ -4,9 +4,37 @@ This technical note describes how the anomaly score is implemented and incorpora
 
 The anomaly score enables the CLA to provide a metric representing the degree to which each record is predictable. For example, if you have temporal anomaly model that is predicting the energy consumption of a building, each record will have an anomaly score between zero and one.  A zero represents a completely predicted value whereas a one represents a completely anomalous value.
 
-In its current form, the user must specify the model as a TemporalAnomaly type to have the model report the anomaly score.
-
 The anomaly score feature of CLA is implemented on top of the core spatial and temporal pooler, and don’t require any spatial pooler and temporal pooler algorithm changes.
+
+## TemporalAnomaly model
+
+### Description
+
+The user must specify the model as a TemporalAnomaly type to have the model report the anomaly score. The anomaly score uses the temporal pooler to detect novel points in sequences. This will detect both novel input patterns (because they have not been seen in any sequence) as well as old spatial patterns that occur in a novel context.
+
+### Computation
+
+A TemporalAnomaly model calculates the anomaly score based on the correctness of the previous prediction. This is calculated as the percentage of active spatial pooler columns that were incorrectly predicted by the temporal pooler.
+
+The algorithm for the anomaly score is as follows:
+
+![equation](http://latex.codecogs.com/gif.latex?anomalyScore%3D%5Cfrac%7B%5Clvert%20A_t-%28P_%7Bt-1%7D%5Cbigcap%20A_t%29%5Crvert%20%7D%7B%5Clvert%20A_t%5Crvert%20%7D)
+
+![equation](http://latex.codecogs.com/gif.latex?P_%7Bt-1%7D%3D%5Ctext%7BPredicted%20columns%20at%20time%20t%7D)
+
+![equation](http://latex.codecogs.com/gif.latex?A_%7Bt%7D%3D%5Ctext%7BActive%20columns%20at%20time%20t%7D)
+
+__Note__: Here, a "predicted column" is a column with a non-zero confidence value. This is not exactly the same as having a cell in the predicted state. For more information, refer the "predicted cells vs. confidences" section below.
+
+Thus, an anomaly score of 1 means that no predicted cells became active and represents a completely anomalous record. A score of 0 means all predicted cells became active and represents a completely predicted record.
+
+### Rationale
+
+The reasoning behind this formulation of the anomaly score was that any record that is not predicted is a novel record. This holds if we have built the best predictive model possible, which we assume we have done via training/swarming. 
+
+### Results
+
+This anomaly score has been applied to many datasets. It is the core mechanism used in Numenta's commercial product Grok. In some cases you need to take a moving average of the anomaly score rather than just looking at the raw anomaly score. In NuPIC the example `examples/opf/clients/hotgym_anomaly` provides a good starting point to anomaly detection.  See also [this set of examples](https://github.com/subutai/nupic.subutai/tree/master/swarm_examples) for swarming with anomaly detection models.
 
 ## NontemporalAnomaly model
 
@@ -36,37 +64,6 @@ The purpose of this anomaly score was to detect input records that represented n
 
 This algorithm was run on some artificial datasets. However, the results were not very promising, and this approach was abandoned. The experiment files can be found at: $NUPIC/examples/opf/experiments/anomaly
  
-## TemporalAnomaly model
-
-### Description
-
-The next attempt at creating an anomaly score was to use the temporal pooler to detect novel points in sequences. The idea was that this would detect both novel input patterns (because they have not been seen in any sequence) as well as old spatial patterns that occur in a novel context.
-
-### Computation
-
-A TemporalAnomaly model calculates the anomaly score based on the correctness of the previous prediction. This is calculated as the percentage of active spatial pooler columns that were incorrectly predicted by the temporal pooler.
-
-The algorithm for the anomaly score is as follows:
-
-![equation](http://latex.codecogs.com/gif.latex?anomalyScore%3D%5Cfrac%7B%5Clvert%20A_t-%28P_%7Bt-1%7D%5Cbigcap%20A_t%29%5Crvert%20%7D%7B%5Clvert%20A_t%5Crvert%20%7D)
-
-![equation](http://latex.codecogs.com/gif.latex?P_%7Bt-1%7D%3D%5Ctext%7BPredicted%20columns%20at%20time%20t%7D)
-
-![equation](http://latex.codecogs.com/gif.latex?A_%7Bt%7D%3D%5Ctext%7BActive%20columns%20at%20time%20t%7D)
-
-__Note__: Here, a "predicted column" is a column with a non-zero confidence value. This is not exactly the same as having a cell in the predicted state. For more information, refer the "predicted cells vs. confidences" section below.
-
-Thus, an anomaly score of 1 means that no predicted cells became active and represents a completely anomalous record. A score of 0 means all predicted cells became active and represents a completely predicted record.
-
-### Rationale
-
-The reasoning behind this formulation of the anomaly score was that any record that is not predicted is a novel record. This only holds if we have built the predictive model possible, which we assume we have done via training/swarming. If this is not true, then unpredicted records could simply be false positives.
-
-### Results
-
-This anomaly score was first applied to the __\*REDACTED\*__ datasets. Some promising results were observed on one of the turbines, after taking a moving average of the anomaly score. The anomaly score showed a sharp increase a day before an actual breakdown in the turbine occurred. 
-
-This is the anomaly score that is used when a user requests an anomaly detection model via the API. It has since been used on the __\*REDACTED\*__ and other anomaly detection customer problems.
 
 ## Other CLA Modifications
 
