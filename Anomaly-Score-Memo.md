@@ -40,7 +40,7 @@ This anomaly score has been applied to many datasets. It is the core mechanism u
 
 ### Description
 
-The first attempt at adding anomaly detection was to detect "non-temporal" anomalies using the state of the spatial pooler. A non-temporal anomaly is defined as a combination of fields that doesn’t usually occur, independent of the history of the data.
+There were also some attempts at adding anomaly detection that are "non-temporal" in nature by using the state of the spatial pooler. A non-temporal anomaly is defined as a combination of fields that doesn’t usually occur, independent of the history of the data.
 
 ### Computation
 
@@ -62,52 +62,8 @@ The purpose of this anomaly score was to detect input records that represented n
 
 ### Results
 
-This algorithm was run on some artificial datasets. However, the results were not very promising, and this approach was abandoned. The experiment files can be found at: $NUPIC/examples/opf/experiments/anomaly
+This algorithm was run on some artificial datasets. However, the results were not very promising, and this approach was abandoned. 
  
-
-## Other CLA Modifications
-
-In addition to the base anomaly score calculation, several other modifications were made to the CLA to improve the performance of anomaly detection experiments. Many of these changes were made to reduce the number of false positives in the anomaly score, where others were made to improve the recall on known anomalies.
-
-### The "High Tier" issue
-
-#### Description
-
-To fully understand this issue, we need to detail some of the design choices that were made in the spatial pooler. Boosting is behavior that is fundamental to the design of the CLA. However, if the input space is "sparse" (i.e. does not have a rich enough set of patterns), boosting will cause SDR representations to "oscillate" between sets of columns. That is, for a given input pattern, it will have a certain input pattern for some time while the boost values are low. Then, as boost values on unused columns increase, the pattern will eventually be "stolen" by another set of columns, yielding a new SDR for the same pattern. This behavior can happen over and over, having the SDR essentially "oscillate" between different columns.
-
-To mitigate this oscillation, the inhibition logic in the spatial pooler was modified. Any column that had a 100% overlap with it’s inputs is placed into the "high tier" and is automatically designated a winning column, regardless of its overlap score. 
-
-An issue was observed with this system where some columns with a very small overlap score (~3-5 out of a maximum of 40) were being placed in the high tier. This is because they were only connected to a very small section of the input. These columns are selected as part of the winning set even though, in absolute terms, they do not have a very strong match to the input. Because these columns don’t really match the input data, they occur relatively randomly in noisy data and are hard to predict, leading to many more false positives in the anomaly score. Therefore, the average anomaly score was higher because of the presence of these low match columns.
-
-To fix this, we added an option to the spatial pooler to disable this "high tier" behavior. Instead, the winning columns were determined purely using their overlap scores.
-
-#### Results
-
-During the __\*REDACTED\*__ and __\*REDACTED\*__ data quality investigations, a "high tier disabled" version of each experiment was run. While this flag did seem to reduce the average number of false positives on some datasets, for each investigation the anomaly score behaved very erratically when high-tier was turned off. This erratic behavior was never investigated.
-
-### Random Spatial Pooler
-
-#### Description
-
-Another proposed solution to the "high tier" issue (above) was to eliminate learning in the SP altogether. Instead, the SP would be initialized with random permanence values and connections, and then these would remain fixed for the lifetime of the model. Earlier experiments had shown that these models still offer decent predictive accuracy, and would potentially avoid the high tier issue. This solution was named the "random SP" solution.
-
-#### Results
-
-This was also tested on the __\*REDACTED\*__ and __\*REDACTED\*__ datasets. Although using a random SP did not show the same reduction in false positives as eliminating high tier, it still offered significant reductions and did not suffer from any erratic behavior. Therefore, the decision was made to use a random spatial pooler for all anomaly detection models.
-
-### Min n=50
-
-#### Description
-
-During Phase 1 of the __\*REDACTED\*__ data quality investigation, it was noticed that, on some data sets, the anomaly score became very low (0 – 0.2) and stayed within that range for the rest of the dataset. It turned out that this was because a very low n-value was chosen for the predicted field during the swarm (n=28). Because w=21, this mean that the encoding for the input value could only ever differ by 7 bits. That means, 14 or more bits are always predictable, so the anomaly score would never get very high, even when there was an actual anomalous value.
-
-To remedy this solution, we hand-edited (i.e. not using the swarm) the model parameters where n was found to be low. Whenever a model was found where n was less than 50, n was set to 50 (the value of 50 was chose because it was slightly larger than `2 * 21 = 42`, allowing non-overlapping representations to exist). 
-
-#### Results
-
-When then encoder n was set to 50 manually, we saw a great increase in the detection rate of anomalies. Because of this, it was decided that this constraint should be added to the swarm process for anomaly models. That is, the minimum value for n that would be searched would be 50. 
-
-However, after this constraint was added, and the models were re-swarmed, there was an increase in false positives. It was expected that after the change, for those datastreams where n had been swarmed to equal 28, n would be found to be 50 (the new lower bound). However, it turns out that changing the lower bound on those data streams caused the swarm to set n to much higher values (ex. `n = 352`). At the time of writing this document, this `n=50` change is still in place in the code, but it is recommended that it be removed.
 
 ### Confidences vs. Predicted Cells
 
@@ -121,4 +77,4 @@ When this difference was discovered (~April 2013), an option was added to the CL
 
 #### Results
 
-Some experiments using the predicted cells to compute the anomaly score were run on the __\*REDACTED\*__ experiments. However, because these predictions are a subset of the columns with non-zero confidences, the results necessarily had more false positives. As of the time of writing, no change has been made to the computation of the anomaly score based on these results. The anomaly score is still computed using column confidences.
+Some experiments using the predicted cells to compute the anomaly score were run on some experiments. However, because these predictions are a subset of the columns with non-zero confidences, the results necessarily had more false positives. As of the time of writing, no change has been made to the computation of the anomaly score based on these results. The anomaly score is still computed using column confidences.
