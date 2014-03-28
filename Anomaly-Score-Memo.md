@@ -1,3 +1,5 @@
+[OBSOLETE - Needs Editing]
+
 This technical note describes how the anomaly score is implemented and incorporated into the CLA (Cortical Learning Algorithm).
 
 The anomaly score enables the CLA to provide a metric representing the degree to which each record is predictable. For example, if you have temporal anomaly model that is predicting the energy consumption of a building, each record will have an anomaly score between zero and one.  A zero represents a completely predicted value whereas a one represents a completely anomalous value.
