@@ -4,7 +4,7 @@ This is a list of reading materials for further self-education on neuroscience a
 
 * Sherman, S. Murray, and Rainer W. Guillery. _Functional Connections of Cortical Areas: A New View from the Thalamus_. MIT Press, 2013. ISBN-10: 0262019302 | ISBN-13: 978-0262019309. 
 
-_Notes: For those interested in going deeper into this topic, particularly the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
+_Notes: For those interested in going deeper into the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
 
 
 ***
