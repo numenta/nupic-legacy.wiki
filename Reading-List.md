@@ -10,3 +10,7 @@ _Notes: For those interested in going deeper into this topic, particularly the r
 * Thomson, Alex M., and Christophe Lamy. _Functional maps of neocortical local circuitry._ Frontiers in neuroscience 1 (2007): 2.
 
 _Notes: These papers by Thomson are dense but contain a lot of detailed information about the connections into, out of, and within the various cortical layers._
+
+* Olshausen, Bruno A., and David J. Field. _Sparse coding with an overcomplete basis set: A strategy employed by V1?._ Vision research 37.23 (1997): 3311-3325.
+
+_Notes: One of the first papers on sparse representations in the cortex. This (and follow up papers) have been very influential in the machine learning and neuroscience._
