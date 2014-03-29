@@ -8,6 +8,7 @@
 * [NuPIC Community](https://github.com/numenta/nupic/wiki/NuPIC-Community)
 * [NuPIC Projects](https://github.com/numenta/nupic/wiki/Projects)
 * [Future Plans](https://github.com/numenta/nupic/wiki/Future-Plans)
+* [Reading List](https://github.com/numenta/nupic/wiki/Reading-List)
 
 * * *
 
