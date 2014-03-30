@@ -14,7 +14,7 @@ Shared bits between two representations indicate semantic similarity because the
 
 #### Questions
 
-1. You want to compare two SDRs, A and B, with a third, C, to say if A or B is more similar.  If A has 10 overlapping active bits of of 40, and B has a distinct set of 15, can you say that B is more similar?  Or can some overlapping bits indicate more similarity than others?
+1. You want to compare two SDRs, A and B, with a third, C, to say if A or B is more similar.  If A has 10 overlapping active bits out of 40, and B has a distinct set of 15, can you say that B is more similar?  Or can some overlapping bits indicate more similarity than others?
 
 ### Storing SDRs
 
