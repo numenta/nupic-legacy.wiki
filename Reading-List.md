@@ -10,7 +10,7 @@ _Notes: For those interested in going deeper into the role of the thalamus, this
 
 * Montcastle, Vernon B. _Perceptual Neuroscience: The Cerebral Cortex._ 1998. ISBN-10: 0674661885 | ISBN-13: 978-0674661882.
 
-_Notes: As suggested by Jeff Hawkins on the mailing list (10/17/2013) - "It is a beautiful book and well written.  It will give you a good overview of the cortex but not a clue as to how it works."_
+_Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail.org/message/pc6h2k2jgcl5qel3) - "It is a beautiful book and well written.  It will give you a good overview of the cortex but not a clue as to how it works."_
 
 * O'Regan, J. Kevin. _Why Red Doesn't Sound Like a Bell._ 2011. ISBN-10: 0199775222 | ISBN-13: 978-0199775224
 
@@ -59,4 +59,3 @@ _Excellent introduction to neuroscience from a computational point of view._
 * Coursera: [Neural Networks for Machine Learning](https://www.coursera.org/course/neuralnets) by Geoffrey Hinton (University of Toronto)
 
 _Geoffrey Hinton is one of the leading experts on Deep Learning Networks._
-
