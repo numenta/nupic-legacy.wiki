@@ -6,6 +6,15 @@ This is a list of reading materials for further self-education on neuroscience a
 
 _Notes: For those interested in going deeper into the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
 
+***
+
+* Montcastle, Vernon B. _Perceptual Neuroscience: The Cerebral Cortex._ 1998. ISBN-10: 0674661885 | ISBN-13: 978-0674661882.
+
+_Notes: As suggested by Jeff Hawkins on the mailing list (10/17/2013) - "It is a beautiful book and well written.  It will give you a good overview of the cortex but not a clue as to how it works."_
+
+* O'Regan, J. Kevin. _Why Red Doesn't Sound Like a Bell._ 2011. ISBN-10: 0199775222 | ISBN-13: 978-0199775224
+
+_Notes: A book about consciousness.  His [paper](http://cogsci.uni-osnabrueck.de/~nbp/PDFs_Publications/ORegan.BBS.01pdf.pdf) presents the same idea as the book and may be easier to read._
 
 ***
 
@@ -19,19 +28,35 @@ _Notes: These papers by Thomson are dense but contain a lot of detailed informat
 ***
 
 * Olshausen, Bruno A., and David J. Field. _Sparse coding with an overcomplete basis set: A strategy employed by V1?._ Vision research 37.23 (1997): 3311-3325.
-* 
-Olshausen, Bruno A., and David J. Field. _Sparse coding of sensory inputs._ Current opinion in neurobiology 14.4 (2004): 481-487.
+* Olshausen, Bruno A., and David J. Field. _Sparse coding of sensory inputs._ Current opinion in neurobiology 14.4 (2004): 481-487.
 
 _Notes: The 1997 paper is one of the first papers on sparse representations in the cortex. Their work has been very influential in the machine learning and neuroscience. The 2004 paper is shorter and easier to read, more of a review._
 
+***
+
+* Mountcastle, Vernon B. _An Organizing Principle for Cerebral Function: The Unit Model and the Distributed System,_ in Gerald M. Edelman and Vernon B. Mountcastle, eds., The Mindful Brain (Cambridge, Mass.: MIT Press, 1978).
+* Creutzfeldt, Otto D. _Generality of the Functional Structure of the Neocortex,_ Naturwissenschaften, vol. 64 (1977): pp. 507-517.
+* Felleman, D. J., and D. C. Van Essen. _Distributed Hierarchical Processing in the Primate Cerebral Cortex,_ Cerebral Cortex, vol. 1 (January/February 1991): pp. 1-47.
+* Sherman, S.M., and R.W. Guillery. _The Role of the Thalamus in the Flow of Information to the Cortex,_ Philosophical Transactions of the Royal Society of London, vol. 357, no. 1428 (2002): pp. 1695-1708.
+* Rao, R. P., and D. H. Ballard. _Predictive Coding in the Visual Cortex: A Functional Interpretation of Some Extra-Classical Receptive-field Effects,_ Nature Neuroscience, vol. 2, no. 1 (1999): pp. 79-87.
+* Guillery, R. W. _Branching Thalamic Afferents Link Action and Perception,_ Journal of Neurophysiology, vol. 90 (2003): pp. 539-548.
+* Young, 170 M. P. _The Organization of Neural Systems in the Primate Cerebral Cortex,_ Proceedings of the Royal Society: Biological Sciences, vol. 252 (1993): pp. 13-18.
+
+_Notes: Papers mentioned in the back of Jeff's book, "On Intelligence"_
+
+***
+
+* Bartlett Mel has written the most important papers on the local dendritic properties we use in the CLA.  These are technical.
+
+***
+
 ## Free Courses (not specific to HTM/CLA)
 
-Coursera: [Computational Neuroscience](https://class.coursera.org/compneuro-002) by Rajesh P. N. Rao, Adrienne Fairhall (University of Washington)
+* Coursera: [Computational Neuroscience](https://class.coursera.org/compneuro-002) by Rajesh P. N. Rao, Adrienne Fairhall (University of Washington)
 
-Excellent introduction to neuroscience from a computational point of view.
+_Excellent introduction to neuroscience from a computational point of view._
 
-Coursera: [Neural Networks for Machine Learning](https://www.coursera.org/course/neuralnets) by Geoffrey Hinton (University of Toronto)
+* Coursera: [Neural Networks for Machine Learning](https://www.coursera.org/course/neuralnets) by Geoffrey Hinton (University of Toronto)
 
-Geoffrey Hinton is one of the leading experts on Deep Learning Networks.
-
+_Geoffrey Hinton is one of the leading experts on Deep Learning Networks._
 
