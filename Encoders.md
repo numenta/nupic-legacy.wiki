@@ -25,7 +25,7 @@ Example: A scalar encoder with a range from `0` to `100` with `n=12` and `w=3` w
 - `15` becomes `011100000000`
 - `36` becomes `000111000000`
 
-The first thing to note is that values that fall into the same bucket are represented identically as you can see with `1` and `7`.  For values that fall into separate buckets, however, the closest buckets share the most overlapping bits.  For instanct, here are two overlapping bits for `7` and `15` but only one for `15` and `36`.  And there aren't any for `7` and `36`.
+The first thing to note is that values that fall into the same bucket are represented identically as you can see with `1` and `7`.  For values that fall into separate buckets, however, the closest buckets share the most overlapping bits.  For instance, here are two overlapping bits for `7` and `15` but only one for `15` and `36`.  And there aren't any for `7` and `36`.
 
 ## Adaptive Scalar Encoder
 
