@@ -1,3 +1,6 @@
+## General Data Sets
+
+- http://webscope.sandbox.yahoo.com/catalog.php
 - http://www.quandl.com
 - http://infochimps.org/datasets
 - http://junar.com/ (also a dataset search engine)
