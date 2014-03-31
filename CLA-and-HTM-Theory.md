@@ -26,6 +26,7 @@ The neocortex generates most of our high level behavior and every region in the 
 
 ### Wiki Pages About Theory
 
+- [Reading List](Reading-List)
 - [Cortical Learning Algorithm](Cortical-Learning-Algorithm)
   - [Encoders](Encoders)
   - [Spatial Pooler](Spatial-Pooler)
