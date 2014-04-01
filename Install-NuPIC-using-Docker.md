@@ -70,3 +70,9 @@ Docker should build the image from the Dockerfile. Note: you may need to increas
 sudo docker run -i -t aaaeeefff666 /bin/bash
 ```
 You will now be logged into the freshly built Docker image containing NuPIC and all of its dependencies. You will want to get up to speed on how to work with Docker, so be sure to read the documentation: http://docs.docker.io/en/latest/
+
+## Update Your Docker Image
+If you want to update your image of NuPIC, you can rebuild it. Just keep in mind that Docker use cached layers when building a image, but when updating we want the NuPIC repository to be cloned again, so that we have the latest source. The solution is to use the `-no-cache` option when building:
+```
+sudo docker build -no-cache -t numenta/nupic .
+```
