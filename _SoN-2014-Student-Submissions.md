@@ -1,12 +1,12 @@
 # Season of NuPIC 2014 Student Submissions
 
-## Simple AI for games using nupic
+## 1. Simple AI for games using nupic
 
 > Submitted by: Fernando Martinez (USA)
 
 I am very interested in the [simple AI for games using NuPIC](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#2-simple-ai-for-games-using-nupic) being proposed by Kevin Martin Jose. If I remember correctly this is being based on a paper written by a group called DeepMind where they use their DeepQLearning algorithm to play six different Atari games with some success on some games. I am currently working on implementing their algorithm for the game Atari Asteroids in C++. I also have other training algorithms involving using a finite state machine to create neural network training data, this might be used as a form of weight initialization. I have high level insight on playing games competitively from when I used to play fighting games during my spare time. I know many methods used by humans which I think will be helpful to improving the DeepQLearning reinforcement learning algorithm.
 
-## Anomaly Detection of Electrocardiograms
+## 2. Anomaly Detection of Electrocardiograms
 
 > Submitted by: Pedro Tabacof (Brazil)
 
@@ -16,7 +16,7 @@ I could compare my results to this peer-reviewed article, which references a pub
 
 I could also evaluate whether this could be done in real-time for possible medical applications. If there is remaining time, I also would like to compare NuPIC to a different approach, such as Echo State Networks, which is a technology I intend to work with on my master thesis at the State University of Campinas (unfortunately there is little chance I could work with NuPIC on my masters degree).
 
-## Reconstruction for NuPIC
+## 3. Reconstruction for NuPIC
 
 > Submitted by: Brendan Berman (United States)
 
@@ -24,7 +24,7 @@ I'm interested in [project 6 on the idea list](https://github.com/numenta/nupic/
 
 My plan of action to tackle this project is to start by working though some of the examples, writing my own simple NuPIC based programs and reading through a significant portion of the source code in nupic.core, which will give me how the code is structured and worked with.  Ideally I will accomplish this by May 1.  Then I'll work with my mentors trying to gain a deep understanding of the theory behind reconstruction and how it was previously accomplished with the 'Classifier' code. After evaluating the 'Classifier' to see what does and does not work, I'll follow TDD principles to get a minimum viable product and then continue optimize the solution.
 
-## Spatial Pooler OCR
+## 4. Spatial Pooler OCR
 
 > Submitted by: Jim Bridgewater (USA)
 
@@ -39,7 +39,7 @@ The spatial pooler's sensitivity to noise can be tested by modifying the image d
 This project would also provide a means to test the capacity of the spatial pooler.  The tremendous number of fonts available today provides a nearly endless supply of characters for the training of an optical character recognition HTM.
 
 
-## Epilepsy Seizure prediction Using NuPIC
+## 5. Epilepsy Seizure prediction Using NuPIC
 
 > Submitted by: Anubhav Chaturvedi (India)
 
@@ -49,7 +49,7 @@ The sudden and seemingly unpredictable occurrence of seizures is the most compro
 
 This projects proposes the use of NuPIC to read multichannel EEG input and predict the ictal event. NuPIC is primarily focussed on online learning and this problem seems to be a good fit for the platform. Advances in this project will not only provide great boost to the community but also help numerous epilepsy patients lead a much better life.
 
-## Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space 
+## 6. Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space 
 
 > Submitted by: Curtis SerVaas (United States)
 
@@ -93,7 +93,7 @@ coursera.org/course/pgm
 1. Founded an early-stage open source project: https://github.com/CurtisSV/ndentJS/settings
 1. App Academy graduate: appacademy.io
 
-## Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
+## 7. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
 
 > Submitted by: Felix Lanzalaco (scotland)
 
@@ -115,13 +115,13 @@ If the nupic modeling approach is approaching accuracy, it should have some abil
 
 3.	An adherence for moving AGi models back and forward from neuroscience in a multi-level approach is amazingly under-utilized.  In the computer science courses I am taking producing simple algorithms leads to over-confidence, but in the end we do it all, its then narrow Ai and not taking us anywhere.
 
-## Research
+## 8. Research
 
 > Submitted by: Micah Blumberg (United States)
 
 [Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#3-research-connection-capabilities-between-clas-and-biological-wet-neural-networks-and-spiking-anns).
 
-## CLA TALK
+## 9. CLA TALK
 
 > Submitted by: aseem hegshetye (United States)
 
@@ -131,7 +131,7 @@ Next I would like to get a motor output from those learnt sequences. I would wan
 Currently I have finished doing the first half. The algorithm successfully forms higher order representation of a sentence and it doesnt change if we filter some letters. sentences " HOW ARE YOU" and " ARE YOU ASEEM" have totally different representations, but a sentence" HOW ARE YOU ASEEM" have shared bits from both of the above sentences.
 thanks
 
-## Insights Into The CLA
+## 10. Insights Into The CLA
 
 > Submitted by: Ruaridh O'Donnell (Scotland, UK)
 
@@ -166,7 +166,7 @@ This project is quite similar to Subatai's idea though so I would be extremely h
 I'm interested in this project and I feel like it could help out a lot of people.
 Also If it goes well it could be extended onto the sequence memory part of the CLA. And maybe some of the visualisations could even be helpful in developing the newer additions to the CLA such as temporal pooling and sensorimotor integration.
 
-## Image Interpretation
+## 11. Image Interpretation
 
 > Submitted by: Steven Karapetyan (USA)
 
@@ -174,7 +174,7 @@ Hi Matt!
 Steven here form the Fall 2013 design, I just came across this page and have do not have the details of my project prepared thus far. 
 Thank you!
 
-## Core Properties of Spatial Pooling
+## 12. Core Properties of Spatial Pooling
 
 > Submitted by: Jonathon Cai (USA)
 
@@ -231,7 +231,7 @@ Credentials, if necessary:
 
 I'm a sophomore at Yale, and I mess around with machine learning and probability theory in my spare time. I intend to double major in Mathematics (Intensive) and Computer Science. An implementation of n-grams using a basic metric, as well as a data analysis project on New Haven real estate, are available on my github (www.github.com/j-cai). I also blog occasionally about my exploits in CS and math (see j-cai.github.io). In addition, I have experience with C++ and Python, as well as experience with algorithms, compilers, networks, formal semantics, and combinatorics, probability, and statistics. This could be a cool project to work on some interesting algorithms and see how they do (and possibly make them better!)
 
-## [Create a compelling NuPIC demo](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#8-create-a-compelling-nupic-demo)
+## 13. [Create a compelling NuPIC demo](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#8-create-a-compelling-nupic-demo)
 
 > Submitted by: Julien Hoachuck (United States)
 
