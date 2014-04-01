@@ -63,11 +63,11 @@ Install Git to clone the Dockerfile, or alternatively just download the file usi
 wget https://raw.github.com/numenta/nupic/master/Dockerfile Dockerfile
 ```
 ```
-sudo docker build .
+sudo docker build -t numenta/nupic .
 ```
-Docker should build the image from the Dockerfile. Note: you may need to increase the RAM for your VM in order for this to work. Once this is done, run `docker images` to see a list of IDs of recent images. The most recent one will be your NuPIC image. For example, let's say that your image ID is `aaaeeefff666`. You can interact with your image in this way:
+Docker should build the image from the Dockerfile. Note: you may need to increase the RAM for your VM in order for this to work. You can interact with your image in this way:
 ```
-sudo docker run -i -t aaaeeefff666 /bin/bash
+sudo docker run -i -t numenta/nupic /bin/bash
 ```
 You will now be logged into the freshly built Docker image containing NuPIC and all of its dependencies. You will want to get up to speed on how to work with Docker, so be sure to read the documentation: http://docs.docker.io/en/latest/
 
