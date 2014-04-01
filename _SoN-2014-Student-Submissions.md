@@ -153,3 +153,121 @@ Mentor: from dept. Cybernetics, CTU
 Proposed by: Marek Otahal (~breznak)
 
 Interested parties: Marek Otahal (~breznak)
+
+## CLA TALK
+
+> Submitted by: aseem hegshetye (United States)
+
+I would like to build CLA's in heirarchy. Training CLA's on letters and sentences. Higher heirarchies would represent a sentence as whole. They wont change abruptly even when letters in a sentence do. 
+Next I would like to get a motor output from those learnt sequences. I would want the computer to talk back with a sentence to the user as a reply to his/her sentence. Precisely building an AI chat bot. But the main focus would be to implement CLA's in heirarchy and generate sentence back from higher order representation as a motor output.
+Currently I have finished doing the first half. The algorithm successfully forms higher order representation of a sentence and it doesnt change if we filter some letters. sentences " HOW ARE YOU" and " ARE YOU ASEEM" have totally different representations, but a sentence" HOW ARE YOU ASEEM" have shared bits from both of the above sentences.
+thanks
+
+## Insights Into The CLA
+
+> Submitted by: Ruaridh O'Donnell (Scotland, UK)
+
+Hello,
+I helped out with the GSoC ideas page before but I've been a bit buried in University work recently. However I've since reworked and updated one of my ideas from the GSoC page. Let me know if you need any other details.
+
+General Project Idea:
+The algorithm underlying NuPIC is powerful and has a lot of potential. There are many people wanting to use the alogorithm and extend it (sensorimotor, heirarchy, etc.). But to do both of these people must first understand how the algorithm works. However this both takes programming skill and a lot of time.
+
+A deeper understanding of the behaviour of the CLA could be obtained faster with the right tools. A good explanation with interactive diagrams could explain how it works to beginners. And interactive examples to demonstrate its behaviour over different data or parameter settings would be accessible to non programmers. These things aren't easy or fast to explore in NuPIC just now.
+
+Project Plan:
+After some thought I pared back the aims to this idea - I would aim to make an interactive document to explain the spatial pooler.
+This would exaplain how the spatial pooler works (to non programmers) with rich visualisations. It would demonstrate the behaviour, starting at the details of individual synapse permances and working up to broad ideas such as noise invariance, and good parameter values. It would also crucually demonstrate the spatial pooler working over lots of data sets. With good visualisations to see and compare this behaviour.
+I would be planning to publish this online for everyone to access (hopefully on the NuPIC github).
+
+Benfits To NuPIC:
+One of the main advantages of this project would be in helping people new to NuPIC. It would be a useful gap in to bridge the gap between reading about the CLA and seeing it work in code.
+Also, examples that are easy to play around with but have powerful visualisations could hopefully benifit the more experienced members of the communnity. Particularly in seeing the SP behaviour over mulitple data sets.
+This idea is also rather similar to Subatai's SoNuPIC idea - "Demonstrate the Core Properties of the Spatial Pooler". I would be interesting incorporating more of these ideas if he wanted.
+
+Knowledge and Skills Needed:
+I worked on this in February, including creating some preliminary visualisations, and I have a rough idea of what would be needed.
+Good knowledge of the CLA - I implemented a version of the CLA myself a couple of years ago and spent a summer playing around with it. Although I was mainly implementing and doing a parameter search rather than any very clever. I've also read on intelligence and know the white paper well.
+Programming Skill/Language - I'm very comfortable with Mathematica which I use frequently for programming projects. It can run algorithms, run interactive visualisations, and combine these together into documents which can be published on the web. I also have a working knowledge of python.
+Knowledge of how to create good visualisations - I'm by no means an expert int this area but I have a good understanding of the concepts. I'm currently reading a very intersting book about learning, which I've found applicable.
+
+Mentoring:
+This project doesn't have an assigned mentor. However if it's a possibilty, I would be happy to take charge of this project myself, provided I could get some some kind of regular feedback from other people.
+This project is quite similar to Subatai's idea though so I would be extremely happy if he or others would be interested as acting as a mentor.
+
+I'm interested in this project and I feel like it could help out a lot of people.
+Also If it goes well it could be extended onto the sequence memory part of the CLA. And maybe some of the visualisations could even be helpful in developing the newer additions to the CLA such as temporal pooling and sensorimotor integration.
+
+Kind Regards,
+Ruaridh O'Donnell
+
+## Image Interpretation
+
+> Submitted by: Steven Karapetyan (USA)
+
+Hi Matt!
+Steven here form the Fall 2013 design, I just came across this page and have do not have the details of my project prepared thus far. 
+Thank you!
+
+## Core Properties of Spatial Pooling
+
+> Submitted by: Jonathon Cai (USA)
+
+From the idea list (project 5: demonstrate core properties of SpatialPooler)
+
+Initialization:
+
+Declare constants storing values for connectedPerm, COL_CENTER, minOverlap, permanenceInc, permanenceDec, inhibitionRadius, desiredLocalActivity. 
+
+A column should be represented as a C++ struct with a real number colCenter, a pointer potentialSynapses that points to an array of potential synapses, and a hashtable of pointers called connectedSynapses. 
+
+A synapse should be represented as C++ structs with a permanence value and source input index (ints). 
+
+Initialize a number of columns in an array of defined length. So each column will be indexed by its index in the array. Each column should also be initialized with some center value (possibly uniform -- for now, let this number be the same for all columns and stored in COL_CENTER).  Now, initialize an array of potentialSynapses of defined length for each column; point each column's "potentialSynapses" to this array. When initializing each synapse, in order to compute the synapse permanence value, generate a random value near connectedPerm and store it in the synapse. Also, this permanence value should be "close" to colCenter. If the generated permanence value exceeds connectedPerm, add the synapse into the column's hashtable "connectedSynapses" with key as its array index (by making the pointer in the hashtable point to it).   
+
+Define an array of overlap numbers, columnOverlaps, equal in length to the number of columns.
+
+Define a hashtable of activeColumns. 
+
+Define an array of minDutyCycle, activeDutyCycle, overlapDutyCycle, boost, and fieldSizes equal in length to number of columns.
+
+Phase 1:
+
+The overlap is easily calculated by iterating through the hashtable "connectedSynapses" in each
+column and adding input(t,s.sourceInput) to the overlap for the appropriate index in columnOverlaps.
+
+Phase 2:
+
+For kthScore, copy the array of overlaps into a new array. Sort in decreasing order in-place, and take the kth index (which is desiredLocalActivity). Store in minLocalActivity.
+
+If overlap of the column satisfies necessary properties, add into activeColumns with key as the column index.
+
+Phase 3:
+
+Update permanence values as necessary. 
+
+Compute neighbors(c) by creating a list of columns within inhibitionRadius of columnIndex of c.
+Construct an array containing the active duty cycles of the columns. Then sort in decreasing order. The first index will contain the maximum duty cycle (maxDutyCycle should be implemented as a function performing this operation). 
+
+boost, minDutyCycle, activeDutyCycle, oand overlapDutyCycle are updated accordingly. updateAdctiveDutyCycle will determine if the column is in activeColumns. updateOverlapDutyCycle iwll look if the column's overlap is greater than minOverlap.
+
+Increase permanences by traversing through map of connected synapses and scaling.
+
+Recompute field sizes as necessary in the array (just the length of connectedSynapses), and take average of all elements in the array (this is averageReceptiveFieldSize). Store in inhibitionRadius.
+
+------
+
+This implementation goes off the "spatial pooling implementation and pseudocode" in an article about HTM. It should also be possible to reduce the synapse's permanence. If this is the case, then whenever the synapse's permanence is reduced, to the point where it is no longer connected (i.e. less than connectedPerm), then the synapse must be removed from connectedSynapses.
+
+
+-----
+
+Credentials, if necessary:
+
+I'm a sophomore at Yale, and I mess around with machine learning and probability theory in my spare time. I intend to double major in Mathematics (Intensive) and Computer Science. An implementation of n-grams using a basic metric, as well as a data analysis project on New Haven real estate, are available on my github (www.github.com/j-cai). I also blog occasionally about my exploits in CS and math (see j-cai.github.io). In addition, I have experience with C++ and Python, as well as experience with algorithms, compilers, networks, formal semantics, and combinatorics, probability, and statistics. This could be a cool project to work on some interesting algorithms and see how they do (and possibly make them better!)
+
+## Create a compelling NuPIC demo
+
+> Submitted by: Julien Hoachuck (United States)
+
+I would like to create a compelling NUPIC demo. The particular focus of this project would be either to predict traffic or play guitar hero. These examples would be compelling in the sense that they would attract the typical individual while being able to showcase the particular attributes that the HTM algorithm has over other machine learning algorithms.
