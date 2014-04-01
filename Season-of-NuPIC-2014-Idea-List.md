@@ -264,7 +264,7 @@ Beginner - Intermediate
 
 **Proposed by:** Matthew Taylor ([rhyolight](http://github.com/rhyolight))
 
-**Interested Parties:**
+**Interested Parties:** Julien Hoachuck ([mechaman](http://github.com/mechaman))
 
 # 9. Investigate Theano for use in the CLA algorithms
 
