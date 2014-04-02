@@ -60,7 +60,12 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 
 ## Compile NuPIC
 
-    $NUPIC/build.sh
+From your checkout:
+
+    mkdir -p builds/scripts
+    cd build/scripts
+    cmake ../..
+    make -j3
 
 The GNU compiler is very strict, so you'll see a lot of warnings in the stdout from the command. But in the end, all output will be written to `$BUILDDIR/stdout.txt`, and the last line of the output should be:
 
