@@ -26,10 +26,10 @@ First, see the [installation instructions](https://github.com/numenta/nupic/blob
 
 Separate instructions are available for Running NuPIC on: 
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
-* [Linux](Install-Nupic-on-ubuntu-13.04)
+* [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
 * [Mac OSX](Running-NuPIC-on-OS-X)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
-* [a virtual machine](Running-NuPIC-in-a-Virtual-Machine)
+* [Virtual Machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
 * [Crouton (Ubuntu), Chromebook] (Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
