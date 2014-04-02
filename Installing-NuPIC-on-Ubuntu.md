@@ -25,27 +25,6 @@ These may already be installed, depending on your system.
 
 This will create a `nupic` directory containing the NuPIC source code.
 
-## Set up your `.bashrc`
-
-Add the following lines to your `.bashrc`. You only need to do this once. 
-
-    export NTA=${HOME}/nta/eng
-    export NUPIC=${HOME}/nupic
-    export BUILDDIR=/tmp/ntabuild
-    export MK_JOBS=3
-    source ${NUPIC}/env.sh
-
-Now `source` it:
-
-    source ~/.bashrc
-
-Some explanation of the lines we added to `.bashrc`:
-
-- `NTA`: binaries end up here
-- `NUPIC`: NuPIC checkout location
-- `BUILDDIR`: temporary location for build files
-- `MK_JOBS`: optional number of jobs to run during build process (rule of thumb is number of cores available plus one)
-
 ## Use Pip to install required Python modules
 
     pip install --user -r $NUPIC/external/common/requirements.txt
