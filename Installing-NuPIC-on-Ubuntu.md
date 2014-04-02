@@ -41,7 +41,7 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 
 From your checkout:
 
-    mkdir -p builds/scripts
+    mkdir -p build/scripts
     cd build/scripts
     cmake ../..
     make -j3
