@@ -49,6 +49,16 @@ Each Region is an instance of the CLA. The sequence of processing (Spatial and T
 
 The next Region up (or the Classifier) uses these patterns as input.
 
+### Characterisation of Learning in CLA
+
+Learning in CLA is superficially similar to Hebbian learning in classical Neural Networks, in that there is a scalar value called Permanence on the connection (Synapse) between an input and the Cell. In a NN the number on the connection is called a **weight** and the resulting input to the neuron is a scalar product of input value and weight. In CLA, the input is a binary value, and the Synapse acts as a **gate** which passes through the input as is, if and only if the Permanence exceeds a threshold.
+
+The permanences are updated using a kind of Hebbian or Bayesian learning rule, in that successful recognitions by columns lead to strengthening of synapses for 1-bit inputs. SP columns could thus be regarded as "feature recognisers". 
+
+One distinction which needs to be noted is that a "feature" or combination of features is recognised not by individual cells or columns (as in Boltzmann machines) but by a set of columns which together represent the input as an SDR. The exact population of an SDR may vary slightly if the input does, but only a few columns will drop out or reappear if you change the input by a small amount. Due to sparseness, the SDRs are very robust to noise in the inputs.
+
+
+
 **TODO - LAST**
 
 
