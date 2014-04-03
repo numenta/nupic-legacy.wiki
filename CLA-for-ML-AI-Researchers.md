@@ -16,6 +16,39 @@ This should be a short, high level description of CLA using mainline terminology
 
 :::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
+The Cortical Learning Algorithm is a model of aspects of the function of the neocortex. A Hierarchical Temporal Memory system (such as NuPIC) comprises:
+
+* *Sensory* components, which receive data from outside the system, whether from CSV files, databases, network sources, devices, APIs etc, 
+* *Encoders*, which convert sensory data from floating point, integer, date, string values into large, relatively sparse binary representations similar to Sparse Distributed Representations,
+* A hierarchy of *Regions*, each of which learns to identify spatial patterns from its inputs, and temporal patterns of those spatial patterns, and outputs representations of the spatial pattern (as an SDR of active columns), as well as a representation of predictions it is making of future inputs.
+* A *Classifier* which is used to extract information of value from the system's outputs. These may include a standard "classification" of the current input, a set of predictions for values of the input in future steps, and an indication of the "anomaly" or surprise level of the current input.
+ 
+Each Region is an instance of the CLA. The sequence of processing (Spatial and Temporal Pooling) is as follows:
+
+### Spatial Pooling (SP)
+
+1. The input is presented to the region as an SDR or bit-array.
+2. Each Column (a stack of Cells sharing a feedforward input) in the region is connected to a subset of the input bits (its fan-in) via a Proximal Dendrite.
+3. Each Synapse in the Proximal Dendrite has a Permanence level, which, if over a threshold, means that the Synapse is **Connected**
+4. The Column adds up the number of Connected inputs which are also 1's, which is called its **Activation Potential**
+5. A local or global competitive process (Inhibition) chooses the Columns with the highest Activation Potential and deems them **Active**.
+6. A reinforcement process strengthens the connections between Active columns and 1-bits in the input by raising the Permanence of successful Synapses.
+7. The pattern of active Columns is a learned SDR of the input, and is called the output of the **SP**.
+
+### Temporal Prediction or TP (previously known as Temporal Pooling)
+ 
+1. The SP output (collection of active Columns) is presented to the TP component.
+2. If a Column contains any predictive Cells (see below), the Cell with the highest Predictive Potential is chosen and becomes **Active**. If not, see 8.
+3. Each Cell has Distal Dendrites which connect laterally in the Region. Active cells transmit their signals (as if on "axons") to many dendrites of neighbouring cells. 
+4. Each Dendrite is a coincidence detector, becoming Active if the number of Connected 1-bits exceeds its threshold.
+5. A Cell sums its number of active Dendrites to produce its Predictive Potential.
+6. Now there is a pattern of active Columns (from the SP) and a pattern of prediction.
+7. If a Cell was chosen in 2. because it is in an active column and it had a high Predictive Potential, it reinforces the synapses from previously active cells which caused its successful prediction.
+8. If no Cell in a newly active Column is sufficiently predictive, the TP is "confused" and makes all the Cells active in a process called Bursting. This is usually the result of a new sequence or may signal an anomaly in the data.
+9. The pattern of prediction is used in the next timestep to choose active cells.
+
+The next Region up (or the Classifier) uses these patterns as input.
+
 **TODO - LAST**
 
 
