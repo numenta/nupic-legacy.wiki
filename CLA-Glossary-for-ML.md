@@ -16,58 +16,60 @@ For each term:
 
 :::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
-#### Active State
-**TODO** a state in which Cells are active due to Feed-Forward input
+#### <a name="Active_State"></a> Active State
+A state in which [Cells](#Cell) are active due to [Feed-Forward](#Feed_Forward) input. 
 
-#### Boosting
+* **NN equivalent**: Output of a neuron. Binary valued.
+
+#### <a name="Boosting"></a> Boosting
 **TODO**
 
-#### Bottom-Up
-**TODO** synonym to Feed-Forward
+#### <a name="Bottom_Up"></a> Bottom-Up
+Synonym to [Feed-Forward](#Feed_Forward)
 
-#### Cells
+#### <a name="Cell"></a> Cells
 **TODO** HTM equivalent of a Neuron
 
-Cells are organized into columns in HTM regions.
+Cells are organized into [Columns](#Column) in HTM regions.
 
-#### Coincident Activity
+#### <a name="Coincident_Activity"></a> Coincident Activity
 **TODO** two or more Cells are active at the same time
 
-#### Column
+#### <a name="Column"></a> Column
 **TODO** a group of one or more Cells that function as a unit 
 in an HTM Region
 
 Cells within a column represent the same feed-forward input, but in different contexts.
 
-#### Dendrite Segment
+#### <a name="Dendrite_Segment"></a> Dendrite Segment
 **TODO** a unit of integration of Synapses associated with Cells and Columns
 
 HTMs have two different types of dendrite segments.  One is associated with lateral connections to a cell.  When the number of active synapses on the dendrite segment exceeds a threshold, the associated cell enters the predictive state.  The other is associated with feed-forward connections to a column.  The number of active synapses is summed to generate the feed-forward activation of a column.
 
-#### Desired Density
+#### <a name="Desired_Density"></a> Desired Density [NuPIC-specific]
 **TODO** desired percentage of Columns active due to Feed-Forward input to a Region 
 
-The percentage only applies within a radius that varies based on the fan-out of feed-forward inputs.  It is “desired” because the percentage varies some based on the particular input.
+The percentage only applies within a radius that varies based on the fan-out of feed-forward inputs.  It is *desired* because the percentage varies some based on the particular input.
 
 The desired density of active columns within a local
  inhibition area (the size of which is set by the
  internally calculated inhibitionRadius, which is in
  turn determined from the average size of the 
  connected potential pools of all columns). The 
- inhibition logic will insure that at most N columns 
- remain ON within a local inhibition area, where N = 
+ inhibition logic will ensure that at most N columns 
+ remain **on** within a local inhibition area, where N = 
  localAreaDensity * (total number of columns in 
  inhibition area).
 
-#### Dimensions, Input, Spatial Pooler
+#### <a name="Dimensions_Input_SP"></a> Dimensions, Input, Spatial Pooler [NuPIC-specific]
 **TODO**
 
-A number, list or numpy array representing the dimensions of the input vector. Format is [height, width, depth, ...], where each value represents the size of the dimension. For a topology of one dimension with 100 inputs use 100, or [100]. For a two dimensional topology of 10x5 use [10,5]
+A number, list or numpy array representing the dimensions of the input vector. Format is `[height, width, depth, ...]`, where each value represents the size of the dimension. For a topology of one dimension with 100 inputs use `100`, or `[100]`. For a two dimensional topology of 10x5 use `[10,5]`
 
-#### Dimensions, Columns, Spatial Pooler
+#### <a name="Dimensions_Columns_SP"></a> Dimensions, Columns, Spatial Pooler [NuPIC-specific]
 **TODO**
 
-A number, list or numpy array representing the dimensions of the columns in the region. Format is [height, width, depth, ...], where each value represents the size of the dimension. For a topology  of one dimesion with 2000 columns use 2000, or [2000]. For a three dimensional topology of 32x64x16
+A number, list or numpy array representing the dimensions of the columns in the region. Format is [height, width, depth, ...], where each value represents the size of the dimension. For a topology  of one dimesion with 2000 columns use `2000`, or `[2000]`. For a three dimensional topology of 32x64x16 use `[32,64,16]`
 
 #### Duty Cycle
 **TODO**
@@ -125,8 +127,10 @@ The period used to calculate duty cycles. Higher
 #### Encoder, Scalar
 **TODO**
 
-#### Feed-Forward
-**TODO** moving in a direction away from an input, or from a lower Level to a higher Level in a Hierarchy (sometimes called Bottom-Up)
+#### <a name="Feed_Forward"></a> Feed-Forward
+Moving in a direction away from an input, or from a lower Level to a higher Level in a Hierarchy (sometimes called Bottom-Up).
+
+In CLA, feed-forward inputs to a [Cell](#Cell) are connected to its 
 
 #### Feedback
 **TODO** moving in a direction towards an input, or from a higher Level to a lower level in a Hierarchy (sometimes called Top-Down)
