@@ -21,6 +21,12 @@ We're missing a lot of documentation. Here are some places to learn about how au
 - [Documenting with Doxygen](Documenting-NuPIC-with-Doxygen)
 - [Documentation Priority Listing](Documentation-Priority-Listing)
 
+#### Fix Issues
+
+We tag issues with a "help wanted" label when we are looking for community contributions. You can see all these tickets here:
+
+- [`nupic`](https://github.com/numenta/nupic/issues?labels=help+wanted)
+- [`nupic.core`](https://github.com/numenta/nupic.core/issues?labels=help+wanted)
 
 ### Protocol and Processes
 
