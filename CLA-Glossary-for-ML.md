@@ -17,7 +17,7 @@ For each term:
 :::::::::::::::::::::::::::::::::::END - META:::::::::::::::::::::::::::
 
 #### <a name="Active_State"></a> Active State
-A state in which [Cells](#Cell) are active due to [Feed-Forward](#Feed_Forward) input. 
+n. A state in which [Cells](#Cell) are active due to [Feed-Forward](#Feed_Forward) input. 
 
 * **NN equivalent**: Output of a neuron. Binary valued.
 
@@ -25,29 +25,37 @@ A state in which [Cells](#Cell) are active due to [Feed-Forward](#Feed_Forward) 
 **TODO**
 
 #### <a name="Bottom_Up"></a> Bottom-Up
-Synonym to [Feed-Forward](#Feed_Forward)
+adj. Synonym for [Feed-Forward](#Feed_Forward)
 
 #### <a name="Cell"></a> Cells
-**TODO** HTM equivalent of a Neuron
+n. HTM equivalent of a Neuron in NNs. Basic unit of computation in CLA. Cells are more complex than 
+NN neurons, in that they have two types of [Dendrites](#Dendrite_Segment) - 
+Proximal ([feed-forward](#Feed_Forward)) and Distal (predictive) - and a more complex internal state.
 
-Cells are organized into [Columns](#Column) in HTM regions.
+Instead of having a scalar output as in NN, Cells have a binary [Active State](#Active_State). 
+Again unlike NNs, Cell activity is based on a combination of factors, not just feed-forward input.
+
+Cells are organized into [Columns](#Column) in HTM regions. In NuPIC, all Cells in a Column share FF input
+(ie they have a single proximal dendrite segment for feed-forward). 
 
 #### <a name="Coincident_Activity"></a> Coincident Activity
-**TODO** two or more Cells are active at the same time
+n. Two or more Cells are active at the same time. 
 
 #### <a name="Column"></a> Column
-**TODO** a group of one or more Cells that function as a unit 
+n. A group of one or more Cells that function as a unit 
 in an HTM Region
 
 Cells within a column represent the same feed-forward input, but in different contexts.
 
 #### <a name="Dendrite_Segment"></a> Dendrite Segment
-**TODO** a unit of integration of Synapses associated with Cells and Columns
+n. A unit of integration of Synapses associated with Cells and Columns
 
-HTMs have two different types of dendrite segments.  One is associated with lateral connections to a cell.  When the number of active synapses on the dendrite segment exceeds a threshold, the associated cell enters the predictive state.  The other is associated with feed-forward connections to a column.  The number of active synapses is summed to generate the feed-forward activation of a column.
+HTMs have two different types of dendrite segments:  
+* *Distal segments* are associated with lateral connections to a cell, and measure [coincident activity](#Coincident_Activity).  When the number of active synapses on the dendrite segment exceeds a threshold, the associated cell enters the predictive state.  
+* The *Proximal dendrite* is associated with feed-forward connections to a column (ie shared by the column's cells).  The number of active synapses is summed to generate the feed-forward activation of a column.
 
 #### <a name="Desired_Density"></a> Desired Density [NuPIC-specific]
-**TODO** desired percentage of Columns active due to Feed-Forward input to a Region 
+param. Desired percentage of Columns active due to Feed-Forward input to a Region 
 
 The percentage only applies within a radius that varies based on the fan-out of feed-forward inputs.  It is *desired* because the percentage varies some based on the particular input.
 
@@ -62,25 +70,27 @@ The desired density of active columns within a local
  inhibition area).
 
 #### <a name="Dimensions_Input_SP"></a> Dimensions, Input, Spatial Pooler [NuPIC-specific]
-**TODO**
+param. A number, list or numpy array representing the dimensions of the input vector. 
 
-A number, list or numpy array representing the dimensions of the input vector. Format is `[height, width, depth, ...]`, where each value represents the size of the dimension. For a topology of one dimension with 100 inputs use `100`, or `[100]`. For a two dimensional topology of 10x5 use `[10,5]`
+Format is `[height, width, depth, ...]`, where each value represents the size of the dimension. For a topology of one dimension with 100 inputs use `100`, or `[100]`. For a two dimensional topology of 10x5 use `[10,5]`
 
 #### <a name="Dimensions_Columns_SP"></a> Dimensions, Columns, Spatial Pooler [NuPIC-specific]
+param. A number, list or numpy array representing the dimensions of the columns in the region. 
+
+Format is `[height, width, depth, ...]`, where each value represents the size of the dimension. For a topology  of one dimesion with 2000 columns use `2000`, or `[2000]`. For a three dimensional topology of 32x64x16 use `[32,64,16]`
+
+#### <a name="Duty_Cycle"></a> Duty Cycle [NuPIC-specific]
+param.
+
 **TODO**
 
-A number, list or numpy array representing the dimensions of the columns in the region. Format is [height, width, depth, ...], where each value represents the size of the dimension. For a topology  of one dimesion with 2000 columns use `2000`, or `[2000]`. For a three dimensional topology of 32x64x16 use `[32,64,16]`
+#### <a name="Duty_Cycle_Minimum_Percent_Overlap"></a> Duty Cycle, Minimum Percent Overlap [NuPIC-specific]
+param. A number between 0 and 1.0, used to set a floor on how often a column 
+should have at least `stimulusThreshold` active inputs. 
 
-#### Duty Cycle
-**TODO**
+**TODO** specify param name `minSomething`
 
-#### Duty Cycle, Minimum Percent Overlap
-**TODO**
-
-A number between 0 and 1.0, used to set a floor on
- how often a column should have at least
- stimulusThreshold active inputs. Periodically, each
- column looks at the overlap duty cycle of
+Periodically, each column looks at the overlap duty cycle of
  all other column within its inhibition radius and 
  sets its own internal minimal acceptable duty cycle 
  to: minPctDutyCycleBeforeInh * max(other columns' 
@@ -118,16 +128,36 @@ The period used to calculate duty cycles. Higher
  boost or synPerConnectedCell. Shorter values make it
  more unstable and likely to oscillate.
 
+#### Encoder
+obj. Unlike in NNs, inputs to HTMs are binary vectors (or higher-dimensional matrices). Encoders are needed to
+convert real-world or machine-generated data into bit arrays for use by HTM Regions. The output of an encoder 
+is similar to a [Sparse Distributed Representation](#SDR) (SDR) but usually is not nearly as sparse.
+
+Encoders in NuPIC are often nested to combine different fields in the data (e.g. `timestamp` and `temperature`), and
+also to combine different semantic aspects of a single value (e.g. `timestamp.timeofday` and `timestamp.isweekend`).
+When creating an encoder, you usually specify the overall width of the output `n` bits, and the width of the window 
+of `w` on-bits in each encoding.
+
 #### Encoder, Category
-**TODO**
+obj. Encodes each of a list of categories with a unique set of bits. In NuPIC, a simple category encoder might have the following outputs:
+
+| Input     | Output (`n` = 16, `w` = 4)|
+| :-------- |:-------------------------:|
+| Animal    | `1111000000000000` |
+| Vegetable | `0000111100000000` |
+| Mineral   | `0000000011110000` |
+| Other     | `0000000000001111` |
 
 #### Encoder, Passthrough
-**TODO**
+obj. Passes its input straight through to its receiver. What you use when the input is already an [SDR](#SDR),
+for example when the output of one Region is passed to a higher-level one.
+
+Also used when the input to the whole system is an SDR, eg. for CEPT Retina representations of text.
 
 #### Encoder, Scalar
-**TODO**
+obj. Encodes a scalar (floating-point) value.
 
-#### <a name="Feed_Forward"></a> Feed-Forward
+#### <a name="Feed_Forward"></a> Feed-Forward (aka FF)
 Moving in a direction away from an input, or from a lower Level to a higher Level in a Hierarchy (sometimes called Bottom-Up).
 
 In CLA, feed-forward inputs to a [Cell](#Cell) are connected to its 
