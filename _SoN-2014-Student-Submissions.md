@@ -90,7 +90,7 @@ http://page.mi.fu-berlin.de/prechelt/NIPS_bench.html
 https://www.cs.purdue.edu/homes/neville/courses/390DM/schedule.html
 1. Have implemented PGMs for OCR as part of the Cousera PGM class. 
 coursera.org/course/pgm
-1. Founded an early-stage open source project: https://github.com/CurtisSV/ndentJS/settings
+1. Founded an early-stage open source project: https://github.com/CurtisSV/ndentJS
 1. App Academy graduate: appacademy.io
 
 ## 7. Research connection capabilities between CLAs and biological (wet) neural networks (and spiking ANNs)
