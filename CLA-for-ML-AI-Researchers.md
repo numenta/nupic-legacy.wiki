@@ -59,6 +59,9 @@ The permanences are updated using a kind of Hebbian or Bayesian learning rule, i
 
 One distinction which needs to be noted is that a "feature" or combination of features is recognised not by individual cells or columns (as in Boltzmann machines) but by a set of columns which together represent the input as an SDR. The exact population of an SDR may vary slightly if the input does, but only a few columns will drop out or reappear if you change the input by a small amount. Due to sparseness, the SDRs are very robust to noise in the inputs.
 
+It is possible to view the Spatial Pooler as a special variety of **Self-Organising Map**, one in which very high-dimensional binary vectors are mapped to very high-dimensional binary vectors using a competitive reinforcement learning algorithm to control an extremely large binary gate array.
+
+The TP uses an even larger version of the same process to learn transitions between SDRs. In a typical NuPIC Region, there are 2048 columns (of which 2%, or 40 are active at any time), each contains 32 cells, and there may be 2-300MM lateral predictive connections.
 
 
 **TODO - LAST**
