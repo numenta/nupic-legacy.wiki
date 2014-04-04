@@ -170,9 +170,26 @@ Also If it goes well it could be extended onto the sequence memory part of the C
 
 > Submitted by: Steven Karapetyan (USA)
 
-Hi Matt!
-Steven here form the Fall 2013 design, I just came across this page and have do not have the details of my project prepared thus far. 
-Thank you!
+So I am steering toward Data Visualization and the CLA, using a a generative art Python interpreter ( Nodebox / Processing).  
+
+Purpose of Data visualization and the CLA is for studying and understanding how several algorithms function and how their parameters affect and modify the results in problems of classification, regression, clustering, dimensionality reduction, dynamical systems and reward maximization.
+
+If this is not approved, then either the ML Benchmark or Anomaly Detection will work.
+
+I have the following skills, if I need additional prerequisites I will definitely have time in May to do the studying.
+
+Linear Algebra
+Probability/statistics (In Progress)
+Differential Equations
+Machine Learning in Theory (In Progress)
+
+Basic Programming with C++ / Java (search algorithms, data structures)
+Beginner in Python, will do more practice in May.
+
+Basic programming with PHP / SQL
+
+Digital artist and designer for 8 years, if that can be applied anywhere?
+Adobe Creative Suite Applications (All of them)
 
 ## 12. Core Properties of Spatial Pooling
 
