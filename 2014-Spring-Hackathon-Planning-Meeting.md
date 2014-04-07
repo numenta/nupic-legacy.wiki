@@ -48,16 +48,27 @@
 - Scott Purdy
 
 ### Todo
+
+#### Matt
 - check on construction status
+- new sticker design
+- purchase cases for A/V equipment (by Friday Apr 11)
+
+#### Teri
 - check on liability insurance
+- rent chairs for presentations
+
+#### Casey
+- sleeping arrangements
+  - recommend sleeping bags
+  - rent air mattresses?
+
+##### Scott
+- Chetan talk Sunday?
+
 - partially block off downstairs
 - one way in/out
 - on-staff person must have phone number on front door
 - desk and chair downstairs
-- sleeping arrangements
-  - recommend sleeping bags
-  - rent air mattresses?
-- rent chairs for presentations
-- Chetan talk Sunday?
+
 - vintage Numenta shwag
-- new sticker design
