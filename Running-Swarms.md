@@ -78,7 +78,7 @@ model_params = permutations_runner.runWithConfig(swarm_config,
 model = ModelFactory.create(model_params)
 ```
 
-The command line arguments you would have used when calling `run_swarm.py` must be specified in a dictionary to the `runWithConfig()` function. Once the swarm has completed, it will an object representing the best model's parameters. This config can be used to start NuPIC with the model parameters created by the swarm.
+Instead of putting the swarm configuration into a JSON file, they can be created as a python dictionary. The command line arguments you would have used when calling `run_swarm.py` must be specified in a dictionary to the `runWithConfig()` function. Once the swarm has completed, it will an object representing the best model's parameters. This config can be used to start NuPIC with the model parameters created by the swarm.
 
 
 ## Specifying a Swarm
