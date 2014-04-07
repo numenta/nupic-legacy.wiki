@@ -35,3 +35,13 @@
 - badges
 - t-shirts
 - stickers
+
+## Meeting Notes
+
+### Attendees
+
+- Matt Taylor
+- Teri Fry
+- Casey Stone
+- Scott Purdy
+
