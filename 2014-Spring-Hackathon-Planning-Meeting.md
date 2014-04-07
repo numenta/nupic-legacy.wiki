@@ -53,6 +53,7 @@
 - check on construction status
 - new sticker design
 - purchase cases for A/V equipment (by Friday Apr 11)
+- finalize t-shirt purchase
 
 #### Teri
 - check on liability insurance
@@ -62,6 +63,7 @@
 - sleeping arrangements
   - recommend sleeping bags
   - rent air mattresses?
+- email attendees about t-shirt size and dietary restrictions
 
 ##### Scott
 - Chetan talk Sunday?
