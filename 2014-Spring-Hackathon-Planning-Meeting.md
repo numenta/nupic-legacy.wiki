@@ -15,7 +15,6 @@
   - Will likely get 20 more
 - [55 registered last time](http://www.meetup.com/numenta/events/136809782/)
 
-
 ### Venue
 
 - Parking
@@ -48,3 +47,17 @@
 - Casey Stone
 - Scott Purdy
 
+### Todo
+- check on construction status
+- check on liability insurance
+- partially block off downstairs
+- one way in/out
+- on-staff person must have phone number on front door
+- desk and chair downstairs
+- sleeping arrangements
+  - recommend sleeping bags
+  - rent air mattresses?
+- rent chairs for presentations
+- Chetan talk Sunday?
+- vintage Numenta shwag
+- new sticker design
