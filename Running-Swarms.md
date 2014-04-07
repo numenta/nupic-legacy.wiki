@@ -70,30 +70,16 @@ The result of the swarm is a model with the best discovered parameters. The dire
 You don't have to use the `OpfRunExperiment.py` command line script to run models after a swarm. It can also be done programmatically. Running the swarm can be accomplished by importing the `permutations_runner` as shown below:
 
 ```
-from nupic.swarming import permutations_runner
+import nupic.swarming.permutations_runner
 
-permutations_runner.runPermutations(['search_def.json', '--maxWorkers=8', '--overwrite'])
+swarm_config = {} # complete swarm config here
+model_params = permutations_runner.runWithConfig(swarm_config,
+      {'maxWorkers': 8, 'overwrite': True})
+model = ModelFactory.create(model_params)
 ```
 
-The command line arguments you would have used when calling `run_swarm.py` must be specified in an array to the `runPermutations()` function. 
+The command line arguments you would have used when calling `run_swarm.py` must be specified in a dictionary to the `runWithConfig()` function. Once the swarm has completed, it will an object representing the best model's parameters. This config can be used to start NuPIC with the model parameters created by the swarm.
 
-Once the swarm has completed, it will produce a `model_0/model_params.py` file. This file can be moved into the working directory and imported after the swarm has run in order to start NuPIC with the model parameters created by the swarm.
-
-```
-import shutil
-
-from nupic.frameworks.opf.modelfactory import ModelFactory
-from nupic.swarming import permutations_runner
-
-# Run the swarm.
-permutations_runner.runPermutations(['search_def.json', '--maxWorkers=8', '--overwrite'])
-# Copy the model_params.py file the swarm created into the working directory.
-shutil.copyfile('model_0/model_params.py', 'model_params.py')
-# Import the new model_params so they can be used in this script.
-import model_params
-# Create a new model using the params.
-model = ModelFactory.create(model_params.MODEL_PARAMS)
-```
 
 ## Specifying a Swarm
 
