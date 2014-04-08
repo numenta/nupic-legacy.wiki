@@ -9,7 +9,7 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake
 
 - `git`: for cloning the NuPIC repository
 - `python-dev`: to get Python headers for compiling C++ with SWIG
@@ -18,6 +18,7 @@ These may already be installed, depending on your system.
 - `libtool`: GNU tool for creating portable compiled binaries
 - `libssl-dev`: encryption libraries
 - `g++`: GNU C++ compiler
+- `cmake`: cross-platform, open-source make system
 
 ## Clone the NuPIC repo
 
@@ -49,6 +50,14 @@ From your checkout:
 The GNU compiler is very strict, so you'll see a lot of warnings in the stdout from the command. But in the end, all output will be written to `$BUILDDIR/stdout.txt`, and the last line of the output should be:
 
     Build successful.
+
+Important notes:
+ * $REPOSITORY is the current location of the repository that you downloaded from GitHub.
+ * After CMake generation, two useful environment variables will be created:
+   * $NUPIC, which is the same as $REPOSITORY
+   * $NTA, which references $HOME/nta/eng (the directory with all executables and libraries generated from build process). If this variable is already set, the $REPOSITORY/release will not be created, and $NTA will be used as the release directory.
+
+
 
 ## Run C++ tests
 
