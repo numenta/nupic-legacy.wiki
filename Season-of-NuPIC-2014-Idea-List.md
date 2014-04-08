@@ -205,7 +205,7 @@ Intermediate level. The person will need basic understanding how the key parts o
 **Proposed by:** Marek Otahal
 
 **Interested Parties:**
-- add your name here if you're interested in  working on this idea
+Ross Story (Random-Word, ross.story@dal.ca)
 
 PS: Of all the ideas I could be mentoring, this one would be my favorite. 
 
