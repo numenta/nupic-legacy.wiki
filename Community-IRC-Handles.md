@@ -13,5 +13,6 @@ Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general 
 <tr><td>Allan Inocêncio de Souza Costa</td><td>allanino</td></tr>
 <tr><td>Scott Purdy</td><td>scottpurdy</td></tr>
 <tr><td>Dean Horak</td><td>deanhorak</td></tr>
+<tr><td>Brad Frank</td><td>addos</td></tr>
 <!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
 </tbody></table>
