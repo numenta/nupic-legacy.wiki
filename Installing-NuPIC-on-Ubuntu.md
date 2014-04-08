@@ -22,9 +22,15 @@ These may already be installed, depending on your system.
 
 ## Clone the NuPIC repo
 
+Change to the directory where you want to keep the nupic repo:
+
     git clone https://github.com/numenta/nupic.git
 
-This will create a `nupic` directory containing the NuPIC source code.
+This will create a `nupic` directory containing the NuPIC source code in the current directory.
+
+## Set the NUPIC environment variable
+
+    export NUPIC=$PWD/nupic
 
 ## Use Pip to install required Python modules
 
@@ -38,26 +44,34 @@ If you want to manually remove system python packages, you can usually do so pre
 
 After you've removed the package, run `pip install --user -r $NUPIC/external/common/requirements.txt` again. Repeat this procedure for any other system packages the block installation.
 
+> Using `--user` with `pip install ...` will install to an area local to the user, usually `$HOME/.local` This should mean there are no permission problems. 
+
 ## Compile NuPIC
 
 From your checkout:
 
+    cd $NUPIC
     mkdir -p build/scripts
     cd build/scripts
     cmake ../..
     make -j3
 
+> Change -j3 to specify the number of parallel jobs make will use. The suggestion is to match the number of  cores (including hyper threading) on your system.
+
 The GNU compiler is very strict, so you'll see a lot of warnings in the stdout from the command. But in the end, all output will be written to `$BUILDDIR/stdout.txt`, and the last line of the output should be:
 
     Build successful.
 
-Important notes:
- * $REPOSITORY is the current location of the repository that you downloaded from GitHub.
- * After CMake generation, two useful environment variables will be created:
-   * $NUPIC, which is the same as $REPOSITORY
-   * $NTA, which references $HOME/nta/eng (the directory with all executables and libraries generated from build process). If this variable is already set, the $REPOSITORY/release will not be created, and $NTA will be used as the release directory.
+## Setup environment variables permanently 
 
+    echo "export NUPIC=$NUPIC" >> $HOME/.bashrc
+    echo "export REPOSITORY=$NUPIC" >> $HOME/.bashrc
+    echo "export NTA=$HOME/nta/eng" >> $HOME/.bashrc
+    echo "source \$NUPIC/env.sh" >> $HOME/.bashrc
 
+Now load the environment variables into you current shell. When you next login this will be done automatically.
+
+    source $HOME/.bashrc
 
 ## Run C++ tests
 
