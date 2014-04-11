@@ -27,7 +27,7 @@ NuPIC is currently undergoing a major refactoring, with the goal of extracting a
 - undecided whether language bindings and clients will be combined or in different repos
 - undecided naming scheme for bindings and clients, but we should provide guidance with python
 
-# Step 1: Initial Split (COMPLETE)
+# ~~Step 1: Initial Split~~
 
 ### Summary of initiatives:
 
