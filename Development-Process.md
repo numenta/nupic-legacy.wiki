@@ -35,7 +35,7 @@ To submit a patch, create a pull request back to the project that references the
 
 To discuss a patch, people may comment on the pull request, on the commit, or elsewhere. (Major discussions about the validity of the initial idea should have been vetted on the [NuPIC mailing list](http://numenta.org/lists), however.)
 
-Once you think your pull request is ready to be merged, add a comment letting us know it's ready to merge, and a Committer will tag it as "[ready](https://github.com/numenta/nupic/issues?labels=ready)". This will indicate to Reviewers that your PR is prepared for master. If you fail to mark tell us your PR is ready for review, we might forget to look at it in a timely fashion. 
+Once you think your pull request is ready to be merged, add a comment letting us know it's ready to merge, and a Committer will tag it as "[ready](https://github.com/numenta/nupic/issues?labels=ready)". This will indicate to Reviewers that your PR is prepared for master. If you fail to tell us your PR is ready for review, we might forget to look at it in a timely fashion. 
 
 Soon, a Reviewer will probably come along to look at your work. It's their job to ask for improvements to incorrect patches, and will reject your patch if you don't respond constructively. Reviewers are there to keep the standards of the project in place, so don't take offense to someone asking you to adhere to our coding standards or add more test coverage. 
 
