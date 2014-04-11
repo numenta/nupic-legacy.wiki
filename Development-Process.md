@@ -1,4 +1,4 @@
-This page details the proper process for submitting code into the NuPIC codebase. If you are interesting in making code contributions, you're in the right place!
+This page details the proper process for submitting code into the NuPIC codebase. If you are interested in making code contributions, you're in the right place!
 
 ## General Guidelines
 
