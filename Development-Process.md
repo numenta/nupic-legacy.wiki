@@ -13,9 +13,9 @@ We don't like to see pull requests pop up with no explanation. So if one does, w
 
 ### 1.1 Discuss your proposal
 
-If you have a feature you'd like to add to NuPIC, that's great! To increase the chances it will be merged into master, it's a good idea to build some community support and discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. If you have code to reference, keep this on your on fork until you feel there is enough support and feedback to submit a pull request. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
+If you have a feature you'd like to add to NuPIC, that's great! To increase the chances it will be merged into master, it's a good idea to build some community support and discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. If you have code to reference, keep this on your own fork until you feel there is enough support and feedback to submit a pull request. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
 
-If the community doesn't understand your proposal, or disagrees with the direction you're going there is less of a chance it will get merged into master.
+If the community doesn't understand your proposal, or disagrees with the direction you're going, there is less of a chance it will get merged into master.
 
 ### 1.2 Log an [issue](https://github.com/numenta/nupic/issues)
 
