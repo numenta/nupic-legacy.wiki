@@ -48,8 +48,8 @@ Work for this step is scheduled for:
 2. ~~Update `nupic` build process to accommodate these changes~~
   - ~~checkout and build `nupic.core` as a dependency~~
   - ~~decide what a passing build means by these new standards~~
-3. Establish an independent `nupic.core` build process
-  - have `nupic` start using the `nupic.core` build instead of building it itself
+3. ~~Establish an independent `nupic.core` build process~~
+  - ~~have `nupic` start using the `nupic.core` build instead of building it itself~~
 
 ![NuPIC today](images/nupic-core-extraction-step1.jpg)
 
@@ -67,14 +67,14 @@ Work for this step is scheduled for:
   - ~~Update README build instructions for cmake~~
   - ~~Deprecates `build.sh` process in favor of cmake~~
 - ~~Remove old build process and artifacts from nupic [nupic #673](https://github.com/numenta/nupic/issues/673)~~
-- **Establish independent nupic.core build process [nupic.core #4]**(https://github.com/numenta/nupic.core/issues/4)
+- ~~Establish independent nupic.core build process [nupic.core #4](https://github.com/numenta/nupic.core/issues/4)~~
   - Document the proposed directory structure for nupic.core and nupic [#591](https://github.com/numenta/nupic/issues/591)
-  - Run nupic.core build and tests in Travis-CI [nupic.core #5](https://github.com/numenta/nupic.core/issues/5)
-  - Ensure all C++ tests pass within new core c-only project [nupic.core #9](https://github.com/numenta/nupic.core/issues/9)
+  - ~~Run nupic.core build and tests in Travis-CI [nupic.core #5](https://github.com/numenta/nupic.core/issues/5)~~
+  - ~~Ensure all C++ tests pass within new core c-only project [nupic.core #9](https://github.com/numenta/nupic.core/issues/9)~~
   - Implement new directory structures
     - for nupic [nupic #624](https://github.com/numenta/nupic/issues/624) (optional for this step)
-    - for nupic.core [nupic.core #15](https://github.com/numenta/nupic.core/issues/15)
-- **Switch `nupic` to use the `nupic.core` build system [nupic #625](https://github.com/numenta/nupic/issues/625)**
+    - ~~for nupic.core [nupic.core #15](https://github.com/numenta/nupic.core/issues/15)~~
+- ~~Switch `nupic` to use the `nupic.core` build system [nupic #625](https://github.com/numenta/nupic/issues/625)~~
 
 # Step 2: Prepare for `nupic.core` release
 
