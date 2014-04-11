@@ -27,18 +27,7 @@ NuPIC is currently undergoing a major refactoring, with the goal of extracting a
 - undecided whether language bindings and clients will be combined or in different repos
 - undecided naming scheme for bindings and clients, but we should provide guidance with python
 
-# Step 1: Initial Split
-
-Work for this step is scheduled for:
-- Sprint 15:
-  - [nupic work](https://github.com/numenta/nupic/issues?direction=desc&milestone=9&state=open)
-  - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=1&page=1&state=open)
-- Sprint 16:
-  - [nupic work](https://github.com/numenta/nupic/issues?milestone=10&state=open)
-  - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=2&state=open)
-- Sprint 17:
-  - [nupic work](https://github.com/numenta/nupic/issues?milestone=11&state=open)
-  - [nupic.core work](https://github.com/numenta/nupic.core/issues?milestone=3&state=open)
+# Step 1: Initial Split (COMPLETE)
 
 ### Summary of initiatives:
 
