@@ -12,7 +12,7 @@ You don't have to jump in by writing code. The best way to familiarize yourself 
 
 #### File Bugs
 
-If you found a bug, please submit it to the proper [issue tracker](Issue-Trackers). If you don't which issue tracker to use, use the one for [`nupic`](https://github.com/numenta/nupic/issues). 
+If you found a bug, please submit it to the proper [issue tracker](Issue-Trackers). If you don't know which issue tracker to use, use the one for [`nupic`](https://github.com/numenta/nupic/issues). 
 
 #### Document Code
 
