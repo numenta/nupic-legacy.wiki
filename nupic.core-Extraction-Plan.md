@@ -61,7 +61,7 @@ NuPIC is currently undergoing a major refactoring, with the goal of extracting a
   - ~~Run nupic.core build and tests in Travis-CI [nupic.core #5](https://github.com/numenta/nupic.core/issues/5)~~
   - ~~Ensure all C++ tests pass within new core c-only project [nupic.core #9](https://github.com/numenta/nupic.core/issues/9)~~
   - Implement new directory structures
-    - for nupic [nupic #624](https://github.com/numenta/nupic/issues/624) (optional for this step)
+    - ~~for nupic [nupic #624](https://github.com/numenta/nupic/issues/624) (optional for this step)~~
     - ~~for nupic.core [nupic.core #15](https://github.com/numenta/nupic.core/issues/15)~~
 - ~~Switch `nupic` to use the `nupic.core` build system [nupic #625](https://github.com/numenta/nupic/issues/625)~~
 
