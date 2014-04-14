@@ -18,6 +18,12 @@
   <td><a href="http://github.com/iandanforth">Ian Danforth</a></td>
 </tr>
 
+<tr>
+  <td><a href="#image-interpretation">Image Interpretation</a></td>
+  <td><ul><li>Steven Karapetyan</li></ul></td>
+  <td><a href="http://github.com/fergalbyrne">Fergal Byrne</a></td>
+</tr>
+
 </table>
 
 <table>
@@ -139,6 +145,33 @@ I worked on this in February, including creating some preliminary visualisations
 Good knowledge of the CLA - I implemented a version of the CLA myself a couple of years ago and spent a summer playing around with it. Although I was mainly implementing and doing a parameter search rather than any very clever. I've also read on intelligence and know the white paper well.
 Programming Skill/Language - I'm very comfortable with Mathematica which I use frequently for programming projects. It can run algorithms, run interactive visualisations, and combine these together into documents which can be published on the web. I also have a working knowledge of python.
 Knowledge of how to create good visualisations - I'm by no means an expert int this area but I have a good understanding of the concepts. I'm currently reading a very interesting book about learning, which I've found applicable.
+
+
+## Image Interpretation
+
+> - Student: **Steven Karapetyan** (USA)
+> - Mentor: **[Fergal Byrne](http://github.com/fergalbyrne)**
+
+So I am steering toward Data Visualization and the CLA, using a a generative art Python interpreter ( Nodebox / Processing).  
+
+Purpose of Data visualization and the CLA is for studying and understanding how several algorithms function and how their parameters affect and modify the results in problems of classification, regression, clustering, dimensionality reduction, dynamical systems and reward maximization.
+
+If this is not approved, then either the ML Benchmark or Anomaly Detection will work.
+
+I have the following skills, if I need additional prerequisites I will definitely have time in May to do the studying.
+
+Linear Algebra
+Probability/statistics (In Progress)
+Differential Equations
+Machine Learning in Theory (In Progress)
+
+Basic Programming with C++ / Java (search algorithms, data structures)
+Beginner in Python, will do more practice in May.
+
+Basic programming with PHP / SQL
+
+Digital artist and designer for 8 years, if that can be applied anywhere?
+Adobe Creative Suite Applications (All of them)
 
 
 ## Insights Into The CLA
