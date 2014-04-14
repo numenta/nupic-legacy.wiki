@@ -80,7 +80,7 @@ This projects proposes the use of NuPIC to read multichannel EEG input and predi
 ##### Full Title: _Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space_
 
 > - Student: **Curtis SerVaas** (United States)
-> - Mentor: **Unassigned**
+> - Mentor: **[Ian Danforth](http://github.com/iandanforth)**
 
 
 #### What
