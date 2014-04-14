@@ -37,9 +37,6 @@ Cept API client in python.
 #### [`nupic.wallboard`](https://github.com/numenta/nupic.wallboard)
 This is a Node.js application used as a one-stop location to view the status of the NuPIC open source project. Deployed to <http://status.numenta.org>.
 
-#### [`docker-nupic`](https://github.com/numenta/docker-nupic)
-Docker container for NuPIC.
-
 #### [`nupic-setup.chef`](https://github.com/numenta/nupic-setup.chef)
 Set up a machine to build and run NuPIC.
 
