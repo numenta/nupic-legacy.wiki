@@ -17,26 +17,23 @@
 </tr>
 
 <tr>
-  <td>[Reconstruction](#reconstruction)</td>
+  <td><a href="reconstruction">Reconstruction</a></td>
   <td><ul><li>Brendan Berman</li><li>Ross Story</li></ul></td>
   <td><a href="http://github.com/breznak">Marek Otahal</a></td>
 </tr>
 
 <tr>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td><a href="#epilepsy-seizure-prediction">Epilepsy Seizure Prediction</a></td>
+  <td><ul><li>Anubhav Chaturvedi</li></ul></td>
+  <td><strong>UNASSIGNED</strong></td>
 </tr>
 <tr>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td><a href="#benchmarking-and-visualizing-htms">Benchmarking and Visualizing HTMs</a></td>
+  <td><ul><li>Curtis SerVaas</li></ul></td>
+  <td><a href="http://github.com/iandanforth">Ian Danforth</a></td>
 </tr>
 </table>
 
-- 
-- [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction) (Anubhav Chaturvedi)
-- [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms) (Curtis SerVaas)
 
 ## Insights Into The CLA
 
@@ -67,7 +64,7 @@ Knowledge of how to create good visualisations - I'm by no means an expert int t
 
 ## Simple AI for Games
 
-> - Students: 
+> - Students:
 >    - **Fernando Martinez** (United States)
 >    - **Julien Hoachuck** (United States)
 > - Mentor: **Unassigned**
@@ -76,7 +73,7 @@ I am very interested in the [simple AI for games using NuPIC](https://github.com
 
 ## Reconstruction
 
-> - Students: 
+> - Students:
 >    - **Brendan Berman** (United States)
 >    - **Ross Story**
 > - Mentor: **[Marek Otahal](http://github.com/breznak)**
@@ -85,7 +82,7 @@ I am very interested in the [simple AI for games using NuPIC](https://github.com
 
 > from Brendan:
 
-I'm interested in [project 6 on the idea list](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#6-reintroduce-reconstruction-to-nupic) wiki page. 
+I'm interested in [project 6 on the idea list](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#6-reintroduce-reconstruction-to-nupic) wiki page.
 
 My plan of action to tackle this project is to start by working though some of the examples, writing my own simple NuPIC based programs and reading through a significant portion of the source code in nupic.core, which will give me how the code is structured and worked with.  Ideally I will accomplish this by May 1.  Then I'll work with my mentors trying to gain a deep understanding of the theory behind reconstruction and how it was previously accomplished with the 'Classifier' code. After evaluating the 'Classifier' to see what does and does not work, I'll follow TDD principles to get a minimum viable product and then continue optimize the solution.
 
@@ -117,40 +114,40 @@ This projects proposes the use of NuPIC to read multichannel EEG input and predi
 
 #### What
 
-This is a combination of ideas [1](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#1-benchmark-nupic-cla-with-other-machine-learning-techniques-on-standard-datasets), [5](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#5-demonstrate-core-properties-of-the-spatialpooler), and [8](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#8-create-a-compelling-nupic-demo) in the SON idea list. 
+This is a combination of ideas [1](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#1-benchmark-nupic-cla-with-other-machine-learning-techniques-on-standard-datasets), [5](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#5-demonstrate-core-properties-of-the-spatialpooler), and [8](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#8-create-a-compelling-nupic-demo) in the SON idea list.
 
-[This is an implementation of Deep Neural Networks in JS](http://cs.stanford.edu/people/karpathy/convnetjs/demo/mnist.html) that allows the user to tune the hyper-parameters in real time, as well as see some of the properties of the DNN in real-time. 
+[This is an implementation of Deep Neural Networks in JS](http://cs.stanford.edu/people/karpathy/convnetjs/demo/mnist.html) that allows the user to tune the hyper-parameters in real time, as well as see some of the properties of the DNN in real-time.
 
-[This is a draft of a paper on exploring the hyper-parameter space of neural-networks](https://github.com/mnielsen/nnlsv). 
+[This is a draft of a paper on exploring the hyper-parameter space of neural-networks](https://github.com/mnielsen/nnlsv).
 
-I would like to create a JS implementation of the CLA algorithm that combines the ideas in the previous two links. 
+I would like to create a JS implementation of the CLA algorithm that combines the ideas in the previous two links.
 
-It will visualize the SDRs of the network in real-time like in the [Cerebro demo](https://www.youtube.com/watch?v=WQWU1K5tE5o). So, we'll be able to answer questions like: 
+It will visualize the SDRs of the network in real-time like in the [Cerebro demo](https://www.youtube.com/watch?v=WQWU1K5tE5o). So, we'll be able to answer questions like:
 
-1. "Trained vs an untrained SpatialPooler: how do the SDR’s differ?" 
-1. "Impact of similar inputs: how does the output change as inputs have varying levels of similarity?" Also, how similar are the SDR's for similar inputs? 
+1. "Trained vs an untrained SpatialPooler: how do the SDR’s differ?"
+1. "Impact of similar inputs: how does the output change as inputs have varying levels of similarity?" Also, how similar are the SDR's for similar inputs?
 
-In addition, it will explore and visualize hyper-parameter space by plotting accuracy of prediction as a function of number of columns, sparsity, and increment decrement ratios. 
+In addition, it will explore and visualize hyper-parameter space by plotting accuracy of prediction as a function of number of columns, sparsity, and increment decrement ratios.
 
-While implementing these features, I will write lots of good documentation in workflowy. 
-To see what this might look like, [here's my in-progress summary of "On Intelligence" in workflowy](https://workflowy.com/shared/f51215da-01ef-0aa7-5ad1-63290adbf5a1/). 
+While implementing these features, I will write lots of good documentation in workflowy.
+To see what this might look like, [here's my in-progress summary of "On Intelligence" in workflowy](https://workflowy.com/shared/f51215da-01ef-0aa7-5ad1-63290adbf5a1/).
 
-I think workflowy is a really awesome tool for groking things faster. I use it to take notes on pretty much everything I read. However, it has several limitations such as the fact that it is a tree rather than a general graph, and it doesn't have revision control ,which is why I'm currently working on creating an open source implementation that has those features (and more) (see below). 
+I think workflowy is a really awesome tool for groking things faster. I use it to take notes on pretty much everything I read. However, it has several limitations such as the fact that it is a tree rather than a general graph, and it doesn't have revision control ,which is why I'm currently working on creating an open source implementation that has those features (and more) (see below).
 
 
-#### Why? 
+#### Why?
 
 1. Greatly Increase the usability of the CLA algorithm. https://github.com/numenta/nupic/wiki/2014-Goals-For-NuPIC
-1. Serve as a benchmark of the classification accuracy of the CLA algorithm on the MNIST dataset. I will survey the literature on benchmarking so as to follow best-practices: 
+1. Serve as a benchmark of the classification accuracy of the CLA algorithm on the MNIST dataset. I will survey the literature on benchmarking so as to follow best-practices:
 http://page.mi.fu-berlin.de/prechelt/NIPS_bench.html
-1. Demonstrate the core properties of the spatial pooler. 
-1. It will be a compelling Nupic demo. 
+1. Demonstrate the core properties of the spatial pooler.
+1. It will be a compelling Nupic demo.
 
 #### Experience
-1. Have read On Intelligence and the CLA white-paper. 
-1. Have implemented Decision trees as part of the CS 390 course at Purdue. 
+1. Have read On Intelligence and the CLA white-paper.
+1. Have implemented Decision trees as part of the CS 390 course at Purdue.
 https://www.cs.purdue.edu/homes/neville/courses/390DM/schedule.html
-1. Have implemented PGMs for OCR as part of the Cousera PGM class. 
+1. Have implemented PGMs for OCR as part of the Cousera PGM class.
 coursera.org/course/pgm
 1. Founded an early-stage open source project: https://github.com/CurtisSV/ndentJS
 1. App Academy graduate: appacademy.io
