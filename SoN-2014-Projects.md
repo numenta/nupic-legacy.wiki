@@ -13,8 +13,6 @@
 
 <table>
 
-<tr><th colspan=3>Mentored Projects</th></tr>
-
 <tr><th>Project</th><th>Student(s)</th><th>Mentor</th></tr>
 
 <tr>
@@ -35,13 +33,6 @@
   <td><a href="http://github.com/fergalbyrne">Fergal Byrne</a></td>
 </tr>
 
-</table>
-
-<table>
-
-<tr><th colspan=3>Projects Requiring Mentors</th></tr>
-
-<tr><th>Project</th><th>Student(s)</th><th>Mentor</th></tr>
 <tr>
   <td><a href="#insights-into-the-cla">Insights Into the CLA</a></td>
   <td><ul><li>Ruaridh O'Donnell</li></ul></td>
