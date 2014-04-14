@@ -36,7 +36,7 @@
 <tr>
   <td><a href="#insights-into-the-cla">Insights Into the CLA</a></td>
   <td><ul><li>Ruaridh O'Donnell</li></ul></td>
-  <td><strong><a href="http://github.com/chetan51">Chetan Surpur</a></strong></td>
+  <td><a href="http://github.com/chetan51">Chetan Surpur</a></td>
 </tr>
 
 <tr>
