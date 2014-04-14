@@ -253,3 +253,11 @@ I'm a sophomore at Yale, and I mess around with machine learning and probability
 > Submitted by: Julien Hoachuck (United States)
 
 I would like to create a compelling NUPIC demo. The particular focus of this project would be either to predict traffic or play guitar hero. These examples would be compelling in the sense that they would attract the typical individual while being able to showcase the particular attributes that the HTM algorithm has over other machine learning algorithms.
+
+## 14. [(Re)introducing reconstruction to NuPIC](Season-of-NuPIC-2014-Idea-List#6-reintroduce-reconstruction-to-nupic)
+
+> Submitted by: Ross Story
+
+I’m a computational neuroscientist working on a brain-machine interface for stroke rehabilitation and I’d love to apply a reconstruction-capable NuPIC to my thesis. Magnetoencephalography data seems well suited to NuPICs strengths. I’d also like to explore integrating it with ROS for robotics, especially combining the expanded layer V model with a TD style basal ganglia for goal oriented path planning.
+
+My C++ is a bit rusty but I’m excellent with Python and can easily pick up C++ again.
