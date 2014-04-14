@@ -2,6 +2,7 @@
 - [Tutorials](#tutorials)
 - [Code Examples](#code-examples)
 - [Preparing Data](#preparing-data)
+- [Swarming](#swarming)
 - [Creating Models](#creating-models)
 - [Streaming Data](#streaming-data)
 - [Analyzing Results](#analyzing-results)
