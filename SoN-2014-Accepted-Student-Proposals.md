@@ -1,8 +1,40 @@
 # Contents
 
-- [Insights Into the CLA](#insights-into-the-cla) (Ruaridh O'Donnell)
-- [Simple AI for Games](#simple-ai-for-games) (Fernando Martinez, Julien Hoachuck)
-- [Reconstruction](#reconstruction) (Brendan Berman, Ross Story)
+<table>
+
+<tr><th>Project</th><th>Student(s)</th><th>Mentor</th></tr>
+
+<tr>
+  <td><a href="#insights-into-the-cla">Insights Into the CLA</a></td>
+  <td><ul><li>Ruaridh O'Donnell</li></ul></td>
+  <td><strong>UNASSIGNED</strong></td>
+</tr>
+
+<tr>
+  <td><a href="#simple-ai-for-games">Simple AI for Games</a></td>
+  <td><ul><li>Fernando Martinez</li><li>Julien Hoachuck</li></ul></td>
+  <td><strong>UNASSIGNED</strong></td>
+</tr>
+
+<tr>
+  <td>[Reconstruction](#reconstruction)</td>
+  <td><ul><li>Brendan Berman</li><li>Ross Story</li></ul></td>
+  <td><a href="http://github.com/breznak">Marek Otahal</a></td>
+</tr>
+
+<tr>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+</table>
+
+- 
 - [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction) (Anubhav Chaturvedi)
 - [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms) (Curtis SerVaas)
 
