@@ -22,7 +22,7 @@
 
 <table>
 
-<tr><th colspan=3>Un-Mentored Projects</th></tr>
+<tr><th colspan=3>Projects Requiring Mentors</th></tr>
 
 <tr><th>Project</th><th>Student(s)</th><th>Mentor</th></tr>
 <tr>
