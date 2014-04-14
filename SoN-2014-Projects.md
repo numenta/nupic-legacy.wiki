@@ -1,3 +1,14 @@
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    This page is not official yet. It's being used for collaborative purposes by the SoN Review Team.
+  </td>
+</tr>
+</table>
+
 # Contents
 
 <table>
