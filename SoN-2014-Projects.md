@@ -69,21 +69,21 @@
 >    - **Ross Story**
 > - Mentor: **[Marek Otahal](http://github.com/breznak)**
 
-* * *
-
-> from Brendan:
+#### From Brendan:
 
 I'm interested in [project 6 on the idea list](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#6-reintroduce-reconstruction-to-nupic) wiki page.
 
 My plan of action to tackle this project is to start by working though some of the examples, writing my own simple NuPIC based programs and reading through a significant portion of the source code in nupic.core, which will give me how the code is structured and worked with.  Ideally I will accomplish this by May 1.  Then I'll work with my mentors trying to gain a deep understanding of the theory behind reconstruction and how it was previously accomplished with the 'Classifier' code. After evaluating the 'Classifier' to see what does and does not work, I'll follow TDD principles to get a minimum viable product and then continue optimize the solution.
 
-* * *
-
-> from Ross:
+#### From Ross:
 
 I’m a computational neuroscientist working on a brain-machine interface for stroke rehabilitation and I’d love to apply a reconstruction-capable NuPIC to my thesis. Magnetoencephalography data seems well suited to NuPICs strengths. I’d also like to explore integrating it with ROS for robotics, especially combining the expanded layer V model with a TD style basal ganglia for goal oriented path planning.
 
 My C++ is a bit rusty but I’m excellent with Python and can easily pick up C++ again.
+
+* * *
+**[Back to Top](#contents)**
+
 
 ## Benchmarking and Visualizing HTMs
 ##### Full Title: _Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space_
@@ -157,6 +157,8 @@ Good knowledge of the CLA - I implemented a version of the CLA myself a couple o
 Programming Skill/Language - I'm very comfortable with Mathematica which I use frequently for programming projects. It can run algorithms, run interactive visualisations, and combine these together into documents which can be published on the web. I also have a working knowledge of python.
 Knowledge of how to create good visualisations - I'm by no means an expert int this area but I have a good understanding of the concepts. I'm currently reading a very interesting book about learning, which I've found applicable.
 
+* * *
+**[Back to Top](#contents)**
 
 ## Image Interpretation
 
@@ -184,6 +186,8 @@ Basic programming with PHP / SQL
 Digital artist and designer for 8 years, if that can be applied anywhere?
 Adobe Creative Suite Applications (All of them)
 
+* * *
+**[Back to Top](#contents)**
 
 ## Insights Into The CLA
 
@@ -211,6 +215,8 @@ Good knowledge of the CLA - I implemented a version of the CLA myself a couple o
 Programming Skill/Language - I'm very comfortable with Mathematica which I use frequently for programming projects. It can run algorithms, run interactive visualisations, and combine these together into documents which can be published on the web. I also have a working knowledge of python.
 Knowledge of how to create good visualisations - I'm by no means an expert int this area but I have a good understanding of the concepts. I'm currently reading a very interesting book about learning, which I've found applicable.
 
+* * *
+**[Back to Top](#contents)**
 
 ## Simple AI for Games
 
@@ -220,6 +226,9 @@ Knowledge of how to create good visualisations - I'm by no means an expert int t
 > - Mentor: **Unassigned**
 
 I am very interested in the [simple AI for games using NuPIC](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#2-simple-ai-for-games-using-nupic) being proposed by Kevin Martin Jose. If I remember correctly this is being based on a paper written by a group called DeepMind where they use their DeepQLearning algorithm to play six different Atari games with some success on some games. I am currently working on implementing their algorithm for the game Atari Asteroids in C++. I also have other training algorithms involving using a finite state machine to create neural network training data, this might be used as a form of weight initialization. I have high level insight on playing games competitively from when I used to play fighting games during my spare time. I know many methods used by humans which I think will be helpful to improving the DeepQLearning reinforcement learning algorithm.
+
+* * *
+**[Back to Top](#contents)**
 
 ## Epilepsy Seizure Prediction
 
