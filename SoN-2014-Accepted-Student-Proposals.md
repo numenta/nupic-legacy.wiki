@@ -1,4 +1,4 @@
-## 1. Insights Into The CLA
+## Insights Into The CLA
 
 > - Student: **Ruaridh O'Donnell** (Scotland, UK)
 > - Mentor: **Unassigned**
@@ -25,7 +25,7 @@ Programming Skill/Language - I'm very comfortable with Mathematica which I use f
 Knowledge of how to create good visualisations - I'm by no means an expert int this area but I have a good understanding of the concepts. I'm currently reading a very interesting book about learning, which I've found applicable.
 
 
-## 2. Simple AI for games using nupic
+## Simple AI for games using nupic
 
 > - Students: 
 >    - **Fernando Martinez** (United States)
@@ -34,7 +34,7 @@ Knowledge of how to create good visualisations - I'm by no means an expert int t
 
 I am very interested in the [simple AI for games using NuPIC](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#2-simple-ai-for-games-using-nupic) being proposed by Kevin Martin Jose. If I remember correctly this is being based on a paper written by a group called DeepMind where they use their DeepQLearning algorithm to play six different Atari games with some success on some games. I am currently working on implementing their algorithm for the game Atari Asteroids in C++. I also have other training algorithms involving using a finite state machine to create neural network training data, this might be used as a form of weight initialization. I have high level insight on playing games competitively from when I used to play fighting games during my spare time. I know many methods used by humans which I think will be helpful to improving the DeepQLearning reinforcement learning algorithm.
 
-## 3. Reconstruction for NuPIC
+## Reconstruction for NuPIC
 
 > - Students: 
 >    - **Brendan Berman** (United States)
@@ -57,7 +57,7 @@ I’m a computational neuroscientist working on a brain-machine interface for st
 
 My C++ is a bit rusty but I’m excellent with Python and can easily pick up C++ again.
 
-## 4. Epilepsy Seizure prediction Using NuPIC
+## Epilepsy Seizure prediction Using NuPIC
 
 > - Student: **Anubhav Chaturvedi** (India)
 > - Mentor: **Unassigned**
@@ -68,7 +68,7 @@ The sudden and seemingly unpredictable occurrence of seizures is the most compro
 
 This projects proposes the use of NuPIC to read multichannel EEG input and predict the ictal event. NuPIC is primarily focussed on online learning and this problem seems to be a good fit for the platform. Advances in this project will not only provide great boost to the community but also help numerous epilepsy patients lead a much better life.
 
-## 5. Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space 
+## Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space 
 
 > - Student: **Curtis SerVaas** (United States)
 > - Mentor: **Unassigned**
