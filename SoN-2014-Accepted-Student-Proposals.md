@@ -1,10 +1,10 @@
 # Contents
 
-- [Insights Into the CLA](#insights-into-the-cla)
-- [Simple AI for Games](#simple-ai-for-games)
-- [Reconstruction](#reconstruction)
-- [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction)
-- [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms)
+- [Insights Into the CLA](#insights-into-the-cla) (Ruaridh O'Donnell)
+- [Simple AI for Games](#simple-ai-for-games) (Fernando Martinez, Julien Hoachuck)
+- [Reconstruction](#reconstruction) (Brendan Berman, Ross Story)
+- [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction) (Anubhav Chaturvedi)
+- [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms) (Curtis SerVaas)
 
 ## Insights Into The CLA
 
