@@ -18,7 +18,7 @@
 <tr><th>Project</th><th>Student(s)</th><th>Mentor</th></tr>
 
 <tr>
-  <td><a href="reconstruction">Reconstruction</a></td>
+  <td><a href="#reconstruction">Reconstruction</a></td>
   <td><ul><li>Brendan Berman</li><li>Ross Story</li></ul></td>
   <td><a href="http://github.com/breznak">Marek Otahal</a></td>
 </tr>
