@@ -16,23 +16,29 @@ _Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail
 
 _Notes: A book about consciousness.  His [paper](http://cogsci.uni-osnabrueck.de/~nbp/PDFs_Publications/ORegan.BBS.01pdf.pdf) presents the same idea as the book and may be easier to read._
 
-***
 
 ## Neuroscience Papers
+
+#### Laminar and Columnar Structure
 
 * Thomson, Alex M., and A. Peter Bannister. _Interlaminar connections in the neocortex._ Cerebral cortex 13.1 (2003): 5-14.
 * Thomson, Alex M., and Christophe Lamy. _Functional maps of neocortical local circuitry._ Frontiers in neuroscience 1 (2007): 2.
 
 _Notes: These papers by Thomson are dense but contain a lot of detailed information about the connections into, out of, and within the various cortical layers._
 
-***
+* Buxhoevenden and Casanova. _The minicolumn hypothesis in neuroscience._ Brain (2002)
+
+_Note from Jeff: this is the best review article I know about mini-columns. Start here._
+
+
+#### Sparse Coding
 
 * Olshausen, Bruno A., and David J. Field. _Sparse coding with an overcomplete basis set: A strategy employed by V1?._ Vision research 37.23 (1997): 3311-3325.
 * Olshausen, Bruno A., and David J. Field. _Sparse coding of sensory inputs._ Current opinion in neurobiology 14.4 (2004): 481-487.
 
 _Notes: The 1997 paper is one of the first papers on sparse representations in the cortex. Their work has been very influential in the machine learning and neuroscience. The 2004 paper is shorter and easier to read, more of a review._
 
-***
+#### Referenced in On Intelligence
 
 * Mountcastle, Vernon B. _An Organizing Principle for Cerebral Function: The Unit Model and the Distributed System,_ in Gerald M. Edelman and Vernon B. Mountcastle, eds., The Mindful Brain (Cambridge, Mass.: MIT Press, 1978).
 * Creutzfeldt, Otto D. _Generality of the Functional Structure of the Neocortex,_ Naturwissenschaften, vol. 64 (1977): pp. 507-517.
@@ -44,7 +50,7 @@ _Notes: The 1997 paper is one of the first papers on sparse representations in t
 
 _Notes: Papers mentioned in the back of Jeff's book, "On Intelligence"_
 
-***
+#### Other
 
 * Bartlett Mel has written the most important papers on the local dendritic properties we use in the CLA.  These are technical.
 
