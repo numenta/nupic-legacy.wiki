@@ -13,6 +13,8 @@ When you run a swarm, you provide the following information:
 
 The output of a swarm is an OPF (Online Prediction Framework) format description.py text file that completely describes the components of the model and their parameters. This description.py file can in turn be instantiated in the OPF and run against any other dataset you wish.
 
+Also a [video tutorial "Sine Wave example"](http://www.youtube.com/watch?v=KuFfm3ncEwI) is available. 
+
 
 ## Prerequisites
 
