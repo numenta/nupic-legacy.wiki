@@ -40,6 +40,12 @@
 </tr>
 
 <tr>
+  <td><a href="#spatial-pooler-ocr">Spatial Pooler OCR</a></td>
+  <td><ul><li>Jim Bridgewater</li></ul></td>
+  <td><a href="http://github.com/scottpurdy">Scott Purdy</a></td>
+</tr>
+
+<tr>
   <td><a href="#simple-ai-for-games">Simple AI for Games</a></td>
   <td><ul><li>Fernando Martinez</li></ul></td>
   <td><strong>UNASSIGNED</strong></td>
@@ -51,11 +57,6 @@
   <td><strong>UNASSIGNED</strong></td>
 </tr>
 
-<tr>
-  <td><a href="#spatial-pooler-ocr">Spatial Pooler OCR</a></td>
-  <td><ul><li>Jim Bridgewater</li></ul></td>
-  <td><strong>UNASSIGNED</strong></td>
-</tr>
 </table>
 
 ## Reconstruction
@@ -188,7 +189,7 @@ Adobe Creative Suite Applications (All of them)
 ## Insights Into The CLA
 
 > - Student: **Ruaridh O'Donnell** (Scotland, UK)
-> - Mentor: **Unassigned**
+> - Mentor: [Chetan Surpur](http://github.com/chetan51)
 
 #### General Project Idea:
 The algorithm underlying NuPIC is powerful and has a lot of potential. There are many people wanting to use the algorithm and extend it (sensorimotor, hierarchy, etc.). But to do both of these people must first understand how the algorithm works. However this both takes programming skill and a lot of time.
@@ -214,6 +215,24 @@ Knowledge of how to create good visualisations - I'm by no means an expert int t
 * * *
 **[Back to Top](#contents)**
 
+## Spatial Pooler OCR
+
+> - Student: **Jim Bridgewater** (United States)
+> - Mentor: [Scott Purdy](http://github.com/scottpurdy)
+
+I am interested in working on optical character recognition (OCR) in order to enable searching for words in scanned images of paper documents.  This could be accomplished by converting all document images to text files and searching with existing search tools, but a more interesting approach is to create an intelligent search tool that can find words in graphic images, many of which are not images of documents and cannot be converted to a text format in any meaningful way.
+
+The repeatability of scanning a document with a bed scanner provides an excellent platform for testing the spatial pooler's sensitivity to similar inputs.  Two images of the same document can be almost identical when the document is not disturbed between scans and the same scanner settings are used.  Variations between images of the same document can be quantified when different scanner settings are used to produce those variations.  Image resolution, gamma, brightness and contrast can all be quantifiably controlled in a scanner front-end like XSane.  Real-world variation can also be introduced by removing and then replacing the document in the bed scanner between scans resulting in small changes in the placement and orientation of the document that would be difficult reproduce via software modification of the image data.
+
+Scanning a document at different resolutions provides a means to test the spatial pooler's ability to store invariant forms.  Due to their resolution differences, these images will provide very different inputs to the spatial pooler even though the desired output is the same. I spent some time writing python code to parse JPEG images of documents into lines of text and then individual characters and the problem of how to identify a letter regardless of its size/resolution is a challenging problem that is in need of a good solution.
+
+The spatial pooler's sensitivity to noise can be tested by modifying the image data to introduce noise. This could be as simple as changing pixel values by random amounts or it could get as elaborate as time allows for the development of image processing software that reproduces effects seen in real documents like non-uniform fading over time that resulted in a document with lighter print at the top and darker print at the bottom.
+
+This project would also provide a means to test the capacity of the spatial pooler.  The tremendous number of fonts available today provides a nearly endless supply of characters for the training of an optical character recognition HTM.
+
+* * *
+**[Back to Top](#contents)**
+
 ## Simple AI for Games
 
 > - Student: **Fernando Martinez** (United States)
@@ -234,24 +253,6 @@ I am very interested in the [simple AI for games using NuPIC](https://github.com
 The sudden and seemingly unpredictable occurrence of seizures is the most compromising aspect of a disease like epilepsy. It affects life of numerous patients worldwide just because of the fear of seizure at a wrong place and time. Recent studies have indicated that there is a change in brain activity minutes or even hours before the actual seizure takes place. Such activity can be measured using continuous EEG recording. The algorithms so far have been unable to produce acceptable results. Because of the huge variety in EEG patterns of different patients, most of these algorithms generated some acceptable result when tweaked for individuals. There has also been a significant lack of statistical verification of existing techniques.
 
 This projects proposes the use of NuPIC to read multichannel EEG input and predict the ictal event. NuPIC is primarily focussed on online learning and this problem seems to be a good fit for the platform. Advances in this project will not only provide great boost to the community but also help numerous epilepsy patients lead a much better life.
-
-* * *
-**[Back to Top](#contents)**
-
-## Spatial Pooler OCR
-
-> - Student: **Jim Bridgewater** (United States)
-> - Mentor: **UNASSIGNED**
-
-I am interested in working on optical character recognition (OCR) in order to enable searching for words in scanned images of paper documents.  This could be accomplished by converting all document images to text files and searching with existing search tools, but a more interesting approach is to create an intelligent search tool that can find words in graphic images, many of which are not images of documents and cannot be converted to a text format in any meaningful way.
-
-The repeatability of scanning a document with a bed scanner provides an excellent platform for testing the spatial pooler's sensitivity to similar inputs.  Two images of the same document can be almost identical when the document is not disturbed between scans and the same scanner settings are used.  Variations between images of the same document can be quantified when different scanner settings are used to produce those variations.  Image resolution, gamma, brightness and contrast can all be quantifiably controlled in a scanner front-end like XSane.  Real-world variation can also be introduced by removing and then replacing the document in the bed scanner between scans resulting in small changes in the placement and orientation of the document that would be difficult reproduce via software modification of the image data.
-
-Scanning a document at different resolutions provides a means to test the spatial pooler's ability to store invariant forms.  Due to their resolution differences, these images will provide very different inputs to the spatial pooler even though the desired output is the same. I spent some time writing python code to parse JPEG images of documents into lines of text and then individual characters and the problem of how to identify a letter regardless of its size/resolution is a challenging problem that is in need of a good solution.
-
-The spatial pooler's sensitivity to noise can be tested by modifying the image data to introduce noise. This could be as simple as changing pixel values by random amounts or it could get as elaborate as time allows for the development of image processing software that reproduces effects seen in real documents like non-uniform fading over time that resulted in a document with lighter print at the top and darker print at the bottom.
-
-This project would also provide a means to test the capacity of the spatial pooler.  The tremendous number of fonts available today provides a nearly endless supply of characters for the training of an optical character recognition HTM.
 
 * * *
 **[Back to Top](#contents)**
