@@ -26,7 +26,7 @@ A MySQL database is used as part of the coordination logic between each of the w
 
 To run a sample swarm, execute the following command line (assuming your current directory is the root of the nupic repo). This will launch a swarm using 4 worker processes:
 
-    run_swarm.py $NUPICexamples/swarm/simple/search_def.json  --maxWorkers=4
+    $NUPIC/bin/run_swarm.py $NUPIC/examples/swarm/simple/search_def.json  --maxWorkers=4
 
 As the swarm runs, you will see a bunch of progress messages printed to stdout. For example:
 
