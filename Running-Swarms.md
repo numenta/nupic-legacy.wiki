@@ -20,13 +20,13 @@ To enable finding the best model as quickly as possible, swarming can leverage m
 
 A MySQL database is used as part of the coordination logic between each of the worker processes, so swarming needs the credentials to a MySQL database in order to run. The default is to use a database hosted on "localhost", with a user name of "root" and an empty password (when you install MySQL for the first time on a machine, these are the default credentials it creates). If you wish to use a different database instance, name or password, simply edit the "$NUPIC/conf/default/nupic-default.xml" configuration file. You can run the simple test script below to validate that your MySQL setup is compatible with NuPIC:
 
-    python examples/swarm/test_db.py
+    python $NUPIC/examples/swarm/test_db.py
 
 ## Example
 
 To run a sample swarm, execute the following command line (assuming your current directory is the root of the nupic repo). This will launch a swarm using 4 worker processes:
 
-    run_swarm.py examples/swarm/simple/search_def.json  --maxWorkers=4
+    run_swarm.py $NUPICexamples/swarm/simple/search_def.json  --maxWorkers=4
 
 As the swarm runs, you will see a bunch of progress messages printed to stdout. For example:
 
