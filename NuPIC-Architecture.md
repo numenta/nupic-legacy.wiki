@@ -1,6 +1,6 @@
 ### Network Engine Architecture
 
-> Incomplete API docs are [here](http://numenta.org/docs/namespacenta.html).
+> Incomplete API docs are [here](http://numenta.org/docs/nupic.core/namespacenta.html).
 
 ### 1	Introduction
 
@@ -205,4 +205,3 @@ A network callback is an arbitrary user-specified function that is called at eve
 
 * Currently a Region is logically composed of one or more Nodes. The Node class may be removed as it does not appear to be necessary with the new algorithms. If Node is removed, Dimensions and NodeSet will also be removed. 
 * The Network Engine design allows "zero copy" links, in which a Region's input is a reference to an output of another region. 
-
