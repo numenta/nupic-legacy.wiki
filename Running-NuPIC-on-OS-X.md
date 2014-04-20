@@ -14,22 +14,6 @@ For a simple build with the code straight from GitHub, you will need the followi
     1. Make sure your brew is healthy and up to date with
       * `brew update`
       * `brew doctor` (and fix any issues)
-1. Shell environment variable configuration in your ~/.profile file (or other file loaded by your shell):
-
-        # Target source/repo path (where you cloned the repo). Defaults to $PWD
-        export NUPIC=~/dev/nupic
-        # NTA installation path
-        export NTA=$NUPIC/nta/eng
-        # Convenience variable for temporary build files
-        export BUILDDIR=/tmp/ntabuild
-        # Number of jobs to run in parallel (optional)
-        export MK_JOBS=3
-        # Set up the rest of the necessary env variables. Must be done after
-        # setting $NTA.
-        source $NUPIC/env.sh
-
-    [More info](https://github.com/numenta/nupic/blob/master/README.md#installation)
-
 1. Install and configure packages
 
         brew install automake libtool
@@ -38,32 +22,7 @@ For a simple build with the code straight from GitHub, you will need the followi
 
         sudo easy_install pip
 
-1. Install Python libraries using pip
-
-        sudo pip install -r $NUPIC/external/common/requirements.txt
-
-    If using pip 1.5 or later:
-
-        sudo pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r $NUPIC/external/common/requirements.txt
-
-### Build
-1. `$NUPIC/build.sh`
-1. [Test it out!](https://github.com/numenta/nupic/tree/master#try-it-out)
-
-### Versions
-
-    $ python -V
-    Python 2.7.5 or 2.7.6
-
-    $ pip -V
-    pip 1.4.1 from /Library/Python/2.7/site-packages (python 2.7)
-      OR
-    pip 1.5.1 from /Library/Python/2.7/site-packages/pip-1.5.1-py2.7.egg (python 2.7)
-
-    $ clang -v
-    Apple LLVM version 5.0 (clang-500.2.79) (based on LLVM 3.3svn)
-    Target: x86_64-apple-darwin13.0.0
-    Thread model: posix
+1. [Follow the README instructions](https://github.com/numenta/nupic)
 
 
 # Mac OS X 10.8 Mountain Lion and older
