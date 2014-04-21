@@ -55,6 +55,7 @@ Provide technical details about how code changes are vetted, tested, approved, a
 ### Other References
 - [Contributor Model](Contributor-Model)
 - [Agile Planning](Agile-Planning)
+- [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
 - [External Libraries](External-Libraries)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
 - [How to update numenta.org](How-to-update-numenta.org)
