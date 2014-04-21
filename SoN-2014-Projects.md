@@ -48,7 +48,7 @@
 <tr>
   <td><a href="#simple-ai-for-games">Simple AI for Games</a></td>
   <td><ul><li>Fernando Martinez</li></ul></td>
-  <td><strong>UNASSIGNED</strong></td>
+  <td><a href="https://github.com/keithcom">Matt Keith</a></td>
 </tr>
 
 <tr>
@@ -236,7 +236,7 @@ This project would also provide a means to test the capacity of the spatial pool
 ## Simple AI for Games
 
 > - Student: **Fernando Martinez** (United States)
-> - Mentor: **Unassigned**
+> - Mentor: [Matt Keith](https://github.com/keithcom)
 
 I am very interested in the [simple AI for games using NuPIC](https://github.com/numenta/nupic/wiki/Season-of-NuPIC-2014-Idea-List#2-simple-ai-for-games-using-nupic) being proposed by Kevin Martin Jose. If I remember correctly this is being based on a paper written by a group called DeepMind where they use their DeepQLearning algorithm to play six different Atari games with some success on some games. I am currently working on implementing their algorithm for the game Atari Asteroids in C++. I also have other training algorithms involving using a finite state machine to create neural network training data, this might be used as a form of weight initialization. I have high level insight on playing games competitively from when I used to play fighting games during my spare time. I know many methods used by humans which I think will be helpful to improving the DeepQLearning reinforcement learning algorithm.
 
