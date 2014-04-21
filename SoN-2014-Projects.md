@@ -54,7 +54,7 @@
 <tr>
   <td><a href="#epilepsy-seizure-prediction">Epilepsy Seizure Prediction</a></td>
   <td><ul><li>Anubhav Chaturvedi</li></ul></td>
-  <td><strong>UNASSIGNED</strong></td>
+  <td><a href="http://github.com/rhyolight">Matt Taylor</a></td>
 </tr>
 
 </table>
@@ -246,7 +246,7 @@ I am very interested in the [simple AI for games using NuPIC](https://github.com
 ## Epilepsy Seizure Prediction
 
 > - Student: **Anubhav Chaturvedi** (India)
-> - Mentor: **Unassigned**
+> - Mentor: [Matt Taylor](http://github.com/rhyolight)
 
 [Please find the full proposal here](https://docs.google.com/document/d/1_sUWQWa-oJLZApOESP9eNMWsrtCust8h9meLB4R8MKY/edit?usp=sharing).
 
