@@ -47,8 +47,18 @@ sudo docker run -i -t numenta/nupic /bin/bash
 ```
 After running the command above, you will be inside the Docker container running `numenta/nupic`. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
 
+The NuPIC Trusted Builds are continuously updated as NuPIC is updated, so it's likely that your running container is already up to date.  Should your running container fall behind, you can build NuPIC at any time following the usual build steps.  Because the NuPIC Dockerfile builds completely from source, all of the necessary build tools are available and environment variables are set.
+
+```
+cd $NUPIC
+git pull origin master
+cd $NUPIC/build_system
+cmake $NUPIC
+make -j3
+```
+
 ## Build Your Own Docker Image
-If you would like to build your own Docker image, you can do that too. You will need to get the [Dockerfile](https://github.com/numenta/nupic/blob/master/Dockerfile) from Github. 
+If you would like to build your own Docker image, you can do that too. You will need to get the [Dockerfile](https://github.com/numenta/nupic/blob/master/docker/ubuntu/Dockerfile) from Github. 
 
 Assuming you have Vagrant installed already with a VM that has Docker installed, follow these steps:
 
@@ -60,7 +70,7 @@ vagrant ssh
 ```
 Install Git to clone the Dockerfile, or alternatively just download the file using wget:
 ```
-wget https://raw.github.com/numenta/nupic/master/Dockerfile Dockerfile
+wget https://raw.github.com/numenta/nupic/master/docker/ubuntu/Dockerfile Dockerfile
 ```
 ```
 sudo docker build -t numenta/nupic .
