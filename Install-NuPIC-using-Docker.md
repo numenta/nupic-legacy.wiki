@@ -19,29 +19,29 @@ For the commands below, you will need to enter these through your SSH client.
 
 ## Pull the NuPIC Docker image
 ```
-sudo docker pull numenta/nupic
+sudo docker pull numenta/nupic-ubuntu
 ```
 ## Test it out
 Run the Python unit tests:
 
-    sudo docker run numenta/nupic /bin/bash -c "cd /usr/bin/nta/eng/;./bin/run_tests.sh"
+    sudo docker run numenta/nupic-ubuntu /usr/bin/nta/eng/bin/run_tests.py
 
 Run the C++ tests:
 ```
-sudo docker run numenta/nupic /bin/bash -c "/usr/bin/nta/eng/bin/htmtest"
-sudo docker run numenta/nupic /bin/bash -c "/usr/bin/nta/eng/bin/testeverything"
+sudo docker run numenta/nupic-ubuntu /usr/bin/nta/eng/bin/testpyhtm
+sudo docker run numenta/nupic-ubuntu /usr/bin/nta/eng/bin/testeverything
 ```
 
 Run the hotgym example:
 ```
-sudo docker run numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
+sudo docker run -i -t numenta/nupic-ubuntu /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
 ```
 ```
-sudo docker run numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+sudo docker run -i -t numenta/nupic-ubuntu /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
 ```
 To access the Docker container via shell:
 ```
-sudo docker run -i -t numenta/nupic /bin/bash
+sudo docker run -i -t numenta/nupic-ubuntu /bin/bash
 ```
 After running the command above, you will be inside the Docker container running `numenta/nupic`. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
 
@@ -71,16 +71,16 @@ Install Git to clone the Dockerfile, or alternatively just download the file usi
 wget https://raw.github.com/numenta/nupic/master/docker/ubuntu/Dockerfile Dockerfile
 ```
 ```
-sudo docker build -t numenta/nupic .
+sudo docker build -t numenta/nupic-ubuntu .
 ```
 Docker should build the image from the Dockerfile. Note: you may need to increase the RAM for your VM in order for this to work. You can interact with your image in this way:
 ```
-sudo docker run -i -t numenta/nupic /bin/bash
+sudo docker run -i -t numenta/nupic-ubuntu /bin/bash
 ```
 You will now be logged into the freshly built Docker image containing NuPIC and all of its dependencies. You will want to get up to speed on how to work with Docker, so be sure to read the documentation: http://docs.docker.io/en/latest/
 
 ## Update Your Docker Image
 If you want to update your image of NuPIC, you can rebuild it. Just keep in mind that Docker use cached layers when building a image, but when updating we want the NuPIC repository to be cloned again, so that we have the latest source. The solution is to use the `-no-cache` option when building:
 ```
-sudo docker build -no-cache -t numenta/nupic .
+sudo docker build -no-cache -t numenta/nupic-ubuntu .
 ```
