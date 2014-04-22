@@ -45,7 +45,7 @@ sudo docker run -i -t numenta/nupic-ubuntu /bin/bash
 ```
 After running the command above, you will be inside the Docker container running `numenta/nupic`. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
 
-The NuPIC Trusted Builds are continuously updated as NuPIC is updated, so it's likely that your running container is already up to date.  Should your running container fall behind, you can build NuPIC at any time following the usual build steps.  Because the NuPIC Dockerfile builds completely from source, all of the necessary build tools are available and environment variables are set.
+The [NuPIC Ubuntu Trusted Builds](https://index.docker.io/u/numenta/nupic-ubuntu/builds_history/14933/) are continuously updated as NuPIC is updated, so it's likely that your running container is already up to date.  Should your running container fall behind, you can build NuPIC at any time following the usual build steps.  Because the NuPIC Dockerfile builds completely from source, all of the necessary build tools are available and environment variables are set.
 
 ```
 cd $NUPIC
