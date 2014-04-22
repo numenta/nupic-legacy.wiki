@@ -4,8 +4,6 @@ Because Docker uses Linux containers, Docker will only run on Linux. However, ot
 
 Allan Costa, a member of the NuPIC community built a [Dockerfile](https://github.com/numenta/nupic/blob/master/docker/ubuntu/Dockerfile) which we are currently using. 
 
-We keep an image built from that Dockerfile in Docker index under the repository `numenta/nupic`. We try to keep that image updated, but it is not guaranteed to be so, as currently this process is manually done (we are aware of Docker trusted build feature, but it cannot handle git submodules yet). In this way, if you need an image with the latest updates, you can build one yourself following the instructions below.
-
 ## Install Docker
 
 #### Installing on Ubuntu (Precise 12.04 and Raring 13.04)
