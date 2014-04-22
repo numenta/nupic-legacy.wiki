@@ -104,7 +104,7 @@ The _inferenceArgs_ section for a MultiStep model includes the number of steps i
 
 The _iterationCount_ value gives the maximum number of _aggregated_ records to feed into the model. If your data file contains 1000 records spaced 15 minutes apart, and you've specified a 1 hour aggregation interval, then you have a max of 250 aggregated records available to feed into the model. Setting this value to -1 means to feed all available aggregated records. 
 
-Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. The three possible settings are "small", "medium", and "large". A "small" swarm runs very fast and is really just a smell test to make sure you don't have any syntax errors in your description or input data files. It evaluates only one possible model and only on the first 100 records of the dataset. For most cases, a "medium" swarm is the best choice. If you're willing to tradeoff extra swarming time for a possibly better model, you can set this to "large". 
+Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. The three possible settings are "small", "medium", and "large". A "small" swarm runs very fast and is really just a small test to make sure you don't have any syntax errors in your description or input data files. It evaluates only one possible model and only on the first 100 records of the dataset. For most cases, a "medium" swarm is the best choice. If you're willing to tradeoff extra swarming time for a possibly better model, you can set this to "large". 
 
 
 ### The Data File
@@ -163,7 +163,7 @@ You now need to edit the .json file to include the new field information as well
         "version": 1, 
         "streams": [
           {
-            "info": "hotGym.csv", 
+            "info": "small_test.csv", # CHANGED
             "source": "file://small_test.csv", # CHANGED
             "columns": [
               "*"
