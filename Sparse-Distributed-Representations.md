@@ -48,6 +48,14 @@ Comparing two representations is as simple as taking the intersection of the two
 
 SDRs are inherently fault-tolerant for the same reason that subsampling works.  The semantics are distributed across the bits so you can discard several active indices without a significant loss in representation.
 
+### Union
+
+You can check for existence of an SDR in a set by taking the union, or OR'ing the set of SDRs, and then simply checking for a new SDR if all ones match ones in the union SDR. It is very unlikely that you will have an SDR not in the original set that matches all bits.
+
+#### Temporal Transition
+
+A subtle property of SDR unions is that each constituent SDR will match the union SDR but also any transition SDR composed of some bits from the starting SDR and some from the ending SDR. This could be an important mechanism for temporal pooling, in which cells become active for a sequence of SDRs.
+
 ## Dense Representations
 
 Dense representations use a small number of bits and typically assign values to all, or most, of the combinations of 1's and 0's.  ASCII, for instance, encodes text characters in eight bits.  Each combination of the bits has a specific value assigned to it.
