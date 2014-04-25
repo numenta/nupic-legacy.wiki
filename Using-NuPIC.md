@@ -15,13 +15,17 @@
 
 **[Source Code & README](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/prediction/one_gym)**
 
+The "hot gym" sample application has been around for a long time, and was one of the first real-world applications of NuPIC that actually worked. The data used is real energy consumption data from a gym in Australia. It is aggregated hourly already, so the input CSV file simply contains a timestamp and float value for energy consumption during that hour.
+
+This tutorial shows how to take that data file, create a [swarm](https://github.com/numenta/nupic/wiki/Running-Swarms) to find the best NuPIC Model parameters, then use those Model parameters to create a NuPIC Model and feed the data into it, getting 1-step-ahead predictions for each row of data being fed into NuPIC. Essentially, this example shows how NuPIC can prediction the energy consumption of a building one hour into the future.
+
 ### [Predicting Sine Waves with NuPIC ](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
 [![Predicting Sine Waves with NuPIC ](http://img.youtube.com/vi/KuFfm3ncEwI/hqdefault.jpg)](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
-This is a good tutorial for complete NuPIC newbies. It walks through setting up sine wave input data from scratch, swarming over the data to generate the best model parameters, and running the resulting model through NuPIC. Continues to show how to programmatically swarm against data and create a model based on the swarm result.
-
 **[Source Code & README](https://github.com/rhyolight/nupic.examples/tree/master/sine-prediction)**
+
+This is a good tutorial for complete NuPIC newbies. It walks through setting up sine wave input data from scratch, swarming over the data to generate the best model parameters, and running the resulting model through NuPIC. Continues to show how to programmatically swarm against data and create a model based on the swarm result.
 
 ## Code Examples
 
