@@ -18,3 +18,10 @@ Supports `nupic.core` extraction plan [step 2](https://github.com/numenta/nupic/
 - Congrats Chetan
 - Chetan manages [fluent](https://github.com/chetan51/nupic.fluent) and [fluent server](https://github.com/chetan51/nupic.fluent.server)
 - Hello Utensil
+
+
+## Post Planning Notes
+
+- Suggested that as we work towards a V1.0 release, we tag a "pre-release" on both nupic.core and nupic with a wiki page that includes build instructions specifically for it. This would allow us to provide a stable build environment for newcomers as we continue to aggressively refactor our infrastructure.
+- Matt needs to send out an email about C++ testing frameworks do the discuss list, asking for people with C++ testing experience to help us choose a framework and implement proper testing that generates xUnit reports.
+- Matt needs to follow up with the naming conversations happening on the hackers list and ensure a vote is tallied on the nupic.core file name issue so PRs can be merged.
