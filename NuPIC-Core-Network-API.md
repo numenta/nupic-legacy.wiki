@@ -8,3 +8,5 @@
   </td>
 </tr>
 </table>
+
+[Here's a good place to start looking.](https://github.com/numenta/nupic.core/tree/master/src/main/engine)
