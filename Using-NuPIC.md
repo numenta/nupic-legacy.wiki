@@ -9,15 +9,15 @@
 
 ## Tutorials
 
+### [One Hot Gym Prediction Tutorial](http://www.youtube.com/watch?v=S-0thrzOHTc)
+
+[![One Hot Gym Prediction Tutorial](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](http://www.youtube.com/watch?v=S-0thrzOHTc)
+
 ### [Predicting Sine Waves with NuPIC ](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
 [![Predicting Sine Waves with NuPIC ](http://img.youtube.com/vi/KuFfm3ncEwI/hqdefault.jpg)](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
 This is a good tutorial for complete NuPIC newbies. It walks through setting up sine wave input data from scratch, swarming over the data to generate the best model parameters, and running the resulting model through NuPIC. Continues to show how to programmatically swarm against data and create a model based on the swarm result.
-
-### Hot Gym
-
-> [COMING](https://github.com/numenta/nupic/issues/548) [SOON](https://github.com/numenta/nupic/issues/643)
 
 ## Code Examples
 
