@@ -19,33 +19,33 @@ For the commands below, you will need to enter these through your SSH client.
 
 ## Pull the NuPIC Docker image
 ```
-sudo docker pull numenta/nupic-ubuntu
+sudo docker pull numenta/nupic
 ```
 ## Test it out
 Run the Python unit tests:
 
-    sudo docker run numenta/nupic-ubuntu /usr/bin/nta/eng/bin/run_tests.py
+    sudo docker run numenta/nupic /usr/bin/nta/eng/bin/run_tests.py
 
 Run the C++ tests:
 ```
-sudo docker run numenta/nupic-ubuntu /usr/bin/nta/eng/bin/testpyhtm
-sudo docker run numenta/nupic-ubuntu /usr/bin/nta/eng/bin/testeverything
+sudo docker run numenta/nupic /usr/bin/nta/eng/bin/testpyhtm
+sudo docker run numenta/nupic /usr/bin/nta/eng/bin/testeverything
 ```
 
 Run the hotgym example:
 ```
-sudo docker run -i -t numenta/nupic-ubuntu /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
+sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
 ```
 ```
-sudo docker run -i -t numenta/nupic-ubuntu /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
 ```
 To access the Docker container via shell:
 ```
-sudo docker run -i -t numenta/nupic-ubuntu /bin/bash
+sudo docker run -i -t numenta/nupic /bin/bash
 ```
 After running the command above, you will be inside the Docker container running `numenta/nupic`. You can navigate around, and edit the NuPIC code, which is located at `/usr/local/src/nupic`. To exit the Docker shell, type `exit`.
 
-The [NuPIC Ubuntu Trusted Builds](https://index.docker.io/u/numenta/nupic-ubuntu/builds_history/14933/) are continuously updated as NuPIC is updated, so it's likely that your running container is already up to date.  Should your running container fall behind, you can build NuPIC at any time following the usual build steps.  Because the NuPIC Dockerfile builds completely from source, all of the necessary build tools are available and environment variables are set.
+The [NuPIC Trusted Builds](https://index.docker.io/u/numenta/nupic/) are continuously updated as NuPIC is updated, so it's likely that your running container is already up to date.  Should your running container fall behind, you can build NuPIC at any time following the usual build steps.  Because the NuPIC Dockerfile builds completely from source, all of the necessary build tools are available and environment variables are set.
 
 ```
 cd $NUPIC
@@ -56,7 +56,7 @@ make -j3
 ```
 
 ## Build Your Own Docker Image
-If you would like to build your own Docker image, you can do that too. You will need to get the [Dockerfile](https://github.com/numenta/nupic/blob/master/docker/ubuntu/Dockerfile) from Github. 
+If you would like to build your own Docker image, you can do that too.
 
 Assuming you have Vagrant installed already with a VM that has Docker installed, follow these steps:
 
@@ -66,21 +66,20 @@ vagrant up
 ```
 vagrant ssh
 ```
-Install Git to clone the Dockerfile, or alternatively just download the file using wget:
+Install Git to clone the NuPIC repo containing the Dockerfile:
 ```
-wget https://raw.github.com/numenta/nupic/master/docker/ubuntu/Dockerfile Dockerfile
+git clone https://github.com/numenta/nupic.git
+cd nupic
 ```
+Build the image:
 ```
-sudo docker build -t numenta/nupic-ubuntu .
+sudo docker build -t numenta/nupic .
 ```
-Docker should build the image from the Dockerfile. Note: you may need to increase the RAM for your VM in order for this to work. You can interact with your image in this way:
+Docker should build the image from the Dockerfile at root. Note: you may need to increase the RAM for your VM in order for this to work. You can interact with your image in this way:
 ```
-sudo docker run -i -t numenta/nupic-ubuntu /bin/bash
+sudo docker run -i -t numenta/nupic /bin/bash
 ```
 You will now be logged into the freshly built Docker image containing NuPIC and all of its dependencies. You will want to get up to speed on how to work with Docker, so be sure to read the documentation: http://docs.docker.io/en/latest/
 
 ## Update Your Docker Image
-If you want to update your image of NuPIC, you can rebuild it. Just keep in mind that Docker use cached layers when building a image, but when updating we want the NuPIC repository to be cloned again, so that we have the latest source. The solution is to use the `-no-cache` option when building:
-```
-sudo docker build -no-cache -t numenta/nupic-ubuntu .
-```
+If you want to update your image, you can just rebuild it after pulling the latest NuPIC files. If you think it's worth the trouble, you can also update it from inside a container and then commit the changes to the image.
