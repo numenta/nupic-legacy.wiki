@@ -4,7 +4,7 @@ Supports `nupic.core` extraction plan [step 2](https://github.com/numenta/nupic/
 
 #### Tasks
 
-- [Define public Network API on wiki #82](https://github.com/numenta/nupic.core/issues/82)
+- [Define public Network API on wiki](https://github.com/numenta/nupic.core/issues/82)
 - [Improve `engine` API documentation](https://github.com/numenta/nupic.core/issues/80)
-- [C++ unit tests generate xUnit style reports #10](https://github.com/numenta/nupic.core/issues/10)
+- [C++ unit tests generate xUnit style reports](https://github.com/numenta/nupic.core/issues/10)
 
