@@ -35,6 +35,8 @@ Separate instructions are available for Running NuPIC on:
 
 ### Details About the [Configuration and Build System](Configuration-and-Build-System)
 
+For advanced build options, see [Development Tips](Development-Tips).
+
 ## Questions?
 
 First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
