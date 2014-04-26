@@ -46,6 +46,12 @@ If you have a change you want to make, a bug you'd like to fix, or a new feature
 
 Provide technical details about how code changes are vetted, tested, approved, and eventually integrated into the master branch of our repositories.
 
+#### Developer Resources
+- [Developer Tips](Developer-Tips)
+- [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
+- [Documenting Code](Documenting-NuPIC-with-Doxygen)
+- [External Libraries](External-Libraries)
+
 #### Coding Standards and Guides
 
 - [C Coding Guide](C-Coding-Guide)
@@ -55,9 +61,6 @@ Provide technical details about how code changes are vetted, tested, approved, a
 ### Other References
 - [Contributor Model](Contributor-Model)
 - [Agile Planning](Agile-Planning)
-- [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
-- [External Libraries](External-Libraries)
-- [Documenting Code](Documenting-NuPIC-with-Doxygen)
 - [How to update numenta.org](How-to-update-numenta.org)
 
 ### Resources
