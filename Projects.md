@@ -24,4 +24,4 @@ Find out more at <http://numenta.org/son>.
 
 ## Vision
 
-- [Object Recognition Using NuPIC](Vision:-Object-Recognition-Using-NuPIC)
+- [Object Recognition Using NuPIC](Vision%3A-Object-Recognition-Using-NuPIC)
