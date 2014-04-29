@@ -1,1 +1,1 @@
-Moved: nupic.core-Extraction-Plan
+[Moved](nupic.core-Extraction-Plan)
