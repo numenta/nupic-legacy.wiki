@@ -126,7 +126,7 @@ Do not leave trailing whitespace on non-blank lines.
 
 For loosely-binding arithmetic operators (+, -), use surrounding spaces.
 
-For tightly-binding ones (*, /, and **), you may elide the spaces.
+For tightly-binding ones (*, /, and **), you may omit the spaces.
 
 No:
 
@@ -291,7 +291,7 @@ Include the suffix ".py" on all Python modules.  Exception: ".pyw" for modules t
 
 Give functions, methods, and instance variables names in camelCase.
 
-For non-public attributes, add a leading underscore.  Whether just one ('_') or two ('__') is an interesting question.
+For non-public attributes, add a leading underscore.  Whether just one ('\_') or two ('__') is an interesting question.
 
 Using just one ('_') has two benefits:
 
