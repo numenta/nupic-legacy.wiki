@@ -17,5 +17,6 @@ Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general 
 <tr><td>Mihai Polceanu</td><td>Folk</td></tr>
 <tr><td>Fernando Martinez</td><td>FernandoM</td></tr>
 <tr><td>Michael Neale</td><td>michaelneale</td></tr>
+<tr><td>Sergey Alexashenko</td><td>salexashenko</td></tr>
 <!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
 </tbody></table>
