@@ -33,6 +33,7 @@ The neocortex generates most of our high level behavior and every region in the 
   - [Temporal Pooler](Temporal-Pooler)
   - [CLA Classifier](CLA-Classifier)
   - [CLA Quiz](CLA-Quiz)
+  - [TP Quiz](TP-Quiz)
 - [Sparse Distributed Representations](Sparse-Distributed-Representations)
 - [Hierarchical Temporal Memory](Hierarchical-Temporal-Memory)
 - [Jeff's New Ideas About Temporal Pooling](New-Ideas-About-Temporal-Pooling)
