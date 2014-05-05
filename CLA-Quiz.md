@@ -1,3 +1,5 @@
+You can see a video of some of these questions for our [Nov 12, 2013 Office Hour](https://www.youtube.com/watch?v=rSpYyUN4iP0).
+
 0. Is an untrained CLA spatial pooler just a “random hash” (random mapping from input to output vector)? Why or why not? What happens to the output of the spatial pooler if you randomly change one bit in the input.
 
 1. Can you do spatial pooling with small numbers? For example, is it reasonable to have an SP with 20 columns? If not, why are large numbers important in SDR's?
