@@ -223,7 +223,7 @@ Why the split between py and lang? The lang directory is for bindings that were 
 
 ## Naming conventions for C++ code
 
-C++ (.hpp and .cpp) and related SWIG (.i) file names should be **UpperCamelCase**. Initials and two-letter acronyms should be capitalised (eg **RegionIO.cpp**, **OSUnix.cpp**), longer acronyms treated as words (eg **FastClaClassifier.cpp**). A few non-code files (e.g. **README.md**, **cmake_install.cmake**) are uppercase or snake_case by standard convention.
+C/C++ (`.h`, `.c`, `.hpp` and `.cpp`) and related SWIG (`.i`) file names should be **UpperCamelCase**. Initials and two-letter acronyms should be capitalized (e.g. **RegionIO.cpp**, **OSUnix.cpp**), longer acronyms treated as words (e.g. **FastClaClassifier.cpp**). A few non-code files (e.g. **README.md**, **cmake_install.cmake**) are uppercase or snake_case by standard convention.
 
 A library corresponding to an application or a library is flat. All .cpp and .hpp files associated with that library or application (except for unit tests) are in the same directory. We don’t use subdirectories for further grouping except for directories in nta/python corresponding to Python modules.
 
