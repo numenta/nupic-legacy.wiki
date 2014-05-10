@@ -61,13 +61,9 @@ Filenames should not contain characters that could cause problems on different p
 
 C++ header files should have the suffix ".hpp". C header files should have the suffix ".h".
 
-~~Filenames should be all lower case. Multiple words should be separated by underscore, such as `common_defs.hpp` or `runtime_interfaces.h`.~~
+C/C++ (`.h`, `.c`, `.hpp` and `.cpp`) and related SWIG (`.i`) file names should be **UpperCamelCase**. Initials and two-letter acronyms should be capitalized (e.g. **RegionIO.cpp**, **OSUnix.cpp**), longer acronyms treated as words (e.g. **FastClaClassifier.cpp**). A few non-code files (e.g. **README.md**, **cmake_install.cmake**) are uppercase or snake_case by standard convention.
 
-File names should be in "UpperCamelCase", i.e. each word or abbreviation in the file names should begin with a capital letter, e.g. `Utils.hpp` and `Cell.hpp`.
-
-There's a discussion at ["Proposal to rename "nupic.core" source files to follow one convention"](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-April/000518.html) and [numenta/nupic.core#69](https://github.com/numenta/nupic.core/issues/69) and [the new vote](https://github.com/numenta/nupic/pull/871#issuecomment-42106270) about this lately. Everyone is welcome to join the discussion during the change.
-
-Please see also [Naming conventions for C++ code](https://github.com/numenta/nupic/wiki/Configuration-and-Build-System#naming-conventions-for-c-code) for the convention currently being partially practiced. 
+See also [Naming conventions for C++ code](https://github.com/numenta/nupic/wiki/Configuration-and-Build-System#naming-conventions-for-c-code) . 
 
 ## Naming Conventions
 
