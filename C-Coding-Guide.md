@@ -65,7 +65,9 @@ C++ header files should have the suffix ".hpp". C header files should have the s
 
 File names should be in "UpperCamelCase", i.e. each word or abbreviation in the file names should begin with a capital letter, e.g. `Utils.hpp` and `Cell.hpp`.
 
-There's a discussion at ["Proposal to rename "nupic.core" source files to follow one convention"](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-April/000518.html) and [numenta/nupic.core#69](https://github.com/numenta/nupic.core/issues/69) about this lately. Everyone is welcome to join the discussion during the change.
+There's a discussion at ["Proposal to rename "nupic.core" source files to follow one convention"](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-April/000518.html) and [numenta/nupic.core#69](https://github.com/numenta/nupic.core/issues/69) and [the new vote](https://github.com/numenta/nupic/pull/871#issuecomment-42106270) about this lately. Everyone is welcome to join the discussion during the change.
+
+Please see also [Naming conventions for C++ code](https://github.com/numenta/nupic/wiki/Configuration-and-Build-System#naming-conventions-for-c-code) for the convention currently being partially practiced. 
 
 ## Naming Conventions
 
