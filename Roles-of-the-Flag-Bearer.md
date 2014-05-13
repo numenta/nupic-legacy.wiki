@@ -1,5 +1,12 @@
 # Roles of the NuPIC Flag-Bearer
 
+* [Open Source Community Manager](#open-source-community-manager)
+* [Scrum Master](#scrum-master)
+* [NuPIC User](#nupic-user)
+* [NuPIC Trainer](#nupic-trainer)
+* [Engineer](#engineer)
+* [Event Planner](#event-planner)
+
 ## Open Source Community Manager
 
 The OS Community Manager (OSCM) deals directly with individual personalities of the community of contributors and users within the NuPIC mailing lists, IRC channel, and Github. Within this role, the OSCM resolves conflicts between the OS community and the Numenta team. As users interact with each other, the OSCM should encourage them to properly report bugs and feature requests following the proper processes defined in the NuPIC Wiki.
@@ -66,7 +73,7 @@ An important, yet overlooked, role of the Flag-Bearer is that of a NuPIC user. I
 
 One great way to do this is to create tutorials and screencasts.
 
-## NuPIC Teacher
+## NuPIC Trainer
 
 The Flag-Bearer should attempt to create quality tutorials, screencasts, and example codebases for NuPIC users. This involves becoming a [NuPIC User](#nupic-user) and illustrating how to solve a particular problem with NuPIC. The NuPIC community expects the person in the Flag-Bearer role to be an expert with NuPIC (even if they are not!), so self-education is an important aspect to this role. The best way to learn something is to try to teach it.
 
