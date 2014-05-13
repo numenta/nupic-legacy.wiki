@@ -23,7 +23,7 @@ As new users sign the contributor license to become NuPIC contributors, the OSCM
 1. Invite the new contributor to the [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list
 1. Add the contributor to the [Open Source Contributors](https://github.com/orgs/numenta/teams/open-source-contributors) Github Team
 
-### Read and Respond to Mailing Lists
+### Manage Mailing Lists
 
 It's important to read every message sent to each mailing list maintained by NuPIC:
 
@@ -34,6 +34,8 @@ It's important to read every message sent to each mailing list maintained by NuP
 Not all messages deserve a response, but open questions should be answered. Sometimes just directing someone else in the community to answer a question is sufficient. Some messages need to be turned into tickets, others should be directed to other mailing lists.
 
 This also includes recognizing when a [VOTE](Voting-Guidelines) needs to occur over a issues, monitoring votes carefully, and ruling over any contention involved in voting situations.
+
+Mailing list management responsibilities also include dealing with spam messages, helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
 
 ### Maintain Standard of Documentation
 
