@@ -49,7 +49,7 @@ The numenta.org website needs to be kept up-to-date with respect to events, curr
 
 The NuPIC Wiki is probably the most important source of information and documentation available to NuPIC users and contributors, so it really needs to be continuously reviewed and kept updated. It almost always has areas where content needs to be added, and constant organization is necessary to fight away the chaos of a community-generated documentation system. The OSCM is responsible for moderating and maintaining the entire wiki, especially the most visible pages ([Home](Home) and one-level-down pages).
 
-It is also the OSCM's responsibility to ensure the automated API docs for NuPIC and NuPIC.Core are rendered in HTML properly, visualling appealing, and hosted and linked properly on <http://numenta.org/docs>.
+It is also the OSCM's responsibility to ensure the automated API docs for NuPIC and NuPIC.Core are rendered in HTML properly, visually appealing, and hosted and linked properly on <http://numenta.org/docs>.
 
 ### Social Media Marketing
 
@@ -63,11 +63,11 @@ A Scrum Master (SM) arranges work for NuPIC developers based upon feedback from 
 
 As a part of this role, the SM also plans 2-week sprints of work for team members, prioritizing the most important tickets within the current or upcoming sprints. It also falls upon the SM to attempt to find contributors willing and capable of working on specific tasks, so a strong familiarity with the NuPIC community is necessary.
 
-Sprint Planning meetings are hosted by the Scrum Master remotely, ensuring that anyone currently contributing to NuPIC are able to participate in the planning meeting. Currently, this is done using Google Hangouts, and supplemented by chat over IRC. These planning meetings are archived on YouTube for future reference, and the SM is responsible for transcribing important information from the sprint planning meetings to the nupic-hackers mailing list to a broader audience if necessary.
+Sprint Planning meetings are hosted by the Scrum Master remotely, ensuring that anyone currently contributing to NuPIC are able to participate in the planning meeting. Currently, this is done using Google Hangouts, and supplemented by chat over IRC. These planning meetings are archived on YouTube for future reference, and the SM is responsible for transcribing important information from the sprint planning meetings to the [nupic-hackers mailing list](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) to a broader audience if necessary.
 
 As a part of general sprint maintenance, the SM must maintain the proper Milestones in Github to represent the current and upcoming sprints in all Github repositories maintained in support of NuPIC. The repositories required to be maintained by the SM are listed in the [NuPIC Repositories](NuPIC-Repositories) wiki page. These issue trackers associated with all these repositories need to be kept current when sprints change.
 
-Sprint planning requires that all current pull requests for all monitored repositories be reviewed at the end of each sprint. During the Sprint Planning Meeting, the SM reviews all outstanding issues from the current sprint and moves them either to the backlog (if they are considered unimportant or unnecessary for the upcoming sprint) or into the upcoming sprint so work can continue. Converstations about ambiguous or confusing issues come up in the Sprint Planning Meetings, which should be moderated and initiated by the SM. After the planning meeting is complete, the SM should hold a retrospective of the ending sprint to see if any processed need improvement.
+Sprint planning requires that all current pull requests for all monitored repositories be reviewed at the end of each sprint. During the Sprint Planning Meeting, the SM reviews all outstanding issues from the current sprint and moves them either to the backlog (if they are considered unimportant or unnecessary for the upcoming sprint) or into the upcoming sprint so work can continue. Conversations about ambiguous or confusing issues come up in the Sprint Planning Meetings, which should be moderated and initiated by the SM. After the planning meeting is complete, the SM should hold a retrospective of the ending sprint to see if any processed need improvement.
 
 ## NuPIC User
 
@@ -81,7 +81,7 @@ The Flag-Bearer should attempt to create quality tutorials, screencasts, and exa
 
 ## Engineer
 
-Ideally, the Flag-Bearer will also have the ability to work within the NuPIC codebase as well. There are things that come up when attempting to put together tutorials that need to be fixed or improved or fixed. This is a good opportunity for this person to educate themselves about how NuPIC works and what it takes to make chagnes to the codebase. Especially with regards to the [Scrum Master](#scrum-master) role, it's important to empathetic to the plight for other contributors working on NuPIC, and there is no better what than to develop it as well.
+Ideally, the Flag-Bearer will also have the ability to work within the NuPIC codebase as well. There are things that come up when attempting to put together tutorials that need to be fixed or improved. This is a good opportunity for this person to educate themselves about how NuPIC works and what it takes to make changes to the codebase. Especially with regards to the [Scrum Master](#scrum-master) role, it's important to empathetic to the plight for other contributors working on NuPIC, and there is no better what than to develop it as well.
 
 Additionally, it is the Flag-Bearer's responsibility to ensure the tooling exists for NuPIC projects to run continuous integration, that problems within those pipelines are reported properly, and that the status of all repositories, PRs, and supporting services are easily available to the NuPIC development and user communities. This puts a log of engineering responsibility on the FB to ensure tooling is up-to-date and functional.
 
