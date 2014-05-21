@@ -8,6 +8,8 @@ Please read the entire set of rules linked above.
 
 ### Prize Money Restriction
 
+From the [official Kaggle rules](https://www.kaggle.com/c/seizure-detection/rules):
+
 > OPEN-SOURCE CODE
 >
 > A Submission will be ineligible to win a prize if it was developed using code containing or depending on software licensed under an open source license:
