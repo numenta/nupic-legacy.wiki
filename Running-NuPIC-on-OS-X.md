@@ -40,6 +40,11 @@ If you do want to try with pre-Mavericks XCode, these links may help:
     * Compiler:
         * Apple changed core compiler features with OS X 10.9, so some compiler / make file modification are required for older versions.
 
+For working around the -mno-fused-madd error when using pip to install dependencies, prepending the following will downgrade the error to a warning:
+
+        ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future
+
+
 # XCode project support
 
 * There's an effort to enable building as an XCode project.
