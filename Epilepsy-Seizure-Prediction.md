@@ -13,10 +13,16 @@ This project is a joint endeavor of the NuPIC community and the [Epilepsy Seizur
 
 This means the prize money may not be available because of NuPIC's GPLv3 license. However, the commercial licensing option may be a viable loophole.
 
+## Requirements for Participation
+
+- Github account
+- Subscription to the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) mailing list (for project communication)
+- [Kaggle account](https://www.kaggle.com/account/register)
+
 # Sign Up Here
 
-Put your full name, Github username, and email address in this list if you are interested in participating in this contest.
+Put your full name, Github username, Kaggle account, and email address in this list if you are interested in participating in this contest.
 
-- Matthew Taylor | [@rhyolight](http://github.com/rhyolight) | <matt@numenta.org> (SoN Mentor)
-- Anubhav Chaturvedi | ? | <mailforanubhav@gmail.com> (SoN Team Lead)
+- Matthew Taylor | [@rhyolight](http://github.com/rhyolight) | [Kaggle](https://www.kaggle.com/users/199475/matthew-taylor) | <matt@numenta.org> (SoN Mentor)
+- Anubhav Chaturvedi | ? | ? | <mailforanubhav@gmail.com> (SoN Team Lead)
 - You?
