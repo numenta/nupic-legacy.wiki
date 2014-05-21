@@ -31,4 +31,5 @@ Put your full name, Github username, Kaggle account, and email address in this l
 
 - Matthew Taylor | [@rhyolight](http://github.com/rhyolight) | [Kaggle](https://www.kaggle.com/users/199475/matthew-taylor) | <matt@numenta.org> (SoN Mentor)
 - Anubhav Chaturvedi | ? | ? | <mailforanubhav@gmail.com> (SoN Team Lead)
+- Chetan Surpur | [@chetan51](http://github.com/chetan51) | [Kaggle](https://www.kaggle.com/users/54979/chetan-surpur) | <csurpur@numenta.org>
 - You?
