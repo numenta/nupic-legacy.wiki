@@ -2,7 +2,7 @@ This is the project page for the Kaggle [UPenn and Mayo Clinic's Seizure Detecti
 
 This project is a joint endeavor of the NuPIC community and the [Epilepsy Seizure Prediction Season of NuPIC Project](https://github.com/numenta/nupic/wiki/SoN-2014-Projects#epilepsy-seizure-prediction), submitted by Anubhav Chaturvedi. 
 
-## [Kaggle Rules](https://www.kaggle.com/c/seizure-detection/rules): 
+## [Kaggle Rules](https://www.kaggle.com/c/seizure-detection/rules)
 
 Please read the entire set of rules linked above.
 
