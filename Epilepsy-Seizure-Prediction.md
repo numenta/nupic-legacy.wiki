@@ -36,3 +36,7 @@ Put your full name, Github username, Kaggle account, and email address in this l
 - Jos Theelen | jta1954 | [Kaggle] (https://www.kaggle.com/users/142441/jos-theelen) | <jta@iae.nl>
 - Ross Story | [@Random-Word] (https://github.com/Random-Word) | [Kaggle] (http://www.kaggle.com/users/199360/random-word) | <ross.story@dal.ca>
 - You?
+
+## Kaggle Team
+
+<https://www.kaggle.com/t/95872/anubhav-chaturvedi>
