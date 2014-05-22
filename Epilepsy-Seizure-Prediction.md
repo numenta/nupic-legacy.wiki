@@ -30,7 +30,7 @@ This means the prize money may not be available because of NuPIC's GPLv3 license
 Put your full name, Github username, Kaggle account, and email address in this list if you are interested in participating in this contest.
 
 - Matthew Taylor | [@rhyolight](http://github.com/rhyolight) | [Kaggle](https://www.kaggle.com/users/199475/matthew-taylor) | <matt@numenta.org> (SoN Mentor)
-- Anubhav Chaturvedi | ? | ? | <mailforanubhav@gmail.com> (SoN Team Lead)
+- Anubhav Chaturvedi | [@anubhavchaturvedi](https://github.com/anubhavchaturvedi) | [Kaggle](https://www.kaggle.com/users/198062/anubhav-chaturvedi) | <mailforanubhav@gmail.com> (SoN Team Lead)
 - Chetan Surpur | [@chetan51](http://github.com/chetan51) | [Kaggle](https://www.kaggle.com/users/54979/chetan-surpur) | <csurpur@numenta.org>
 - Doug King | [@dwking2000] (http://github.com/dwking2000) | [Kaggle] (https://www.kaggle.com/users/135315/doug-king) | <dwking@gmail.com>
 - Jos Theelen | jta1954 | [Kaggle] (https://www.kaggle.com/users/142441/jos-theelen) | <jta@iae.nl>
