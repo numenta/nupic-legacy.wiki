@@ -1,4 +1,5 @@
 ### Table of Contents
+- [Guides](#guides)
 - [Tutorials](#tutorials)
 - [Code Examples](#code-examples)
 - [Preparing Data](#preparing-data)
@@ -6,6 +7,18 @@
 - [Creating Models](#creating-models)
 - [Streaming Data](#streaming-data)
 - [Analyzing Results](#analyzing-results)
+
+## Guides
+
+### [Beginner's Guide to NuPIC](http://www.youtube.com/watch?v=BCwOgbSSDM4)
+
+[![Beginner's Guide to NuPIC](http://img.youtube.com/vi/BCwOgbSSDM4/hqdefault.jpg)](https://www.youtube.com/watch?v=BCwOgbSSDM4)
+
+A detailed introduction to the components of NuPIC. Includes encoders, the spatial pooler, and swarming. Contains live code running in an iPython Notebook, which is included as a reference.
+
+- [Slides](http://www.slideshare.net/numenta/beginners-guide-to-nupic)
+- [iPython Notebook Static](http://nbviewer.ipython.org/url/fer.io/~scott/nupic_overview.ipynb)
+- [iPython Notebook](http://fer.io/~scott/nupic_overview.ipynb)
 
 ## Tutorials
 
