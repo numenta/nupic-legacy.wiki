@@ -82,6 +82,8 @@ There are a myriad of free online [data sets](Data-Sets-for-NUPIC) that could be
 
 ## Swarming
 
+[![Swarming in NuPIC](http://img.youtube.com/vi/xYPKjKQ4YZ0/hqdefault.jpg)](http://www.youtube.com/watch?v=xYPKjKQ4YZ0)
+
 - [Running Swarms](Running-Swarms)
 - [Swarming Algorithm](Swarming-Algorithm)
 
