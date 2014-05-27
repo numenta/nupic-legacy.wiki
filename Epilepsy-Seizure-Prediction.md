@@ -6,19 +6,6 @@ This project is a joint endeavor of the NuPIC community and the [Epilepsy Seizur
 
 Please read the entire set of rules linked above.
 
-### Prize Money Restriction
-
-From the [official Kaggle rules](https://www.kaggle.com/c/seizure-detection/rules):
-
-> OPEN-SOURCE CODE
->
-> A Submission will be ineligible to win a prize if it was developed using code containing or depending on software licensed under an open source license:
-> 
-> * other than an Open Source Initiative-approved license (see <http://opensource.org/>); or
-> * an open source license that prohibits commercial use.
-
-This means the prize money may not be available because of NuPIC's GPLv3 license. However, the commercial licensing option may be a viable loophole.
-
 ## Requirements for Participation
 
 - Github account
