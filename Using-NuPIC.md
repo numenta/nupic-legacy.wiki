@@ -93,6 +93,18 @@ There are a myriad of free online [data sets](Data-Sets-for-NUPIC) that could be
 
 > TODO: Explain how to set up temporal data using the proper flags.
 
+### Tips and Tricks
+
+- Put dates in increasing order - typically time should always be increasing for NuPIC. 
+
+- Format dates correctly - YYYY-MM-DD HH:MM:SS
+
+- Specify date in the included fields attribute of the model parameters
+
+- Specify min/max values for numerical data fields. Performance is usually a bit better with the min/max specified.
+
+- For best accuracy, it is usually best to swarm for each prediction step individually as we have found that the parameters are slightly different for different prediction windows.  If you specify both 1 and 10, I believe the swarm will optimize for 1. In my experiments I did separate swarms for 1 step and 10 step prediction.  
+
 ## Swarming
 
 [![Swarming in NuPIC](http://img.youtube.com/vi/xYPKjKQ4YZ0/hqdefault.jpg)](http://www.youtube.com/watch?v=xYPKjKQ4YZ0)
