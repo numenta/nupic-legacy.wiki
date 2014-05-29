@@ -24,6 +24,7 @@ Put your full name, Github username, Kaggle account, and email address in this l
 - Ross Story | [@Random-Word] (https://github.com/Random-Word) | [Kaggle] (http://www.kaggle.com/users/199360/random-word) | <ross.story@dal.ca>
 - James Moore | @moorejpdx | [Kaggle] (https://www.kaggle.com/users/200277/james-moore) | james.moore.pdx@gmail.com
 - Jeff Fohl | @jefffohl | [Kaggle] (https://www.kaggle.com/users/200537/jeff-fohl) | jeff@fohl.com
+- Fergal Byrne | @fergalbyrne | [Kaggle](https://www.kaggle.com/users/144336/fergal-byrne) | fergalbyrnedublin@gmail.com
 - You?
 
 ## Kaggle Team
