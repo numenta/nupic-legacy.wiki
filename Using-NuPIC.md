@@ -1,5 +1,5 @@
 ### Table of Contents
-- [API Documentation](#api_documentation)
+- [API Documentation](#api-documentation)
 - [Guides](#guides)
 - [Tutorials](#tutorials)
 - [Code Examples](#code-examples)
