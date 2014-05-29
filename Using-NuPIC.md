@@ -1,5 +1,5 @@
 ### Table of Contents
-- [API](#api)
+- [API Documentation](#api_documentation)
 - [Guides](#guides)
 - [Tutorials](#tutorials)
 - [Code Examples](#code-examples)
@@ -9,7 +9,7 @@
 - [Streaming Data](#streaming-data)
 - [Analyzing Results](#analyzing-results)
 
-## API
+## API Documentation
 
 - [nupic](http://numenta.org/docs/nupic/)
 - [nupic.core](http://numenta.org/docs/nupic.core/)
