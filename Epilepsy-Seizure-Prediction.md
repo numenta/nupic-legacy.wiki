@@ -28,7 +28,7 @@ Please read the entire set of rules linked above.
 
 # Planning Meeting: May 30
 
-[Video here.](https://www.youtube.com/watch?v=Bc0RJ-Vs3e4)
+[Video here](https://www.youtube.com/watch?v=Bc0RJ-Vs3e4) (unlisted).
 
 ## Meeting Notes (taken by Matt)
 
