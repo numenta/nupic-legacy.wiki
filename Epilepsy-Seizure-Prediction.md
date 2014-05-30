@@ -46,7 +46,7 @@ Please read the entire set of rules linked above.
 - test data sent to both
 - generate classification based upon anomaly scores
 
-Spitting up the data
+#### Spitting up the data
 - training
 - cross-validation
 - test
