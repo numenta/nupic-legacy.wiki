@@ -2,6 +2,9 @@
 - [API Documentation](#api-documentation)
 - [Guides](#guides)
 - [Tutorials](#tutorials)
+  - [One Hot Gym Prediction Tutorial](#one-hot-gym-prediction-tutorial)
+  - [One Hot Gym Anomaly Tutorial](#one-hot-gym-anomaly-tutorial)
+  - [Predicting Sine Waves with NuPIC](#predicting-sine-waves-with-nupic)
 - [Code Examples](#code-examples)
 - [Preparing Data](#preparing-data)
 - [Swarming](#swarming)
@@ -46,7 +49,7 @@ This tutorial shows how to take that data file, create a [swarm](https://github.
 
 Following where the One Hot Gym Prediction Tutorial leaves off, this screencast and example app shows you how to convert to an anomaly detection model using the same data set.
 
-### [Predicting Sine Waves with NuPIC ](http://www.youtube.com/watch?v=KuFfm3ncEwI)
+### [Predicting Sine Waves with NuPIC](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
 [![Predicting Sine Waves with NuPIC ](http://img.youtube.com/vi/KuFfm3ncEwI/hqdefault.jpg)](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
