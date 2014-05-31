@@ -39,6 +39,32 @@ C++ should be documented inside a Javadoc-style multiline comment:
      * ... text ...
      */
 
+## Documenting conventions
+
+### Basics
+
+* `JAVADOC_AUTOBRIEF` option is enabled, so the first line of each documented comment becomes the brief introduction of method being documented
+* use `@` to prefix [Doxygen commands](http://www.stack.nl/~dimitri/doxygen/manual/commands.html), not `\`
+* documenting comment should be wrapped around column 80
+* brief doc(i.e. the first line of the doc of each entity) should be ended with a period and separated from the rest with an empty line
+* docs for `@param` and `@returns` may not end with periods
+* docs for `@param` and `@returns` should start at another line, precedent by spaces, to prettify the comment
+* docs for `@params` and `@returns` should be separated by an empty line
+* for `bool` methods that are too simple, may not provide a redundant brief doc, only document the `@returns`
+
+### Useful advanced special commands
+
+* may grouped methods using the [Member Groups](http://www.stack.nl/~dimitri/doxygen/manual/grouping.html#memgroup) feature provided by Doxygen
+* may use these neat Doxygen commands:
+  - `@name`, `@{` and `@}` for grouping
+  - `@a` for referencing arguments
+  - `@c` for referencing types
+  - `@param[out]` for output parameter
+  - `@code{.cpp}` for showing example code snippets in doc
+  - `@note` for noting
+  - `@todo` for marking todos and generate todo list
+  - `@internal` for preventing some outdated comment to show at the doc
+
 ## Example
 
 Here is an example of the docstring within the python code for the `Segment` class in [TP.py](https://github.com/numenta/nupic/blob/master/py/nupic/research/TP.py):
