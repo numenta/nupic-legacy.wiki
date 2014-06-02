@@ -6,11 +6,9 @@ This project is a joint endeavor of the NuPIC community and the [Epilepsy Seizur
 
 Please read the entire set of rules linked above.
 
-## Requirements for Participation
+# Repo
 
-- Github account
-- Subscription to the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) mailing list (for project communication)
-- [Kaggle account](https://www.kaggle.com/account/register)
+<https://github.com/fergalbyrne/nupic.kaggle-eeg>
 
 # Team Members
 
