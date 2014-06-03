@@ -1,6 +1,13 @@
-This tutorial explains Numenta's developer workflow for making and submitting contributions to the project. It is assumed you already have Git installed and working. You must [sign our Contributor License](http://numenta.org/licenses/cl/) before you contribute.
+This tutorial explains Numenta's developer workflow for making and submitting contributions to the project. It is assumed you already have Git installed and working. You must [sign our Contributor License](http://numenta.org/licenses/cl/) before you contribute. See our [video tutorial](https://www.youtube.com/watch?v=Yc3PKaT1knU) on contributing to NuPIC with git and Github.
+
+## Table of Contents
+- [Branch Information](#branch-information)
+- [GitHub Pull Request Model](#github-pull-request-model)
+- [Important Tips](#important-tips)
 
 ## Branch Information
+
+> NuPIC consists of two major repositories: [`nupic`](https://github.com/numenta/nupic) and [`nupic.core`](https://github.com/numenta/nupic.core). All the information below applies to development on both repos. 
 
 We have only one branch: `master`. Development occurs on developer branches. If you are contributing to the project, you should fork the repository and create a "feature branch" for your work. Once you have it complete, create a pull request against the `master` branch.
 
@@ -14,12 +21,12 @@ All other branches are considered simply feature branches, which exist within fo
 
 Our model involves feature branches and pull requests. Once a pull request has been created against the `master` branch of NuPIC, the PR is validated by our [tools server](http://github.com/numenta/nupic.tools) to confirm that it meets submission requirements. A Reviewer must confirm that PR is approved by the validation process before merging into master. Validation indications are clearly posted on the PR.
 
-## Initial Setup
+### Initial Setup
 
    1. Fork the project on GitHub (http://www.github.com/numenta/nupic).
    1. Clone the fork to your local environment for development.
 
-## Do Good Stuff
+### Do Good Stuff
 
 ![Our developer workflow branching strategy](images/workflow1.jpg)
 
