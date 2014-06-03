@@ -72,6 +72,8 @@ Sometimes things don't go well! Failure is always a possibility. We want to keep
 
 NuPIC is dependent on NuPIC Core. If you make changes to NuPIC Core, those changes are not immediately available to NuPIC. However, if your changes on NuPIC Core get merged into the `master` branch of [nupic.core](https://github.com/numenta/nupic.core) as the process above describes, a pull request on NuPIC will automatically be created for you in NuPIC that updates the NuPIC Core SHA that NuPIC uses when building.
 
+![Automatic NuPIC PR creation for NuPIC Core changes](images/auto-core-pr.png)
+
 ## Important Tips
 
   * Always work from a feature branch. Since all code submissions will be through a Pull Request, feature branches isolate changes from one submission to another.
