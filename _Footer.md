@@ -1,0 +1,1 @@
+Maintained by the [NuPIC Community](http://numenta.org/community.html).
