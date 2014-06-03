@@ -74,6 +74,8 @@ NuPIC is dependent on NuPIC Core. If you make changes to NuPIC Core, those chang
 
 ![Automatic NuPIC PR creation for NuPIC Core changes](images/auto-core-pr.png)
 
+Once this PR passes the Travis-CI build, the rest of the team should be confident that your changes to `nupic.core` won't have any unfortunate consequences to the NuPIC project. These PRs should be merged quickly once they are green.
+
 ## Important Tips
 
   * Always work from a feature branch. Since all code submissions will be through a Pull Request, feature branches isolate changes from one submission to another.
