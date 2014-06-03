@@ -23,7 +23,7 @@ As Contributors gain experience and familiarity with the project, their profile 
 
 <a id="committer"></a>
 ### 2.3. Committers
-Committers are community members who have shown that they are committed to the continued development of the project through ongoing engagement with the community. Committers are given push access to the project's GitHub repo and must abide by the project's [Contribution Standards](Contribution-Standards), including milestones such as feature complete and code freeze.
+Committers are community members who have shown that they are committed to the continued development of the project through ongoing engagement with the community. Committers must abide by the project's [Contribution Standards](Contribution-Standards), including milestones such as feature complete and code freeze.
 
 While committership indicates a valued member of the community who has demonstrated a healthy respect for the project's aims and objectives, their work continues to be reviewed by Reviewers (see below) before acceptance in an official release.
 
