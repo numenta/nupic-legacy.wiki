@@ -3,6 +3,7 @@ This tutorial explains Numenta's developer workflow for making and submitting co
 ## Table of Contents
 - [Branch Information](#branch-information)
 - [GitHub Pull Request Model](#github-pull-request-model)
+- [NuPIC vs. NuPIC Core](#nupic-vs-nupic-core)
 - [Important Tips](#important-tips)
 
 ## Branch Information
@@ -66,6 +67,10 @@ Below is a detailed view of all the steps happening behind the scenes for a pull
 ![A pull request after failed validation](images/prstatus-failed.png)
 
 Sometimes things don't go well! Failure is always a possibility. We want to keep the master branch green at all times, so if any of portions of the validation process described above fails, we can't merge. If the Travis-CI build fails notifications are sent to all participants of the pull request. If any other validation steps fail, an indication of the failure is affixed to the PR in github. The Pull Request should never be approved unless the entire validation passes. Sometimes (like in the example above), the solution is simply to ensure the PR branch has merged `master` into itself. If any PRs are approved and merged into `master` while the current PR is under review, the validation process will mark the PR as failed until it has been fast-forwarded.
+
+## NuPIC vs. NuPIC Core
+
+NuPIC is dependent on NuPIC Core. If you make changes to NuPIC Core, those changes are not immediately available to NuPIC. However, if your changes on NuPIC Core get merged into the `master` branch of [nupic.core](https://github.com/numenta/nupic.core) as the process above describes, a pull request on NuPIC will automatically be created for you in NuPIC that updates the NuPIC Core SHA that NuPIC uses when building.
 
 ## Important Tips
 
