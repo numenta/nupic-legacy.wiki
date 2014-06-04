@@ -23,6 +23,7 @@ Please read the entire set of rules linked above.
 - James Moore | @moorejpdx | [Kaggle] (https://www.kaggle.com/users/200277/james-moore) | james.moore.pdx@gmail.com
 - Jeff Fohl | @jefffohl | [Kaggle] (https://www.kaggle.com/users/200537/jeff-fohl) | jeff@fohl.com
 - Fergal Byrne | @fergalbyrne | [Kaggle](https://www.kaggle.com/users/144336/fergal-byrne) | fergalbyrnedublin@gmail.com
+- Sergey Bryukov | @surge- | [Kaggle](https://www.kaggle.com/users/203624/surge) | sbryukov@gmail.com
 
 # Planning Meeting: May 30
 
