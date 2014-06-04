@@ -37,7 +37,7 @@ Run the hotgym example:
 sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
 ```
 ```
-sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/bin/OpfRunExperiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/scripts/run_opf_experiments.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
 ```
 To access the Docker container via shell:
 ```
