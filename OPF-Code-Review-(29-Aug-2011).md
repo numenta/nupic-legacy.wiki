@@ -2,7 +2,7 @@ This page provides some guidance to code reviewers of the initial OPF implementa
  
 ## Changes from the Initial Draft of the OPF Architecture Overview Document
  
-The primary change from the [OPF Architecture overview document](Online-Prediction-Framework) is that OPF Controller's responsibilities were moved to the "Worker Shell" (e.g., OpfRunExperiment, Grok Hypersearch/Production worker).  In particular, this concerns ownership of the main control loop: the Worker Shell will now read input records (when and from wherever it deems appropriate) and simply push one record at-a-time into the model via OpfExperiment class instead of having OPF pull the records via its own loop.  This change provides more flexibility to the Worker Shell (in terms of how it manages its input/output data streams) and simplifies OPF.
+The primary change from the [OPF Architecture overview document](Online-Prediction-Framework) is that OPF Controller's responsibilities were moved to the "Worker Shell" (e.g., run_opf_experiment, Grok Hypersearch/Production worker).  In particular, this concerns ownership of the main control loop: the Worker Shell will now read input records (when and from wherever it deems appropriate) and simply push one record at-a-time into the model via OpfExperiment class instead of having OPF pull the records via its own loop.  This change provides more flexibility to the Worker Shell (in terms of how it manages its input/output data streams) and simplifies OPF.
  
  
 ## OPF Directories and Modules
@@ -15,7 +15,7 @@ Contains description.py files that describe OPF-based experiments.  NOTE that th
  
 trunk/examples/opf/bin
  
-`OpfRunExperiment.py`: top-level script for running a single experiment and model checkpointing support.  Replaces LPF's RunExperiment.py.
+`run_opf_experiment.py`: top-level script for running a single experiment and model checkpointing support.  Replaces LPF's RunExperiment.py.
  
  
 ### trunk/py/regions
@@ -38,7 +38,7 @@ source file | description
 `opfhelpers.py` | Helper classes for using the `OPFExperiment` class
 `opfutils.py` | Misc. shared data structures and utility classes/functions. 
 `opfenvironment.py` | A collection of interfaces (abstract base classes) that define OPF's interface to the external environment (prediction logging, metrics logging,  python logging initialization, etc.).  **NOTE**: `EnvironmentAdapterIface` class will be going away after python logging initialization support is extracted from it.  **NOTE**: `DatasetReaderIface` will also go away, since the Worker Shell is now responsible for reading records directly, obviating the need for this interface.
-`opfbasicenvironment.py` | File-based implementation of interfaces that are defined in `opfenvironment.py`.  These are used by `OpfRunExperiment.py `
+`opfbasicenvironment.py` | File-based implementation of interfaces that are defined in `opfenvironment.py`.  These are used by `run_opf_experiment.py `
 `opfexperimentcommands.py` | Defines commands supported by `OPFExperiment` class.  NOTE: This module will go away shortly, once commands are replaced by `OPFExperiment` methods --  this upcoming change corresponds to the decision of moving the control loop from `OPFExperiment` out to the worker "shell" (worker's top-level logic).
 `metrics.py` | Defines OPF's prediction metrics interface and implements several prediction metrics algorithms. 
 `predictionmetricsmanager.py` | Manages a collection of temporal and non-temporal metrics collectors. 
