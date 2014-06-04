@@ -33,7 +33,7 @@ The 'classifierOnly' flag on the predicted field's encoder tells the OPF to not 
 To run the 'category_1' example in the OPF, execute the following commands:
 
      cd examples/opf/experiments/spatial_classification  
-     python $NTA/share/opf/bin/OpfRunExperiment.py category_1  
+     python $NTA/scripts/run_opf_experiment.py category_1  
 
 This will produce an output .csv file in category_1/inference that contains the input and output of the model at each time step. This particular experiment gets its input from the datasets/category_1.csv file. 
 
