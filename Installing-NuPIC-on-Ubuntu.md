@@ -9,7 +9,7 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server
 
 - `git`: for cloning the NuPIC repository
 - `python-dev`: to get Python headers for compiling C++ with SWIG
