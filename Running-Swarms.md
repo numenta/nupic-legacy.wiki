@@ -53,7 +53,7 @@ Once it completes (for this particular example, it takes about 30 seconds on a h
 In addition to the information printed to stdout, run_swarm also generates the following files in examples/swarm/simple:
 * **description.py**: This is an OPF description file with default model parameters for the type of model you are creating. 
 * **permutations.py**: This is a swarming permutations file that defines the extent of the search space used during the swarm. For example, it includes the min and max allowed value for each parameter. Unless you want to perform a more advanced swarm (see below), you can ignore this file. 
-* **model_0/description.py**: This is an OPF description file which overrides specific parameters from the above description.py with the best values found during the swarming process. This description file can be run using OpfRunExperiment.py. 
+* **model_0/description.py**: This is an OPF description file which overrides specific parameters from the above description.py with the best values found during the swarming process. This description file can be run using run_opf_experiment.py. 
 * **model_0/params.csv**: A csv file containing the parameter values chosen for this best model. This is for reference only. 
 * **model_0/model_params.py**: The model parameters, which can be used for creating models manually through the [`ModelFactory`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/modelfactory.py#L33).
 * **search_def_Report.csv**: This is a spreadsheet that lists information on each of the models that were evaluated as part of the swarm. For each model, it has the parameters that were used and the results that that model generated on each of the error metrics that were evaluated.  
@@ -64,12 +64,12 @@ In addition to the information printed to stdout, run_swarm also generates the f
 
 The result of the swarm is a model with the best discovered parameters. The directory ```model_0``` contains the full details. If you now want to run that best model by itself on additional data, issue the following command:
 
-    python $NTA/share/opf/bin/OpfRunExperiment.py examples/swarm/simple/model_0/
+    python $NTA/scripts/run_opf_experiment.py examples/swarm/simple/model_0/
 
 
 ## Running a Swarm Programmatically
 
-You don't have to use the `OpfRunExperiment.py` command line script to run models after a swarm. It can also be done programmatically. Running the swarm can be accomplished by importing the `permutations_runner` as shown below:
+You don't have to use the `run_opf_experiment.py` command line script to run models after a swarm. It can also be done programmatically. Running the swarm can be accomplished by importing the `permutations_runner` as shown below:
 
 ```
 import nupic.swarming.permutations_runner
