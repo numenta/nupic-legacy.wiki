@@ -23,6 +23,14 @@ As new users sign the contributor license to become NuPIC contributors, the OSCM
 1. Invite the new contributor to the [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list
 1. Add the contributor to the [Open Source Contributors](https://github.com/orgs/numenta/teams/open-source-contributors) Github Team
 
+### Handle Committer Promotions
+
+1. Hold or moderate votes on [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org).
+1. Update committer status on the [contributor list](https://github.com/numenta/numenta.org/blob/gh-pages/resources/contributors.csv).
+1. Send email announcement to [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org).
+1. Update [Github Teams](https://github.com/orgs/numenta/teams) to reflect change.
+1. Send a care package to new committer with signed copy of On Intelligence.
+
 ### Manage Mailing Lists
 
 It's important to read every message sent to each mailing list maintained by NuPIC:
