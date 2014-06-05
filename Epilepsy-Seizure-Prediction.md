@@ -24,6 +24,7 @@ Please read the entire set of rules linked above.
 - Jeff Fohl | @jefffohl | [Kaggle] (https://www.kaggle.com/users/200537/jeff-fohl) | jeff@fohl.com
 - Fergal Byrne | @fergalbyrne | [Kaggle](https://www.kaggle.com/users/144336/fergal-byrne) | fergalbyrnedublin@gmail.com
 - Sergey Bryukov | [@surge-](https://github.com/surge-) | [Kaggle](https://www.kaggle.com/users/203624/surge) | sbryukov@gmail.com
+- Yifu Huang | [@yhuang](https://github.com/yhuang) | [Kaggle](https://www.kaggle.com/users/204693/yhuang) | yhuang22@gmail.com
 
 # Planning Meeting: May 30
 
