@@ -30,6 +30,9 @@ _Notes: These papers by Thomson are dense but contain a lot of detailed informat
 
 _Note from Jeff: this is the best review article I know about mini-columns. Start here._
 
+* Raizada, R D., Grossberg S. Towards a Theory of the Laminar Architecture of Cerebral Cortex: Computational Clues from the Visual System (2003).
+
+_Note: This paper reviews a laminar theory of visual cortex. It proposes a computational model for the visual system based on a lot of experimental details of laminar circuitry.
 
 #### Sparse Coding
 
@@ -38,7 +41,18 @@ _Note from Jeff: this is the best review article I know about mini-columns. Star
 
 _Notes: The 1997 paper is one of the first papers on sparse representations in the cortex. Their work has been very influential in the machine learning and neuroscience. The 2004 paper is shorter and easier to read, more of a review._
 
+#### Sensorimotor Inference
+
+* Sommer, Marc A., and Wurtz, Robert H. Brain Circuits for the Internal Monitoring of Movements Annu Rev Neurosci (2008) 31:317–38
+
+_Notes: This review paper summarizes a series of studies that established a pathway for corollary discharge signal (the motor command copy to sensory cortex), explains how predictive shifting of receptive field is constructed with CD signal, and how visual stability is achieved despite eye-movements.
+
+* Miall RC and Wolpert DM Forward models for physiological motor control. Neural Networks (1996) 9:8,1265-1279
+
+_Notes: This paper discussed sensorimotor integration from a computational perspective. The forward model concept in this paper is widely used in motor control and sensorimotor inference.
+
 #### Referenced in On Intelligence
+
 
 * Mountcastle, Vernon B. _An Organizing Principle for Cerebral Function: The Unit Model and the Distributed System,_ in Gerald M. Edelman and Vernon B. Mountcastle, eds., The Mindful Brain (Cambridge, Mass.: MIT Press, 1978).
 * Creutzfeldt, Otto D. _Generality of the Functional Structure of the Neocortex,_ Naturwissenschaften, vol. 64 (1977): pp. 507-517.
