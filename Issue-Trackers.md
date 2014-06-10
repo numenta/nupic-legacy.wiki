@@ -1,7 +1,8 @@
-Each repository has its own issue tracker in Github. We'd like to provide a consolidated view, but that has not been accomplished yet. In the meantime, here is the list:
+Each repository has its own issue tracker in Github. A [consolidated issue view across projects is here](http://status.numenta.org/issues.html).
 
 - [`nupic.core`](https://github.com/numenta/nupic.core/issues)
 - [`nupic`](https://github.com/numenta/nupic/issues)
+- [`nupic.regression`](https://github.com/numenta/nupic.regression/issues)
 - [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64/issues)
 - [`nupic-linux64`](https://github.com/numenta/nupic-linux64/issues)
 - [`numenta.org`](https://github.com/numenta/numenta.org/issues)
