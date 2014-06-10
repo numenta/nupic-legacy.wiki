@@ -59,6 +59,13 @@ The NuPIC Wiki is probably the most important source of information and document
 
 It is also the OSCM's responsibility to ensure the automated API docs for NuPIC and NuPIC.Core are rendered in HTML properly, visually appealing, and hosted and linked properly on <http://numenta.org/docs>.
 
+### Publish As Much as Possible
+
+This includes:
+- [NuPIC Sprint Planning Meetings](https://www.youtube.com/playlist?list=PL3yXMgtrZmDrtAuw9jJCNbaJmW3nSD3hC)
+- [Hackathon Videos](https://www.youtube.com/playlist?list=PL3yXMgtrZmDoHTTIqUYHT3pTrw0dbb1FQ)
+- [NuPIC Open Office Hours](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqsqo6hytKjhrkfFNEYDqfn)
+
 ### Social Media Marketing
 
 The OSCM is responsible for the public interactions on multiple social media networks like [Twitter](http://twitter.com/numenta), [Facebook](https://www.facebook.com/pages/Numenta/321559142118), [Google+](http://plus.google.com/+NumentaOrg), [Flickr](https://www.flickr.com/photos/nupic/), [YouTube](http://www.youtube.com/channel/UC8-ttzWLgXZOGuhUyrPlUuA), [Meetup](http://www.meetup.com/Numenta-Platform-for-Intelligent-Computing-Events/), etc.
