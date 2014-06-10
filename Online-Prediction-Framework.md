@@ -1,6 +1,17 @@
 Online Prediction Framework (OPF) is a framework for working with and deriving predictions from online learning algorithms, including Numenta’s Cortical Learning Algorithm (CLA). OPF is designed to work in conjunction with a larger architecture, as well as in a standalone mode (i.e. directly from the command line). It is also designed such that new model algorithms and functionalities can be added with minimal code changes.
 
+## OPF in a nutshell 
+
+__Encoders__ turn raw values into sparse distributed representations (SDRs).  A good encoder will capture the semantics of the data type in the SDR using overlapping bits for semantically similar values.
+
+__Models__ take sequences of SDRs and make predictions.  The CLA is implemented as an OPF model.
+
+__Metrics__ take input values and predictions and output scalar representations of the quality of the predictions.  Different metrics are suitable for different problems.
+
+__Clients__ take input data and feed it through encoders, models, and metrics and store or report the resulting predictions or metric results.
+
 ## What does the OPF do?
+
 The OPF has three main responsibilities:
 
 1. Provide an interface/implementations for models
