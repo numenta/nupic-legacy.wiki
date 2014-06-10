@@ -10,6 +10,9 @@ Python language bindings and client. Currently contains some CLA algorithms. See
 
 ### Supporting Codebases
 
+#### [`nupic.regression`](https://github.com/numenta/nupic.regression)
+Regression test suite for NuPIC
+
 #### [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64)
 Python distribution for NuPIC on OS X.
 
