@@ -32,7 +32,7 @@ _Note from Jeff: this is the best review article I know about mini-columns. Star
 
 * Raizada, R D., Grossberg S. Towards a Theory of the Laminar Architecture of Cerebral Cortex: Computational Clues from the Visual System (2003).
 
-_Note: This paper reviews a laminar theory of visual cortex. It proposes a computational model for the visual system based on a lot of experimental details of laminar circuitry.
+_Notes: This paper reviews a laminar theory of visual cortex. It proposes a computational model for the visual system based on a lot of experimental details of laminar circuitry.
 
 #### Sparse Coding
 
