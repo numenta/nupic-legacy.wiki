@@ -4,9 +4,12 @@ Provides a free utility for converting words into [SDRs](Sparse-Distributed-Repr
 ## [Pycept](https://github.com/numenta/pycept)
 Simple Python CEPT API client library.
 
+## [Fluent](https://github.com/numenta/nupic.fluent) & [Fluent Server](https://github.com/numenta/nupic.fluent.server)
+
+A platform for building language / NLP-based applications using NuPIC and CEPT. 
+
 ## [Offline word SDRS](offline retina mapping of words) for nupic-texts
 If you don't want to get a CEPT API account, you can download word SDRs for the corpus of text output by `nupic-texts` in this convenient text file, which contains bitmap SDRs for all words for offline processing.
 
 ## [Nupic-texts](https://github.com/jtauber/nupic-texts)
 From James Tauber, [details here](http://markmail.org/message/b7bppgdpy2vrllas)
-
