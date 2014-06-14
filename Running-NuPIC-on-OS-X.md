@@ -16,7 +16,7 @@ For a simple build with the code straight from GitHub, you will need the followi
       * `brew doctor` (and fix any issues)
 1. Install and configure packages
 
-        brew install automake libtool
+        brew install automake libtool cmake
 
 1. Install pip
 
