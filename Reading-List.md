@@ -34,6 +34,10 @@ _Note from Jeff: this is the best review article I know about mini-columns. Star
 
 _Notes: This paper reviews a laminar theory of visual cortex. It proposes a computational model for the visual system based on a lot of experimental details of laminar circuitry._
 
+* Constantinople CM. and Bruno RM. Deep Cortical Layers Are Activated Directly by Thalamus. Science (2013) 340:1591. DOI: 10.1126/science.1236425
+
+_Notes: This paper showed evidence supporting the idea that superficial layers (L4->L2/3) and deeper layers (L5/6) act as parallel systems. It challenges the classical belief of sensory processing pathway along L4->L2/3->L5/6 among cortical layers. _
+
 #### Sparse Coding
 
 * Olshausen, Bruno A., and David J. Field. _Sparse coding with an overcomplete basis set: A strategy employed by V1?._ Vision research 37.23 (1997): 3311-3325.
@@ -47,9 +51,19 @@ _Notes: The 1997 paper is one of the first papers on sparse representations in t
 
 _Notes: This review paper summarizes a series of studies that established a pathway for corollary discharge signal (the motor command copy to sensory cortex), explains how predictive shifting of receptive field is constructed with CD signal, and how visual stability is achieved despite eye-movements._
 
-* Miall RC and Wolpert DM Forward models for physiological motor control. Neural Networks (1996) 9:8,1265-1279
+* Miall RC and Wolpert DM, Forward models for physiological motor control. Neural Networks (1996) 9:8,1265-1279
 
 _Notes: This paper discussed sensorimotor integration from a computational perspective. The forward model concept in this paper is widely used in motor control and sensorimotor inference._
+
+* Keller GB, Bonhoeffer B and Hubener Mark, Sensorimotor Mismatch Signals in Primary Visual Cortex of the Behaving Mouse. Neuron (2012) 74:809–815
+
+_Notes: This research paper demonstrated that the primary visual cortex are strongly driven by locomotion and by mismatch between actual and expected visual input._
+
+#### Attention
+
+* Knudsen EI, Fundamental Components of Attention. Annu. Rev. Neurosci. (2007) 30:57–78
+
+_Notes: This review paper discussed a framework to understand attention and identifies four processes fundamental to attention: working memory, top-down control, competitive selection, and bottom-up filtering._
 
 #### Referenced in On Intelligence
 
