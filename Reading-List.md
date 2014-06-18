@@ -36,7 +36,7 @@ _Notes: This paper reviews a laminar theory of visual cortex. It proposes a comp
 
 * Constantinople CM. and Bruno RM. Deep Cortical Layers Are Activated Directly by Thalamus. Science (2013) 340:1591. DOI: 10.1126/science.1236425
 
-_Notes: This paper showed evidence supporting the idea that superficial layers (L4->L2/3) and deeper layers (L5/6) act as parallel systems. It challenges the classical belief of sensory processing pathway along L4->L2/3->L5/6 among cortical layers. _
+_Notes: This paper showed evidence supporting the idea that superficial layers (L4->L2/3) and deeper layers (L5/6) act as parallel systems. It challenges the classical belief of sensory processing pathway along L4->L2/3->L5/6 among cortical layers._
 
 #### Sparse Coding
 
