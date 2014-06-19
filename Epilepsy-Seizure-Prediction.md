@@ -25,6 +25,7 @@ Please read the entire set of rules linked above.
 - Fergal Byrne | @fergalbyrne | [Kaggle](https://www.kaggle.com/users/144336/fergal-byrne) | fergalbyrnedublin@gmail.com
 - Sergey Bryukov | [@surge-](https://github.com/surge-) | [Kaggle](https://www.kaggle.com/users/203624/surge) | sbryukov@gmail.com
 - Yifu Huang | [@yhuang](https://github.com/yhuang) | [Kaggle](https://www.kaggle.com/users/204693/yhuang) | yhuang22@gmail.com
+- Marek Otahal | [@breznak](https://github.com/breznak) | [Kaggle](https://www.kaggle.com/users/62744/breznak) | markotahal@gmail.com
 
 # Planning Meeting: May 30
 
