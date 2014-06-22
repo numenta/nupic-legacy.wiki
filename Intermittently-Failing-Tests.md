@@ -15,3 +15,9 @@ We have some tests that are failing on Travis-CI intermittently. I'm keeping tra
 - June 21, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:1761: MultiNodeTests.testSmartSpeculationSpatialClassification](https://travis-ci.org/numenta/nupic/jobs/28136334#L1969) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/28136334/log.txt))
 - June 21, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:2156: MultiNodeTests.testOrphanedModelGen1](https://travis-ci.org/numenta/nupic/jobs/28053855#L2018) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/28053855/log.txt))
 - June 21, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:1761: MultiNodeTests.testSmartSpeculationSpatialClassification](https://travis-ci.org/numenta/nupic/jobs/28053857#L1966) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/28053857/log.txt))
+
+## Regression Tests
+
+I'm not sure if this is an intermittent failure, but logging here for now until I figure it out.
+
+- June 22, 2014: https://s3.amazonaws.com/archive.travis-ci.org/jobs/28175016/log.txt
