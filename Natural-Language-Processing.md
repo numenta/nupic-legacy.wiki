@@ -24,6 +24,25 @@ The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools 
 [https://code.google.com/p/word2vec/](https://code.google.com/p/word2vec/)
 (Ian Danforth on the ML)
 
+## NLP Videos
+
+### [CEPT SDR Session with Francisco Webber (NuPIC 2013 Fall Hackathon ](https://www.youtube.com/watch?v=hjMjhhmYKhI)
+
+[![CEPT SDR Session with Francisco Webber (NuPIC 2013 Fall Hackathon ](http://img.youtube.com/vi/hjMjhhmYKhI/hqdefault.jpg)](https://www.youtube.com/watch?v=hjMjhhmYKhI)
+
+### [NuPIC For NLP](https://www.youtube.com/watch?v=QNF-gONtSmA#t=20m40s)
+
+[![NuPIC For NLP](http://img.youtube.com/vi/QNF-gONtSmA/hqdefault.jpg)](https://www.youtube.com/watch?v=QNF-gONtSmA#t=20m40s)
+(starts at 21m 40s)
+
+### [Visualizing Predicted Word SDRs](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html#word_sdrs) (hackathon demo)
+
+[![Visualizing Predicted Word SDRs](http://farm3.staticflickr.com/2862/10709065735_125d9627f1_n.jpg)](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html#word_sdrs)
+
+### [Visualizing Predicted Word SDRs](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html#word_sdrs) (hackathon demo)
+
+[![What Does the Fox Eat?](http://numenta.org/images/blog/fox-resting-portrait.jpg)](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html#fox)
+
 ## Challenges!
 
 ### Predict plural forms of nouns
