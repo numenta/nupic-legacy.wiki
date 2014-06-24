@@ -29,16 +29,6 @@
 * * *
 **[Back to Top](#contents)**
 
-## Insights Into The CLA
-
-> - Student: **Ruaridh O'Donnell** (Scotland, UK)
-> - Mentor: **Unassigned**
-
-
-
-* * *
-**[Back to Top](#contents)**
-
 ## Image Interpretation
 
 > - Student: **Steven Karapetyan** (USA)
