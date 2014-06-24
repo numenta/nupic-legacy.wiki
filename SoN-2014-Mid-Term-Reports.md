@@ -1,0 +1,83 @@
+# Contents
+
+## Reconstruction
+
+> - Students:
+>    - **Brendan Berman** (United States)
+>    - **Ross Story**
+> - Mentor: **[Marek Otahal](http://github.com/breznak)**
+
+
+
+* * *
+**[Back to Top](#contents)**
+
+
+## Benchmarking and Visualizing HTMs
+##### Full Title: _Benchmarking and Visualizing HTMs in JS on MNIST dataset by exploring hyper-parameter space_
+
+> - Student: **Curtis SerVaas** (United States)
+> - Mentor: **[Ian Danforth](http://github.com/iandanforth)**
+
+* * *
+**[Back to Top](#contents)**
+
+## Insights Into The CLA
+
+> - Student: **Ruaridh O'Donnell** (Scotland, UK)
+> - Mentor: **Unassigned**
+
+
+
+* * *
+**[Back to Top](#contents)**
+
+## Image Interpretation
+
+> - Student: **Steven Karapetyan** (USA)
+> - Mentor: **[Fergal Byrne](http://github.com/fergalbyrne)**
+
+
+
+* * *
+**[Back to Top](#contents)**
+
+## Insights Into The CLA
+
+> - Student: **Ruaridh O'Donnell** (Scotland, UK)
+> - Mentor: [Chetan Surpur](http://github.com/chetan51)
+
+
+
+* * *
+**[Back to Top](#contents)**
+
+## Spatial Pooler OCR
+
+> - Student: **Jim Bridgewater** (United States)
+> - Mentor: [Scott Purdy](http://github.com/scottpurdy)
+
+
+
+* * *
+**[Back to Top](#contents)**
+
+## Simple AI for Games
+
+> - Student: **Fernando Martinez** (United States)
+> - Mentor: [Matt Keith](https://github.com/keithcom)
+
+
+
+* * *
+**[Back to Top](#contents)**
+
+## Epilepsy Seizure Prediction
+
+> - Student: **Anubhav Chaturvedi** (India)
+> - Mentor: [Matt Taylor](http://github.com/rhyolight)
+
+
+
+* * *
+**[Back to Top](#contents)**
