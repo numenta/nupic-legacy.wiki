@@ -179,35 +179,6 @@ Adobe Creative Suite Applications (All of them)
 * * *
 **[Back to Top](#contents)**
 
-## Insights Into The CLA
-
-> - Student: **Ruaridh O'Donnell** (Scotland, UK)
-> - Mentor: [Chetan Surpur](http://github.com/chetan51)
-
-#### General Project Idea:
-The algorithm underlying NuPIC is powerful and has a lot of potential. There are many people wanting to use the algorithm and extend it (sensorimotor, hierarchy, etc.). But to do both of these people must first understand how the algorithm works. However this both takes programming skill and a lot of time.
-
-A deeper understanding of the behaviour of the CLA could be obtained faster with the right tools. A good explanation with interactive diagrams could explain how it works to beginners. And interactive examples to demonstrate its behaviour over different data or parameter settings would be accessible to non programmers. These things aren't easy or fast to explore in NuPIC just now.
-
-#### Project Plan:
-After some thought I pared back the aims to this idea - I would aim to make an interactive document to explain the spatial pooler.
-This would explain how the spatial pooler works (to non programmers) with rich visualisations. It would demonstrate the behaviour, starting at the details of individual synapse permanences and working up to broad ideas such as noise invariance, and good parameter values. It would also crucially demonstrate the spatial pooler working over lots of data sets. With good visualisations to see and compare this behaviour.
-I would be planning to publish this online for everyone to access (hopefully on the NuPIC Github).
-
-#### Benefits To NuPIC:
-One of the main advantages of this project would be in helping people new to NuPIC. It would be a useful gap in to bridge the gap between reading about the CLA and seeing it work in code.
-Also, examples that are easy to play around with but have powerful visualisations could hopefully benefit the more experienced members of the community. Particularly in seeing the SP behaviour over multiple data sets.
-This idea is also rather similar to Subatai's SoNuPIC idea - "Demonstrate the Core Properties of the Spatial Pooler". I would be interesting incorporating more of these ideas if he wanted.
-
-#### Knowledge and Skills Needed:
-I worked on this in February, including creating some preliminary visualisations, and I have a rough idea of what would be needed.
-Good knowledge of the CLA - I implemented a version of the CLA myself a couple of years ago and spent a summer playing around with it. Although I was mainly implementing and doing a parameter search rather than any very clever. I've also read on intelligence and know the white paper well.
-Programming Skill/Language - I'm very comfortable with Mathematica which I use frequently for programming projects. It can run algorithms, run interactive visualisations, and combine these together into documents which can be published on the web. I also have a working knowledge of python.
-Knowledge of how to create good visualisations - I'm by no means an expert int this area but I have a good understanding of the concepts. I'm currently reading a very interesting book about learning, which I've found applicable.
-
-* * *
-**[Back to Top](#contents)**
-
 ## Spatial Pooler OCR
 
 > - Student: **Jim Bridgewater** (United States)
