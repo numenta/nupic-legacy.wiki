@@ -1,4 +1,11 @@
 # Contents
+- [Reconstruction](#reconstruction")
+- [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms)
+- [Image Interpretation](#image-interpretation)
+- [Insights into the CLA](#insights-into-the-cla)
+- [Spatial Pooler OCR](#spatial-pooler-ocr)
+- [Simple AI for Games](#simple-ai-for-games)
+- [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction)
 
 ## Reconstruction
 
