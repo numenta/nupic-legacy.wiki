@@ -117,6 +117,10 @@ https://www.cs.purdue.edu/homes/neville/courses/390DM/schedule.html
 coursera.org/course/pgm
 1. Founded an early-stage open source project: https://github.com/CurtisSV/ndentJS
 1. App Academy graduate: appacademy.io
+
+* * *
+**[Back to Top](#contents)**
+
 ## Insights Into The CLA
 
 > - Student: **Ruaridh O'Donnell** (Scotland, UK)
