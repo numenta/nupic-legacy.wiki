@@ -1,5 +1,5 @@
 # Contents
-- [Reconstruction](#reconstruction")
+- [Reconstruction](#reconstruction)
 - [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms)
 - [Image Interpretation](#image-interpretation)
 - [Insights into the CLA](#insights-into-the-cla)
