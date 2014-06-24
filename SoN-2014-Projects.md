@@ -124,7 +124,7 @@ coursera.org/course/pgm
 ## Insights Into The CLA
 
 > - Student: **Ruaridh O'Donnell** (Scotland, UK)
-> - Mentor: **Unassigned**
+> - Mentor: **[Chetan Surpur](http://github.com/chetan51)**
 
 #### General Project Idea:
 The algorithm underlying NuPIC is powerful and has a lot of potential. There are many people wanting to use the algorithm and extend it (sensorimotor, hierarchy, etc.). But to do both of these people must first understand how the algorithm works. However this both takes programming skill and a lot of time.
