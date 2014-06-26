@@ -9,6 +9,16 @@
 </tr>
 </table>
 
+## NuPIC in Social Media
+
+- [Facebook](https://www.facebook.com/pages/Numenta/321559142118)
+- [Twitter](https://twitter.com/)
+- [Google+](https://plus.google.com/+NumentaOrg)
+- [Flickr](https://www.flickr.com/photos/nupic/)
+- [YouTube](http://www.youtube.com/channel/UC8-ttzWLgXZOGuhUyrPlUuA)
+- [Meetup](http://www.meetup.com/Numenta-Platform-for-Intelligent-Computing-Events/)
+- [StackOverflow](http://stackoverflow.com/questions/tagged/nupic)
+
 For general information about the NuPIC community, see the [community page on numenta.org](http://numenta.org/community.html). 
 
 - [NuPIC Community Roles](NuPIC-Community-Roles)
