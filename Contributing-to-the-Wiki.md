@@ -47,4 +47,4 @@ Don't get into an editing war with someone! If you find yourself going back and 
 
 ## Editing the Sidebar
 
-The Sidebar is the block of links on the right side of the page. This is another heavily-moderated wiki page, so think before you edit it. You can edit it [here](_Sidebar).
+The Sidebar is the block of links on the right side of the page. This is another heavily-moderated wiki page, so think before you edit it. You can edit it [here](_Sidebar/edit).
