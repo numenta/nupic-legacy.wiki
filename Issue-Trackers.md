@@ -10,6 +10,8 @@ Each repository has its own issue tracker in Github. A [consolidated issue view 
 - [`nupic.fluent`](https://github.com/numenta/nupic.fluent/issues)
 - [`nupic.fluent.server`](https://github.com/numenta/nupic.fluent.server/issues)
 - [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro/issues)
+- [`nupic.cerebro2`](https://github.com/numenta/nupic.cerebro2/issues)
+- [`nupic.cerebro2.server`](https://github.com/numenta/nupic.cerebro2.server/issues)
 - [`pycept`](https://github.com/numenta/pycept/issues)
 - [`nupic.wallboard`](https://github.com/numenta/nupic.wallboard/issues)
 - [`nupic-setup.chef`](https://github.com/numenta/nupic-setup.chef/issues)
