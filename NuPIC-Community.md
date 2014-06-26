@@ -9,6 +9,14 @@
 </tr>
 </table>
 
+## NuPIC Sprint Planning Meetings
+
+NuPIC projects have 2-week sprints, and each planning meeting is held online, available for anyone to join in and participate. All past sprint planning meetings are archived on YouTube for reference.
+
+- [All NuPIC Sprint Planning Meetings on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDrtAuw9jJCNbaJmW3nSD3hC)
+
+These meetings are help live on Google Hangout, and are posted as events on the [Numenta Google+ Page](https://plus.google.com/+NumentaOrg).
+
 ## NuPIC in Social Media
 
 - [Facebook](https://www.facebook.com/pages/Numenta/321559142118)
