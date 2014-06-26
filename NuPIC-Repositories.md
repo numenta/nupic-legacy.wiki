@@ -38,6 +38,12 @@ A server-based API for interacting with `nupic.fluent`.
 #### [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro)
 Visualization webapp for NuPIC.
 
+#### [`nupic.cerebro2`](https://github.com/numenta/nupic.cerebro2)
+A web-based visualization and debugging platform for NuPIC.
+
+#### [`nupic.cerebro2.server`](https://github.com/numenta/nupic.cerebro2.server)
+Makes NuPIC model state available to Cerebro 2.
+
 #### [`pycept`](https://github.com/numenta/pycept)
 Cept API client in python.
 
