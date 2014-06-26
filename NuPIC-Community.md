@@ -17,6 +17,10 @@ NuPIC projects have 2-week sprints, and each planning meeting is held online, av
 
 These meetings are help live on Google Hangout, and are posted as events on the [Numenta Google+ Page](https://plus.google.com/+NumentaOrg).
 
+## Open Office Hours
+
+One a month, Numenta holds an online meeting where anyone in the community can attend and ask questions to Jeff Hawkins, Subutai Ahmad, and other engineers. These are held on the second Monday of each month at 2PM PST. All past NuPIC Office Hours are [archived on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqsqo6hytKjhrkfFNEYDqfn).
+
 ## NuPIC in Social Media
 
 - [Facebook](https://www.facebook.com/pages/Numenta/321559142118)
