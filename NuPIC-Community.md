@@ -1,14 +1,3 @@
-<table>
-<tr>
-  <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/help.png"/>
-  </td>
-  <td>
-    <strong>Help wanted!</strong> This section needs some work. Would you like to <a href="Contributing-to-the-Wiki">help us keep it relevant</a>?
-  </td>
-</tr>
-</table>
-
 ## Online Sprint Planning Meetings
 
 NuPIC projects have 2-week sprints, and each planning meeting is held online, available for anyone to join in and participate. All past sprint planning meetings are archived on YouTube for reference.
