@@ -14,7 +14,21 @@
 >    - **Ross Story**
 > - Mentor: **[Marek Otahal](http://github.com/breznak)**
 
+### Repository
 
+<https://github.com/Random-Word/nupic>
+
+### Progress
+
+In the first week I laid out the test script for reconstruction and assessed how much of the required functionality was already present. Only one function — the SP function for conversion from an SDR to an encoder bit string — was missing, and that’s where I ended up stalled.
+
+### Completion
+
+Completion of the project shouldn’t be a problem if I find time to properly work out the best way to go backwards at that step. Once that’s complete reconstruction will work and the final step will be finding out where in the source the other evaluation metrics are and including it with the rest, plus adding any relevant unit tests. I might also include a standardized function in each encoder with a properly chosen distance metric for computing error values appropriate to the input type.
+
+### Blockers
+
+The only issue preventing progress is the aforementioned puzzle. I just need to find the time to solve it.
 
 * * *
 **[Back to Top](#contents)**
