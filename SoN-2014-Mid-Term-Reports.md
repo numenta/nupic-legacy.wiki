@@ -44,7 +44,20 @@
 > - Student: **Ruaridh O'Donnell** (Scotland, UK)
 > - Mentor: [Chetan Surpur](http://github.com/chetan51)
 
+### Project File Locations
 
+- <https://github.com/rhuairahrighairidh/SoN>
+
+The documentation for the project will be hosted on github as well (in the attached wiki or through IPython notebooks).
+
+### Current Project Status
+This project had a delayed start due to Ruaridh being busy with exams but currently it is underway. It’s still in its early stages but the plan has been refined and work is underway. The plan for the project is slightly different from the original description. The focus is now on creating a library of visualisations for use with NuPIC.
+
+### Will Everything Be Finished In Time?
+Although this project started later it should still achieve things. There is not any precise amount of work that has to be done to call the project completed. The more time there is the more visualisation can be written. So by August there should be something useful.
+
+### Barriers To Progress
+Currently there are no obvious barriers to progress.
 
 * * *
 **[Back to Top](#contents)**
