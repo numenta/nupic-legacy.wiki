@@ -18,7 +18,6 @@ Please read the entire set of rules linked above.
 - Anubhav Chaturvedi | [@anubhavchaturvedi](https://github.com/anubhavchaturvedi) | [Kaggle](https://www.kaggle.com/users/198062/anubhav-chaturvedi) | <mailforanubhav@gmail.com> (SoN Team Lead)
 - Chetan Surpur | [@chetan51](http://github.com/chetan51) | [Kaggle](https://www.kaggle.com/users/54979/chetan-surpur) | <csurpur@numenta.org>
 - Doug King | [@dwking2000] (http://github.com/dwking2000) | [Kaggle] (https://www.kaggle.com/users/135315/doug-king) | <dwking@gmail.com>
-- Jos Theelen | jta1954 | [Kaggle] (https://www.kaggle.com/users/142441/jos-theelen) | <jta@iae.nl>
 - Ross Story | [@Random-Word] (https://github.com/Random-Word) | [Kaggle] (http://www.kaggle.com/users/199360/random-word) | <ross.story@dal.ca>
 - James Moore | @moorejpdx | [Kaggle] (https://www.kaggle.com/users/200277/james-moore) | james.moore.pdx@gmail.com
 - Jeff Fohl | @jefffohl | [Kaggle] (https://www.kaggle.com/users/200537/jeff-fohl) | jeff@fohl.com
