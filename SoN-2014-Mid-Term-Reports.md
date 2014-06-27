@@ -40,8 +40,16 @@ The only issue preventing progress is the aforementioned puzzle. I just need to 
 > - Student: **Curtis SerVaas** (United States)
 > - Mentor: **[Ian Danforth](http://github.com/iandanforth)**
 
-**NO MID-TERM REPORT RECEIVED**
-
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    <strong>NO MID-TERM REPORT RECEIVED FROM STUDENT OR MENTOR.</strong>
+  </td>
+</tr>
+</table>
 * * *
 **[Back to Top](#contents)**
 
