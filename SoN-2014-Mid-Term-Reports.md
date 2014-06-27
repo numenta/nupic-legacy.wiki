@@ -1,10 +1,10 @@
 # Contents
 - [Reconstruction](#reconstruction)
-- [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms)
-- [Image Interpretation](#image-interpretation)
+- [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms) ![NO MID-TERM](https://github.com/numenta/nupic/wiki/images/icons/warning-16px.png)
+- [Image Interpretation](#image-interpretation) ![NO MID-TERM](https://github.com/numenta/nupic/wiki/images/icons/warning-16px.png)
 - [Insights into the CLA](#insights-into-the-cla)
 - [Spatial Pooler OCR](#spatial-pooler-ocr)
-- [Simple AI for Games](#simple-ai-for-games)
+- [Simple AI for Games](#simple-ai-for-games) ![NO MID-TERM](https://github.com/numenta/nupic/wiki/images/icons/warning-16px.png)
 - [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction)
 
 ## Reconstruction
