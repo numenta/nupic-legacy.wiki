@@ -116,22 +116,49 @@ Jim has laid out some of his next steps, which I reiterate and expand on here:
 
 ## Epilepsy Seizure Prediction
 
-> - Student: **Anubhav Chaturvedi** (India)
+> - Students: 
+>   - **Anubhav Chaturvedi** (India)
+>   - [**Kaggle Team**](Epilepsy-Seizure-Prediction#team-members)
 > - Mentor: [Matt Taylor](http://github.com/rhyolight)
 
-### From Anubhav
+### Source Code
+
+This exists within a private repository at <https://github.com/fergalbyrne/nupic.kaggle-eeg> because of Kaggle Rules. 
+
+### Project Structure Summary
+
+This SoN project was incorporated into a team for a Kaggle Competition. See the [Epilepsy Seizure Prediction](Epilepsy-Seizure-Prediction) wiki page for details on the team.
+
+This team is having regular planning meetings over Google Hangouts and Campfire. Project planning is being managed by Anubhav on Trello.
+
+### Project Progress
+
+Much of the work has been on understanding the EEG input data, massaging it into the proper formats for NuPIC, and swarming over the data in an attempt to get decent model parameters. Research papers have been posted for the group to review on the subject of EEG, and Anubhav has created two blog posts on relevant subjects:
+
+- [Starting With Epilepsy Seizure Prediction Using NuPIC](http://anubhavchaturvedi.blogspot.in/2014/05/starting-with-epilepsy-seizure.html)
+- [EEG 101](http://anubhavchaturvedi.blogspot.in/2014/06/eeg-101.html)
+
+The team is using the `pyeeg` library for pre-processing of the EEG data.
+
+### Summary
+
+I think the team is making progress, but the crucial period is coming where they need to find the process in which they'll be creating results. Once model parameters are identified that are suitable for the input data, a repeatable process should be established that can be easily run within the project source code to identify anomalies in the EEG data.
+
+### Team Member Reports
+
+#### From Anubhav
 
 I have worked and pushed codes to concatenate data to single csv files, find min and max values in multiple files combined and generate all the statistical parameters for a given patient. I have also looked into the working of EEG and am currently working on using pyeeg library. I have also posted the research papers i referred to on campfire and created two blog posts regarding this project.
 
-### From Ross:
+#### From Ross:
 
 I made a small update to the data processing pipeline to include a few statistical features found useful in the literature (MAD, IQR) as well as a column for class label and accurate per-sample timestamps. I added a few simple scripts to aggregate data together into single csvs for easier processing. I looked into continuous wavelet decomposition with online matching pursuit at Doug’s suggestion and implemented a simple version in Python, but haven’t had time to try converting it into a proper NuPIC encoder.
 
-### From Sergey:
+#### From Sergey:
 
-Hi I  introduced alternate CSV concatenation, it allows to work with tar file. Going to take close pyeeg lib to overview how we can feed data to it.  Also having plans to bring FFT from nupic audio example.
+I introduced alternate CSV concatenation, it allows to work with tar file. Going to take close pyeeg lib to overview how we can feed data to it.  Also having plans to bring FFT from nupic audio example.
 
-### From James:
+#### From James:
 
 I wrote an initial mat to csv conversion utility, made an initial graphing tool to examine the data (I'll upload the newest copy today once I've finished cleaning it up, it makes a completely unnecessary 3d graph of all the electrodes plotted next to each other).  The last week I've attempted various swarm and run_models on each of the columns in the csv (a random sampling of electrodes, Mean Absolute Difference and interquartile Difference.  So far nupic hasn't been accurate in it's predictions for any of the columns.  I wasn't expecting much accuracy, but i wanted to copy the hotgym's swarm/run over and have it ready to work on the matlab datasets for when we do have a better set of analytics to input into nupic.  I've also played a bit with the fft examples (mainly making graphs and extracting the data with numpy).  I'm hoping to have a swarm and model based on it by the end of the week.  As my skillset is more programming oriented (I took a few college biology classes about 15 years ago), I'm mainly not trying to analyze the eeg data (much).  I'm afraid that by the time I'm up to speed on current analysis techniques that area, this project will have been long done. 
 
@@ -139,11 +166,9 @@ My code really needs to be cleaned up (thus my not checking it in yet), and I'm 
 
 https://github.com/moorejpdx/nupic.kaggle-eeg
 
-### From Doug
+#### From Doug
 
 I have researched EEG feature extraction literature and examples to determine methods / algorithms that would be a good fit for NuPic encoding. Simple FFT would be a good starting point because we have some code already, but FFT is problematic as we would have to choose our frequencies of interest. Wavelet compression with Matching Pursuit would be better as it identifies the frequencies that contribute most to a signal. Team members have found several libraries that do this and could be integrated into our tool chain. Another feature extraction method was found that has potential but needs a closer look - the Fractal Dimension value. The pyeeg library has a couple of different implementations of Fractal Dimension as well as several other feature extraction methods popular in the EEG literature. References to some of these papers have been posted.
-
-I will not have much time to devote going forward but will monitor progress and be available for some group meetings and to pickup some non-coding tasks.
 
 * * *
 **[Back to Top](#contents)**
