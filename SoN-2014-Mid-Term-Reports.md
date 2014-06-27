@@ -40,6 +40,8 @@ The only issue preventing progress is the aforementioned puzzle. I just need to 
 > - Student: **Curtis SerVaas** (United States)
 > - Mentor: **[Ian Danforth](http://github.com/iandanforth)**
 
+**NO MID-TERM REPORT RECEIVED**
+
 * * *
 **[Back to Top](#contents)**
 
@@ -48,7 +50,7 @@ The only issue preventing progress is the aforementioned puzzle. I just need to 
 > - Student: **Steven Karapetyan** (USA)
 > - Mentor: **[Fergal Byrne](http://github.com/fergalbyrne)**
 
-
+**NO MID-TERM REPORT RECEIVED**
 
 * * *
 **[Back to Top](#contents)**
@@ -109,7 +111,7 @@ Jim has laid out some of his next steps, which I reiterate and expand on here:
 > - Student: **Fernando Martinez** (United States)
 > - Mentor: [Matt Keith](https://github.com/keithcom)
 
-
+**NO MID-TERM REPORT RECEIVED**
 
 * * *
 **[Back to Top](#contents)**
