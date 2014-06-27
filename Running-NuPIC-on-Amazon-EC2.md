@@ -1,15 +1,17 @@
 ### Community Image
 
-1. From the EC2 console click on Images -> AMIs
-2. Filter by "Public Images" (Not "Owned by Me")
-3. Search for "NuPIC" (case matters)
-4. Check the image named "NuPIC-38832e"
-5. Click "Launch"
-6. Select at least a Medium Instance (Micro instance fails to compile due to insufficient memory)
-7. Click "Review and Launch"
-8. Click "Launch" 
-9. Choose an ssh key pair you have access to.
-10. Remote connect to EC2 instance using SSH and have fun!
+1. From the main AWS console select the US West (Oregon) region
+2. Click on EC2
+3. From the EC2 console click on Images -> AMIs
+4. Filter by "Public Images" (Not "Owned by Me")
+5. Search for "ami-8d3d42bd" or "NuPIC" (case matters)
+6. Check the image named "NuPIC-38832e"
+7. Click "Launch"
+8. Select at least a Medium Instance (Micro instance fails to compile due to insufficient memory)
+9. Click "Review and Launch"
+10. Click "Launch" 
+11. Choose an ssh key pair you have access to.
+12. Remote connect to EC2 instance using SSH and have fun!
 
 ### Install From Base Amazon Linux
 
