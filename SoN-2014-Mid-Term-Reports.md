@@ -50,6 +50,7 @@ The only issue preventing progress is the aforementioned puzzle. I just need to 
   </td>
 </tr>
 </table>
+
 * * *
 **[Back to Top](#contents)**
 
@@ -58,7 +59,16 @@ The only issue preventing progress is the aforementioned puzzle. I just need to 
 > - Student: **Steven Karapetyan** (USA)
 > - Mentor: **[Fergal Byrne](http://github.com/fergalbyrne)**
 
-**NO MID-TERM REPORT RECEIVED**
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    <strong>NO MID-TERM REPORT RECEIVED FROM STUDENT OR MENTOR.</strong>
+  </td>
+</tr>
+</table>
 
 * * *
 **[Back to Top](#contents)**
@@ -119,7 +129,16 @@ Jim has laid out some of his next steps, which I reiterate and expand on here:
 > - Student: **Fernando Martinez** (United States)
 > - Mentor: [Matt Keith](https://github.com/keithcom)
 
-**NO MID-TERM REPORT RECEIVED**
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    <strong>NO MID-TERM REPORT RECEIVED FROM STUDENT OR MENTOR.</strong>
+  </td>
+</tr>
+</table>
 
 * * *
 **[Back to Top](#contents)**
