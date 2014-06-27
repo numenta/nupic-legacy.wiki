@@ -1,3 +1,5 @@
+> See [SoN-2014-Projects](SoN-2014-Projects) for project descriptions.
+
 # Contents
 - [Reconstruction](#reconstruction)
 - [Benchmarking and Visualizing HTMs](#benchmarking-and-visualizing-htms) ![NO MID-TERM](https://github.com/numenta/nupic/wiki/images/icons/warning-16px.png)
