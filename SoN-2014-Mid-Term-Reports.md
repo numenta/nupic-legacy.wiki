@@ -6,7 +6,7 @@
 - [Image Interpretation](#image-interpretation) ![NO MID-TERM](https://github.com/numenta/nupic/wiki/images/icons/warning-16px.png)
 - [Insights into the CLA](#insights-into-the-cla)
 - [Spatial Pooler OCR](#spatial-pooler-ocr)
-- [Simple AI for Games](#simple-ai-for-games) ![NO MID-TERM](https://github.com/numenta/nupic/wiki/images/icons/warning-16px.png)
+- [Simple AI for Games](#simple-ai-for-games)
 - [Epilepsy Seizure Prediction](#epilepsy-seizure-prediction)
 
 ## Reconstruction
@@ -131,16 +131,7 @@ Jim has laid out some of his next steps, which I reiterate and expand on here:
 > - Student: **Fernando Martinez** (United States)
 > - Mentor: [Matt Keith](https://github.com/keithcom)
 
-<table>
-<tr>
-  <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
-  </td>
-  <td>
-    <strong>NO MID-TERM REPORT RECEIVED FROM STUDENT OR MENTOR.</strong>
-  </td>
-</tr>
-</table>
+See [Fernando's report on Google Docs](https://docs.google.com/document/d/1_e6Krh1hQfcdHsaDvU5DVHxifFpjYAms0FtXEyguIVE/edit?usp=sharing).
 
 * * *
 **[Back to Top](#contents)**
