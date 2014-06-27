@@ -28,7 +28,7 @@ experimentation and commercial uses.
 
 #OPF
 
-The Online Prediction Framework is a client of the Network API and
+The [Online Prediction Framework](Online-Prediction-Framework) is a client of the Network API and
 used in Grok’s commercial product. It is designed for a very specific use
 case: small streaming data applications. The OPF contains three years of
 exploring dozens of different industries and business models while we
