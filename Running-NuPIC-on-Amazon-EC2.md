@@ -7,7 +7,7 @@
 5. Search for "ami-8d3d42bd" or "NuPIC" (case matters)
 6. Check the image named "NuPIC-38832e"
 7. Click "Launch"
-8. Select at least a Medium Instance (Micro instance fails to compile due to insufficient memory)
+8. Select at least an m3.medium instance (Micro instance fails to compile due to insufficient memory)
 9. Click "Review and Launch"
 10. Click "Launch" 
 11. Choose an ssh key pair you have access to.
@@ -18,7 +18,7 @@
 1. Start an Amazon EC2 instance
   - Use Quick Launch Instance
   - Amazon Linux AMI 2014.03.2
-  - Select at least a Medium Instance (Micro instance fails to compile due to insufficient memory)
+  - Select at least an m3.medium instance (Micro instance fails to compile due to insufficient memory)
 2. Remote connect to EC2 instance using SSH and run the following series of commands:
         
         # Amazon Linux
