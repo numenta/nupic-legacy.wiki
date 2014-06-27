@@ -1,16 +1,74 @@
+### Community Image
+
+1. From the EC2 console click on Images -> AMIs
+2. Filter by "Public Images" (Not "Owned by Me")
+3. Search for "NuPIC" (case matters)
+4. Check the image named "NuPIC-38832e"
+5. Click "Launch"
+6. Select at least a Medium Instance (Micro instance fails to compile due to insufficient memory)
+7. Click "Review and Launch"
+8. Click "Launch" 
+9. Choose an ssh key pair you have access to.
+10. Remote connect to EC2 instance using SSH and have fun!
+
+### Install From Base Amazon Linux
+
 1. Start an Amazon EC2 instance
   - Use Quick Launch Instance
-  - Amazon Linux AMI 2003.03.01
-  - Select Medium Instance (Micro instance fails to compile due to insufficient memory)
-2. Remote connect to EC2 instance using SSH and install dependencies:
-
-        sudo yum -y install python-pip
+  - Amazon Linux AMI 2014.03.2
+  - Select at least a Medium Instance (Micro instance fails to compile due to insufficient memory)
+2. Remote connect to EC2 instance using SSH and run the following series of commands:
+        
+        # Amazon Linux
+        sudo yum -y update
         sudo yum -y groupinstall 'Development Tools'
         sudo yum -y install python-devel
         sudo yum -y install openssl-devel
-        cd ~
-        sudo yum -y install git
+        sudo yum -y install make automake gcc gcc-c++ kernel-devel git-core
+        sudo yum -y install cmake
+
+
+        # Install python 2.7 and change default python symlink 
+        # Modified from http://www.lecloud.net/post/61401763496/install-update-to-python-2-7-and-latest-pip-on-ec2
+
+        sudo yum install python27-devel -y 
+        sudo rm /usr/bin/python
+        sudo ln -s /usr/bin/python2.7 /usr/bin/python 
+
+        # Yum still needs 2.6, so write it in and backup script 
+        sudo cp /usr/bin/yum /usr/bin/_yum_before_27 
+        sudo sed -i s/python/python2.6/g /usr/bin/yum 
+        sudo sed -i s/python2.6/python2.6/g /usr/bin/yum 
+
+        # Install pip so that it installs to 2.7
+        curl -O http://python-distribute.org/distribute_setup.py
+        sudo /usr/bin/python27 distribute_setup.py
+        sudo /usr/bin/easy_install-2.7 pip
+
+        # Install Nupic
         git clone https://github.com/numenta/nupic
 
-3. Replace pip with python-pip in $NUPIC/build.sh
-4. Follow the instructions from the WIKI
+        cd nupic
+        sudo pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r external/common/requirements.txt
+
+        # Update bashrc
+        echo "export NUPIC='/home/ec2-user/nupic'" >> /home/ec2-user/.bashrc
+        echo "export NTA=\$NUPIC/build/release" >> /home/ec2-user/.bashrc
+        echo "export PYTHONPATH=\$PYTHONPATH:\$NTA/lib/python2.7/site-packages" >> /home/ec2-user/.bashrc
+        source ~/.bashrc
+
+        mkdir -p $NUPIC/build/scripts
+        cd $NUPIC/build/scripts
+        cmake $NUPIC
+
+        cd $NUPIC/build/scripts
+        make -j3
+
+        # all C++ unit tests
+        make cpp_unit_tests
+        # C++ HTM Network API tests
+        make tests_cpphtm
+        # Python HTM Network API tests
+        make tests_pyhtm
+        # Python OPF unit tests
+        make python_unit_tests
