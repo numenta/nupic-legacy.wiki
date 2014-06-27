@@ -81,7 +81,25 @@ Currently there are no obvious barriers to progress.
 > - Student: **Jim Bridgewater** (United States)
 > - Mentor: [Scott Purdy](http://github.com/scottpurdy)
 
+### Progress
 
+Jim recently [posted his own mid-term report](https://drive.google.com/file/d/0B99vQZHZRc_gT0pzd1BBd0UtTkRIX2hYSjZhUWJJbkxkb0Vr/edit?usp=sharing) to the [NuPIC discuss list](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-June/004134.html). That includes an overview of his work so far. Jim has familiarized himself with some of what is available in NuPIC and started to get a simple vision experiment set up. He has worked very independently and picked up the work very quickly. Overall the work is very promising.
+
+### Concerns
+
+There are a few concerns that I have raised with him previously but I don't think they reflect any problem with progress on the core task. Specifically, the model size hasn't reached the "SDR" level. He was working off Ian's first SP demo that only had eight columns. The most recent report was using 62 columns, but that still isn't enough to really achieve the properties of SDRs. Further, with only one column active at a time, the model was likely acting more as a KNN classifier.
+
+But I believe the project is well on its way and we should have a good start point for vision experimentation by the end of the summer.
+
+### Next Steps
+
+Jim has laid out some of his next steps, which I reiterate and expand on here:
+
+1. Increase the model to 2048 columns with 40 active (for now, we can experiment with other numbers in the future but I wouldn't do smaller than this for now).
+2. Use the KNNClassifier from NuPIC for training and classifying images.
+3. Use a performance metric to determine when the SP has stopped learning instead of a hash, which is not guaranteed to converge and is useless for determining incremental improvement.
+4. Build onion charts for evaluating classification tolerance to different types of transformations of images.
+5. Use the network API instead of directly instantiating the SP. This will be useful for future experimentation.
 
 * * *
 **[Back to Top](#contents)**
