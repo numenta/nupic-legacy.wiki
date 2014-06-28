@@ -61,3 +61,7 @@ A subtle property of SDR unions is that each constituent SDR will match the unio
 Dense representations use a small number of bits and typically assign values to all, or most, of the combinations of 1's and 0's.  ASCII, for instance, encodes text characters in eight bits.  Each combination of the bits has a specific value assigned to it.
 
 Dense representations are very high capacity and thus good for storing large amounts of data.  But they do not share many of the properties of SDRs.  They are not fault tolerant as flipping a single bit will result in a completed different value with potentially no shared semantic meaning.
+
+## References
+
+* B A Olshausen, D J Field, 1997, [Sparse coding with an overcomplete basis set: A strategy employed by V1?](http://redwood.berkeley.edu/bruno/papers/VR.pdf), Vision Research, 37:3311-3325.
