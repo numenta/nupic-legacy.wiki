@@ -64,4 +64,4 @@ Dense representations are very high capacity and thus good for storing large amo
 
 ## References
 
-* B A Olshausen, D J Field, 1997, [Sparse coding with an overcomplete basis set: A strategy employed by V1?](http://redwood.berkeley.edu/bruno/papers/VR.pdf), Vision Research, 37:3311-3325.
+* Olshausen, B.A., Field, D.J., 1997, [Sparse coding with an overcomplete basis set: A strategy employed by V1?](http://redwood.berkeley.edu/bruno/papers/VR.pdf), Vision Research, 37:3311-3325
