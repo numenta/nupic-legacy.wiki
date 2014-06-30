@@ -4,8 +4,8 @@
 2. Click on EC2
 3. From the EC2 console click on Images -> AMIs
 4. Filter by "Public Images" (Not "Owned by Me")
-5. Search for "ami-8d3d42bd" or "NuPIC" (case matters)
-6. Check the image named "NuPIC-38832e"
+5. Search for "ami-61bac551" or "NuPIC" (case matters)
+6. Check the image named "NuPIC-a709a3"
 7. Click "Launch"
 8. Select at least an m3.medium instance (Micro instance fails to compile due to insufficient memory)
 9. Click "Review and Launch"
@@ -47,6 +47,11 @@
         sudo /usr/bin/python27 distribute_setup.py
         sudo /usr/bin/easy_install-2.7 pip
 
+        # Install mysql and set to start on boot
+        sudo yum install mysql-server -y
+        sudo chkconfig mysqld on
+        sudo service mysqld start
+
         # Install Nupic
         git clone https://github.com/numenta/nupic
 
@@ -66,11 +71,5 @@
         cd $NUPIC/build/scripts
         make -j3
 
-        # all C++ unit tests
-        make cpp_unit_tests
-        # C++ HTM Network API tests
-        make tests_cpphtm
-        # Python HTM Network API tests
-        make tests_pyhtm
-        # Python OPF unit tests
-        make python_unit_tests
+        # Run all tests!
+        make tests_all
