@@ -7,6 +7,7 @@ C++ core source code. Currently tied to `nupic`, but not for long. See [C++ Core
 [![NuPIC Core on Ohloh](http://upload.wikimedia.org/wikipedia/en/2/2d/Ohloh_logo.png)](http://www.ohloh.net/p/nupic-core)
 
 - Build: [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core)
+
 ### [`nupic`](https://github.com/numenta/nupic)
 
 Python language bindings and client. Currently contains some CLA algorithms. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
