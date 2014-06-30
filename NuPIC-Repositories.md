@@ -32,7 +32,7 @@ Website source code for <http://numenta.org>.
 
 Server for tooling around the development process for the NuPIC project. Currently deployed to <http://issues.numenta.org:8081>.
 
-#### [`nupic.fluent`](https://github.com/numenta/nupic.fluent) [![Build Status](https://travis-ci.org/numenta/nupic.fluent.svg?branch=master)](https://travis-ci.org/numenta/nupic.fluent) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.fluent/badge.png)](https://coveralls.io/r/numenta/nupic.fluent)
+#### [`nupic.fluent`](https://github.com/numenta/nupic.fluent) [![Build Status](https://travis-ci.org/numenta/nupic.fluent.svg?branch=master)](https://travis-ci.org/numenta/nupic.fluent) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.fluent/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic.fluent?branch=master)
 
 A platform for building language / NLP-based applications using NuPIC and CEPT.
 
