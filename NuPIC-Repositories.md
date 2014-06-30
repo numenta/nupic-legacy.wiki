@@ -1,26 +1,21 @@
 ## Primary Codebases
 
-### [`nupic.core`](https://github.com/numenta/nupic.core)
+### [`nupic.core`](https://github.com/numenta/nupic.core) [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core)
 
 C++ core source code. Currently tied to `nupic`, but not for long. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
 
 [![NuPIC Core on Ohloh](http://upload.wikimedia.org/wikipedia/en/2/2d/Ohloh_logo.png)](http://www.ohloh.net/p/nupic-core)
 
-- Build: [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core)
-
-### [`nupic`](https://github.com/numenta/nupic)
+### [`nupic`](https://github.com/numenta/nupic) [![Build Status](https://travis-ci.org/numenta/nupic.png?branch=master)](https://travis-ci.org/numenta/nupic) [![Coverage Status](https://coveralls.io/repos/numenta/nupic/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic?branch=master)
 
 Python language bindings and client. Currently contains some CLA algorithms. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
 
 [![NuPIC on Ohloh](http://upload.wikimedia.org/wikipedia/en/2/2d/Ohloh_logo.png)](http://www.ohloh.net/p/nupic)
 
-* Build: [![Build Status](https://travis-ci.org/numenta/nupic.png?branch=master)](https://travis-ci.org/numenta/nupic)
-* Unit Test Coverage: [![Coverage Status](https://coveralls.io/repos/numenta/nupic/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic?branch=master)
-* [Regression Tests](https://github.com/numenta/nupic.regression): [![Build Status](https://travis-ci.org/numenta/nupic.regression.svg?branch=master)](https://travis-ci.org/numenta/nupic.regression)
-
 ## Supporting Codebases
 
-#### [`nupic.regression`](https://github.com/numenta/nupic.regression)
+#### [`nupic.regression`](https://github.com/numenta/nupic.regression) [![Build Status](https://travis-ci.org/numenta/nupic.regression.svg?branch=master)](https://travis-ci.org/numenta/nupic.regression)
+
 Regression test suite for NuPIC
 
 #### [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64)
