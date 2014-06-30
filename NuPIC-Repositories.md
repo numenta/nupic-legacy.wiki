@@ -12,6 +12,10 @@ Python language bindings and client. Currently contains some CLA algorithms. See
 
 [![NuPIC on Ohloh](http://upload.wikimedia.org/wikipedia/en/2/2d/Ohloh_logo.png)](http://www.ohloh.net/p/nupic)
 
+* Build: [![Build Status](https://travis-ci.org/numenta/nupic.png?branch=master)](https://travis-ci.org/numenta/nupic)
+* Unit Test Coverage: [![Coverage Status](https://coveralls.io/repos/numenta/nupic/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic?branch=master)
+* [Regression Tests](https://github.com/numenta/nupic.regression): [![Build Status](https://travis-ci.org/numenta/nupic.regression.svg?branch=master)](https://travis-ci.org/numenta/nupic.regression)
+
 ### Supporting Codebases
 
 #### [`nupic.regression`](https://github.com/numenta/nupic.regression)
