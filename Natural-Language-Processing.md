@@ -8,11 +8,11 @@
 
 NuPIC is not currently tuned for NLP, but should be capable of some basic NLP functions. If letters are used as categories, it should be able to recognize common word and sentence structures. However, without a hierarchy, it will not be able to formulate a deep understanding of input text, because it is limited to one small region of the brain within it's model.
 
-However, there could still be some interesting experiments performed even with this limitation. For example, words would be encoded into SDRs externally, through the [CEPT API](https://cept.3scale.net/docs), and feed directly into the CLA using a "pass-through" encoder. 
+However, there could still be some interesting experiments performed even with this limitation. For example, words would be encoded into SDRs externally, through the [cortical.io API](https://api.cortical.io), and feed directly into the CLA using a "pass-through" encoder. 
 
 ### Encoding
 
-A preliminary "Pass-Thru" encoder has been merged into master in [PR #257](https://github.com/numenta/nupic/pull/257), which could be used to pass raw SDRs from CEPT into the CLA. 
+A preliminary "Pass-Thru" encoder has been merged into master in [PR #257](https://github.com/numenta/nupic/pull/257), which could be used to pass raw SDRs from cortical.io into the CLA. 
 
 ## [NLP Tools](NLP-Tools)
 
@@ -26,9 +26,9 @@ The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools 
 
 ## NLP Videos
 
-### [CEPT SDR Session with Francisco Webber (NuPIC 2013 Fall Hackathon ](https://www.youtube.com/watch?v=hjMjhhmYKhI)
+### [CEPT (now cortical.io) SDR Session with Francisco Webber (NuPIC 2013 Fall Hackathon ](https://www.youtube.com/watch?v=hjMjhhmYKhI)
 
-[![CEPT SDR Session with Francisco Webber (NuPIC 2013 Fall Hackathon ](http://img.youtube.com/vi/hjMjhhmYKhI/hqdefault.jpg)](https://www.youtube.com/watch?v=hjMjhhmYKhI)
+[![CEPT (now cortical.io) SDR Session with Francisco Webber (NuPIC 2013 Fall Hackathon ](http://img.youtube.com/vi/hjMjhhmYKhI/hqdefault.jpg)](https://www.youtube.com/watch?v=hjMjhhmYKhI)
 
 ### [NuPIC For NLP](https://www.youtube.com/watch?v=QNF-gONtSmA#t=20m40s)
 
@@ -77,7 +77,7 @@ There is already [some work](https://github.com/rhyolight/nupic_nlp#parts-of-spe
 
 ### Creating Word SDR Images from TP Output
 
-In [this experiment](), NuPIC is producing SDR predictions based on sequences of word SDRs it has been fed. These predictions are given to the CEPT API to find closest term for that SDR. It would be interesting to visualize these predicted SDRs in the same way CEPT does through a pixel bitmap, like this: 
+In [this experiment](), NuPIC is producing SDR predictions based on sequences of word SDRs it has been fed. These predictions are given to the cortical.io API to find closest term for that SDR. It would be interesting to visualize these predicted SDRs in the same way cortical.io does through a pixel bitmap, like this: 
 
 ![CEPT SDR Image](http://www.cept.at/static/img/demo_retina.jpg)
 
