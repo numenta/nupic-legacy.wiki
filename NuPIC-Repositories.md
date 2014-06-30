@@ -24,13 +24,16 @@ Python distribution for NuPIC on OS X.
 #### [`nupic-linux64`](https://github.com/numenta/nupic-linux64)
 Python distribution for NuPIC on 64-bit linux.
 
-#### [`numenta.org`](https://github.com/numenta/numenta.org)
+#### [`numenta.org`](https://github.com/numenta/numenta.org) [![Build Status](https://travis-ci.org/numenta/numenta.org.png?branch=gh-pages)](https://travis-ci.org/numenta/numenta.org)
+
 Website source code for <http://numenta.org>.
 
-#### [`nupic.tools`](https://github.com/numenta/nupic.tools)
+#### [`nupic.tools`](https://github.com/numenta/nupic.tools) [![Build Status](https://travis-ci.org/numenta/nupic.tools.png?branch=master)](https://travis-ci.org/numenta/nupic.tools) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.tools/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic.tools?branch=master)
+
 Server for tooling around the development process for the NuPIC project. Currently deployed to <http://issues.numenta.org:8081>.
 
-#### [`nupic.fluent`](https://github.com/numenta/nupic.fluent)
+#### [`nupic.fluent`](https://github.com/numenta/nupic.fluent) [![Build Status](https://travis-ci.org/numenta/nupic.fluent.svg?branch=master)](https://travis-ci.org/numenta/nupic.fluent) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.fluent/badge.png)](https://coveralls.io/r/numenta/nupic.fluent)
+
 A platform for building language / NLP-based applications using NuPIC and CEPT.
 
 #### [`nupic.fluent.server`](https://github.com/numenta/nupic.fluent.server)
