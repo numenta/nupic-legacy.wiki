@@ -7,7 +7,7 @@
 
 ### Videos
 
-#### [CLA as Implemented in NuPIC ](https://www.youtube.com/watch?v=H3lPxKhi1I0)
+#### [CLA as Implemented in NuPIC](https://www.youtube.com/watch?v=H3lPxKhi1I0)
 
 [![CLA as Implemented in NuPIC ](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)](http://www.youtube.com/watch?v=H3lPxKhi1I0)
 
