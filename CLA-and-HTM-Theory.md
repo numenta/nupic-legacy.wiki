@@ -20,7 +20,7 @@ Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at ou
 
 #### [CLA as Implemented in NuPIC](https://github.com/numenta/nupic/wiki/Learning-NuPIC#cla-as-implemented-in-nupic)
 
-[![CLA Deep Dive](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)]((https://www.youtube.com/watch?v=H3lPxKhi1I0))
+[![CLA Deep Dive](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)](https://www.youtube.com/watch?v=H3lPxKhi1I0)
 
 Numenta engineer Chetan Surpur goes into great detail about the implementations of the spatial and temporal poolers in NuPIC.
 
