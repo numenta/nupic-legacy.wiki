@@ -9,11 +9,17 @@
 
 #### [CLA as Implemented in NuPIC](https://www.youtube.com/watch?v=H3lPxKhi1I0)
 
-[![CLA as Implemented in NuPIC ](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)](http://www.youtube.com/watch?v=H3lPxKhi1I0)
+[![CLA as Implemented in NuPIC](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)](http://www.youtube.com/watch?v=H3lPxKhi1I0)
 
 Numenta engineer Chetan Surpur goes into great detail about the implementations of the spatial and temporal poolers in NuPIC.
 
 - [Slides](http://chetansurpur.com/slides/2014/5/4/cla-in-nupic.html#1)
+
+#### [Random Distributed Scalar Encoder](https://www.youtube.com/watch?v=_q5W2Ov6C9E)
+
+[![Random Distributed Scalar Encoder](http://img.youtube.com/vi/_q5W2Ov6C9E/hqdefault.jpg)](http://www.youtube.com/watch?v=H3lPxKhi1I0)
+
+Chetan Surpur describes the new Random Distributed Scalar Encoder in NuPIC.
 
 ## Pages About NuPIC Implementation
 
