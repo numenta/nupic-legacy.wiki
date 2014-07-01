@@ -14,7 +14,7 @@ Rahul Agarwal, a former-Numenta engineer, gave a great introduction to some of t
 
 #### [CLA Deep Dive](http://www.youtube.com/watch?v=QBs-2_wl_JM)
 
-[![CLA Deep Dive](http://img.youtube.com/vi/QBs-2_wl_JM/hqdefault.jpg)]((http://www.youtube.com/watch?v=QBs-2_wl_JM))
+[![CLA Deep Dive](http://img.youtube.com/vi/QBs-2_wl_JM/hqdefault.jpg)](http://www.youtube.com/watch?v=QBs-2_wl_JM)
 
 Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at our [2013 Fall Hackathon](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html). He discussed an interesting property of SDR's affecting temporal pooling and hierarchies. The interactive session included a lot of Q&A. [Slides](http://numenta.org/resources/hackathon/2013-10/November_2013_hackathon_subutai.pdf).
 
