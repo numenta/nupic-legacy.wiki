@@ -3,6 +3,18 @@
 1. Read the [CLA White Paper](http://numenta.org/cla-white-paper.html).
 1. Review content about [NuPIC Theory](CLA-and-HTM-Theory).
 
+
+
+### Videos
+
+#### [CLA as Implemented in NuPIC ](https://www.youtube.com/watch?v=H3lPxKhi1I0)
+
+[![CLA as Implemented in NuPIC ](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)](http://www.youtube.com/watch?v=H3lPxKhi1I0)
+
+Numenta engineer Chetan Surpur goes into great detail about the implementations of the spatial and temporal poolers in NuPIC.
+
+- [Slides](http://chetansurpur.com/slides/2014/5/4/cla-in-nupic.html#1)
+
 ## Pages About NuPIC Implementation
 
 - [Intro to the Algorithms](Introduction-to-the-Algorithms)
