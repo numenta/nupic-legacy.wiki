@@ -38,12 +38,19 @@ _Notes: This paper reviews a laminar theory of visual cortex. It proposes a comp
 
 _Notes: This paper showed evidence supporting the idea that superficial layers (L4->L2/3) and deeper layers (L5/6) act as parallel systems. It challenges the classical belief of sensory processing pathway along L4->L2/3->L5/6 among cortical layers._
 
+* Harris Kenneth D, and Mrsic-Flogel Thomas D. (2013) Cortical connectivity and sensory coding. Nature (2013) 503:51 doi:10.1038/nature12654
+_Notes: This is a recent review paper on cortical connectivity and its relationship with sensory coding._
+
 #### Sparse Coding
 
 * Olshausen, Bruno A., and David J. Field. _Sparse coding with an overcomplete basis set: A strategy employed by V1?._ Vision research 37.23 (1997): 3311-3325.
 * Olshausen, Bruno A., and David J. Field. _Sparse coding of sensory inputs._ Current opinion in neurobiology 14.4 (2004): 481-487.
 
 _Notes: The 1997 paper is one of the first papers on sparse representations in the cortex. Their work has been very influential in the machine learning and neuroscience. The 2004 paper is shorter and easier to read, more of a review._
+
+* Wixted, John T., Squire, Larry R., Jang, Yoonhee, Papesh, Megan H., et al., _Sparse and distributed coding of episodic memory in neurons of the human hippocampus_ PNAS, (2014): doi: 10.1073/pnas.1408365111 
+
+_Notes: This papers demonstrate sparse distributed neural code are used for human hippocampus episodic memory._
 
 #### Sensorimotor Inference
 
