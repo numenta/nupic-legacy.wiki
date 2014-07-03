@@ -52,9 +52,6 @@ A platform for building language / NLP-based applications using NuPIC and CEPT.
 
 A server-based API for interacting with `nupic.fluent`.
 
-#### [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro)
-Visualization webapp for NuPIC.
-
 #### [`nupic.cerebro2`](https://github.com/numenta/nupic.cerebro2)
 A web-based visualization and debugging platform for NuPIC.
 
@@ -69,13 +66,20 @@ Cept API client in python.
 
 ## Older Repos
 
-> These might be retired.
+> These might be retired soon.
 
 #### [`nupic-setup.chef`](https://github.com/numenta/nupic-setup.chef)
+
 Set up a machine to build and run NuPIC.
 
 #### [`nupic.documents`](https://github.com/numenta/nupic.documents)
+
 Source of technical and scientific documents related to NuPIC and the CLA.
 
 #### [`nupic.bots`](https://github.com/numenta/nupic.bots)
+
 Eggdrop IRC bot configurations.
+
+#### [`nupic.cerebro`](https://github.com/numenta/nupic.cerebro)
+
+Visualization webapp for NuPIC.
