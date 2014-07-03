@@ -67,9 +67,6 @@ Makes NuPIC model state available to Cerebro 2.
 
 Cept API client in python.
 
-#### [`nupic.wallboard`](https://github.com/numenta/nupic.wallboard)
-This is a Node.js application used as a one-stop location to view the status of the NuPIC open source project. Deployed to <http://status.numenta.org>.
-
 ## Older Repos
 
 > These might be retired.
