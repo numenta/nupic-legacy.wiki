@@ -48,7 +48,7 @@ If a contributor adheres to our [contribution standards](Contribution-Standards)
 
 - [Travis-CI](https://travis-ci.org/numenta/nupic) build
 - Confirmation that author is on our list of [contributors](http://numenta.org/licenses/cl/contributors.html)
-- Assurance the PR has merged the `master` branch
+- Assurance the PR is in a merge-able state
 
 During validation, the PR will be marked as `pending`:
 
