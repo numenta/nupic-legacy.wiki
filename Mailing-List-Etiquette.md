@@ -10,6 +10,8 @@ There are reasons for this:
 - It is less likely others will respond to your message because it is detached from the original conversation.
 - If others do choose to respond, we now have 2 places for this conversation instead of 1, which adds confusion and allows others to miss part of the conversation.
 
+### How to respond
+
 If you want to respond to a message you got within a digest email, there is a better way to do it. 
 
 1. Find the original email message you'd like to respond to on the mailing list web archive page:
