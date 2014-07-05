@@ -19,3 +19,5 @@ If you want to respond to a message you got within a digest email, there is a be
 2. Click on the email address of the sender at the top of the page, which should open up your default email composer with the proper email headers to respond on the mailing list outside the Digest format.
 
 For example, if I want to respond to [this message](http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/2014-July/000281.html), I would click on Rob's email address as specified below, which should create a newly composed email to the list. 
+
+![Responding to an email on the web archive](images/ml-digest-response.png)
