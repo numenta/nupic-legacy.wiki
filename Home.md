@@ -8,7 +8,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
     <tr>
     <td>
-        <a href="Conversations with God">
+        <a href="CLA-and-HTM-Theory">
             <img src="https://github.com/numenta/nupic/wiki/images/icons/nupic-theory.png"/>
         </a>
     </td>
