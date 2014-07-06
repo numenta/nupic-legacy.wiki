@@ -1,6 +1,6 @@
 ## Primary Codebases
 
-### [`nupic.core`](https://github.com/numenta/nupic.core) [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core)
+### [`nupic.core`](https://github.com/numenta/nupic.core) [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.core/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic.core?branch=master)
 
 C++ core source code. Currently tied to `nupic`, but not for long. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
 
