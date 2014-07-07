@@ -1,5 +1,7 @@
 ## Projects (with sources):
+
 _if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
+
 * [openhtm](http://sourceforge.net/p/openhtm) (.NET) `dev moved to nupic; `
 * [htm](http://code.google.com/p/htm/) (java)
 * [htm-cla](http://github.com/breznak/htm-cla) (java) `stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P`
@@ -15,6 +17,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [cla](https://github.com/gilsho/cla) (python)
 * [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
 * [htm-cla-visualizer](https://github.com/solovyevk/htm-cla-visualizer) (java) detailed/interactive interface 
+* [zacg/htm](https://github.com/zacg/htm) (Go)
 
 ## Papers
 * [HTM\CLA for pattern recognition](http://pdxscholar.library.pdx.edu/open_access_etds/202/)
