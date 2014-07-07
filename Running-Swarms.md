@@ -247,7 +247,7 @@ If you only want to change the number of records that the default error metric i
 
     "metricWindow": 500
 
-If you want to change the error metric itself, include a "customErrorMetric" section. The sample at $NUPIC/examples/swarm/simple/search_def_custom_error.json shows how to do this. Here is an extract from that example:
+If you want to change the error metric itself, include a "customErrorMetric" section. The sample at [/examples/swarm/simple/search_def_custom_error.json](https://github.com/numenta/nupic/blob/master/examples/swarm/simple/search_def_custom_error.json) shows how to do this. Here is an extract from that example:
 
     "customErrorMetric": {
       "customExpr": "(prediction - groundTruth) ** 2",
@@ -287,4 +287,3 @@ After encoding the above function, your JSON file will look like this:
       "customExpr": "\\nif tools.getData(\\'num\\') is None:\\n  tools.storeData(\\'num\\', 0)\\nif tools.getData(\\'den\\') is None:\\n  tools.storeData(\\'den\\', 0)\\ntools.storeData(\\'num\\', tools.getData(\\'num\\') + prediction * groundTruth)\\ntools.storeData(\\'den\\', tools.getData(\\'den\\') + abs(prediction))\\nif tools.getData(\\'den\\') == 0:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / 0.0001)\\nelse:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / tools.getData(\\'den\\'))\\ntools.getData(\\'result\\')\\n",
       "errorWindow": 500
     }
-
