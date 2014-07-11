@@ -18,7 +18,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
 * [htm-cla-visualizer](https://github.com/solovyevk/htm-cla-visualizer) (java) detailed/interactive interface 
 * [zacg/htm](https://github.com/zacg/htm) (Go)
-* [Comportex](https://github.com/floybix/comportex/) & [ComportexVIZ](https://github.com/floybix/comportexviz/)(Clojure)
+* [Comportex](https://github.com/floybix/comportex/) & [ComportexVIZ](https://github.com/floybix/comportexviz/) (Clojure)
 
 ## Papers
 * [HTM\CLA for pattern recognition](http://pdxscholar.library.pdx.edu/open_access_etds/202/)
