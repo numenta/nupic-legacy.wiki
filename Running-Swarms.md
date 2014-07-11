@@ -111,7 +111,10 @@ Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. Th
 
 Whenever the swarm tool or the OPF tries to open up an input csv file, it searches a list of paths described by the NTA_DATA_PATH environment variable. By default, $NUPIC/env.sh sets up this path to include the examples/prediction/data sub-directory of the nupic repo. For the example we are looking at, the input csv file was specified to be "file://extra/hotgym/hotgym.csv" (as specified in the _streamDef_ section of the search_def.json file) which can be found at $NUPIC/examples/prediction/data/extra/hotgym/hotgym.csv.  You can also put your data file in a subdirectory called "data".
 
-The first 3 lines of each input csv file are special header rows. The first line contains the field names, the second line contains the field types, and the 3rd line contains special flags for each column. Here is an extract of the first few lines from the hotgym.csv file:
+The first 3 lines of each input csv file are special header rows. The first line contains the field names, the second line contains the field types, and the 3rd line contains special flags for each column. 
+The field types are string, datetime (in the formats specified [here](https://github.com/numenta/nupic/blob/master/nupic/data/utils.py#L35)), integer, float, boolean, and list. The allowed special flags are reset (R), sequence (S), timestamp (T), and category (C).
+
+Here is an extract of the first few lines from the hotgym.csv file:
 
     gym,address,timestamp,consumption
     string,string,datetime,float
