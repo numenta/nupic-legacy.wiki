@@ -1,16 +1,12 @@
 ## Primary Codebases
 
-### [`nupic.core`](https://github.com/numenta/nupic.core) [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.core/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic.core?branch=master)
+### [`nupic.core`](https://github.com/numenta/nupic.core) [![Build Status](https://travis-ci.org/numenta/nupic.core.png?branch=master)](https://travis-ci.org/numenta/nupic.core) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.core/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic.core?branch=master) [![Ohloh Metric](http://www.ohloh.net/p/nupic-core/widgets/project_thin_badge.gif)](http://www.ohloh.net/p/nupic-core?ref=wiki)
 
 C++ core source code. Currently tied to `nupic`, but not for long. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
 
-[![NuPIC Core on Ohloh](http://upload.wikimedia.org/wikipedia/en/2/2d/Ohloh_logo.png)](http://www.ohloh.net/p/nupic-core)
-
-### [`nupic`](https://github.com/numenta/nupic) [![Build Status](https://travis-ci.org/numenta/nupic.png?branch=master)](https://travis-ci.org/numenta/nupic) [![Coverage Status](https://coveralls.io/repos/numenta/nupic/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic?branch=master)
+### [`nupic`](https://github.com/numenta/nupic) [![Build Status](https://travis-ci.org/numenta/nupic.png?branch=master)](https://travis-ci.org/numenta/nupic) [![Coverage Status](https://coveralls.io/repos/numenta/nupic/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic?branch=master) [![Ohloh Metric](http://www.ohloh.net/p/nupic/widgets/project_thin_badge.gif)](http://www.ohloh.net/p/nupic?ref=wiki)
 
 Python language bindings and client. Currently contains some CLA algorithms. See [C++ Core Extraction Plan](nupic.core-Extraction-Plan) for details. 
-
-[![NuPIC on Ohloh](http://upload.wikimedia.org/wikipedia/en/2/2d/Ohloh_logo.png)](http://www.ohloh.net/p/nupic)
 
 ## Supporting Codebases
 
