@@ -9,7 +9,7 @@
 </tr>
 </table>
 
-> Note: This documentation is a work in progress as a part of numenta/nupic.core#150
+> Note: This documentation is a work in progress as a part of https://github.com/numenta/nupic.core/pull/150
 
 Summary
 ---------
@@ -54,7 +54,7 @@ For now, please check out the [tutorial](https://github.com/philsquared/Catch/bl
 ### Style guide
 
 * the source code of all new unit tests (after numenta/nupic.core#150 is merged) should
-  - be named after the source file being tested, adding a `Test` postfix, e.g. unit tests for `Network.hpp` should be `NetworkTest.hpp`
+  - be named after the source file being tested, adding a `Test` postfix, e.g. the unit test for `Network.hpp` should be `NetworkTest.hpp`
   - be added to `src/test/unit`, in a subdirectory with the same name as the parent directory of the source file being tested, e.g. unit tests for `src/main/engine/*` should be placed at `src/test/unit/engine/*`
 
 > TODO
