@@ -1,4 +1,4 @@
-## Using graphical interface
+## Using an IDE
 
 If you don't have a strong preference about which IDE use, we recommend you use any IDE that has native support to CMake and that don't require generation of IDE solution. Among them:
 - KDevelop 4.6 or later: http://kdevelop.org/
