@@ -324,6 +324,8 @@ In some situations ownership may not be so clear. Suppose 3 objects use the same
 
 With few exceptions, the use of unit tests is required for all classes. The unit tests should exercise all API functions and stress test the class. The unit test routines should be self-contained and designed to return programmatically the success or failure of each of the tests. In this way, it would be easy to chain together all the unit tests and automate the basic testing of all classes. The base class "Tester" is used to define subclasses for performing unit tests.  Tests should go into a "unittests" directory that is in the same location as the code being tested and should automatically be included in the "testeverything" binary.
 
+See [CPP Unit Tests](https://github.com/numenta/nupic/wiki/CPP-Unit-Tests) for a more up-to-date guide.
+
 # Documentation
 
 The use of triple slashes insures that the Doxygen tool will pick up the comment block for automatic documentation generation.
