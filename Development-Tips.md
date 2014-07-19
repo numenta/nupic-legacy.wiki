@@ -1,38 +1,13 @@
 ## Using an IDE
 
-If you don't have a strong preference about which IDE use, we recommend you use any IDE that has native support to CMake and that don't require generation of IDE solution. Among them:
-- KDevelop 4.6 or later: http://kdevelop.org/
-- JetBrains C++ [coming soon]: http://www.jetbrains.com/objc/features/cpp.html
+The following instructions will work in the most Python IDEs:
+ * Open your IDE.
+ * Open a project specifying the $NUPIC repository folder as location. 
+ * Click with mouse right button on `setup.py` file listed on project files and select `Run` command on pop-up menu. This will call the build process. Check `output` panel to see the result.
+ * If the build was successful, just click in any file with `run_*` prefix in `/scripts` folder and voilà!
 
-#### To generate the IDE solution:
-
-IDE with CMake support:
- * Open a project.
- * Specify the `CMakeLists.txt` file in root as project solution and finish the proccess.
-
-Other IDEs:
- * Open CMake-GUI executable.
- * Specify the source folder (`$NUPIC`).
- * Specify the build system folder (`$NUPIC/build/scripts`), i.e. where IDE solution will be created.
- * Click `Generate`.
- * Choose the IDE that interest you (remember that IDE choice is limited to your OS, i.e. Visual Studio is available only on CMake for Windows).
- * Open `nupic.*proj` solution file generated on `$NUPIC/build/scripts`.
-
-#### To build:
-
-IDE with CMake support:
- * Just click `Build` button from your IDE.
-
-Other IDEs:
- * Run `ALL_BUILD` target from your IDE.
-
-#### To install:
-
-IDE with CMake support:
- * Just click `Install` button from your IDE.
-
-Other IDEs:
- * Run `INSTALL` target from your IDE.
+If you don't have a favourite Python IDE, this article can help you to choose one:
+http://pedrokroger.net/choosing-best-python-ide/
 
 ## A Clean Build
 
