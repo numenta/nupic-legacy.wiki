@@ -21,23 +21,25 @@ For the commands below, you will need to enter these through your SSH client.
 ```
 sudo docker pull numenta/nupic
 ```
-## Test it out
+
+## Test it out make python_unit_tests
 Run the Python unit tests:
-
-    sudo docker run numenta/nupic /usr/bin/nta/eng/bin/run_tests.py
-
-Run the C++ tests:
 ```
-sudo docker run numenta/nupic /usr/bin/nta/eng/bin/testpyhtm
-sudo docker run numenta/nupic /usr/bin/nta/eng/bin/testeverything
+sudo docker run numenta/nupic /bin/bash -c "cd /usr/local/src/nupic/build/scripts; make python_unit_tests"
 ```
+Run the C++ unit tests:
+```
+sudo docker run numenta/nupic /bin/bash -c "cd /usr/local/src/nupic/build/scripts; make cpp_unit_tests"
+```
+
+You can similarly run the other tests, but it will fail the Python OPF integration tests (`make python_integration_tests`), unless you install MySQL in your container.
 
 Run the hotgym example:
 ```
-sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/hotgym.py"
+sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/examples/opf/clients/hotgym/simple/hotgym.py"
 ```
 ```
-sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/scripts/run_opf_experiments.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
+sudo docker run -i -t numenta/nupic /bin/bash -c "python /usr/local/src/nupic/scripts/run_opf_experiment.py /usr/local/src/nupic/examples/opf/experiments/multistep/hotgym/"
 ```
 To access the Docker container via shell:
 ```
@@ -50,9 +52,7 @@ The [NuPIC Trusted Builds](https://index.docker.io/u/numenta/nupic/) are continu
 ```
 cd $NUPIC
 git pull origin master
-cd $NUPIC/build_system
-cmake $NUPIC
-make -j3
+python setup.py install
 ```
 
 ## Build Your Own Docker Image
