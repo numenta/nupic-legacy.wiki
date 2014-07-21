@@ -32,23 +32,12 @@ The first row consists of the names of the fields, which are used to identify in
 
 #### Row 3: Flags
 
-The allowed special flags are reset (R), sequence (S), timestamp (T), and category (C).
+The allowed special flags are reset (R), sequence (S), timestamp (T), and category (C). TODO: Include more details.
 
-- `R`: reset
-
-    > TODO: Need details about `reset`.
-
-- `S`: sequence
-
-    > TODO: Need details about `sequence`.
-
-- `T`: timestamp
-
-    > TODO: Need details about `timestamp`.
-
-- `C`: category
-
-    > TODO: Need details about `category`.
+- `R`: reset - Specify that a reset should be inserted into the model when this field evaluates to true. This is used to manually insert resets.
+- `S`: sequence - Specify that a reset should be inserted into the model when this field changes. This is used when you have a field that identifies sequences and you want to insert resets between each sequence.
+- `T`: timestamp - This identifies a date/time field that should be used as the timestamp for aggregation and other time-related functions.
+- `C`: category - This indicates that the category encoder should be used.
 
 ### Rows 4 - ∞: Data
 
