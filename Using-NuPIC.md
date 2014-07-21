@@ -96,7 +96,7 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
 
 ### Creating CSV Data Files
 
-> TODO
+[NuPIC Input Data File Format](NuPIC-Input-Data-File-Format)
 
 ### What Kind of Data Works with NuPIC?
 
