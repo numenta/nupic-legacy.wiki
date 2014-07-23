@@ -127,6 +127,6 @@ Before submitting a pull request with documentation changes, please be sure to r
 ### Usage
 
     $> cd $NUPIC
-    $> doxygen
+    $> doxygen docs/
 
 HTML documentation is generated in `$NUPIC/html`.
