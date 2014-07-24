@@ -8,7 +8,7 @@
 
 NuPIC is not currently tuned for NLP, but should be capable of some basic NLP functions. If letters are used as categories, it should be able to recognize common word and sentence structures. However, without a hierarchy, it will not be able to formulate a deep understanding of input text, because it is limited to one small region of the brain within it's model.
 
-However, there could still be some interesting experiments performed even with this limitation. For example, words would be encoded into SDRs externally, through the [cortical.io API](https://api.cortical.io), and feed directly into the CLA using a "pass-through" encoder. 
+However, there could still be some interesting experiments performed even with this limitation. For example, words would be encoded into SDRs externally, through the [cortical.io API](http://www.cortical.io/developers.html), and feed directly into the CLA using a "pass-through" encoder. 
 
 ### Encoding
 
