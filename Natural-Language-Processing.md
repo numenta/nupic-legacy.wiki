@@ -47,6 +47,8 @@ The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools 
 
 Francisco Webber, Soeren, and Erik from CEPT are trying to teach NuPIC to understand complex word associations with CEPT word SDRs.
 
+[![Famous](http://img.youtube.com/vi/O2VAP3B6t5M/0.jpg)](http://www.youtube.com/watch?v=O2VAP3B6t5M)
+
 - [Video](http://www.youtube.com/watch?v=O2VAP3B6t5M)
 - [Source code](https://github.com/cept/CEPT-Public/tree/master/Demonstrations/NuPICSpring2014Hackathon)
 
