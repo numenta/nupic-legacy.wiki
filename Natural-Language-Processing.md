@@ -43,6 +43,13 @@ The python [Natural Language Tool Kit](http://nltk.org/) has a lot of NLP tools 
 
 [![What Does the Fox Eat?](http://numenta.org/images/blog/fox-resting-portrait.jpg)](http://numenta.org/blog/2013/11/06/2013-fall-hackathon-outcome.html#fox)
 
+### [Famous](http://numenta.org/blog/2014/05/09/2014-spring-hackathon-outcome.html#famous) (hackathon demo)
+
+Francisco Webber, Soeren, and Erik from CEPT are trying to teach NuPIC to understand complex word associations with CEPT word SDRs.
+
+- [Video](http://www.youtube.com/watch?v=O2VAP3B6t5M)
+- [Source code](https://github.com/cept/CEPT-Public/tree/master/Demonstrations/NuPICSpring2014Hackathon)
+
 ## Challenges!
 
 ### Predict plural forms of nouns
