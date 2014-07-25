@@ -1,3 +1,5 @@
+[![Sprint Planning Video](http://img.youtube.com/vi/JgzxvORCQoI/hqdefault.jpg)](https://www.youtube.com/watch?v=JgzxvORCQoI)
+
 ## [Sprint 25 Recap](http://status.numenta.org/issues.html#milestone=Sprint+25&repo=all&assignee=all&type=all&state=closed)
 
 - Continued testing of pip-installable branch
