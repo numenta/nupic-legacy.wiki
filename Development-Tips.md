@@ -1,3 +1,9 @@
+## Developing with NuPIC
+
+If you're a developer, and you don't want to recompiled with every python change, you should build nupic with this command:
+
+    python setup.py develop
+
 ## Using an IDE
 
 The following instructions will work in the most Python IDEs:
