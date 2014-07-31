@@ -35,6 +35,10 @@ Separate instructions are available for Running NuPIC on:
 
 For advanced build options, see [Development Tips](Development-Tips).
 
+## Relationship with `nupic.core`
+
+The `nupic` repo is directly dependent on `nupic.core`. This relationship is defined in [NuPIC's Dependency on nupic.core](NuPIC's-Dependency-on-nupic.core)
+
 ## Questions?
 
 First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
