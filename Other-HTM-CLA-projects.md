@@ -13,7 +13,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [UIhtmCal](http://github.com/UKirsche/UIHtmCal) (C#)
 * [dooHTM](http://github.com/avogab/dooHTM) (C#)
 * [OCodeHtm](http://github.com/neural5torm/OCodeHtm) (C#)
-* [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, C#, nice GUI)
+* [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, nice GUI)
 * [cla](https://github.com/gilsho/cla) (python)
 * [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
 * [htm-cla-visualizer](https://github.com/solovyevk/htm-cla-visualizer) (java) detailed/interactive interface 
