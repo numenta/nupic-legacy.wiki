@@ -23,5 +23,6 @@ Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general 
 <tr><td>Evelyn Mitchell</td><td>efm</td></tr>
 <tr><td>Utensil Song</td><td>utensil</td></tr>
 <tr><td>James Moore</td><td>moorejpdx</td></tr>
+<tr><td>David Ray</td><td>cogmission</td></tr>
 <!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
 </tbody></table>
