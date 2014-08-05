@@ -1,5 +1,6 @@
 - [Where can I ask for help?](#where-can-i-ask-for-help)
 - [I am having build problems!](#i-am-having-build-problems)
+- [Are there any CLA visualization tools?](#are-there-any-cla-visualization-tools)
 
 * * *
 
@@ -14,3 +15,7 @@ Our mailing lists are the best place to ask for help. We have three mailing list
 ### I am having build problems!
 
 Please refer to [Installing and Building NuPIC](Installing-and-Building-NuPIC), then check out the [Build FAQ](Build-FAQ).
+
+### Are there any CLA visualization tools?
+
+[Yes](https://github.com/numenta/nupic/wiki/Learning-NuPIC#visualization-tools).
