@@ -3,7 +3,12 @@
 1. Read the [CLA White Paper](http://numenta.org/cla-white-paper.html).
 1. Review content about [NuPIC Theory](CLA-and-HTM-Theory).
 
+### Visualization Tools
 
+It is useful for understanding and debugging to visualize the state of the CLA at any point during a model's lifetime. There are a few tools for this:
+
+- [Cerebro](https://github.com/numenta/nupic.cerebro) (no longer maintained)
+- [Cerebro2](https://github.com/numenta/nupic.cerebro2) ([see this video introduction from the 2014 Spring Hackathon](https://www.youtube.com/watch?v=8ITw_80NRys&list=UU8-ttzWLgXZOGuhUyrPlUuA))
 
 ### Videos
 
