@@ -1,4 +1,4 @@
-Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. 
+Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. You must [sign our Contributor License](http://numenta.org/licenses/cl/) before you contribute.
 
 ### The NuPIC-Hackers Mailing List
 
