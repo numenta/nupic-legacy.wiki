@@ -54,6 +54,7 @@ Provide technical details about how code changes are vetted, tested, approved, a
 - [C Coding Guide](C-Coding-Guide)
 - [Python Style Guide](Python-Style-Guide)
 - [Contribution Standards](Contribution-Standards)
+- [C++11/14 References](C--11-14-References)
 
 ### Other References
 - [Contributor Model](Contributor-Model)
