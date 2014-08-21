@@ -17,8 +17,8 @@ List of platforms where C++11/14 runs on. This is very important for NuPIC.
 * [C++11/14 Compiler and Library Shootout] (http://cpprocks.com/c1114-compiler-and-library-shootout/)
 * [C++11 Support in GCC] (https://gcc.gnu.org/projects/cxx0x.html)
 
-## C++11/14 Books / Presentation
-* [Overview of the New C++ (C++11/14)] (http://www.artima.com/shop/overview_of_the_new_cpp) (paid)
+## C++11/14 Books / Presentation / Video
+* [Overview of the New C++ (C++11/14)](http://www.artima.com/shop/overview_of_the_new_cpp) (paid)
 * [An Effective C++11/14 (Video) - Scott Meyers](http://channel9.msdn.com/Events/GoingNative/2013/An-Effective-Cpp11-14-Sampler)
 * [C++11 Style (Video) - Bjarne Stroustrup] (http://channel9.msdn.com/Events/GoingNative/GoingNative-2012/Keynote-Bjarne-Stroustrup-Cpp11-Style)
 * [C++11, VC++11 and Beyond (Video)- Herb Sutter ] (http://channel9.msdn.com/Events/GoingNative/GoingNative-2012/C-11-VC-11-and-Beyond)
