@@ -1,7 +1,7 @@
 # C++11/14 References
 
 ## C++11/14 Pointers (pun intended)
-These are links to various tutorials, blogposts and such to various C++11/14 topics.
+Links to various tutorials, blogposts and such to various C++11/14 topics.
 
 * [C++11/14 idioms](http://seshbot.com/blog/2014/08/16/modern-c-plus-plus-idioms-i-use-every-day/)
 * [C++ auto Tutorial](https://solarianprogrammer.com/2014/08/21/cpp-14-auto-tutorial/)
@@ -12,6 +12,7 @@ These are links to various tutorials, blogposts and such to various C++11/14 top
 
 ## C++11/14 Platforms 
 List of platforms where C++11/14 runs on. This is very important for NuPIC.
+
 * [GCC 4.8 on R Pi] (http://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/)
 * [C++11/14 Compiler and Library Shootout] (http://cpprocks.com/c1114-compiler-and-library-shootout/)
 * [C++11 Support in GCC] (https://gcc.gnu.org/projects/cxx0x.html)
@@ -24,6 +25,7 @@ List of platforms where C++11/14 runs on. This is very important for NuPIC.
 
 ## Exellent, Interesting and Important StackOverflow Discussion
 A Curated list of valuable SO discussions.
+
 * [C++11 Idioms](http://stackoverflow.com/a/9338032)
 * [Refactoring With C++11](http://stackoverflow.com/questions/21514913/refactoring-with-c-11) 
 * [nullptr in C++11/14](http://stackoverflow.com/questions/1282295/what-exactly-is-nullptr)
