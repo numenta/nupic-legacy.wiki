@@ -9,7 +9,36 @@ One important way to increase the number of productive developers of NuPIC is to
 
 The following prioritized list of tangible tasks represent the direction the NuPIC team plans on driving our project over the next quarter.
 
-## Task List (currently being updated)
+## Milestones (currently being updated)
+
+- Q3 2014
+    - [Documentation](https://github.com/numenta/nupic/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) (Update to specific tasks in this quarter)
+    - Build System - pip installable, nupic build reuses binary from nupic.core
+    - [Network API examples](https://github.com/numenta/nupic.core/issues/154) in Python and C++
+    - Design document for Network API
+    - Design for language-independent serialization format (#333)
+    - C++ test framework consensus / design
+    - Initial anomaly benchmark release
+    - Initial sensorimotor write up explaining implementation efforts so far
+    - New temporal memory implementation integrated with OPF and benchmarked against current algorithms
+- Q4 2014
+    - Documentation efforts
+    - Binary releases
+    - Language-independent serialization implemented, old method deprecated
+    - Initial code release of sensorimotor work
+    - Clean up regions implementations
+    - C++ test framework integrated and tests migrated
+    - Design swarming as a library
+    - Switch away from CLAModel to Network instances
+    - Pluggable encoders (possibly solved by using Network API?)
+    - Temporal prediction benchmark
+- Q1 2015
+    - Documentation efforts
+    - Swarming rewrite as a library
+    - Old serialization method removed from codebase
+    - Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
+
+## Other
 
 - [Introduce Proper Versioning Strategy](Road-Map#introduce-proper-versioning-strategy)
 - [Continuous Test Reporting and Archiving](Road-Map#continuous-test-reporting-and-archiving)
