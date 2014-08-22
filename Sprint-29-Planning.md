@@ -20,10 +20,12 @@
 
 ## [Sprint 29 Plan](http://status.numenta.org/issues.html#milestone=Sprint+29&repo=all&assignee=all&type=issues&state=open)
 
-- not a lot of unassigned `help wanted` issues anymore (they cluttered up the sprint)
 - pip install nupic work
 - C++ testing
 - various algorithm work
 - continuing work on Windows build support for `nupic.core`
 - more documentation and wiki work
 - more bug fixes
+
+## Notes
+- not a lot of unassigned `help wanted` issues anymore (they cluttered up the sprint)
