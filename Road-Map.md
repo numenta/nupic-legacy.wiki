@@ -21,6 +21,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
     - Initial anomaly benchmark release
     - Initial sensorimotor write up explaining implementation efforts so far
     - New temporal memory implementation integrated with OPF and benchmarked against current algorithms
+    - Design [swarming as a library](https://github.com/numenta/nupic/issues/1236)
 - Q4 2014
     - Documentation efforts
     - Binary releases
@@ -28,13 +29,12 @@ The following prioritized list of tangible tasks represent the direction the NuP
     - Initial code release of sensorimotor work
     - Clean up regions implementations
     - C++ test framework integrated and tests migrated
-    - Design swarming as a library
     - Switch away from CLAModel to Network instances
     - Pluggable encoders (possibly solved by using Network API?)
     - Temporal prediction benchmark
+    - Implement [swarming as a library](https://github.com/numenta/nupic/issues/1236)
 - Q1 2015
     - Documentation efforts
-    - Swarming rewrite as a library
     - Old serialization method removed from codebase
     - Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
 
