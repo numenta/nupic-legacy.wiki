@@ -10,6 +10,7 @@ Links to various tutorials, blogposts and such to various C++11/14 topics.
 * [C++11: auto, decltype, and the new function declaration syntax](http://www.cprogramming.com/c++11/c++11-auto-decltype-return-value-after-function.html)
 * [Modern C++ Style By Herb Sutter](http://herbsutter.com/elements-of-modern-c-style/)
 * [Demystifying C++ lambdas](http://blog.feabhas.com/2014/03/demystifying-c-lambdas/)
+* [Caring about C++ include dependencies] (http://gernotklingler.com/blog/care-include-dependencies-cpp-keep-minimum/)
 
 ## C++11/14 Platforms 
 List of platforms where C++11/14 runs on. This is very important for NuPIC.
