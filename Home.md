@@ -18,6 +18,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
   </td>
 </tr>
 </table>
+
 ## Getting Started With NuPIC
 
 <table>
