@@ -17,3 +17,7 @@ The following lists are operating at a reduced functionality because of a new [D
 ## When will this be fixed?
 
 As soon as humanly possible. Our mailing list settings have been update to prevent this problem, but it will take some time for other mail servers to stop bouncing emails. 
+
+## How can I ask questions in the meantime? 
+
+You can join our IRC channel on freenode on the web at [webchat.freenode.net](http://webchat.freenode.net/?channels=nupic) or by joining the `#nupic` channel with your favorite IRC client. 
