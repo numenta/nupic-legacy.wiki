@@ -1,3 +1,5 @@
+# Community-Provided Questions for Jeff Hawkins
+
 At the upcoming hackathon, Jeff will have a session ([much like last hackathon](https://www.youtube.com/watch?v=dDtwK9JYK94)) where he talks to the audience about our most recent algorithm work and progress on HTM theory. In addition to this, he'd like to be prepared to take specific questions from those who may not be at the event. This is your chance to add a question for Jeff to address during this session.
 
 Please respect the format below:
