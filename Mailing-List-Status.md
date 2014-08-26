@@ -16,6 +16,7 @@ The following lists are operating at a reduced functionality because of a new [D
 - You might be automatically unsubscribed to the mailing list because of "excessive bounces", in which case you'll be sent an email with a link where you can easily re-subscribe. 
 - When you sent any emails to our mailing lists during this time, you'll receive an auto-response with a short description of this problem and a link to this wiki page. 
 - From now on, the "Reply-To:" of mailing list messages will point to the originator of the email, not the mailing list. To respond to a mailing list message, use "Reply-All" instead of "Reply". 
+- Email subjects sent by the list are no longer automatically prefixed with `[nupic-XXX]`, so if your email client filters on these strings, you'll have to update them to use the list email address for your filter now.
 - The web archives for each list are still complete, so messages are not completely lost. You can peruse all messages on each list's web archive page:
   - http://lists.numenta.org/pipermail/nupic_lists.numenta.org/
   - http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/
