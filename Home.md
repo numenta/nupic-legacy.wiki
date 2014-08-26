@@ -2,22 +2,8 @@
 
 This is the official wiki for the *Numenta Platform for Intelligent Computing*, or **NuPIC**. For general information about NuPIC, Numenta, and the Cortical Learning Algorithm, please go to <http://numenta.org>.
 
-<table>
-<tr>
-  <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
-    <h2>Mailing List Failure</h2>
-    <p>We are having mailing list delivery failures on all our current mailing lists:</p>
-    <ul>
-      <li><a href="http://lists.numenta.org/pipermail/nupic_lists.numenta.org/">nupic-discuss</a></li>
-      <li><a href="http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/">nupic-theory</a></li>
-      <li><a href="http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/">nupic-hackers</a></li>
-    </ul>
-    <p>Some messages sent to these lists are not being delivered to all mailing list subscribers. However, the web archives for the lists are preserving all messages (see the links above). We are working to resolve this problem ASAP, but in the meantime, please assume your messages to NuPIC mailing lists are not being received by subscribers.</p>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
-  </td>
-</tr>
-</table>
+> [![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)]((Mailing-List-Status))
+> # [Mailing List Outage](Mailing-List-Status)
 
 ## Getting Started With NuPIC
 
