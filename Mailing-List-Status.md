@@ -1,6 +1,8 @@
 ![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)
 
-# Current Mailing List Status: Limited Functionality
+## Current Mailing List Status: 
+
+# Limited Functionality
 
 The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html). 
 
