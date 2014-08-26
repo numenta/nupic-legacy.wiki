@@ -27,4 +27,7 @@ As soon as humanly possible. Our mailing list settings have been updated to prev
 
 ## How can we communicate in the meantime? 
 
-You can join our IRC channel on freenode on the web at [webchat.freenode.net](http://webchat.freenode.net/?channels=nupic) or by joining the `#nupic` channel with your favorite IRC client. 
+You've got two options.
+
+1. You can join our IRC channel on freenode on the web at [webchat.freenode.net](http://webchat.freenode.net/?channels=nupic) or by joining the `#nupic` channel with your favorite IRC client. 
+1. Join our [Campfire Chat](https://nupic.campfirenow.com/room/601294).
