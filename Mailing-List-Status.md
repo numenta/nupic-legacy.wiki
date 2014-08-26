@@ -1,0 +1,19 @@
+![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)
+
+# Current Mailing List Status: Limited Functionality
+
+The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html). 
+
+- [nupic-discuss](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/)
+- [nupic-theory](http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/)
+- [nupic-hackers](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/)
+
+## What this means to subscribers:
+
+- Your emails to our mailing lists may not be delivered to some or all subscribers.
+- You might be automatically unsubscribed to the mailing list because of "excessive bounces", in which case you'll be sent an email with a link where you can easily re-subscribe. 
+- When you sent any emails to our mailing lists during this time, you'll receive an auto-response with a short description of this problem and a link to this wiki page. 
+
+## When will this be fixed?
+
+As soon as humanly possible. Our mailing list settings have been update to prevent this problem, but it will take some time for other mail servers to stop bouncing emails. 
