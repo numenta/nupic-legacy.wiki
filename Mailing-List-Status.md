@@ -26,9 +26,11 @@ The following lists are operating at a reduced functionality because of a new [D
 
 As soon as humanly possible. Our mailing list settings have been updated to prevent this problem, but it will take some time for other mail servers to stop bouncing emails. 
 
-## How can we communicate in the meantime? 
+## What should I do now?
 
-You've got two options.
+Please continue to use the mailing lists as you normally would. Even though service is degraded, a fix is in place and delivery failures should be mitigated over time. Your messages will always be archived on the web for future reference. 
+
+If you want immediate communication, you've got two options:
 
 1. You can join our IRC channel on freenode on the web at [webchat.freenode.net](http://webchat.freenode.net/?channels=nupic) or by joining the `#nupic` channel with your favorite IRC client. 
 1. Join us at <http://chat.numenta.org>.
