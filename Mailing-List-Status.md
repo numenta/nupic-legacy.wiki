@@ -15,6 +15,7 @@ The following lists are operating at a reduced functionality because of a new [D
 - Your emails to our mailing lists may not be delivered to some or all subscribers.
 - You might be automatically unsubscribed to the mailing list because of "excessive bounces", in which case you'll be sent an email with a link where you can easily re-subscribe. 
 - When you sent any emails to our mailing lists during this time, you'll receive an auto-response with a short description of this problem and a link to this wiki page. 
+- From now on, the "Reply-To:" of mailing list messages will point to the originator of the email, not the mailing list. To respond to a mailing list message, use "Reply-All" instead of "Reply". 
 
 ## When will this be fixed?
 
