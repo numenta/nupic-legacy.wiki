@@ -1,6 +1,7 @@
-![WARNING](https://github.com/numenta/nupic/wiki/images/icons/important.png)
-
 ## Current Mailing List Status
+
+![OUTAGE](https://github.com/numenta/nupic/wiki/images/icons/important.png)
+
 # Complete Outage Pending Migration
 
 We are migrating our Mailman services to a Virtual Private Server right now. There is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens.
