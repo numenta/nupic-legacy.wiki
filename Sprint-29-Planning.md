@@ -7,7 +7,7 @@
 
 [![Sprint Planning Video](http://img.youtube.com/vi/_y35YdsslLA/hqdefault.jpg)](https://www.youtube.com/watch?v=_y35YdsslLA)
 
-## [Sprint 28 Recap](http://status.numenta.org/issues.html#milestone=Sprint+28&repo=all&assignee=all&type=all&state=closed)
+## [Sprint 28 Recap](http://status.numenta.org/issues#milestone=Sprint+28&repo=all&assignee=all&type=all&state=closed)
 
 - build enhancements & fixes
 - cleanup
@@ -18,7 +18,7 @@
 - TM work
 - htm.java setup
 
-## [Sprint 29 Plan](http://status.numenta.org/issues.html#milestone=Sprint+29&repo=all&assignee=all&type=issues&state=open)
+## [Sprint 29 Plan](http://status.numenta.org/issues#milestone=Sprint+29&repo=all&assignee=all&type=issues&state=open)
 
 - pip install nupic work
 - C++ testing
