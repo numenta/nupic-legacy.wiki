@@ -1,4 +1,4 @@
-![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)
+![WARNING](https://github.com/numenta/nupic/wiki/images/icons/important.png)
 
 ## Current Mailing List Status
 # Complete Outage Pending Migration
