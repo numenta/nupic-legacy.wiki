@@ -4,7 +4,7 @@
 
 # Limited Functionality
 
-The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html). 
+The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages. 
 
 - [nupic-discuss](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/)
 - [nupic-theory](http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/)
