@@ -1,6 +1,6 @@
 [![Sprint Planning Video](http://img.youtube.com/vi/f3CobvZ_0kA/hqdefault.jpg)](https://www.youtube.com/watch?v=f3CobvZ_0kA)
 
-## [Sprint 26 Recap](http://status.numenta.org/issues.html#milestone=Sprint+26&repo=all&assignee=all&type=all&state=closed)
+## [Sprint 26 Recap](http://status.numenta.org/issues#milestone=Sprint+26&repo=all&assignee=all&type=all&state=closed)
 
 - OSCON
 - Status board updates
@@ -11,7 +11,7 @@
 - Temporal Memory implementation
 - build cleanup (warnings)
 
-## [Sprint 27 Plan](http://status.numenta.org/issues.html#milestone=Sprint+27&repo=all&assignee=all&type=issues&state=open)
+## [Sprint 27 Plan](http://status.numenta.org/issues#milestone=Sprint+27&repo=all&assignee=all&type=issues&state=open)
 
 - C++ unit test decisions and work
 - TM work
