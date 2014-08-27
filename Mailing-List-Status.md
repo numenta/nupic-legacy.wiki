@@ -1,8 +1,13 @@
 ![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)
 
-# Mailing List Outage: Pending [Migration](#when-will-this-be-fixed)
+## Current Mailing List Status
+# Complete Outage Pending Migration
 
-The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages. 
+We are migrating our Mailman services to a Virtual Private Server right now. There is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens.
+
+## Explanation
+
+Since Aug 19 2014, The following lists have been operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages:
 
 - [nupic-discuss](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/)
 - [nupic-theory](http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/)
@@ -20,13 +25,9 @@ The following lists are operating at a reduced functionality because of a new [D
   - http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/
   - http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/
 
-## When will this be fixed?
-
-We will be migrating our Mailman services to a Virtual Private Server this week. This will all happen behind the scenes, and there is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens, and the lists will be notified before this happens. 
-
 ## What should I do now?
 
-Please continue to use the mailing lists as you normally would. Even though service is degraded, a fix is in place and delivery failures should be mitigated over time. Your messages will always be archived on the web for future reference. 
+Wait.
 
 If you want immediate communication, you've got two options:
 
