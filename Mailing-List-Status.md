@@ -24,7 +24,7 @@ The following lists are operating at a reduced functionality because of a new [D
 
 ## When will this be fixed?
 
-As soon as humanly possible. Our mailing list settings have been updated to prevent this problem, but it will take some time for other mail servers to stop bouncing emails. 
+We will be migrating our Mailman services to a Virtual Private Server this week. This will all happen behind the scenes, and there is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens, and the lists will be notified before this happens. 
 
 ## What should I do now?
 
