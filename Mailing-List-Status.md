@@ -2,7 +2,7 @@
 
 ## Current Mailing List Status: 
 
-# Limited Functionality
+# No Functionality: Pending [Migration](when-will-this-be-fixed)
 
 The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages. 
 
