@@ -1,8 +1,9 @@
-![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)
+![WARNING](https://github.com/numenta/nupic/wiki/images/icons/important.png)
 
-# Mailing List Outage: Pending [Migration](#when-will-this-be-fixed) 5PM EST TODAY
+# Complete Outage
+## Pending Migration to VPS
 
-The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages. 
+Since Aug 19 2014, The following lists have been operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages:
 
 - [nupic-discuss](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/)
 - [nupic-theory](http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/)
@@ -10,23 +11,13 @@ The following lists are operating at a reduced functionality because of a new [D
 
 ## What this means to subscribers:
 
-- Your emails to our mailing lists may not be delivered to some or all subscribers.
-- You might be automatically unsubscribed to the mailing list because of "excessive bounces", in which case you'll be sent an email with a link where you can easily re-subscribe. 
-- When you sent any emails to our mailing lists during this time, you'll receive an auto-response with a short description of this problem and a link to this wiki page. 
-- From now on, the "Reply-To:" of mailing list messages will point to the originator of the email, not the mailing list. To respond to a mailing list message, use "Reply-All" instead of "Reply". 
-- Email subjects sent by the list are no longer automatically prefixed with `[nupic-XXX]`, so if your email client filters on these strings, you'll have to update them to use the list email address for your filter now.
-- The web archives for each list are still complete, so messages are not completely lost. You can peruse all messages on each list's web archive page:
-  - http://lists.numenta.org/pipermail/nupic_lists.numenta.org/
-  - http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/
-  - http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/
-
-## When will this be fixed?
-
-We will be migrating our Mailman services to a Virtual Private Server at 5PM EST TODAY (Aug 28). This will all happen behind the scenes, and there is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens, and the lists will be notified before this happens. 
+- Your emails from Aug 19 - 27 to our mailing lists may not have be delivered to some or all subscribers.
+- You might have been automatically unsubscribed to the mailing lists because of "excessive bounces", in which case you should have received an email with a link where you can easily re-subscribe (please do!).
+- Some of the normal mailing list settings we've used for the past 1.5 years may need to change on the new VPS to prevent future issues.
 
 ## What should I do now?
 
-Please continue to use the mailing lists as you normally would. Even though service is degraded, a fix is in place and delivery failures should be mitigated over time. Your messages will always be archived on the web for future reference. 
+Sit tight.
 
 If you want immediate communication, you've got two options:
 
