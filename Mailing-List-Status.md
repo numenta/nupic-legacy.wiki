@@ -22,7 +22,7 @@ The following lists are operating at a reduced functionality because of a new [D
 
 ## When will this be fixed?
 
-We will be migrating our Mailman services to a Virtual Private Server this week. This will all happen behind the scenes, and there is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens, and the lists will be notified before this happens. 
+We will be migrating our Mailman services to a Virtual Private Server at 5PM EST TODAY (Aug 28). This will all happen behind the scenes, and there is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens, and the lists will be notified before this happens. 
 
 ## What should I do now?
 
