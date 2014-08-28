@@ -1,6 +1,6 @@
 ![WARNING](https://github.com/numenta/nupic/wiki/images/icons/warning.png)
 
-# Mailing List Outage: Pending [Migration](#when-will-this-be-fixed)
+# Mailing List Outage: Pending [Migration](#when-will-this-be-fixed) 5PM EST TODAY
 
 The following lists are operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages. 
 
