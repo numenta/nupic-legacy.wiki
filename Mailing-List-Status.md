@@ -1,3 +1,5 @@
+## Current Mailing List Status
+
 ![WARNING](https://github.com/numenta/nupic/wiki/images/icons/important.png)
 
 # Complete Outage
