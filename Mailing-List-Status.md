@@ -3,9 +3,9 @@
 ![WARNING](https://github.com/numenta/nupic/wiki/images/icons/important.png)
 
 # Complete Outage
-## Pending Migration to VPS
+## Migration Complete, Awaiting DNS Propagation
 
-We are migrating our Mailman services to a Virtual Private Server right now. There is no need for subscribers to change anything. There will be a 1-2 hour downtime while this migration happens.
+Our Mailman services have been migrated to a new Virtual Private Server. Before re-enabling the lists, we are waiting a couple hours for DNS propagation. 
 
 ## Explanation
 Since Aug 19 2014, The following lists have been operating at a reduced functionality because of a new [DMARC policy implemented by Yahoo!](http://www.pcworld.com/article/2141120/yahoo-email-antispoofing-policy-breaks-mailing-lists.html) as well as new Google mail server settings that disrupt mailing list messages:
