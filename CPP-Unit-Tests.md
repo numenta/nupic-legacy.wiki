@@ -23,6 +23,6 @@ The C++ unit tests are in 3 sub-directories of the directory `src/test` of [`nup
 * `testeverything`
   - The primary unit tests for `nupic.core`, it's not covering all classes and methods, but most of the essential parts.
   - It's written by a home grown testing framework(see `src/main/test/Tester.hpp`) and can only report to stdout and pass/fail via exit status, is going through transition to a more standard test framework, see https://github.com/numenta/nupic.core/issues/10 .
-* `unit` (only at a working branch [`10-catch-test-network`](https://github.com/utensil/nupic.core/tree/10-catch-test-network) yet)
+* `unit` (Not added yet)
   - It's the desired location for all unit tests to go(including the ones in `testeverything`), and possibly with sibling directories like `integration` and `functional` to consists other levels of tests.
   - It's going to be written by a test framework called <del>__Catch__</del> __Google Test__ .
