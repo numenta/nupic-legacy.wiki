@@ -16,4 +16,5 @@ Each repository has its own issue tracker in Github. A [consolidated issue view 
 - [`nupic.cerebro2`](https://github.com/numenta/nupic.cerebro2/issues)
 - [`nupic.cerebro2.server`](https://github.com/numenta/nupic.cerebro2.server/issues)
 - [`nupic.geospatial`](https://github.com/numenta/nupic.geospatial/issues)
+- [`htm.java`](https://github.com/numenta/htm.java/issues)
 - [`pycept`](https://github.com/numenta/pycept/issues)
