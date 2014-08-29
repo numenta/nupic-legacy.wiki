@@ -1,6 +1,6 @@
 ## Current Mailing List Status
 
-![Yey](http://hotmeme.net/media/mememaker/c/8/347-happy-guy-rage-face.jpg)
+![Yey](http://cdn.alltheragefaces.com/img/faces/png/happy-epic-win.png)
 
 # Functional
 ## Migration Complete
