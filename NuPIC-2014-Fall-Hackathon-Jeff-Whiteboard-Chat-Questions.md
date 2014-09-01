@@ -16,9 +16,9 @@ Just copy the text from the box above, then edit this wiki page and enter it at 
 
 ## Questions
 
-1. How does the output from layers 5 and 6 differ from the outputs of layer 3 and 4? How does this output invoke behaviour and how is a certain behaviour selected?
+#### 1. How does the output from layers 5 and 6 differ from the outputs of layer 3 and 4? How does this output invoke behaviour and how is a certain behaviour selected?
 
     Jeff has talked about how the neocortex learns sensory and motor command inputs in layers 3 and 4 (this is inference). These layers learn sequences of sensory and motor inputs. They are predicting what the next sensory inputs and motor commands will be. However Layers 5 and 6 learn to invoke behaviour, the output pattern from layer 5/6 affect what the next input patterns will be to layers 3/4 and 5/6. How does layer 5 and 6 learn to produce a certain output SDR pattern that will invoke a particular behaviour. This behaviour must be the "correct" behaviour, for example someone would not invoke the behaviour of walking if they are standing on the edge of a cliff?
 
-   Calum Meiklejohn
+   > Calum Meiklejohn
 calum@calumroy.com
