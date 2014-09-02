@@ -1,14 +1,12 @@
-## Season of NuPIC
+Here is a list of open source applications using NuPIC.
 
-Find out more at <http://numenta.org/son>.
-
-### SoN 2014
-
-- [Initial-Season-of-NuPIC-2014-Planning](Initial-Season-of-NuPIC-2014-Planning)
-- [Season-of-NuPIC-2014-Idea-List](Season-of-NuPIC-2014-Idea-List)
-- [Season-of-NuPIC-FAQ](Season-of-NuPIC-FAQ)
-- [SoN 2014 Projects](SoN-2014-Projects)
-- [SoN 2014 Mid Term Reports](SoN-2014-Mid-Term-Reports)
+- https://github.com/ywcui1990/TrafficPrediction
+- https://github.com/numenta/nupic.rogue
+- https://github.com/numenta/nupic.geospatial
+- https://github.com/numenta/nupic.critic
+- https://github.com/numenta/nupic.fluent
+- https://github.com/numenta/nupic.nlp-examples
+- https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter
 
 ## [Natural Language Processing](Natural-Language-Processing) (NLP)
 
