@@ -27,9 +27,12 @@ During the course of development, a user may want to experiment with different v
         mkdir -p nupic.core/build/scripts
         cd nupic.core/build/scripts
         cmake ../../src
+        make
+
+    At this point, the built installation will be at `../release` (relative to the `scripts` directory used during the build).  Should the user want to install to an alternative location, they can do so by specifying `-DCMAKE_INSTALL_PREFIX` CLI option to `cmake`.  For example: `cmake -DCMAKE_INSTALL_PREFIX=/opt/nupic.core ../../src`.  Then:
         
         cd $NUPIC
-        python setup.py develop --cmake_options="-DNUPIC_CORE=<path to nupic.core repository>/build/release"
+        python setup.py develop --cmake_options="-DNUPIC_CORE=<path to nupic.core described above>/build/release"
 
 Submitting changes upstream
 ---------------------------
