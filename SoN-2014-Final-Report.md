@@ -19,7 +19,7 @@ An excerpt from Jim's introduction:
 
 Jim's also added an [accuracy chart](https://drive.google.com/file/d/0B99vQZHZRc_gOGtpWHdXejJIR2J6TTVRLWo1dm5NWHRTT0pz/).
 
-![Spatial Pooler OCR Accuracy Chart](http://numenta.org/images/blog/son-2014-bridewater.png)
+![Spatial Pooler OCR Accuracy Chart](images/son-2014-bridewater.png)
 
 ### Insights Into the CLA
 
@@ -34,9 +34,24 @@ An excerpt from Ruaridh's introduction:
 
 Check out the iPython Notebooks included with [Ruaridh's repository](https://github.com/rhuairahrighairidh/nitpick). Here are a couple of example charts he has created to visualize the cellular state of the HTM:
 
-![Example 1 of Ruaridh's charts](http://numenta.org/images/blog/son-2014-odonnell-1.png)
+![Example 1 of Ruaridh's charts](images/son-2014-odonnell-1.png)
 
-![Example 2 of Ruaridh's charts](http://numenta.org/images/blog/son-2014-odonnell-2.png)
+![Example 2 of Ruaridh's charts](images/son-2014-odonnell-2.png)
+
+### Simple AI for Games
+
+> - Student: **Fernando Martinez** (United States)
+> - Mentor: [Matt Keith](https://github.com/keithcom)
+> - Repository: [https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter](https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter)
+> - [Final Report](https://drive.google.com/file/d/0B99vQZHZRc_gRGR5bFdrX2pQN2xYbXhHc3pKYnUzbGlMMUtR/edit?usp=sharing)
+
+An excerpt from Fernando's report:
+
+> ASCII-Street-Fighter performed fairly well at predicting the opponents actions and positioning itself to fire ahead of time. We encourage the reader to clone the github repository of the new ascii-street-fighter game and play against the NuPIC AI itself to see its performance. NuPIC is able to learn simple movement patterns and predict 58 time steps in order to fire bullets at your future position. This creates a unique AI that never plays the same way twice as you play against it making it seem much more intelligent than other pure finite state machine AI’s.
+
+I checked his repo out awhile back and played around with it, and it seemed to work pretty well! See a screenshot below:
+
+![NuPIC ASCII Game](images/son-2014-fernando.png)
 
 ## Status of Other SoN Projects
 
@@ -53,17 +68,6 @@ All of the work done by Season of NuPIC students was accomplished by volunteers,
 > - [Mid-Term Report](https://github.com/numenta/nupic/wiki/SoN-2014-Mid-Term-Reports#epilepsy-seizure-prediction)
 
 This project got off to a good start, but lost steam around mid-term. Although the Kaggle competition is now closed (and we didn't submit an entry), Anubhav is planning on continuing his work on seizure prediction with EEG data. If nothing else, we all learned a lot about EEG data formats. The hard part seemed to be getting the EEG data aggregated into a lighter data format that NuPIC could understand. EEG data is *dense!*
-
-### Simple AI for Games
-
-> - Student: **Fernando Martinez** (United States)
-> - Mentor: [Matt Keith](https://github.com/keithcom)
-> - Repository: [https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter](https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter)
-> - [Mid-Term Report](https://docs.google.com/a/numenta.org/document/d/1_e6Krh1hQfcdHsaDvU5DVHxifFpjYAms0FtXEyguIVE/)
-
-Fernando is still working on his ascii game (see the repository and mid-term report linked above). I checked his repo out awhile back and played around with it, and it seemed to work pretty well! See a screenshot below:
-
-![NuPIC ASCII Game](http://numenta.org/images/blog/son-2014-fernando.png)
 
 ## In Conclusion
 
