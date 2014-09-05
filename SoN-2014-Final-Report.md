@@ -1,5 +1,3 @@
-## Season of NuPIC 2014 Report
-
 The [2014 Season of NuPIC](http://numenta.org/son/2014) is officially over, and out of the [seven initially approved projects](SoN-2014-Projects), we have three that have produced a final report. In this wiki page, I'll be introducing you to those three projects and the students who produced them.
 
 ## Successful Projects
