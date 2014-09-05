@@ -1,5 +1,10 @@
 The [2014 Season of NuPIC](http://numenta.org/son/2014) is officially over, and out of the [seven initially approved projects](SoN-2014-Projects), we have three that have produced a final report. In this wiki page, I'll be introducing you to those three projects and the students who produced them.
 
+### Complete Projects:
+- [Spatial Pooler OCR](#spatial-pooler-ocr)
+- [Insights Into the CLA](#insights-into-the-cla)
+- [Simple AI for Games](#simple-ai-for-games)
+
 ## Successful Projects
 
 The following students, with the help of their mentors, followed their initial project directives out to completion. Each student and mentor of the project will receive a "2014 Season of NuPIC" T-shirt and a certificate of completion for their efforts. 
