@@ -5,6 +5,11 @@ The [2014 Season of NuPIC](http://numenta.org/son/2014) is officially over, and 
 - [Insights Into the CLA](#insights-into-the-cla)
 - [Simple AI for Games](#simple-ai-for-games)
 
+### Quotes
+
+> My SoN experience was great, I learned a lot about both NuPIC and contributing to open-source projects.  Everyone at Numenta has been extremely helpful and I'm looking forward to making more contributions in the future.
+> - Jim Bridgewater
+
 ## Successful Projects
 
 The following students, with the help of their mentors, followed their initial project directives out to completion. Each student and mentor of the project will receive a "2014 Season of NuPIC" T-shirt and a certificate of completion for their efforts. 
