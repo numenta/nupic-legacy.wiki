@@ -3,6 +3,11 @@
 ### Pattern Stability
 
 > I would like to hear Jeff's, Subutai's ideas on whole pattern stability given partial pattern input (along the lines of what has been a hot topic as discussed by Jake, Fergal, Rob, Chetan, Subutai, Feixdong, and myself) ? More specifically, how is 1234ABCD known/stabilized on in a previously trained model, given input beginning with "A" of ...ABCD?
+> 
+> 1. Given prior training for ABCDEFGH - when starting a fresh input at say D, how do the upper regions stabilize on the ABCDEFGH when all they will see is ...*DEFGH?
+> 2. Given two patterns, ABC and ABCDEF - starting on ABC, how do you get it to discern whether it needs to keep matching and extend the recognition to ABCDEF when it may not be desired?
+The second was brought up by Jake, the first Rob,Fergal and I have been arguing about since the dawn of humanity 
+> 
 > - David Ray
 
 ### Sensory Motor Work
