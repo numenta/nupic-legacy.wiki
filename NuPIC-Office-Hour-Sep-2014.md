@@ -22,6 +22,13 @@
 > 
 > - Rian Shams
 
+Initial response from [Scott](http://github.com/scottpurdy):
+
+I am not sure what the original decision for PSO was but it is one of a set of algorithms that fit our specific problem. Within that set, PSO seems to have the best results:
+
+* http://pgsr.mans.edu.eg/emad-beltagi/Comparison.pdf
+* http://swat.tamu.edu/media/90107/hp-paper.pdf
+
 ### Geo Spatial
 
 1. Some practical questions I ran into during te hackathon.
