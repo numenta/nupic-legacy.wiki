@@ -21,3 +21,11 @@
 > 3. Are there generic model parameters (numeric values) that either through experimentation, common sense, or neuroscience knowledge that you have found that work well regardless of the raw input data, or the application domain in which HTM is being applied to?
 > 
 > - Rian Shams
+
+### Geo Spatial
+
+1. Some practical questions I ran into during te hackathon.
+- How to handle false positives in processing big data sets.
+- How to best handle separation of runs(tracks).
+
+> Egbert Wietses
