@@ -1,6 +1,6 @@
 You can see a video of some of these questions for our [Nov 12, 2013 Office Hour](https://www.youtube.com/watch?v=rSpYyUN4iP0).
 
-1. Is an untrained CLA spatial pooler just a “random hash” (random mapping from input to output vector)? Why or why not? What happens to the output of the spatial pooler if you randomly change one bit in the input.
+1. Is an untrained spatial pooler just a "random hash" (random mapping from input to output vector)? Why or why not? What happens to the output of the spatial pooler if you change one bit in the input.
 2. Can you do spatial pooling with small numbers? For example, is it reasonable to have an SP with 20 columns? If not, why are large numbers important in SDR's?
     a. What's the difference between picking "5 columns out of 50" vs "50 out of 500"? Both have 10% sparsity.
     b. What's the difference between picking "50 out of 100" vs "50 out of 1000"? Both will output 50 1's.
