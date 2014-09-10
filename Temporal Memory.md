@@ -10,9 +10,9 @@ Temporal pooling allows cells to be predicted further back so that cells represe
 
 ## Quiz
 
-[Temporal Memory Quiz](Temporal-Memory-Quiz)
-
 Read the [CLA White Paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) first!
+
+[Temporal Memory Quiz](Temporal-Memory-Quiz)
 
 ## History
 
