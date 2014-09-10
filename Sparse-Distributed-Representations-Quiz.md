@@ -1,1 +1,0 @@
-1. What are disadvantages of SDR's?
