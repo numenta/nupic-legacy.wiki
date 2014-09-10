@@ -1,4 +1,4 @@
-See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) for information on the spatial pooler.
+See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) for information on spatial pooling.
 
 ## Differences Between White Paper and Implementation
 
