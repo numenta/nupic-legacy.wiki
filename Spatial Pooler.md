@@ -37,6 +37,8 @@ High Tier columns were added to support datasets with very little input patterns
 
 ## Quiz
 
+Read the [CLA White Paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) first!
+
 [Spatial Pooling Quiz](Spatial-Pooling-Quiz)
 
 ## History
