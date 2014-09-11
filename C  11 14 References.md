@@ -15,6 +15,8 @@ Links to various tutorials, blogposts and such to various C++11/14 topics.
 * [Fun with Lambdas: C++14 Style (part 2)](http://cpptruths.blogspot.in/2014/05/fun-with-lambdas-c14-style-part-2.html)
 * [Fun with Lambdas: C++14 Style (part 3)](http://cpptruths.blogspot.be/2014/08/fun-with-lambdas-c14-style-part-3.html)
 * [Introduction to Type Traits in the C++ standard library](https://www.ibm.com/developerworks/community/blogs/5894415f-be62-4bc0-81c5-3956e82276f3/entry/introduction_to_type_traits_in_the_c_standard_library?lang=en)
+* [auto and decltype Explained](http://thbecker.net/articles/auto_and_decltype/section_01.html)
+* [Rvalue References Explained](http://thbecker.net/articles/rvalue_references/section_01.html)
 
 ## C++11/14 Platforms 
 List of platforms where C++11/14 runs on. This is very important for NuPIC.
