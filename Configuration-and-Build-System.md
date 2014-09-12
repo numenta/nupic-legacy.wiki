@@ -122,7 +122,7 @@ In order of preference, required software should come from:
   * Prebuilt standalone packages from a third party (e.g. prebuilt Python) and "blessed" by Numenta.
   * Build from source.
 
-Engineers should be careful of (and avoid if possible) packages from Fink or DarwinPorts. Using such tools potentially add dependencies[[1]][2] such as shared libraries, and different (and irreproducible) behavior.
+Engineers should be careful of (and avoid if possible) packages from Fink or DarwinPorts. Using such tools potentially add dependencies[1][2] such as shared libraries, and different (and irreproducible) behavior.
 
 The following packages are required to build or run NuPIC. A "*" in the notes field means that this requirement is met by Snow Leopard and most recent (>2007) Linux distributions.
 
