@@ -1,3 +1,5 @@
+Current info here: [Temporal Pooling](Temporal-Pooling)
+
 > Discussion about this text is on the [nupic-discuss](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-January/002662.html) mailing list.
 
 Temporal Pooling, or TP, was described in the HTM/CLA whitepaper.  However, the mechanism I proposed for TP always had problems (both biological and theoretical).  It was close but we could never get it to work cleanly.  I now have a new proposal for how temporal pooling works.  It is more elegant and more powerful.  I have not worked through all the details yet, but several people asked to hear my current thinking on this so that is what this email is about.
