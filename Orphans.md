@@ -20,15 +20,15 @@ This page shows all the current wiki pages that have been orphaned, meaning they
 ## All Linked Pages:
 
 - [home](home) is linked from:
+  - [contributing-to-the-wiki](contributing-to-the-wiki)
   - [cla-and-htm-theory](cla-and-htm-theory)
   - [contributing-to-nupic](contributing-to-nupic)
   - [getting-started](getting-started)
+  - [installing-and-building-nupic](installing-and-building-nupic)
   - [learning-nupic](learning-nupic)
   - [roles-of-the-flag-bearer](roles-of-the-flag-bearer)
   - [table-of-contents](table-of-contents)
   - [using-nupic](using-nupic)
-  - [installing-and-building-nupic](installing-and-building-nupic)
-  - [contributing-to-the-wiki](contributing-to-the-wiki)
 - [online-prediction-framework](online-prediction-framework) is linked from:
   - [getting-started](getting-started)
   - [google-summer-of-code-2014:-ideas-list-for-nupic](google-summer-of-code-2014:-ideas-list-for-nupic)
@@ -42,8 +42,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [future-plans](future-plans)
   - [google-summer-of-code-2014:-ideas-list-for-nupic](google-summer-of-code-2014:-ideas-list-for-nupic)
   - [nupic-core-extraction-plan](nupic-core-extraction-plan)
-  - [nupic-directory-structure-design](nupic-directory-structure-design)
   - [nupic-repositories](nupic-repositories)
+  - [nupic-directory-structure-design](nupic-directory-structure-design)
   - [roles-of-the-flag-bearer](roles-of-the-flag-bearer)
 - [spatial-pooler](spatial-pooler) is linked from:
   - [cla-and-htm-theory](cla-and-htm-theory)
@@ -53,8 +53,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [table-of-contents](table-of-contents)
   - [using-nupic](using-nupic)
 - [cla-classifier](cla-classifier) is linked from:
-  - [cla-and-htm-theory](cla-and-htm-theory)
   - [classifier-algorithms](classifier-algorithms)
+  - [cla-and-htm-theory](cla-and-htm-theory)
   - [cortical-learning-algorithm](cortical-learning-algorithm)
   - [learning-nupic](learning-nupic)
   - [reconstruction](reconstruction)
@@ -74,8 +74,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
 - [running-swarms](running-swarms) is linked from:
   - [nupic-input-data-file-format](nupic-input-data-file-format)
   - [nupic-input-data-file-format](nupic-input-data-file-format)
-  - [table-of-contents](table-of-contents)
   - [swarming-algorithm](swarming-algorithm)
+  - [table-of-contents](table-of-contents)
   - [using-nupic](using-nupic)
 - [encoders](encoders) is linked from:
   - [cla-and-htm-theory](cla-and-htm-theory)
@@ -84,8 +84,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [spatial-classification](spatial-classification)
   - [table-of-contents](table-of-contents)
 - [developer-workflow](developer-workflow) is linked from:
-  - [contributing-to-nupic](contributing-to-nupic)
   - [contributor-model](contributor-model)
+  - [contributing-to-nupic](contributing-to-nupic)
   - [development-process](development-process)
   - [documenting-nupic-with-doxygen](documenting-nupic-with-doxygen)
   - [table-of-contents](table-of-contents)
@@ -113,8 +113,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [installing-and-building-nupic](installing-and-building-nupic)
 - [installing-and-building-nupic](installing-and-building-nupic) is linked from:
   - [cla-and-htm-theory](cla-and-htm-theory)
-  - [faq](faq)
   - [home](home)
+  - [faq](faq)
   - [using-nupic](using-nupic)
 - [hierarchical-temporal-memory](hierarchical-temporal-memory) is linked from:
   - [cla-and-htm-theory](cla-and-htm-theory)
@@ -127,14 +127,14 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [nupic-core-network-api](nupic-core-network-api)
   - [table-of-contents](table-of-contents)
 - [contribution-standards](contribution-standards) is linked from:
-  - [contributing-to-nupic](contributing-to-nupic)
   - [contributor-model](contributor-model)
+  - [contributing-to-nupic](contributing-to-nupic)
   - [developer-workflow](developer-workflow)
   - [table-of-contents](table-of-contents)
 - [using-nupic](using-nupic) is linked from:
   - [home](home)
-  - [learning-nupic](learning-nupic)
   - [installing-and-building-nupic](installing-and-building-nupic)
+  - [learning-nupic](learning-nupic)
 - [swarming-algorithm](swarming-algorithm) is linked from:
   - [running-swarms](running-swarms)
   - [table-of-contents](table-of-contents)
@@ -165,8 +165,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [table-of-contents](table-of-contents)
 - [cla-and-htm-theory](cla-and-htm-theory) is linked from:
   - [home](home)
-  - [learning-nupic](learning-nupic)
   - [installing-and-building-nupic](installing-and-building-nupic)
+  - [learning-nupic](learning-nupic)
 - [agile-planning](agile-planning) is linked from:
   - [contributing-to-nupic](contributing-to-nupic)
   - [pre-sprint-planning-tasks](pre-sprint-planning-tasks)
@@ -181,11 +181,11 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [son-2014-final-report](son-2014-final-report)
   - [son-2014-mid-term-reports](son-2014-mid-term-reports)
 - [running-nupic-on-amazon-ec2](running-nupic-on-amazon-ec2) is linked from:
+  - [installing-and-building-nupic](installing-and-building-nupic)
   - [running-nupic-in-a-virtual-machine](running-nupic-in-a-virtual-machine)
-  - [installing-and-building-nupic](installing-and-building-nupic)
 - [running-nupic-in-a-virtual-machine](running-nupic-in-a-virtual-machine) is linked from:
-  - [june-2013-hackathon-participant-info](june-2013-hackathon-participant-info)
   - [installing-and-building-nupic](installing-and-building-nupic)
+  - [june-2013-hackathon-participant-info](june-2013-hackathon-participant-info)
 - [reconstruction](reconstruction) is linked from:
   - [cla-classifier](cla-classifier)
   - [spatial-classification](spatial-classification)
@@ -252,6 +252,8 @@ This page shows all the current wiki pages that have been orphaned, meaning they
   - [zeta-2](zeta-2)
 - [voting-guidelines](voting-guidelines) is linked from:
   - [roles-of-the-flag-bearer](roles-of-the-flag-bearer)
+- [vision:-object-recognition-using-nupic](vision:-object-recognition-using-nupic) is linked from:
+  - [projects](projects)
 - [travis-ci](travis-ci) is linked from:
   - [contributing-to-nupic](contributing-to-nupic)
 - [temporal-memory-quiz](temporal-memory-quiz) is linked from:
@@ -362,7 +364,6 @@ This page shows all the current wiki pages that have been orphaned, meaning they
 - [nupic-consumer-engagement-strategy](nupic-consumer-engagement-strategy)
 - [nupic-core-extraction-plan](nupic-core-extraction-plan)
 - [nupic-core-network-api](nupic-core-network-api)
-- [orphans](orphans)
 - [roles-of-the-flag-bearer](roles-of-the-flag-bearer)
 - [running-nupic-on-linux](running-nupic-on-linux)
 - [running-nupic-on-windows](running-nupic-on-windows)
@@ -374,12 +375,10 @@ This page shows all the current wiki pages that have been orphaned, meaning they
 - [sprint-planning-meetings](sprint-planning-meetings)
 - [table-of-contents](table-of-contents)
 - [tp-quiz](tp-quiz)
-- [vision:-object-recognition-using-nupic](vision:-object-recognition-using-nupic)
 
 
 ## BAD LINKS:
 
-- https://github.com/numenta/nupic/wiki/anomalies ==> `anomaly-score-memo`
-- https://github.com/numenta/nupic/wiki/anomalies ==> `anomaly-score-memo`
-- https://github.com/numenta/nupic/wiki/anomalies ==> `anomaly-score-memo`
-- https://github.com/numenta/nupic/wiki/projects ==> `vision%3a-object-recognition-using-nupic`
+- [anomalies](anomalies) ==> `anomaly-score-memo`
+- [anomalies](anomalies) ==> `anomaly-score-memo`
+- [anomalies](anomalies) ==> `anomaly-score-memo`
