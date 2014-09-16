@@ -1,5 +1,3 @@
-# Temporal Pooling
-
 > The basic idea of temporal pooling is patterns that occur adjacent in time probably have a common underlying cause and therefore the brain forms a stable representation for a series of input patterns.
 
 The current theory on temporal pooling is speculative and experimentation is being done on the ideas.
