@@ -24,6 +24,25 @@ One a month, Numenta holds an online meeting where anyone in the community can a
 - [Meetup](http://www.meetup.com/Numenta-Platform-for-Intelligent-Computing-Events/)
 - [StackOverflow](http://stackoverflow.com/questions/tagged/nupic)
 
+## Events
+
+Below are some pages created to support events we've had in the past.
+
+- Hackathons
+  - [2014-spring-hackathon-planning-meeting](2014-spring-hackathon-planning-meeting)
+  - [hackathon-resources-2014-fall](hackathon-resources-2014-fall)
+  - [hackathon-resources-2014-spring](hackathon-resources-2014-spring)
+  - [june-2013-hackathon-participant-info](june-2013-hackathon-participant-info)
+  - [nupic-2014-fall-hackathon-jeff-whiteboard-chat-questions](nupic-2014-fall-hackathon-jeff-whiteboard-chat-questions)
+- Season of NuPIC
+  - [google-summer-of-code-2014:-ideas-list-for-nupic](google-summer-of-code-2014:-ideas-list-for-nupic)
+  - [initial-season-of-nupic-2014-planning](initial-season-of-nupic-2014-planning)
+  - [season-of-nupic-faq](season-of-nupic-faq)
+  - [son-2014-final-report](son-2014-final-report)
+- Office Hour Notes
+   - [nupic-office-hour-sep-2014](nupic-office-hour-sep-2014)
+
+
 For general information about the NuPIC community, see the [community page on numenta.org](http://numenta.org/community.html). 
 
 - [NuPIC Community Roles](NuPIC-Community-Roles)
