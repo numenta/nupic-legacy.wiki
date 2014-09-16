@@ -2,12 +2,12 @@ The CLA can compute an anomaly score. This is essentially the inverse of predict
 
 ## TemporalAnomaly
 
-See [the memo](Anomaly-Score-Memo#computation-1) for computation details.
+See [Anomaly-Detection-and-Anomaly-Scores](Anomaly-Detection-and-Anomaly-Scores#computation) for computation details.
 
 ## NontemporalAnomaly
 
-See [the memo](Anomaly-Score-Memo#computation) for computation details.
+See [Anomaly-Detection-and-Anomaly-Scores](Anomaly-Detection-and-Anomaly-Scores#computation) for computation details.
 
 ## History
 
-Initial experiments are described in the [Anomaly Score Memo](Anomaly-Score-Memo).
+Initial experiments are described in the [Anomaly-Detection-and-Anomaly-Scores](Anomaly-Detection-and-Anomaly-Scores).
