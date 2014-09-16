@@ -6,7 +6,7 @@ __TODO__
 
 ## Temporal Pooling
 
-Temporal pooling allows cells to be predicted further back so that cells representing temporal patterns become active for longer and longer as you go up the hierarchy.  The theory for how this works is still very speculative.  For some information, see this mailing list conversation: http://markmail.org/thread/ilr3l3fsvrhvbjdu
+See [Temporal Pooling](Temporal-Pooling)
 
 ## Quiz
 
