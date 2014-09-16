@@ -1,7 +1,7 @@
 This page shows all the current wiki pages that have been orphaned, meaning they are not linked from anywhere else within the wiki. 
 
-# Orphan Grinder Report for https://github.com/numenta/nupic/wiki
-
+# Orphan Grinder Report
+### for https://github.com/numenta/nupic/wiki on Tue Sep 16 2014 13:00:02 GMT-0700 (PDT)
 
 ## Most Linked Pages
 
