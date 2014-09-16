@@ -5,7 +5,7 @@ This page shows all the current wiki pages that have been orphaned, meaning they
 
 ## Most Linked Pages
 
-- [home](/home) (9 links)
+- [home](home) (9 links)
 - [online-prediction-framework](online-prediction-framework) (7 links)
 - [nupic.core-extraction-plan](nupic.core-extraction-plan) (7 links)
 - [spatial-pooler](spatial-pooler) (6 links)
