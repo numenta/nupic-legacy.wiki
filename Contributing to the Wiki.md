@@ -41,6 +41,10 @@ If you find a typo or grammatical error on *any page*, please fix it! If you are
 
 Don't get into an editing war with someone! If you find yourself going back and forth making incompatible changes with another wiki author, please contact them and discuss the issue offline before deciding how to proceed. If you need more community involvement, make your plea to the [mailing list](http://numenta.org/lists).
 
+## Keeping the Wiki Clean
+
+Because our wiki is publicly editable, it can expand quickly without being kept in check. We want all the most important pages to be within a few clicks of the [Home](home) page. So we've added this [Wiki Administration](Wiki-Administration) page that keeps tabs on pages that should be deleted, orphans, and historical pages that we want to keep around. 
+
 ## Editing the Sidebar
 
 The Sidebar is the block of links on the right side of the page. This is another heavily-moderated wiki page, so think before you edit it. You can edit it [here](https://github.com/numenta/nupic/wiki/_Sidebar/_edit).
