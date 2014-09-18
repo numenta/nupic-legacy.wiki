@@ -15,8 +15,11 @@ We have some tests that are failing on Travis-CI intermittently. I'm keeping tra
 - June 21, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:1761: MultiNodeTests.testSmartSpeculationSpatialClassification](https://travis-ci.org/numenta/nupic/jobs/28136334#L1969) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/28136334/log.txt))
 - June 21, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:2156: MultiNodeTests.testOrphanedModelGen1](https://travis-ci.org/numenta/nupic/jobs/28053855#L2018) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/28053855/log.txt))
 - June 21, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:1761: MultiNodeTests.testSmartSpeculationSpatialClassification](https://travis-ci.org/numenta/nupic/jobs/28053857#L1966) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/28053857/log.txt))
+
+
 - July 9, 2014: [tests/integration/py2/nupic/swarming/swarming_test.py:2325: ModelMaturityTests.testMatureInterleaved](https://travis-ci.org/numenta/nupic/jobs/29517326#L1952) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/29517326/log.txt))
 - July 25, 2014: [tests/unit/py2/nupic/research/spatial_pooler_compatability_test.py:293: SpatialPoolerCompatabilityTest.testCompatability2](https://travis-ci.org/numenta/nupic/jobs/30879811#L2208) ([log](https://s3.amazonaws.com/archive.travis-ci.org/jobs/30879811/log.txt))
+
 
 - Sept 18, 2014: [tests/unit/py2/nupic/research/spatial_pooler_compatability_test.py:293: SpatialPoolerCompatabilityTest.testCompatability2 FAILED](https://travis-ci.org/numenta/nupic/jobs/35601941#L2412) ([log](https://api.travis-ci.org/jobs/35601941/log.txt?deansi=true))
 - Sept 18, 2014: [tests/unit/py2/nupic/research/spatial_pooler_compatability_test.py:293: SpatialPoolerCompatabilityTest.testCompatability2 FAILED](https://travis-ci.org/numenta/nupic/jobs/35674076#L2400) ([log](https://api.travis-ci.org/jobs/35674076/log.txt?deansi=true))
