@@ -20,3 +20,4 @@ We have some tests that are failing on Travis-CI intermittently. I'm keeping tra
 
 - Sept 18, 2014: [tests/unit/py2/nupic/research/spatial_pooler_compatability_test.py:293: SpatialPoolerCompatabilityTest.testCompatability2 FAILED](https://travis-ci.org/numenta/nupic/jobs/35601941#L2412) ([log](https://api.travis-ci.org/jobs/35601941/log.txt?deansi=true))
 - Sept 18, 2014: [tests/unit/py2/nupic/research/spatial_pooler_compatability_test.py:293: SpatialPoolerCompatabilityTest.testCompatability2 FAILED](https://travis-ci.org/numenta/nupic/jobs/35674076#L2400) ([log](https://api.travis-ci.org/jobs/35674076/log.txt?deansi=true))
+- Sept 18, 2014: [tests/unit/py2/nupic/research/spatial_pooler_compatability_test.py:293: SpatialPoolerCompatabilityTest.testCompatability2 FAILED](https://travis-ci.org/numenta/nupic/jobs/35679791#L2400) ([log](https://api.travis-ci.org/jobs/35679791/log.txt?deansi=true))
