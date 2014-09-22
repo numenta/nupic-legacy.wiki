@@ -58,6 +58,9 @@ A web-based visualization and debugging platform for NuPIC.
 #### [`nupic.cerebro2.server`](https://github.com/numenta/nupic.cerebro2.server)
 Makes NuPIC model state available to Cerebro 2.
 
+#### [`DavidRagazzi/nupic.studio`](https://github.com/DavidRagazzi/nupic.studio)
+NuPIC Studio - Virtual lab for NuPIC.
+
 ## Misc.
 
 #### [`pycept`](https://github.com/numenta/pycept) [![Build Status](https://travis-ci.org/numenta/pycept.svg?branch=master)](https://travis-ci.org/numenta/pycept) [![Coverage Status](https://coveralls.io/repos/numenta/pycept/badge.png?branch=master)](https://coveralls.io/r/numenta/pycept?branch=master) [![PyPi version](https://pypip.in/v/pycept/badge.png)](https://crate.io/packages/pycept/)
