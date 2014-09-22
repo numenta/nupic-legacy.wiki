@@ -3,18 +3,22 @@
 _if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
 
 *Python*
-* [pyHTM](https://github.com/carver/pyHTM) (python)
-* [cla](https://github.com/gilsho/cla) (python)
+* [pyHTM](https://github.com/carver/pyHTM)
+* [cla](https://github.com/gilsho/cla)
+
+*JavaScript*
+* [nupic-js](https://github.com/iandanforth/nupic-js)
 
 *C++*
-* [hacktm](https://github.com/glguida/hacktm) (C++)
-* [thesis](http://websvn.mohammadzadeh.info/listing.php?repname=Thesis) (C++)
-* [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (C++, nice GUI)
+* [hacktm](https://github.com/glguida/hacktm)
+* [thesis](http://websvn.mohammadzadeh.info/listing.php?repname=Thesis)
+* [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (nice GUI)
 
 *JVM*
-* [htm](http://code.google.com/p/htm/) (java)
-* [htm-cla](http://github.com/breznak/htm-cla) (java) `stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P`
-* [j-htm](http://github.com/wealth/j-htm) (java)
+* [htm.java](https://github.com/numenta/htm.java)
+* [htm](http://code.google.com/p/htm/)
+* [htm-cla](http://github.com/breznak/htm-cla) (stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P)
+* [j-htm](http://github.com/wealth/j-htm)
 * [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
 * [htm-cla-visualizer](https://github.com/solovyevk/htm-cla-visualizer) (java) detailed/interactive interface 
 * [Comportex](https://github.com/floybix/comportex/) & [ComportexVIZ](https://github.com/floybix/comportexviz/) (Clojure)
