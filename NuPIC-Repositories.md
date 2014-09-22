@@ -10,6 +10,10 @@ Python language bindings and client. Currently contains some CLA algorithms. See
 
 ## Supporting Codebases
 
+### [`nupic.research`](https://github.com/numenta/nupic.research) [![Build Status](https://travis-ci.org/numenta/nupic.research.png?branch=master)](https://travis-ci.org/numenta/nupic.research)
+
+Experimental algorithms. Unsupported.
+
 #### [`nupic.regression`](https://github.com/numenta/nupic.regression) [![Build Status](https://travis-ci.org/numenta/nupic.regression.svg?branch=master)](https://travis-ci.org/numenta/nupic.regression)
 
 Regression test suite for NuPIC
