@@ -47,7 +47,7 @@ All changes should continue to be made on the feature branch; that way the pull 
 If a contributor adheres to our [contribution standards](Contribution-Standards), the PR validation should run successfully. This validation includes:
 
 - [Travis-CI](https://travis-ci.org/numenta/nupic) build
-- Confirmation that author is on our list of [contributors](http://numenta.org/licenses/cl/contributors.html)
+- Confirmation that author is on our list of [contributors](http://numenta.org/contributors)
 - Assurance the PR is in a merge-able state
 
 During validation, the PR will be marked as `pending`:
