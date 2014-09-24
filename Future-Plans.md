@@ -14,3 +14,4 @@
 - [New Ideas About Temporal Pooling](New-Ideas-About-Temporal-Pooling)
 - [NuPIC Directory Structure Design](NuPIC-Directory-Structure-Design)
 - [Experiments to run](experiments-to-run)
+- [Machine Learning Competitions](machine-learning-competitions)
