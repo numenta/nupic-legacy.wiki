@@ -30,6 +30,12 @@ Numenta engineer Chetan Surpur goes into great detail about the implementations 
 
 The neocortex generates most of our high level behavior and every region in the neocortex has some form of motor output.  In this talk Jeff Hawkins will describe what we know about how the cortex generates behavior and how behavior fits within the framework of Hierarchical Temporal Memory theory.  Although we don't yet have a comprehensive theory of how the neocortex generates behavior we do understand several of the major components giving us hope that a comprehensive theory may be reachable in the near future.
 
+### Quizzes
+
+- [Sparse Distributed Representations Quiz](Sparse-Distributed-Representations-Quiz)
+- [Spatial Pooling Quiz](Spatial-Pooling-Quiz)
+- [Temporal Memory Quiz](Temporal-Memory-Quiz)
+
 ### Wiki Pages About Theory
 
 - [Reading List](Reading-List)
