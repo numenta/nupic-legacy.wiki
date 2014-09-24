@@ -41,6 +41,7 @@ The neocortex generates most of our high level behavior and every region in the 
 - [Sparse Distributed Representations](Sparse-Distributed-Representations)
 - [Hierarchical Temporal Memory](Hierarchical-Temporal-Memory)
 - [Jeff's New Ideas About Temporal Pooling](New-Ideas-About-Temporal-Pooling)
+- [Sensorimotor Integration](Sensorimotor-Integration)
 - [CLA for ML and AI Researchers](CLA-for-ML-AI-Researchers)
   - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
 - [Community-Provided Content about CLA/HTM](http://numenta.org/community-content.html)
