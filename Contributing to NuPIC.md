@@ -60,6 +60,7 @@ Provide technical details about how code changes are vetted, tested, approved, a
 - [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
 - [External Libraries](External-Libraries)
+- [Planning Meeting Notes](sprint-planning-meetings)
 
 #### Coding Standards and Guides
 
