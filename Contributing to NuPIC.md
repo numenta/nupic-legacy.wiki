@@ -68,6 +68,7 @@ Provide technical details about how code changes are vetted, tested, approved, a
 - [Contribution Standards](Contribution-Standards)
 - [C++11/14 References](C--11-14-References)
 - [C++ Unit Tests](cpp-unit-tests)
+- [Intermittently Failing Tests](intermittently-failing-tests) (Travis-CI)
 
 ### Other References
 - [Contributor Model](Contributor-Model)
