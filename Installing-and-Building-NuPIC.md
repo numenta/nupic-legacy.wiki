@@ -28,6 +28,7 @@ Separate instructions are available for Running NuPIC on:
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
 * [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
 * [Mac OSX](Running-NuPIC-on-OS-X)
+* [Windows](running-nupic-on-windows) (experimental)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [Virtual Machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
