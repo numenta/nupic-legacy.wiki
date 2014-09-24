@@ -72,6 +72,8 @@ The OSCM is responsible for the public interactions on multiple social media net
 
 Important news, interesting developments, [blog posts](http://numenta.org/blog/), [news items](http://numenta.org/news/), etc. should be transmitted over these networks.
 
+### [Contributor Recruitment](nupic-consumer-engagement-strategy)
+
 ## Scrum Master
 
 A Scrum Master (SM) arranges work for NuPIC developers based upon feedback from the community and requirements defined by Numenta engineers building products upon NuPIC. The SM makes long-term plans to provide a vision for OS contributors, so they can understand what work most valuable for the project at any point in time. For example, based on community feedback, the current [NuPIC.Core extraction plan](nupic.core-Extraction-Plan) was created to help rally the community behind a commonly created goal.
