@@ -1,6 +1,7 @@
 ## [Mailing Lists](http://numenta.org/lists/)
 
 - [Mailing List Etiquette](mailing-list-etiquette)
+- [Mailing List Status](mailing-list-status)
 
 ## Public chat room on Gitter
 
