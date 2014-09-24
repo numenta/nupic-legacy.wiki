@@ -10,6 +10,7 @@
 </table>
 
 - [2014 Goals For NuPIC](2014-Goals-For-NuPIC)
+- [Temporal Classification](temporal-classification)
 - [C++ Core Extraction Plan](nupic.core-Extraction-Plan)
 - [New Ideas About Temporal Pooling](New-Ideas-About-Temporal-Pooling)
 - [NuPIC Directory Structure Design](NuPIC-Directory-Structure-Design)
