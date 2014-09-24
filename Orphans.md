@@ -7,7 +7,7 @@ This page shows all the current wiki pages that have been orphaned, meaning they
 
 ## Orphaned Pages (1):
 
-- [google-summer-of-code-2014:-ideas-list-for-nupic](google-summer-of-code-2014:-ideas-list-for-nupic)
+- [google-summer-of-code-2014:-ideas-list-for-nupic](google-summer-of-code-2014%3a-ideas-list-for-nupic)
 
 
 ## Two clicks from Home (17):
