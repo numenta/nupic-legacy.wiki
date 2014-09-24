@@ -37,6 +37,7 @@ Chetan Surpur describes the new Random Distributed Scalar Encoder in NuPIC.
 - [Online Prediction Framework](Online-Prediction-Framework)
   - [OPF-Code-Review-(29-Aug-2011)](OPF-Code-Review-(29-Aug-2011))
 - [NuPIC API: A Bird's Eye View](NuPIC-API---A-bird's-eye-view)
+- [NuPIC Core Network API](nupic-core-network-api)
 - [Anomaly Detection](Anomaly-Detection-and-Anomaly-Scores)
 - [CLA Classifier](CLA-Classifier)
 - [CLA for Machine Learning / Artificial Intelligence Researchers](CLA-for-ML-AI-Researchers)
