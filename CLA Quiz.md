@@ -1,1 +1,0 @@
-See [Spatial Pooling Quiz](Spatial-Pooling-Quiz)
