@@ -1,1 +1,0 @@
-See [Temporal Memory Quiz](Temporal-Memory-Quiz)
