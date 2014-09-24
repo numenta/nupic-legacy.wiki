@@ -45,6 +45,7 @@ Chetan Surpur describes the new Random Distributed Scalar Encoder in NuPIC.
 - [Comparing NuPIC to other ML techniques](Comparing-NuPIC-to-other-ML-techniques)
 - [Models](Models)
 - [Spatial Classification](Spatial-Classification)
+- [Inference Types](inference-types)
 
 <table>
 <tr>
