@@ -1,1 +1,0 @@
-All the links on this page have been published to [numenta.org](http://numenta.org/community-content.html). -- Matt
