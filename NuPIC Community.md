@@ -1,3 +1,7 @@
+## [Mailing Lists](http://numenta.org/lists/)
+
+- [Mailing List Etiquette](mailing-list-etiquette)
+
 ## Public chat room on Gitter
 
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
