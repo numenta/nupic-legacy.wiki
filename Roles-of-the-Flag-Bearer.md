@@ -41,7 +41,7 @@ It's important to read every message sent to each mailing list maintained by NuP
 
 Not all messages deserve a response, but open questions should be answered. Sometimes just directing someone else in the community to answer a question is sufficient. Some messages need to be turned into tickets, others should be directed to other mailing lists.
 
-This also includes recognizing when a [VOTE](Voting-Guidelines) needs to occur over a issues, monitoring votes carefully, and ruling over any contention involved in voting situations.
+This also includes recognizing when a [VOTE](Contributor-Model#52-voting) needs to occur over a issues, monitoring votes carefully, and ruling over any contention involved in voting situations.
 
 Mailing list management responsibilities also include dealing with spam messages, helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
 
