@@ -11,4 +11,4 @@ It would then display sane variable settings for all of the adjustable attribute
 
 Suggested platform is a Node.js web application that can be incorporated into one of our tooling servers so the functionality is always online and available to users without installing apps. 
 
-Suggested by [David Ray](http://github.com/cogmission) on [nupic-hackers](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-September/002696.html).
+Suggested by [David Ray](http://github.com/cogmission) on [nupic-hackers](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-September/002696.html). Subutai is willing to help identify the required logic for creating the optimized parameters at the hackathon. 
