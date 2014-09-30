@@ -36,6 +36,7 @@ One a month, Numenta holds an online meeting where anyone in the community can a
 Below are some pages created to support events we've had in the past.
 
 - Hackathons
+  - [2014 Fall Hackathon](2014-Fall-Hackathon)
   - [2014-spring-hackathon-planning-meeting](2014-spring-hackathon-planning-meeting)
   - [hackathon-resources-2014-fall](hackathon-resources-2014-fall)
   - [hackathon-resources-2014-spring](hackathon-resources-2014-spring)
