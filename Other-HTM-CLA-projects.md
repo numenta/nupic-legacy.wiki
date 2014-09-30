@@ -13,6 +13,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [hacktm](https://github.com/glguida/hacktm)
 * [thesis](http://websvn.mohammadzadeh.info/listing.php?repname=Thesis)
 * [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (nice GUI)
+* [CortiCL](https://github.com/Jontte/CortiCL) (C++ / OpenCL)
 
 *JVM*
 * [htm.java](https://github.com/numenta/htm.java)
