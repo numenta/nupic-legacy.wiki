@@ -46,4 +46,4 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 
 > Using `--user` with `pip install ...` will install to an area local to the user, usually `$HOME/.local` This should mean there are no permission problems. 
 
-You can now build and test NuPIC by following the remaining instructions from the [README](https://github.com/numenta/nupic#build-and-test-nupic). 
+You can now build and test NuPIC by following the remaining instructions from the [README](https://github.com/numenta/nupic#installing-nupic). 
