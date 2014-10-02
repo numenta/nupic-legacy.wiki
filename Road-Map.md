@@ -74,9 +74,9 @@ The following prioritized list of tangible tasks represent the direction the NuP
 - Backwards-compatibility promise for future 1.X.X releases
 - Windows support
 - Builds and tests in all major environments
-- [Extensible experiment framework](https://issues.numenta.org/browse/NPC-123)
+- [Extensible experiment framework](https://github.com/numenta/nupic/issues/1080)
 - Clean up extension interfaces
-- [NuPIC is installable with pip](https://issues.numenta.org/browse/NPC-56)
+- [NuPIC is installable with pip](https://github.com/numenta/nupic/issues/1246)
 - Implement other standard ML algorithms as OPF models
 - Create standard benchmarks for CLA model vs other models
 - Create new encoders and metrics
