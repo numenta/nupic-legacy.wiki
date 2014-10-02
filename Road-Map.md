@@ -1,13 +1,22 @@
 ## Goals
-A primary goal of Numenta is to increase the adoption and usage of HTM. With regards to the NuPIC project, this translates into two very clear objectives:
 
-1. Increase the number of productive users of NuPIC
-2. Increase the number of code contributors to NuPIC
+### Documentation
 
-### Developer Ease of Use
-One important way to increase the number of productive developers of NuPIC is to focus on improving the overall developer experience and ease of use of the NuPIC codebase.
+### Build System
+#### Testing
+#### `pip`
+#### C++11
+#### Binary Releases
 
-The following prioritized list of tangible tasks represent the direction the NuPIC team plans on driving our project over the next quarter.
+### Algorithms
+#### Initial Sensorimotor Write-Up
+#### Code Release of Sensorimotor Work
+
+### Swarming
+#### Design New Swarming Library
+#### Implement New Swarming Library
+
+### Serialization
 
 ## Milestones (currently being updated)
 
