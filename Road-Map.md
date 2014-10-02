@@ -1,9 +1,8 @@
 ## Documentation
 
-- [Issues labeled `documentation`](http://status.numenta.org/issues#label=documentation)
-- [Issues under `Documentation` milestone](http://status.numenta.org/search/milestone/Documentation)
+### API
 
-- [ ] Design document for Network API
+- [![](http://status.numenta.org/github-badge/nupic/463.svg)](http://status.numenta.org/github-badge/nupic/463)
 
 ### Example Code
 
@@ -11,8 +10,6 @@
 - [![](http://status.numenta.org/github-badge/nupic.core/176.svg)](http://status.numenta.org/github-badge/nupic.core/176)
 - [![](http://status.numenta.org/github-badge/nupic/570.svg)](http://status.numenta.org/github-badge/nupic/570)
 - [![](http://status.numenta.org/github-badge/nupic.core/175.svg)](http://status.numenta.org/github-badge/nupic.core/175)
-
-> **TODO**: Break out the documentation issues into the sections below.
 
 ### Tutorials
 
