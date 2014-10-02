@@ -2,8 +2,8 @@
 
 ### Documentation
 
-[Issues labeled `documentation`](http://status.numenta.org/issues#label=documentation)
-[Issues under `Documentation` milestone](http://status.numenta.org/search/milestone/Documentation)
+- [Issues labeled `documentation`](http://status.numenta.org/issues#label=documentation)
+- [Issues under `Documentation` milestone](http://status.numenta.org/search/milestone/Documentation)
 
 #### Tutorials
 #### Example Code
