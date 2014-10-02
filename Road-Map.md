@@ -10,21 +10,38 @@
 #### Code Docstrings
 #### Wiki Updates
 
+* * *
+
 ### Build System
+
 #### Testing
 #### `pip`
 #### C++11
 #### Binary Releases
 
+- [ ] [Update pipeline to create OS X binary distribution that can be used by pip during OSX installation](https://github.com/numenta/nupic/issues/1244)
+- [ ] [Update pipeline to create Linux binary distribution that can be used by pip during linux installation](https://github.com/numenta/nupic/issues/1243)
+- [ ] [`nupic.core` is installable as a standalone library](https://github.com/numenta/nupic.core/issues/77)
+
+* * *
+
 ### Algorithms
+
 #### Initial Sensorimotor Write-Up
 #### Code Release of Sensorimotor Work
 
+* * *
+
 ### Swarming
+
 #### Design New Swarming Library
 #### Implement New Swarming Library
 
+* * *
+
 ### Serialization
+
+* * *
 
 ## Milestones (currently being updated)
 
