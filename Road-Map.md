@@ -18,6 +18,9 @@
 ### Code Docstrings
 ### Wiki Updates
 
+- [![](http://status.numenta.org/github-badge/nupic/1121.svg)](http://status.numenta.org/github-badge/nupic/1121)
+- [![](http://status.numenta.org/github-badge/nupic/796.svg)](http://status.numenta.org/github-badge/nupic/796)
+
 ## Benchmarks
 
 - [ ] Initial anomaly benchmark release
