@@ -2,6 +2,14 @@
 
 ### Documentation
 
+[Issues labeled `documentation`](http://status.numenta.org/issues#label=documentation)
+[Issues under `Documentation` milestone](http://status.numenta.org/search/milestone/Documentation)
+
+#### Tutorials
+#### Example Code
+#### Code Docstrings
+#### Wiki Updates
+
 ### Build System
 #### Testing
 #### `pip`
@@ -21,7 +29,7 @@
 ## Milestones (currently being updated)
 
 - Q3 2014 (July 1 - Sept 30)
-    - [Documentation](https://github.com/numenta/nupic/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) (Update to specific tasks in this quarter)
+    - [Documentation](http://status.numenta.org/issues#label=documentation) (Update to specific tasks in this quarter)
     - Build System - pip installable, nupic build reuses binary from nupic.core
     - [Network API examples](https://github.com/numenta/nupic.core/issues/154) in Python and C++
     - Design document for Network API
