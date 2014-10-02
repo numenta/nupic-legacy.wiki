@@ -11,7 +11,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
 
 ## Milestones (currently being updated)
 
-- Q3 2014
+- Q3 2014 (July 1 - Sept 30)
     - [Documentation](https://github.com/numenta/nupic/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) (Update to specific tasks in this quarter)
     - Build System - pip installable, nupic build reuses binary from nupic.core
     - [Network API examples](https://github.com/numenta/nupic.core/issues/154) in Python and C++
@@ -22,7 +22,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
     - Initial sensorimotor write up explaining implementation efforts so far
     - New temporal memory implementation integrated with OPF and benchmarked against current algorithms
     - Design [swarming as a library](https://github.com/numenta/nupic/issues/1236)
-- Q4 2014
+- Q4 2014 (Oct 1 - Dec 31)
     - Documentation efforts
     - Binary releases
     - Language-independent serialization implemented, old method deprecated
@@ -33,7 +33,7 @@ The following prioritized list of tangible tasks represent the direction the NuP
     - Pluggable encoders (possibly solved by using Network API?)
     - Temporal prediction benchmark
     - Implement [swarming as a library](https://github.com/numenta/nupic/issues/1236)
-- Q1 2015
+- Q1 2015 (Jan 1 - Mar 31)
     - Documentation efforts
     - Old serialization method removed from codebase
     - Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
