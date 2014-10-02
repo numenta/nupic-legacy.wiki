@@ -1,7 +1,22 @@
-# TOC
+This page shows tasks by subject that Numenta prioritizes as the most important work to complete. Each issue badge below should be worked upon by order of priority. Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
+
+## Table of Contents
 - [Documentation](#documentation)
   - [API](#api)
   - [Example Code](#example-code)
+  - [Tutorials](#tutorials)
+  - [Code Docstrings](#code-docstrings)
+  - [Wiki Updates](#wiki-updates)
+- [Benchmarks](#benchmarks)
+- [Build System](#build-system)
+  - [pip](#pip)
+  - [C++11](#c++11)
+  - [Binary Releases](#build-releases)
+- [Versioning](#versioning)
+- [Algorithms](#algorithms)
+  - [Sensorimotor Work](#sensorimotor-work)
+- [Swarming](#swarming)
+- [Serialization](#serialization)
 
 ## Documentation
 
@@ -82,16 +97,11 @@
 - [ ] Pluggable encoders (possibly solved by using Network API?)
 - [ ] Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
 
-
-### Initial Sensorimotor Write-Up
+### Sensorimotor Work
 
 - [ ] Initial sensorimotor write up explaining implementation efforts so far
-
-### Code Release of Sensorimotor Work
-
 - [ ] New temporal memory implementation integrated with OPF and benchmarked against current algorithms
 - [ ] Initial code release of sensorimotor work
-
 
 ## Swarming
 
@@ -102,14 +112,3 @@
 - [![](http://status.numenta.org/github-badge/nupic/333.svg)](http://status.numenta.org/github-badge/nupic/333)
 - [ ] Language-independent serialization implemented, old method deprecated
 - [ ] Old serialization method removed from codebase
-
-# Backlog of Upcoming Issues
-- Language bindings for arbitrary languages
-- Backwards-compatibility promise for future 1.X.X releases
-- Windows support
-- Builds and tests in all major environments
-- [![](http://status.numenta.org/github-badge/nupic/1080.svg)](http://status.numenta.org/github-badge/nupic/1080)
-- Clean up extension interfaces
-- Implement other standard ML algorithms as OPF models
-- Create standard benchmarks for CLA model vs other models
-- Create new encoders and metrics
