@@ -21,6 +21,7 @@
 ### Code Docstrings
 
 - [![](http://status.numenta.org/github-badge/nupic/497.svg)](http://status.numenta.org/github-badge/nupic/497)
+- [![](http://status.numenta.org/github-badge/nupic/1230.svg)](http://status.numenta.org/github-badge/nupic/1230)
 
 ### Wiki Updates
 
