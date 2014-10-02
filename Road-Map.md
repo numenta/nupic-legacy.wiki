@@ -67,7 +67,7 @@
 
 ### Serialization
 
-- [ ] [Evaluate options for a language-independent checkpoint/serialization format for the CLA](https://github.com/numenta/nupic/issues/333)
+- [![](http://status.numenta.org/github-badge/nupic/333.svg)](http://status.numenta.org/github-badge/nupic/333)
 
 * * *
 
