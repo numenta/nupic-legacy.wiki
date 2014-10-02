@@ -1,3 +1,8 @@
+# TOC
+- [Documentation](#documentation)
+  - [API](#api)
+  - [Example Code](#example-code)
+
 ## Documentation
 
 ### API
