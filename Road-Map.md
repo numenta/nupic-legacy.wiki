@@ -5,11 +5,15 @@
 - [Issues labeled `documentation`](http://status.numenta.org/issues#label=documentation)
 - [Issues under `Documentation` milestone](http://status.numenta.org/search/milestone/Documentation)
 
+- [ ] Design document for Network API
+
 #### Tutorials
 #### Example Code
 
 - [ ] [Create pure C++ example code for Network API](https://github.com/numenta/nupic.core/issues/142)
 - [ ] [Create complete C++ demo for Network API for a real problem](https://github.com/numenta/nupic.core/issues/176)
+- [ ] [Create a network example with hierarchy](https://github.com/numenta/nupic/issues/570)
+- [ ] [Create command line example for Network API](https://github.com/numenta/nupic.core/issues/175)
 
 #### Code Docstrings
 #### Wiki Updates
@@ -19,6 +23,13 @@
 ### Build System
 
 #### Testing
+
+- [ ] [C++ unit tests generate xUnit style reports](https://github.com/numenta/nupic.core/issues/10)
+- [ ] [Integrate Google Test and port all tests in `testeverything`](https://github.com/numenta/nupic.core/pull/179)
+- [ ] [Unit test super issue](https://github.com/numenta/nupic.core/issues/183)
+- [ ] [Publish latest unit test reports](https://github.com/numenta/nupic.core/issues/152)
+- [ ] [Figure out how to run negative tests in gtest](https://github.com/numenta/nupic.core/issues/182)
+
 #### `pip`
 
 - [ ] ["pip install nupic" (super issue)](https://github.com/numenta/nupic/issues/1246)
@@ -49,15 +60,13 @@
 
 ### Serialization
 
+- [ ] [Evaluate options for a language-independent checkpoint/serialization format for the CLA](https://github.com/numenta/nupic/issues/333)
+
 * * *
 
 ## Milestones (currently being updated)
 
 - Q3 2014 (July 1 - Sept 30)
-    - [Network API examples](https://github.com/numenta/nupic.core/issues/154) in C++
-    - Design document for Network API
-    - Design for language-independent serialization format (#333)
-    - C++ test framework consensus / design
     - Initial anomaly benchmark release
     - Initial sensorimotor write up explaining implementation efforts so far
     - New temporal memory implementation integrated with OPF and benchmarked against current algorithms
