@@ -7,6 +7,10 @@
 
 #### Tutorials
 #### Example Code
+
+- [ ] [Create pure C++ example code for Network API](https://github.com/numenta/nupic.core/issues/142)
+- [ ] [Create complete C++ demo for Network API for a real problem](https://github.com/numenta/nupic.core/issues/176)
+
 #### Code Docstrings
 #### Wiki Updates
 
@@ -16,12 +20,16 @@
 
 #### Testing
 #### `pip`
+
+- [ ] ["pip install nupic" (super issue)](https://github.com/numenta/nupic/issues/1246)
+
 #### C++11
 #### Binary Releases
 
 - [ ] [Update pipeline to create OS X binary distribution that can be used by pip during OSX installation](https://github.com/numenta/nupic/issues/1244)
 - [ ] [Update pipeline to create Linux binary distribution that can be used by pip during linux installation](https://github.com/numenta/nupic/issues/1243)
 - [ ] [`nupic.core` is installable as a standalone library](https://github.com/numenta/nupic.core/issues/77)
+- [ ] nupic build reuses binary from nupic.core
 
 * * *
 
@@ -46,9 +54,7 @@
 ## Milestones (currently being updated)
 
 - Q3 2014 (July 1 - Sept 30)
-    - [Documentation](http://status.numenta.org/issues#label=documentation) (Update to specific tasks in this quarter)
-    - Build System - pip installable, nupic build reuses binary from nupic.core
-    - [Network API examples](https://github.com/numenta/nupic.core/issues/154) in Python and C++
+    - [Network API examples](https://github.com/numenta/nupic.core/issues/154) in C++
     - Design document for Network API
     - Design for language-independent serialization format (#333)
     - C++ test framework consensus / design
@@ -58,7 +64,6 @@
     - Design [swarming as a library](https://github.com/numenta/nupic/issues/1236)
 - Q4 2014 (Oct 1 - Dec 31)
     - Documentation efforts
-    - Binary releases
     - Language-independent serialization implemented, old method deprecated
     - Initial code release of sensorimotor work
     - Clean up regions implementations
