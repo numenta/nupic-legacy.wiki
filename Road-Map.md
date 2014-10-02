@@ -23,8 +23,6 @@
 - [ ] Initial anomaly benchmark release
 - [ ] Temporal prediction benchmark
 
-* * *
-
 ## Build System
 
 ### Testing
