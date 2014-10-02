@@ -16,7 +16,12 @@
 - [![](http://status.numenta.org/github-badge/nupic.core/175.svg)](http://status.numenta.org/github-badge/nupic.core/175)
 
 #### Code Docstrings
+
 #### Wiki Updates
+
+#### Benchmarks
+
+- [ ] Initial anomaly benchmark release
 
 * * *
 
@@ -54,7 +59,12 @@
 ### Algorithms
 
 #### Initial Sensorimotor Write-Up
+
+- [ ] Initial sensorimotor write up explaining implementation efforts so far
+
 #### Code Release of Sensorimotor Work
+
+- [ ] New temporal memory implementation integrated with OPF and benchmarked against current algorithms
 
 * * *
 
@@ -74,9 +84,6 @@
 ## Milestones (currently being updated)
 
 - Q3 2014 (July 1 - Sept 30)
-    - Initial anomaly benchmark release
-    - Initial sensorimotor write up explaining implementation efforts so far
-    - New temporal memory implementation integrated with OPF and benchmarked against current algorithms
     - Design [swarming as a library](https://github.com/numenta/nupic/issues/1236)
 - Q4 2014 (Oct 1 - Dec 31)
     - Documentation efforts
