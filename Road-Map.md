@@ -10,10 +10,10 @@
 #### Tutorials
 #### Example Code
 
-- [ ] [Create pure C++ example code for Network API](https://github.com/numenta/nupic.core/issues/142)
-- [ ] [Create complete C++ demo for Network API for a real problem](https://github.com/numenta/nupic.core/issues/176)
-- [ ] [Create a network example with hierarchy](https://github.com/numenta/nupic/issues/570)
-- [ ] [Create command line example for Network API](https://github.com/numenta/nupic.core/issues/175)
+- [![](http://status.numenta.org/github-badge/nupic.core/142.svg)](http://status.numenta.org/github-badge/nupic.core/142)
+- [![](http://status.numenta.org/github-badge/nupic.core/176.svg)](http://status.numenta.org/github-badge/nupic.core/176)
+- [![](http://status.numenta.org/github-badge/nupic/570.svg)](http://status.numenta.org/github-badge/nupic/570)
+- [![](http://status.numenta.org/github-badge/nupic.core/175.svg)](http://status.numenta.org/github-badge/nupic.core/175)
 
 #### Code Docstrings
 #### Wiki Updates
@@ -24,22 +24,29 @@
 
 #### Testing
 
-- [ ] [C++ unit tests generate xUnit style reports](https://github.com/numenta/nupic.core/issues/10)
-- [ ] [Integrate Google Test and port all tests in `testeverything`](https://github.com/numenta/nupic.core/pull/179)
-- [ ] [Unit test super issue](https://github.com/numenta/nupic.core/issues/183)
-- [ ] [Publish latest unit test reports](https://github.com/numenta/nupic.core/issues/152)
-- [ ] [Figure out how to run negative tests in gtest](https://github.com/numenta/nupic.core/issues/182)
+- [![](http://status.numenta.org/github-badge/nupic.core/10.svg)](http://status.numenta.org/github-badge/nupic.core/10)
+- [![](http://status.numenta.org/github-badge/nupic.core/179.svg)](http://status.numenta.org/github-badge/nupic.core/179)
+- [![](http://status.numenta.org/github-badge/nupic.core/183.svg)](http://status.numenta.org/github-badge/nupic.core/183)
+- [![](http://status.numenta.org/github-badge/nupic.core/152.svg)](http://status.numenta.org/github-badge/nupic.core/152)
+- [![](http://status.numenta.org/github-badge/nupic.core/182.svg)](http://status.numenta.org/github-badge/nupic.core/182)
 
 #### `pip`
 
-- [ ] ["pip install nupic" (super issue)](https://github.com/numenta/nupic/issues/1246)
+- [![](http://status.numenta.org/github-badge/nupic/1246.svg)](http://status.numenta.org/github-badge/nupic/1246)
+  - [![](http://status.numenta.org/github-badge/nupic/1009.svg)](http://status.numenta.org/github-badge/nupic/1009)
+  - [![](http://status.numenta.org/github-badge/nupic.tools/112.svg)](http://status.numenta.org/github-badge/nupic.tools/112)
+  - [![](http://status.numenta.org/github-badge/nupic/1243.svg)](http://status.numenta.org/github-badge/nupic/1243)
+  - [![](http://status.numenta.org/github-badge/nupic/1244.svg)](http://status.numenta.org/github-badge/nupic/1244)
+  - [![](http://status.numenta.org/github-badge/nupic.core/168.svg)](http://status.numenta.org/github-badge/nupic.core/168)
+  - [![](http://status.numenta.org/github-badge/nupic/1248.svg)](http://status.numenta.org/github-badge/nupic/1248)
+  - [![](http://status.numenta.org/github-badge/nupic/1157.svg)](http://status.numenta.org/github-badge/nupic/1157)
 
 #### C++11
 #### Binary Releases
 
-- [ ] [Update pipeline to create OS X binary distribution that can be used by pip during OSX installation](https://github.com/numenta/nupic/issues/1244)
-- [ ] [Update pipeline to create Linux binary distribution that can be used by pip during linux installation](https://github.com/numenta/nupic/issues/1243)
-- [ ] [`nupic.core` is installable as a standalone library](https://github.com/numenta/nupic.core/issues/77)
+- [![](http://status.numenta.org/github-badge/nupic/1244.svg)](http://status.numenta.org/github-badge/nupic/1244)
+- [![](http://status.numenta.org/github-badge/nupic/1243.svg)](http://status.numenta.org/github-badge/nupic/1243)
+- [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
 - [ ] nupic build reuses binary from nupic.core
 
 * * *
