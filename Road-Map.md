@@ -7,7 +7,6 @@
 
 - [ ] Design document for Network API
 
-#### Tutorials
 #### Example Code
 
 - [![](http://status.numenta.org/github-badge/nupic.core/142.svg)](http://status.numenta.org/github-badge/nupic.core/142)
@@ -15,11 +14,15 @@
 - [![](http://status.numenta.org/github-badge/nupic/570.svg)](http://status.numenta.org/github-badge/nupic/570)
 - [![](http://status.numenta.org/github-badge/nupic.core/175.svg)](http://status.numenta.org/github-badge/nupic.core/175)
 
-#### Code Docstrings
+> **TODO**: Break out the documentation issues into the sections below.
 
+#### Tutorials
+#### Code Docstrings
 #### Wiki Updates
 
-#### Benchmarks
+* * *
+
+### Benchmarks
 
 - [ ] Initial anomaly benchmark release
 - [ ] Temporal prediction benchmark
@@ -49,6 +52,9 @@
   - [![](http://status.numenta.org/github-badge/nupic/1157.svg)](http://status.numenta.org/github-badge/nupic/1157)
 
 #### C++11
+
+> **TODO**: find these issues and list here.
+
 #### Binary Releases
 
 - [![](http://status.numenta.org/github-badge/nupic/1244.svg)](http://status.numenta.org/github-badge/nupic/1244)
@@ -56,10 +62,11 @@
 - [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
 - [ ] nupic build reuses binary from nupic.core
 
-## Versioning
+* * *
+
+### Versioning
 
 - [![](http://status.numenta.org/github-badge/nupic/408.svg)](http://status.numenta.org/github-badge/nupic/408)
-
 
 * * *
 
@@ -68,6 +75,8 @@
 - [ ] Clean up regions implementations
 - [ ] Switch away from CLAModel to Network instances
 - [ ] Pluggable encoders (possibly solved by using Network API?)
+- [ ] Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
+
 
 #### Initial Sensorimotor Write-Up
 
@@ -95,20 +104,14 @@
 
 * * *
 
-## Milestones (currently being updated)
-
-    - Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
-
 ## Backlog of Upcoming Issues
-- Pure C++ implementation
 - Language bindings for arbitrary languages
-- Language-independent serialization format
 - Backwards-compatibility promise for future 1.X.X releases
 - Windows support
 - Builds and tests in all major environments
 - [Extensible experiment framework](https://github.com/numenta/nupic/issues/1080)
+- [![](http://status.numenta.org/github-badge/nupic/1080.svg)](http://status.numenta.org/github-badge/nupic/1080)
 - Clean up extension interfaces
-- [NuPIC is installable with pip](https://github.com/numenta/nupic/issues/1246)
 - Implement other standard ML algorithms as OPF models
 - Create standard benchmarks for CLA model vs other models
 - Create new encoders and metrics
