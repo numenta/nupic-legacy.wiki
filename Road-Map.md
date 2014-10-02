@@ -15,11 +15,19 @@
 > **TODO**: Break out the documentation issues into the sections below.
 
 ### Tutorials
+
+- [![](http://status.numenta.org/github-badge/nupic/1320.svg)](http://status.numenta.org/github-badge/nupic/1320)
+
 ### Code Docstrings
+
+- [![](http://status.numenta.org/github-badge/nupic/497.svg)](http://status.numenta.org/github-badge/nupic/497)
+
 ### Wiki Updates
 
 - [![](http://status.numenta.org/github-badge/nupic/1121.svg)](http://status.numenta.org/github-badge/nupic/1121)
 - [![](http://status.numenta.org/github-badge/nupic/796.svg)](http://status.numenta.org/github-badge/nupic/796)
+- [![](http://status.numenta.org/github-badge/nupic/578.svg)](http://status.numenta.org/github-badge/nupic/578)
+- [![](http://status.numenta.org/github-badge/nupic/1050.svg)](http://status.numenta.org/github-badge/nupic/1050)
 
 ## Benchmarks
 
