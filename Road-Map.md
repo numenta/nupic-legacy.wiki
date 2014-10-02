@@ -22,6 +22,7 @@
 #### Benchmarks
 
 - [ ] Initial anomaly benchmark release
+- [ ] Temporal prediction benchmark
 
 * * *
 
@@ -34,6 +35,7 @@
 - [![](http://status.numenta.org/github-badge/nupic.core/183.svg)](http://status.numenta.org/github-badge/nupic.core/183)
 - [![](http://status.numenta.org/github-badge/nupic.core/152.svg)](http://status.numenta.org/github-badge/nupic.core/152)
 - [![](http://status.numenta.org/github-badge/nupic.core/182.svg)](http://status.numenta.org/github-badge/nupic.core/182)
+- [ ] All C++ tests migrated to use new framework
 
 #### `pip`
 
@@ -54,9 +56,18 @@
 - [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
 - [ ] nupic build reuses binary from nupic.core
 
+## Versioning
+
+- [![](http://status.numenta.org/github-badge/nupic/408.svg)](http://status.numenta.org/github-badge/nupic/408)
+
+
 * * *
 
 ### Algorithms
+
+- [ ] Clean up regions implementations
+- [ ] Switch away from CLAModel to Network instances
+- [ ] Pluggable encoders (possibly solved by using Network API?)
 
 #### Initial Sensorimotor Write-Up
 
@@ -65,69 +76,28 @@
 #### Code Release of Sensorimotor Work
 
 - [ ] New temporal memory implementation integrated with OPF and benchmarked against current algorithms
+- [ ] Initial code release of sensorimotor work
+
 
 * * *
 
 ### Swarming
 
-#### Design New Swarming Library
-#### Implement New Swarming Library
+- [![](http://status.numenta.org/github-badge/nupic/1236.svg)](http://status.numenta.org/github-badge/nupic/1236)
 
 * * *
 
 ### Serialization
 
 - [![](http://status.numenta.org/github-badge/nupic/333.svg)](http://status.numenta.org/github-badge/nupic/333)
+- [ ] Language-independent serialization implemented, old method deprecated
+- [ ] Old serialization method removed from codebase
 
 * * *
 
 ## Milestones (currently being updated)
 
-- Q3 2014 (July 1 - Sept 30)
-    - Design [swarming as a library](https://github.com/numenta/nupic/issues/1236)
-- Q4 2014 (Oct 1 - Dec 31)
-    - Documentation efforts
-    - Language-independent serialization implemented, old method deprecated
-    - Initial code release of sensorimotor work
-    - Clean up regions implementations
-    - C++ test framework integrated and tests migrated
-    - Switch away from CLAModel to Network instances
-    - Pluggable encoders (possibly solved by using Network API?)
-    - Temporal prediction benchmark
-    - Implement [swarming as a library](https://github.com/numenta/nupic/issues/1236)
-- Q1 2015 (Jan 1 - Mar 31)
-    - Documentation efforts
-    - Old serialization method removed from codebase
     - Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
-
-## Other
-
-- [Introduce Proper Versioning Strategy](Road-Map#introduce-proper-versioning-strategy)
-- [Continuous Test Reporting and Archiving](Road-Map#continuous-test-reporting-and-archiving)
-
-### [Introduce Proper Versioning Strategy](https://issues.numenta.org/browse/NPC/component/10015)
-
-**Status:** Open
-
-**Description:** We need to have a standard versioning and release strategy, to include major/minor version numbers and point releases (bugfixes). This will help us plan our project better, especially if we take advantage of the JIRA tools available for software milestones and versions.
-
-**Tasks:**
-- [Configure JIRA to define versions and features of versions for better tracking](https://issues.numenta.org/browse/NPC-330)
-- [Take advantage of Github Releases](https://issues.numenta.org/browse/NPC-331)
-- [Reorganize Roadmap based on releases](https://issues.numenta.org/browse/NPC-332)
-
-### [Continuous Test Reporting and Archiving](https://issues.numenta.org/browse/NPC/component/10016)
-
-**Status:** Open
-
-**Description:** While we do run tests, the coverage is bad, and the report doesn't go anywhere. For every build that runs against master, we should publish reports that are easily accessible from numenta.org. Once these reports exist, we can start keeping track of trends within our builds like duration and test coverage percentage.
-
-**Tasks:**
-- [Publish test results and coverage reports to S3](https://issues.numenta.org/browse/NPC-333)
-- [Create an easily navigable index for these reports to visitors can peruse the history](https://issues.numenta.org/browse/NPC-334)
-- [Create trend reports, to include alerts when coverage decreases](https://issues.numenta.org/browse/NPC-335)
-- [Unit test output should be xunit format so CI can properly report errors](https://issues.numenta.org/browse/NPC-114)
-- [Trend report on build duration](https://issues.numenta.org/browse/NPC-336)
 
 ## Backlog of Upcoming Issues
 - Pure C++ implementation
