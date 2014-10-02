@@ -1,13 +1,11 @@
-## Goals
-
-### Documentation
+## Documentation
 
 - [Issues labeled `documentation`](http://status.numenta.org/issues#label=documentation)
 - [Issues under `Documentation` milestone](http://status.numenta.org/search/milestone/Documentation)
 
 - [ ] Design document for Network API
 
-#### Example Code
+### Example Code
 
 - [![](http://status.numenta.org/github-badge/nupic.core/142.svg)](http://status.numenta.org/github-badge/nupic.core/142)
 - [![](http://status.numenta.org/github-badge/nupic.core/176.svg)](http://status.numenta.org/github-badge/nupic.core/176)
@@ -16,22 +14,20 @@
 
 > **TODO**: Break out the documentation issues into the sections below.
 
-#### Tutorials
-#### Code Docstrings
-#### Wiki Updates
+### Tutorials
+### Code Docstrings
+### Wiki Updates
 
-* * *
-
-### Benchmarks
+## Benchmarks
 
 - [ ] Initial anomaly benchmark release
 - [ ] Temporal prediction benchmark
 
 * * *
 
-### Build System
+## Build System
 
-#### Testing
+### Testing
 
 - [![](http://status.numenta.org/github-badge/nupic.core/10.svg)](http://status.numenta.org/github-badge/nupic.core/10)
 - [![](http://status.numenta.org/github-badge/nupic.core/179.svg)](http://status.numenta.org/github-badge/nupic.core/179)
@@ -40,7 +36,7 @@
 - [![](http://status.numenta.org/github-badge/nupic.core/182.svg)](http://status.numenta.org/github-badge/nupic.core/182)
 - [ ] All C++ tests migrated to use new framework
 
-#### `pip`
+### pip
 
 - [![](http://status.numenta.org/github-badge/nupic/1246.svg)](http://status.numenta.org/github-badge/nupic/1246)
   - [![](http://status.numenta.org/github-badge/nupic/1009.svg)](http://status.numenta.org/github-badge/nupic/1009)
@@ -51,26 +47,22 @@
   - [![](http://status.numenta.org/github-badge/nupic/1248.svg)](http://status.numenta.org/github-badge/nupic/1248)
   - [![](http://status.numenta.org/github-badge/nupic/1157.svg)](http://status.numenta.org/github-badge/nupic/1157)
 
-#### C++11
+### C++11
 
 > **TODO**: find these issues and list here.
 
-#### Binary Releases
+### Binary Releases
 
 - [![](http://status.numenta.org/github-badge/nupic/1244.svg)](http://status.numenta.org/github-badge/nupic/1244)
 - [![](http://status.numenta.org/github-badge/nupic/1243.svg)](http://status.numenta.org/github-badge/nupic/1243)
 - [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
 - [ ] nupic build reuses binary from nupic.core
 
-* * *
-
-### Versioning
+## Versioning
 
 - [![](http://status.numenta.org/github-badge/nupic/408.svg)](http://status.numenta.org/github-badge/nupic/408)
 
-* * *
-
-### Algorithms
+## Algorithms
 
 - [ ] Clean up regions implementations
 - [ ] Switch away from CLAModel to Network instances
@@ -78,33 +70,27 @@
 - [ ] Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
 
 
-#### Initial Sensorimotor Write-Up
+### Initial Sensorimotor Write-Up
 
 - [ ] Initial sensorimotor write up explaining implementation efforts so far
 
-#### Code Release of Sensorimotor Work
+### Code Release of Sensorimotor Work
 
 - [ ] New temporal memory implementation integrated with OPF and benchmarked against current algorithms
 - [ ] Initial code release of sensorimotor work
 
 
-* * *
-
-### Swarming
+## Swarming
 
 - [![](http://status.numenta.org/github-badge/nupic/1236.svg)](http://status.numenta.org/github-badge/nupic/1236)
 
-* * *
-
-### Serialization
+## Serialization
 
 - [![](http://status.numenta.org/github-badge/nupic/333.svg)](http://status.numenta.org/github-badge/nupic/333)
 - [ ] Language-independent serialization implemented, old method deprecated
 - [ ] Old serialization method removed from codebase
 
-* * *
-
-## Backlog of Upcoming Issues
+# Backlog of Upcoming Issues
 - Language bindings for arbitrary languages
 - Backwards-compatibility promise for future 1.X.X releases
 - Windows support
