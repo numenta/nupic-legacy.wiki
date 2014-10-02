@@ -103,7 +103,6 @@
 - Backwards-compatibility promise for future 1.X.X releases
 - Windows support
 - Builds and tests in all major environments
-- [Extensible experiment framework](https://github.com/numenta/nupic/issues/1080)
 - [![](http://status.numenta.org/github-badge/nupic/1080.svg)](http://status.numenta.org/github-badge/nupic/1080)
 - Clean up extension interfaces
 - Implement other standard ML algorithms as OPF models
