@@ -1,7 +1,7 @@
 ## Goals
-The primary goal of Numenta is to increase the adoption and usage of the Cortical Learning Algorithm (CLA). With regards to the NuPIC project, this translates into two very clear objectives:
+A primary goal of Numenta is to increase the adoption and usage of HTM. With regards to the NuPIC project, this translates into two very clear objectives:
 
-1. Increase the number of productive developers of NuPIC
+1. Increase the number of productive users of NuPIC
 2. Increase the number of code contributors to NuPIC
 
 ### Developer Ease of Use
