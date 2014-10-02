@@ -56,7 +56,8 @@
 
 ### C++11
 
-> **TODO**: find these issues and list here.
+- [![](http://status.numenta.org/github-badge/nupic/1264.svg)](http://status.numenta.org/github-badge/nupic/1264)
+- [![](http://status.numenta.org/github-badge/nupic/1361.svg)](http://status.numenta.org/github-badge/nupic/1361)
 
 ### Binary Releases
 
