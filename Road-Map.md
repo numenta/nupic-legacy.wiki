@@ -1,4 +1,62 @@
+# UNDER CONSTRUCTION
+
+![Under construction](http://fc03.deviantart.net/fs70/i/2013/133/6/9/cuteness_under_construction_by_lightning28335-d654bv4.jpg)
+
+# UNDER CONSTRUCTION
+
 This page shows tasks by subject that Numenta prioritizes as the most important work to complete. Each issue badge below should be worked upon by order of priority. Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
+
+# TEMP
+
+- [![](http://status.numenta.org/github-badge/nupic/XXX.svg)](http://status.numenta.org/github-badge/nupic/XXX)
+- [![](http://status.numenta.org/github-badge/nupic.core/XXX.svg)](http://status.numenta.org/github-badge/nupic.core/XXX)
+
+
+
+### Past Work
+* Documentation (Update to specific tasks in this quarter)
+* Build System - pip installable, nupic build reuses binary from nupic.core
+* Network API examples in Python and C++
+* Design document for Network API
+* Design for language-independent serialization format (#333)
+* C++ test framework consensus / design
+* Initial anomaly benchmark release
+* Initial sensorimotor write up explaining implementation efforts so far
+* New temporal memory implementation integrated with OPF and benchmarked against current algorithms
+* Design swarming as a library
+
+### Q4 2014 (Oct 1 - Dec 31)
+* [Documentation efforts](http://status.numenta.org/issues#milestone=Documentation)
+  - [![](http://status.numenta.org/github-badge/nupic/796.svg)](http://status.numenta.org/github-badge/nupic/796)
+  - [![](http://status.numenta.org/github-badge/nupic/1121.svg)](http://status.numenta.org/github-badge/nupic/1121)
+  - [![](http://status.numenta.org/github-badge/nupic/463.svg)](http://status.numenta.org/github-badge/nupic/463)
+  - [![](http://status.numenta.org/github-badge/nupic/497.svg)](http://status.numenta.org/github-badge/nupic/497)
+  - [![](http://status.numenta.org/github-badge/nupic/578.svg)](http://status.numenta.org/github-badge/nupic/578)
+  - [![](http://status.numenta.org/github-badge/nupic/797.svg)](http://status.numenta.org/github-badge/nupic/797)
+  - [![](http://status.numenta.org/github-badge/nupic/1050.svg)](http://status.numenta.org/github-badge/nupic/1050)
+  - [![](http://status.numenta.org/github-badge/nupic/570.svg)](http://status.numenta.org/github-badge/nupic/570)
+  - [![](http://status.numenta.org/github-badge/nupic/1230.svg)](http://status.numenta.org/github-badge/nupic/1230)
+  - [![](http://status.numenta.org/github-badge/nupic.core/142.svg)](http://status.numenta.org/github-badge/nupic.core/142)
+* Binary releases
+* Language-independent serialization implemented, old method deprecated
+* Initial code release of sensorimotor work
+* Clean up regions implementations
+* C++ test framework integrated and tests migrated
+* Switch away from CLAModel to Network instances
+* Pluggable encoders (possibly solved by using Network API?)
+* Temporal prediction benchmark
+* Implement swarming as a library
+
+### Q1 2015 (Jan 1 - Mar 31)
+* [Documentation efforts](http://status.numenta.org/issues#milestone=Documentation)
+  - [![](http://status.numenta.org/github-badge/nupic/1320.svg)](http://status.numenta.org/github-badge/nupic/1320)
+  - [![](http://status.numenta.org/github-badge/nupic/1365.svg)](http://status.numenta.org/github-badge/nupic/1365)
+  - [![](http://status.numenta.org/github-badge/nupic/1380.svg)](http://status.numenta.org/github-badge/nupic/1380)
+  - [![](http://status.numenta.org/github-badge/nupic.core/175.svg)](http://status.numenta.org/github-badge/nupic.core/175)
+  - [![](http://status.numenta.org/github-badge/nupic.core/176.svg)](http://status.numenta.org/github-badge/nupic.core/176)
+* Old serialization method removed from codebase
+* Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
+
 
 ## Table of Contents
 - [Documentation](#documentation)
