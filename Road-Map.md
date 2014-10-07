@@ -6,12 +6,6 @@
 
 Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
 
-### Past Work
-* Initial anomaly benchmark release
-* Initial sensorimotor write up explaining implementation efforts so far
-* New temporal memory implementation integrated with OPF and benchmarked against current algorithms
-* Design swarming as a library
-
 ### Q4 2014 (Oct 1 - Dec 31)
 
 * [Documentation efforts](http://status.numenta.org/issues#milestone=Documentation)
@@ -82,6 +76,12 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
 
 
 # DEPRECATED CRUFT BELOW
+
+### Past Work
+* Initial anomaly benchmark release
+* Initial sensorimotor write up explaining implementation efforts so far
+* New temporal memory implementation integrated with OPF and benchmarked against current algorithms
+* Design swarming as a library
 
 ## Documentation
 
