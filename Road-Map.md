@@ -12,10 +12,6 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
   - [![](http://status.numenta.org/github-badge/nupic.core/XXX.svg)](http://status.numenta.org/github-badge/nupic.core/XXX)
 
 ### Past Work
-* Build System - pip installable, nupic build reuses binary from nupic.core
-* Network API examples in Python and C++
-* Design document for Network API
-* Design for language-independent serialization format (#333)
 * C++ test framework consensus / design
 * Initial anomaly benchmark release
 * Initial sensorimotor write up explaining implementation efforts so far
@@ -43,17 +39,24 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
   - [![](http://status.numenta.org/github-badge/nupic.core/167.svg)](http://status.numenta.org/github-badge/nupic.core/167)
   - [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
 
-* Binary releases
-* Language-independent serialization implemented, old method deprecated
+* [![](http://status.numenta.org/github-badge/nupic/1336.svg)](http://status.numenta.org/github-badge/nupic/1336)
+
 * Initial code release of sensorimotor work
+
 * Clean up regions implementations
+
 * C++ test framework integrated and tests migrated
+
 * Switch away from CLAModel to Network instances
+
 * Pluggable encoders (possibly solved by using Network API?)
+
 * Temporal prediction benchmark
+
 * Implement swarming as a library
 
 ### Q1 2015 (Jan 1 - Mar 31)
+
 * [Documentation efforts](http://status.numenta.org/issues#milestone=Documentation)
   - [![](http://status.numenta.org/github-badge/nupic/1320.svg)](http://status.numenta.org/github-badge/nupic/1320)
   - [![](http://status.numenta.org/github-badge/nupic/1365.svg)](http://status.numenta.org/github-badge/nupic/1365)
@@ -65,9 +68,13 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
   - [![](http://status.numenta.org/github-badge/nupic/1248.svg)](http://status.numenta.org/github-badge/nupic/1248)
   - [![](http://status.numenta.org/github-badge/nupic/1303.svg)](http://status.numenta.org/github-badge/nupic/1303)
 
-* Old serialization method removed from codebase
+* - [ ] Old serialization method removed from codebase
+
 * Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
 
+
+
+# DEPRECATED CRUFT BELOW
 
 ## Table of Contents
 - [Documentation](#documentation)
