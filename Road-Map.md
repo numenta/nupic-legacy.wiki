@@ -4,17 +4,14 @@
 
 # UNDER CONSTRUCTION
 
-This page shows tasks by subject that Numenta prioritizes as the most important work to complete. Each issue badge below should be worked upon by order of priority. Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
+Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
 
 # TEMP
 
-- [![](http://status.numenta.org/github-badge/nupic/XXX.svg)](http://status.numenta.org/github-badge/nupic/XXX)
-- [![](http://status.numenta.org/github-badge/nupic.core/XXX.svg)](http://status.numenta.org/github-badge/nupic.core/XXX)
-
-
+  - [![](http://status.numenta.org/github-badge/nupic/XXX.svg)](http://status.numenta.org/github-badge/nupic/XXX)
+  - [![](http://status.numenta.org/github-badge/nupic.core/XXX.svg)](http://status.numenta.org/github-badge/nupic.core/XXX)
 
 ### Past Work
-* Documentation (Update to specific tasks in this quarter)
 * Build System - pip installable, nupic build reuses binary from nupic.core
 * Network API examples in Python and C++
 * Design document for Network API
@@ -26,6 +23,7 @@ This page shows tasks by subject that Numenta prioritizes as the most important 
 * Design swarming as a library
 
 ### Q4 2014 (Oct 1 - Dec 31)
+
 * [Documentation efforts](http://status.numenta.org/issues#milestone=Documentation)
   - [![](http://status.numenta.org/github-badge/nupic/796.svg)](http://status.numenta.org/github-badge/nupic/796)
   - [![](http://status.numenta.org/github-badge/nupic/1121.svg)](http://status.numenta.org/github-badge/nupic/1121)
@@ -37,6 +35,14 @@ This page shows tasks by subject that Numenta prioritizes as the most important 
   - [![](http://status.numenta.org/github-badge/nupic/570.svg)](http://status.numenta.org/github-badge/nupic/570)
   - [![](http://status.numenta.org/github-badge/nupic/1230.svg)](http://status.numenta.org/github-badge/nupic/1230)
   - [![](http://status.numenta.org/github-badge/nupic.core/142.svg)](http://status.numenta.org/github-badge/nupic.core/142)
+
+* [Installation](http://status.numenta.org/issues#milestone=Installation) and Build Issues
+  - [![](http://status.numenta.org/github-badge/nupic/1417.svg)](http://status.numenta.org/github-badge/nupic/1417)
+  - [![](http://status.numenta.org/github-badge/nupic/1243.svg)](http://status.numenta.org/github-badge/nupic/1243)
+  - [![](http://status.numenta.org/github-badge/nupic/1244.svg)](http://status.numenta.org/github-badge/nupic/1244)
+  - [![](http://status.numenta.org/github-badge/nupic.core/167.svg)](http://status.numenta.org/github-badge/nupic.core/167)
+  - [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
+
 * Binary releases
 * Language-independent serialization implemented, old method deprecated
 * Initial code release of sensorimotor work
@@ -54,6 +60,11 @@ This page shows tasks by subject that Numenta prioritizes as the most important 
   - [![](http://status.numenta.org/github-badge/nupic/1380.svg)](http://status.numenta.org/github-badge/nupic/1380)
   - [![](http://status.numenta.org/github-badge/nupic.core/175.svg)](http://status.numenta.org/github-badge/nupic.core/175)
   - [![](http://status.numenta.org/github-badge/nupic.core/176.svg)](http://status.numenta.org/github-badge/nupic.core/176)
+
+* [Installation](http://status.numenta.org/issues#milestone=Installation) and Build Issues
+  - [![](http://status.numenta.org/github-badge/nupic/1248.svg)](http://status.numenta.org/github-badge/nupic/1248)
+  - [![](http://status.numenta.org/github-badge/nupic/1303.svg)](http://status.numenta.org/github-badge/nupic/1303)
+
 * Old serialization method removed from codebase
 * Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
 
