@@ -7,6 +7,7 @@ Here is a list of open source applications using NuPIC.
 - https://github.com/numenta/nupic.fluent
 - https://github.com/numenta/nupic.nlp-examples
 - https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter
+- https://github.com/jeffk/pytexas-nupic
 
 ## [Natural Language Processing](Natural-Language-Processing) (NLP)
 
