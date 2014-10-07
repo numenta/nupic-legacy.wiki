@@ -6,13 +6,7 @@
 
 Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
 
-# TEMP
-
-  - [![](http://status.numenta.org/github-badge/nupic/XXX.svg)](http://status.numenta.org/github-badge/nupic/XXX)
-  - [![](http://status.numenta.org/github-badge/nupic.core/XXX.svg)](http://status.numenta.org/github-badge/nupic.core/XXX)
-
 ### Past Work
-* C++ test framework consensus / design
 * Initial anomaly benchmark release
 * Initial sensorimotor write up explaining implementation efforts so far
 * New temporal memory implementation integrated with OPF and benchmarked against current algorithms
@@ -38,14 +32,19 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
   - [![](http://status.numenta.org/github-badge/nupic/1244.svg)](http://status.numenta.org/github-badge/nupic/1244)
   - [![](http://status.numenta.org/github-badge/nupic.core/167.svg)](http://status.numenta.org/github-badge/nupic.core/167)
   - [![](http://status.numenta.org/github-badge/nupic.core/77.svg)](http://status.numenta.org/github-badge/nupic.core/77)
+  - [![](http://status.numenta.org/github-badge/nupic.core/202.svg)](http://status.numenta.org/github-badge/nupic.core/202)
 
-* [![](http://status.numenta.org/github-badge/nupic/1336.svg)](http://status.numenta.org/github-badge/nupic/1336)
+
+* [Serialization](http://status.numenta.org/issues#milestone=Serialization)
+  - [![](http://status.numenta.org/github-badge/nupic/1336.svg)](http://status.numenta.org/github-badge/nupic/1336)
+
+* [Testing](http://status.numenta.org/issues#milestone=Testing)
+  - [![](http://status.numenta.org/github-badge/nupic.core/179.svg)](http://status.numenta.org/github-badge/nupic.core/179)
+  - [![](http://status.numenta.org/github-badge/nupic.core/183.svg)](http://status.numenta.org/github-badge/nupic.core/183)
 
 * Initial code release of sensorimotor work
 
 * Clean up regions implementations
-
-* C++ test framework integrated and tests migrated
 
 * Switch away from CLAModel to Network instances
 
@@ -67,32 +66,22 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
 * [Installation](http://status.numenta.org/issues#milestone=Installation) and Build Issues
   - [![](http://status.numenta.org/github-badge/nupic/1248.svg)](http://status.numenta.org/github-badge/nupic/1248)
   - [![](http://status.numenta.org/github-badge/nupic/1303.svg)](http://status.numenta.org/github-badge/nupic/1303)
+  - [![](http://status.numenta.org/github-badge/nupic/1421.svg)](http://status.numenta.org/github-badge/nupic/1421)
 
-* - [ ] Old serialization method removed from codebase
+* [Serialization](http://status.numenta.org/issues#milestone=Serialization)
+  - [![](http://status.numenta.org/github-badge/nupic/1418.svg)](http://status.numenta.org/github-badge/nupic/1418)
+  - [![](http://status.numenta.org/github-badge/nupic/1419.svg)](http://status.numenta.org/github-badge/nupic/1419)
+  - [![](http://status.numenta.org/github-badge/nupic/1420.svg)](http://status.numenta.org/github-badge/nupic/1420)
 
+* [Testing](http://status.numenta.org/issues#milestone=Testing)
+  - [![](http://status.numenta.org/github-badge/nupic.core/10.svg)](http://status.numenta.org/github-badge/nupic.core/10)
+  - [![](http://status.numenta.org/github-badge/nupic.core/152.svg)](http://status.numenta.org/github-badge/nupic.core/152)
+  - [![](http://status.numenta.org/github-badge/nupic.core/182.svg)](http://status.numenta.org/github-badge/nupic.core/182)
 * Complete C++ implementation TM, SP, CLA Classifier, and encoders running inside Network API. This allows a C++ Network API example that mimics the Python example using hotgym.
 
 
 
 # DEPRECATED CRUFT BELOW
-
-## Table of Contents
-- [Documentation](#documentation)
-  - [API](#api)
-  - [Example Code](#example-code)
-  - [Tutorials](#tutorials)
-  - [Code Docstrings](#code-docstrings)
-  - [Wiki Updates](#wiki-updates)
-- [Benchmarks](#benchmarks)
-- [Build System](#build-system)
-  - [pip](#pip)
-  - [C++11](#c++11)
-  - [Binary Releases](#build-releases)
-- [Versioning](#versioning)
-- [Algorithms](#algorithms)
-  - [Sensorimotor Work](#sensorimotor-work)
-- [Swarming](#swarming)
-- [Serialization](#serialization)
 
 ## Documentation
 
@@ -182,9 +171,3 @@ Some tasks do not have issues created yet, which is indicated by a checkbox besi
 ## Swarming
 
 - [![](http://status.numenta.org/github-badge/nupic/1236.svg)](http://status.numenta.org/github-badge/nupic/1236)
-
-## Serialization
-
-- [![](http://status.numenta.org/github-badge/nupic/333.svg)](http://status.numenta.org/github-badge/nupic/333)
-- [ ] Language-independent serialization implemented, old method deprecated
-- [ ] Old serialization method removed from codebase
