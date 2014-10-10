@@ -4,6 +4,10 @@ If you're a developer, and you don't want to recompiled with every python change
 
     python setup.py develop
 
+## Setting up [Git Hooks](http://git-scm.com/book/en/Customizing-Git-Git-Hooks)
+
+Both `nupic` and `nupic.core` have git hooks in the `.githooks` folder of each respective repository. To put the hooks in place, check the `README.md` in the `.githooks` directory.
+
 ## Using an IDE
 
 The following instructions will work in the most Python IDEs:
