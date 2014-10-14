@@ -2,10 +2,6 @@
 
 ![Under construction](http://fc03.deviantart.net/fs70/i/2013/133/6/9/cuteness_under_construction_by_lightning28335-d654bv4.jpg)
 
-* * *
-
-# UNDER CONSTRUCTION
-
 * * * 
 
 # Milestones
