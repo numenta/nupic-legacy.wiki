@@ -21,6 +21,7 @@ Lorem ipsum.
 - [ ] [General Build Improvements](https://github.com/numenta/nupic/issues/1429)
 - [ ] [Platform-Independent Model Serialization](https://github.com/numenta/nupic/issues/1435)
 - [ ] [Improve Unit Test Framework](https://github.com/numenta/nupic.core/issues/183)
+- [ ] [Update Builds to C++ 11](https://github.com/numenta/nupic/issues/1445)
 
 ## _Beta_
 
