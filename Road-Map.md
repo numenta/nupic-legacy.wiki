@@ -30,6 +30,8 @@ Lorem ipsum.
 
 ### Initiatives
 
+- [ ] [`pip install nupic`](https://github.com/numenta/nupic/issues/1246)
+
 * * *
 
 > # All the stuff below is deprecated
