@@ -9,7 +9,7 @@
 </tr>
 </table>
 
-> Note: This documentation is a work in progress as a part of https://github.com/numenta/nupic.core/issues/10
+> Note: This documentation is a work in progress as a part of https://github.com/numenta/nupic.core/issues/183
 
 Summary
 ---------
