@@ -2,7 +2,37 @@
 
 ![Under construction](http://fc03.deviantart.net/fs70/i/2013/133/6/9/cuteness_under_construction_by_lightning28335-d654bv4.jpg)
 
+* * *
+
 # UNDER CONSTRUCTION
+
+* * * 
+
+# Milestones
+
+## _Alpha_
+
+### Goals
+
+Lorem ipsum.
+
+### Initiatives
+
+- [ ] [General Build Improvements](https://github.com/numenta/nupic/issues/1429)
+- [ ] [Platform-Independent Model Serialization](https://github.com/numenta/nupic/issues/1435)
+- [ ] [Improve Unit Test Framework](https://github.com/numenta/nupic.core/issues/183)
+
+## _Beta_
+
+### Goals
+
+Lorem ipsum.
+
+### Initiatives
+
+* * *
+
+> # All the stuff below is deprecated
 
 Some tasks do not have issues created yet, which is indicated by a checkbox beside the task. 
 
