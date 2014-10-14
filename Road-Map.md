@@ -32,6 +32,7 @@ Lorem ipsum.
 
 - [ ] [`pip install nupic`](https://github.com/numenta/nupic/issues/1246)
 - [ ] [NuPIC Installs and Runs on Windows OS](https://github.com/numenta/nupic/issues/1439)
+- [ ] [Define Primary APIs](https://github.com/numenta/nupic/issues/1442)
 
 * * *
 
