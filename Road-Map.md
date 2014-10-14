@@ -31,6 +31,7 @@ Lorem ipsum.
 ### Initiatives
 
 - [ ] [`pip install nupic`](https://github.com/numenta/nupic/issues/1246)
+- [ ] [NuPIC Installs and Runs on Windows OS](https://github.com/numenta/nupic/issues/1439)
 
 * * *
 
