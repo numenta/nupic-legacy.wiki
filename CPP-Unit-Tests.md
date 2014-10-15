@@ -9,8 +9,6 @@
 </tr>
 </table>
 
-> Note: This documentation is a work in progress as a part of https://github.com/numenta/nupic.core/issues/183
-
 Summary
 ---------
 
@@ -18,11 +16,12 @@ The C++ unit tests are in 3 sub-directories of the directory `src/test` of [`nup
 
 * `htmtest`
   - Primarily used to construct and manipulate a Network for many iterations to detect memory leaks.
-  - Except the memory leak detection, most of the unit tests in it have correspondence in `testeverything`.
+  - Except the memory leak detection, most of the unit tests in it have correspondence in `unit`.
   - It's written with 2 simple assertion macros `NTA_CHECK`(from `src/main/utils/Log.hpp`) and `SHOULDFAIL`.
-* `testeverything`
+* `unit`
   - The primary unit tests for `nupic.core`, it's not covering all classes and methods, but most of the essential parts.
-  - It's written by a home grown testing framework(see `src/main/test/Tester.hpp`) and can only report to stdout and pass/fail via exit status, is going through transition to a more standard test framework, see https://github.com/numenta/nupic.core/issues/10 .
-* `unit` (Not added yet)
-  - It's the desired location for all unit tests to go(including the ones in `testeverything`), and possibly with sibling directories like `integration` and `functional` to consists other levels of tests.
-  - It's going to be written by a test framework called <del>__Catch__</del> __Google Test__ .
+  - It's the desired location for all unit tests to go, and possibly will have sibling directories like `integration` and `functional` to consists other levels of tests.
+  - Old tests were written by a home grown testing framework and went through transition to [__Google Test__](https://code.google.com/p/googletest/wiki/) framework, see https://github.com/numenta/nupic.core/issues/10 , but still wrapped in an interface similar to the old framework.
+  - New test should be written in __Google Test__ native macros and added to `src/test/unit/UnitTestMain.cpp` manually.
+
+See the latest updates at https://github.com/numenta/nupic.core/issues/183 , and please help us to improve the unit testing!
