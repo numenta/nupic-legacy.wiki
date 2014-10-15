@@ -12,7 +12,7 @@
 Summary
 ---------
 
-The C++ unit tests are in 3 sub-directories of the directory `src/test` of [`nupic.core`](https://github.com/numenta/nupic.core), namely:
+The C++ unit tests are in 2 sub-directories of the directory `src/test` of [`nupic.core`](https://github.com/numenta/nupic.core), namely:
 
 * `htmtest`
   - Primarily used to construct and manipulate a Network for many iterations to detect memory leaks.
