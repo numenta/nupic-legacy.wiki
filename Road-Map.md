@@ -10,7 +10,7 @@ In order for the [Road Map](http://status.numenta.org/roadmap) to work properly,
 
 ### Updating the Road Map
 
-The Road Map only displays super issues assigned to a milestone. In order for an issue to display properly in the Road Map, you must:
+The Road Map is not an editable document. It is populated with data entirely from GitHub. In order for an issue to display properly in the Road Map, you must:
 
 - create an issue in a primary repo ([`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), or [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64))
 - apply the `super` label
@@ -19,6 +19,17 @@ The Road Map only displays super issues assigned to a milestone. In order for an
 - provide a list of sub-tasks that must be complete for the initiative to be considered done
 - format the list of sub-tasks properly
 - separate the description from the list of sub-tasks with the `* * *` markdown line (horizontal rule syntax)
+
+#### Proper Super Issue Sub-Task Formatting
+
+Use the following syntax when listing issue sub-tasks:
+
+    - [ ] [TITLE OF ISSUE 1](URL TO ISSUE 1)
+    - [ ] [TITLE OF ISSUE 2](URL TO ISSUE 2)
+
+If you do this correctly, the progress indicators on the [Road Map](http://status.numenta.org/roadmap) will be automatically updated. 
+
+If there are sub-tasks within a super issue that do not have associated issues, you should still use the `- [ ]` checkbox syntax so the progress indicators are valid.
 
 #### Super Issue Formatting Example
 
