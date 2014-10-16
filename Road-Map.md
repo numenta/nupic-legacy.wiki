@@ -1,1 +1,61 @@
-## See <http://status.numenta.org/roadmap>.
+Our Road Map is dynamically generated from GitHub Issues. 
+
+## [NuPIC Road Map](http://status.numenta.org/roadmap) 
+
+It reflects the state of our primary NuPIC repositories: [`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64).
+
+## Proper Issue Formatting
+
+In order for the [Road Map](http://status.numenta.org/roadmap) to work properly, some issue conventions must be used. If you are unfamiliar with any of these terms, [see the GitHub Issue Terms](#github-issue-terms) at the bottom of this document. 
+
+### Updating the Road Map
+
+The Road Map only displays super issues assigned to a milestone. In order for an issue to display properly in the Road Map, you must:
+
+- create an issue in a primary repo ([`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), or [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64))
+- apply the `super` label
+- assign the issue to a milestone
+- provide a high-level description of the initiative at the top of the issue description
+- provide a list of sub-tasks that must be complete for the initiative to be considered done
+- format the list of sub-tasks properly
+- separate the description from the list of sub-tasks with the `* * *` markdown line (horizontal rule syntax)
+
+#### Super Issue Formatting Example
+
+Below is an example of a properly-formatted super issue description from [#1429](https://github.com/numenta/nupic/issues/1429):
+
+```
+We want to clean up our builds and make the `nupic.core` build more separate from the `nupic` build. We currently have a `CMakeLists.txt` file in each repository, but it seems like it should only be in `nupic.core`, and then the `nupic` build should just put the `nupic.core` binary in the right place and run on top of it. 
+
+We also need to create a proper CMake style guide and make sure we're adhering to it. 
+
+* * *
+
+- [ ] [Create a CMake style guide](https://github.com/numenta/nupic.core/issues/205)
+- [ ] [Adhere to CMake Style Guide](https://github.com/numenta/nupic.core/issues/206)
+- [ ] [Remove hard-coded reference to `${REPOSITORY_DIR}/extensions/core` from CMakeLists.txt](https://github.com/numenta/nupic/issues/1430)
+- [ ] [Remove CMake build process from NuPIC](https://github.com/numenta/nupic/issues/1436)
+- [ ] [install `nupic.core` into system location by default](https://github.com/numenta/nupic/issues/1437)
+- [ ] [look up `nupic.core` library on system PATH during nupic build](https://github.com/numenta/nupic/issues/1438)
+- [ ] [CMake process should be run within setuptools, not before](https://github.com/numenta/nupic/issues/1248)
+- [ ] [nupic.core standalone binary file is available by SHA on S3](https://github.com/numenta/nupic.core/issues/202)
+- [ ] [NuPIC reuses nupic.core binary during installation](https://github.com/numenta/nupic/issues/1421)
+```
+
+* * *
+
+## GitHub Issue Terms
+
+We are taking advantage of many GitHub Issue tracker features. Many are very flexible. Below you'll find definitions of how we're using them.
+
+**Milestones** indicate _feature sets_ that would potentially be releasable upon completion. They may or may not have a "due date". As we get closer to completing milestones, we will probably add a due date. Because milestones may not have a due date, milestone names must be alphabetically serial to indicate an order.
+
+**Labels** are arbitrary text tags that can be applied to any issue. Issues can have many labels. Useful for filtering. Very flexible, can be used in many ways. We to use `P1`..`P4` labels to indicate issue importance. 
+
+**Issues** can be stand-alone or a part of a **super issue** (see below). They should always be assigned a milestone (if scheduled for work) and relevant labels. 
+
+**Issue Links**: Any issue can link to any other issue, even in a completely different repo. When an issue is referenced from another issue, it is indicated in GitHub. We use this all over the place, using our own ad-hoc conventions like "Depends on #123" and "Blocks #345" and "See #678". This is extremely useful, but very simple.  **Issue Links** are also used to create super issues. 
+
+**Super Issues** group sub-tasks common to a certain feature or high-level goal. These are the primary high-level initiatives within milestones. Super issues descriptions should summarize goals for the completion of an initiative and list discrete sub-tasks that are required to be completed before the initiative is complete. 
+
+Super issues MUST have the `super` label, which is useful for filtering. They may also have other labels. Super issues **MUST** be assigned to a milestone. A super issue's sub-tasks **MUST** be assigned to the super issue's milestone. Initiatives that span across milestones should have separate super issues within each milestone, with an optional "super-super" issue that links the two together (which does not have to be within any milestone, it is just a grouping mechanism).  
