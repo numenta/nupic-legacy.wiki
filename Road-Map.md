@@ -4,6 +4,8 @@ Our Road Map is dynamically generated from GitHub Issues.
 
 It reflects the state of our primary NuPIC repositories: [`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64).
 
+Only **super issues** are displayed within Road Map Milestones. These are the primary high-level initiatives to be completed. They should group together sub-tasks.
+
 ## Proper Issue Formatting
 
 In order for the [Road Map](http://status.numenta.org/roadmap) to work properly, some issue conventions must be used. If you are unfamiliar with any of these terms, [see the GitHub Issue Terms](#github-issue-terms) at the bottom of this document. 
