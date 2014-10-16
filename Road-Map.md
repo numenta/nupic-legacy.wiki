@@ -20,6 +20,8 @@ The Road Map is not an editable document. It is populated with data entirely fro
 - format the list of sub-tasks properly
 - separate the description from the list of sub-tasks with the `* * *` markdown line (horizontal rule syntax)
 
+> **NOTE**: If you do not have the permissions to do the tasks above, contact a [committer](numenta.org/committers/) for help. 
+
 #### Proper Super Issue Sub-Task Formatting
 
 Use the following syntax when listing issue sub-tasks:
