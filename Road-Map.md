@@ -22,9 +22,9 @@ The Road Map is not an editable document. It is populated with data entirely fro
 
 > **NOTE**: If you do not have the permissions to do the tasks above, contact a [committer](numenta.org/committers/) for help. 
 
-#### Proper Super Issue Sub-Task Formatting
+#### Proper Sub-Task Formatting
 
-Use the following syntax when listing issue sub-tasks:
+Use the following syntax when listing issue sub-tasks within super issues:
 
     - [ ] [TITLE OF ISSUE 1](URL TO ISSUE 1)
     - [ ] [TITLE OF ISSUE 2](URL TO ISSUE 2)
