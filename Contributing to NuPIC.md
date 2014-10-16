@@ -4,6 +4,8 @@ Thank you for your interest in helping NuPIC improve and evolve. We are a passio
 
 [![Throughput Graph](https://graphs.waffle.io/numenta/nupic/throughput.svg)](https://waffle.io/numenta/nupic/metrics)
 
+### [The NuPIC Road Map](Road-Map)
+
 ### Developer Communication
 
 #### The NuPIC-Hackers Mailing List
