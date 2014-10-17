@@ -59,7 +59,7 @@ We also need to create a proper CMake style guide and make sure we're adhering t
 
 ## Creating New Milestones
 
-Milestones should follow a serial alpha-numeric naming convention. For example, if the current last milestone is "Echo", the next milestone should be "Foxtrot". If the current last milestone is "nupic v0.1", the next milestone should be "nupic v0.2". Etc. 
+Milestones should follow a serial alpha-numeric naming convention. For example, if the current last milestone is "Echo", the next milestone should be "Foxtrot". If the current last milestone is "nupic v0.1", the next milestone should be "nupic c0.1.1" or "nupic v0.2". Etc. 
 
 New Milestones should be created through the GitHub interface for each of these repos: [`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64). The top-level description and due date for the milestone should be in the [`nupic`](https://github.com/numenta/nupic) repo. All the others may be empty. 
 
