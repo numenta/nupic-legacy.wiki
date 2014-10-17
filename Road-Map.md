@@ -69,7 +69,7 @@ New Milestones should be created through the GitHub interface for each of these 
 
 We are taking advantage of many GitHub Issue tracker features. Many are very flexible. Below you'll find definitions of how we're using them.
 
-**Milestones** indicate _feature sets_ that would potentially be releasable upon completion. They may or may not have a "due date". As we get closer to completing milestones, we will probably add a due date. Because milestones may not have a due date, milestone names must be alphabetically serial to indicate an order.
+**Milestones** indicate _feature sets_ that would potentially be releasable upon completion. They may or may not have a "due date". As we get closer to completing milestones, we will probably add a due date. Because milestones may not have a due date, milestone names must be alphanumerically serial to indicate an order.
 
 **Labels** are arbitrary text tags that can be applied to any issue. Issues can have many labels. Useful for filtering. Very flexible, can be used in many ways. We to use `P1`..`P4` labels to indicate issue importance. 
 
