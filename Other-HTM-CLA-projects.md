@@ -17,6 +17,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 
 *JVM*
 * [htm.java](https://github.com/numenta/htm.java)
+* [jhtm](https://github.com/timboudreau/jhtm) (incomplete)
 * [clortex](https://github.com/nupic-community/clortex)
 * [htm](http://code.google.com/p/htm/)
 * [htm-cla](http://github.com/breznak/htm-cla) (stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P)
