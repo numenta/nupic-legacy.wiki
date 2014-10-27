@@ -1,6 +1,10 @@
 Encoders turn different data types into [Sparse Distributed Representations](Sparse-Distributed-Representations).  They take external inputs and convert them into a binary representation understood by the [CLA](Cortical-Learning-Algorithm), similar to how the retina or cochlea turn external signals and convert them into binary neural representations.
 
-Video lecture: See this part of the CLA Basics talk to understand how encoders work, specifically [for scalars](http://youtu.be/3gjVVNPnPYA?t=2m40s)
+Video lecture: See [this part of the CLA Basics talk](http://youtu.be/3gjVVNPnPYA?t=2m40s) to understand how encoders work for scalars.
+
+## Properties of Encoders
+
+When creating an encoder, the main focus is to make sure the semantics of the particular data type are captured. Specifically, this means that similar values should have a lot of overlapping 1's in their encodings while values that are not similar should have very few or none.
 
 ## Current Encoders ([see code](https://github.com/numenta/nupic/tree/master/nupic/encoders))
 
