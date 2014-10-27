@@ -2,7 +2,7 @@ Encoders turn different data types into [Sparse Distributed Representations](Spa
 
 Video lecture: See [this part of the CLA Basics talk](http://youtu.be/3gjVVNPnPYA?t=2m40s) to understand how encoders work for scalars.
 
-## Properties of Encoders
+## Creating Encoders
 
 When creating an encoder, the main focus is to make sure the semantics of the particular data type are captured. Specifically, this means that similar values should have a lot of overlapping 1's in their encodings while values that are not similar should have very few or none.
 
