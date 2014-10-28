@@ -1,3 +1,5 @@
+**SEE ALSO**: [HTM Ports](HTM-Ports)
+
 ## Projects (with sources):
 
 _if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
@@ -16,7 +18,6 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [CortiCL](https://github.com/Jontte/CortiCL) (C++ / OpenCL)
 
 *JVM*
-* [htm.java](https://github.com/numenta/htm.java)
 * [jhtm](https://github.com/timboudreau/jhtm) (incomplete)
 * [clortex](https://github.com/nupic-community/clortex)
 * [htm](http://code.google.com/p/htm/)
