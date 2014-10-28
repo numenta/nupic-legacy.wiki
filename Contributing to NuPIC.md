@@ -20,6 +20,10 @@ We have several mailing list for the NuPIC community, one of which is dedicated 
 
 ### Ways to Contribute
 
+### Bounties
+
+[![Bountysource](https://www.bountysource.com/badge/team?team_id=2156&style=bounties_received)](https://www.bountysource.com/teams/numenta/issues?utm_source=numenta&utm_medium=shield&utm_campaign=bounties_received)
+
 #### Help Update This Wiki
 
 You don't have to jump in by writing code. The best way to familiarize yourself with the NuPIC ecosystem is to peruse this wiki and inform yourself. If you see content that is missing or incorrect, please [Contribute to the Wiki](Contributing-to-the-Wiki).
