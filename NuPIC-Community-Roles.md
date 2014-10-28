@@ -1,6 +1,18 @@
 > **NOTE**: This page is out of date.
 
-* [Flag-Bearer](roles-of-the-flag-bearer) (manager): [Matt Taylor](http://numenta.org/contributors/#rhyolight)
-* VMs: [Jeff Fohl](http://numenta.org/contributors/#jefffohl)
-* [Docker](https://index.docker.io/u/numenta/nupic/): [Allan Inocencio de Souza Costa](http://numenta.org/contributors/#allanino)
-* Build Manager: [Marek Otahal](http://numenta.org/committers/)
+## Filled Roles
+
+### [Flag-Bearer](Roles-of-the-Flag-Bearer)
+
+[Matt Taylor](https://github.com/rhyolight)
+
+### Virtualization
+
+[Jeff Fohl](https://github.com/jefffohl) (VMs)
+[Allan Inocencio de Souza Costa](https://github.com/allanino) (Docker)
+
+## Unfilled Roles
+
+### Webmaster
+
+Manages content on the primary NuPIC website: <http://numenta.org>. Repository: <https://github.com/numenta/numenta.org>
