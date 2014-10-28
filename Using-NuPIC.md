@@ -64,7 +64,7 @@ This is a good tutorial for complete NuPIC newbies. It walks through setting up 
 
 This video describes the NuPIC Geospatial Tracking application and shows how it can be used to analyze GPS data.
 
-**[Source Code](https://github.com/numenta/nupic.geospatial)
+**[Source Code](https://github.com/numenta/nupic.geospatial)**
 
 ## Code Examples
 
