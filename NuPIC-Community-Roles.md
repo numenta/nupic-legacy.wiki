@@ -1,7 +1,3 @@
-> **NOTE**: This page is out of date.
-
-## Filled Roles
-
 ### [Flag-Bearer](Roles-of-the-Flag-Bearer)
 
 - [Matt Taylor](https://github.com/rhyolight)
