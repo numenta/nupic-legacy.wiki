@@ -51,11 +51,19 @@ Following where the One Hot Gym Prediction Tutorial leaves off, this screencast 
 
 ### [Predicting Sine Waves with NuPIC](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
-[![Predicting Sine Waves with NuPIC ](http://img.youtube.com/vi/KuFfm3ncEwI/hqdefault.jpg)](http://www.youtube.com/watch?v=KuFfm3ncEwI)
+[![Predicting Sine Waves with NuPIC](http://img.youtube.com/vi/KuFfm3ncEwI/hqdefault.jpg)](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
 **[Source Code & README](https://github.com/rhyolight/nupic.examples/tree/master/sine-prediction)**
 
 This is a good tutorial for complete NuPIC newbies. It walks through setting up sine wave input data from scratch, swarming over the data to generate the best model parameters, and running the resulting model through NuPIC. Continues to show how to programmatically swarm against data and create a model based on the swarm result.
+
+### [NuPIC Geospatial Tracking Tutorial ](http://www.youtube.com/watch?v=M4dD9wCQLkA)
+
+[![NuPIC Geospatial Tracking Tutorial ](http://img.youtube.com/vi/M4dD9wCQLkA/hqdefault.jpg)](http://www.youtube.com/watch?v=M4dD9wCQLkA)
+
+This video describes the NuPIC Geospatial Tracking application and shows how it can be used to analyze GPS data.
+
+**[Source Code](https://github.com/numenta/nupic.geospatial)
 
 ## Code Examples
 
