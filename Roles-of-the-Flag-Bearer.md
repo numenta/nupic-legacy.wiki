@@ -36,6 +36,7 @@ As new users sign the contributor license to become NuPIC contributors, the OSCM
 It's important to read every message sent to each mailing list maintained by NuPIC:
 
 - [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org)
+- [nupic-theory](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org)
 - [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org)
 - [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org)
 
