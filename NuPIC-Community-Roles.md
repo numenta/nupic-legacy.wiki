@@ -16,3 +16,7 @@
 ### Webmaster
 
 Manages content on the primary NuPIC website: <http://numenta.org>. Repository: <https://github.com/numenta/numenta.org>
+
+### Mailing List Manager
+
+Manages all public mailing lists described at <http://numenta.org/lists>.
