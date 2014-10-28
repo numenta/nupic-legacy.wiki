@@ -9,6 +9,8 @@
 
 ## Unfilled Roles
 
+I'm looking for volunteers for the following roles in the NuPIC community. If you are interested in learning more about the responsibilities involved, or would like to volunteer your time, please contact <matt@numenta.org>.
+
 ### Webmaster
 
 Manages content on the primary NuPIC website: <http://numenta.org>. Repository: <https://github.com/numenta/numenta.org>
