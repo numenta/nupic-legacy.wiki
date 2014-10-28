@@ -5,6 +5,7 @@
   - [One Hot Gym Prediction Tutorial](#one-hot-gym-prediction-tutorial)
   - [One Hot Gym Anomaly Tutorial](#one-hot-gym-anomaly-tutorial)
   - [Predicting Sine Waves with NuPIC](#predicting-sine-waves-with-nupic)
+  - [Geospatial Tracking Tutorial](#nupic-geospatial-tracking-tutorial)
 - [Code Examples](#code-examples)
 - [Preparing Data](#preparing-data)
 - [Swarming](#swarming)
@@ -57,9 +58,9 @@ Following where the One Hot Gym Prediction Tutorial leaves off, this screencast 
 
 This is a good tutorial for complete NuPIC newbies. It walks through setting up sine wave input data from scratch, swarming over the data to generate the best model parameters, and running the resulting model through NuPIC. Continues to show how to programmatically swarm against data and create a model based on the swarm result.
 
-### [NuPIC Geospatial Tracking Tutorial ](http://www.youtube.com/watch?v=M4dD9wCQLkA)
+### [NuPIC Geospatial Tracking Tutorial](http://www.youtube.com/watch?v=M4dD9wCQLkA)
 
-[![NuPIC Geospatial Tracking Tutorial ](http://img.youtube.com/vi/M4dD9wCQLkA/hqdefault.jpg)](http://www.youtube.com/watch?v=M4dD9wCQLkA)
+[![NuPIC Geospatial Tracking Tutorial](http://img.youtube.com/vi/M4dD9wCQLkA/hqdefault.jpg)](http://www.youtube.com/watch?v=M4dD9wCQLkA)
 
 This video describes the NuPIC Geospatial Tracking application and shows how it can be used to analyze GPS data.
 
