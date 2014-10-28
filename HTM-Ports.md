@@ -4,4 +4,4 @@ This page contains ports of NuPIC in other programming languages and environment
 
 ### Java
 
-- [htm.java](https://github.com/numenta/htm.java), by [David Ray](http://github.com/cogmission)
+- [htm.java](https://github.com/numenta/htm.java)
