@@ -4,12 +4,12 @@
 
 ### [Flag-Bearer](Roles-of-the-Flag-Bearer)
 
-[Matt Taylor](https://github.com/rhyolight)
+- [Matt Taylor](https://github.com/rhyolight)
 
 ### Virtualization
 
-[Jeff Fohl](https://github.com/jefffohl) (VMs)
-[Allan Inocencio de Souza Costa](https://github.com/allanino) (Docker)
+- [Jeff Fohl](https://github.com/jefffohl) (VMs)
+- [Allan Inocencio de Souza Costa](https://github.com/allanino) (Docker)
 
 ## Unfilled Roles
 
