@@ -17,4 +17,9 @@ Manages content on the primary NuPIC website: <http://numenta.org>. Repository: 
 
 ### Mailing List Manager
 
-Manages all public mailing lists described at <http://numenta.org/lists>.
+Mailing list management responsibilities include dealing with spam messages, helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
+
+- [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org)
+- [nupic-theory](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org)
+- [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org)
+- [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org)
