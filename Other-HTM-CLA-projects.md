@@ -38,6 +38,22 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [zacg/htm](https://github.com/zacg/htm) (Go)
 
 ## Papers
+*2014*
+* Cowley, B., Kneller, A. & Thornton, J. R. (2014). [Cortically-Inspired Overcomplete Feature Learning for Colour Images](http://www.ict.griffith.edu.au/~johnt/publications.html). In: PRICAI 2014: Trends in Artificial Intelligence, 13th Pacific Rim International Conference on Artificial Intelligence, Gold Coast, Australia, December 1-5, 2014. 
+
+* McCall, R. (2014). [_Fundamental Motivation and Perception for a Systems-Level Cognitive Architecture_](http://ccrg.cs.memphis.edu/assets/papers/theses-dissertations/McCall_dissertation.pdf). (Doctoral dissertation).
+
+*2013*
+* Main, L., Cowley, B., Kneller, A. & Thornton, J. R. (2013). [Evaluating Sparse Codes on Handwritten Digits](http://www.ict.griffith.edu.au/~johnt/publications/AI2013.pdf). In S. Cranefield, A. Nayak (Eds.): AI 2013: Advances in Artificial Intelligence, 26th Australasian Joint Conference on Artificial Intelligence, Dunedin, New Zealand.
+
+* McCall, R. & Franklin, S. (2013). [Cortical Learning Algorithms with Predictive Coding for a Systems-Level Cognitive Architecture](http://www.cogsys.org/papers/2013poster7.pdf). _Proceedings of the Second Annual Conference on Advances in Cognitive Systems_ (pp. 149–166). Baltimore, MD.
+
+* Thornton, J. R. & Srbic, A. (2013). [Spatial Pooling for Greyscale Images](http://www.ict.griffith.edu.au/~johnt/publications/IJMLC2012.pdf). International Journal of Machine Learning and Cybernetics. 4(3), 207-216. DOI 10.1007/s13042-012-0087-7. 
+
+*2012*
+* Thornton, J. R., Main, L. & Srbic, A. (2012). [Fixed Frame Temporal Pooling](http://www.ict.griffith.edu.au/~johnt/publications/AI2012.pdf). In M. Thielscher, D. Zang (Eds.): AI 2012: Advances in Artificial Intelligence, 25th Australasian Joint Conference on Artificial Intelligence, Sydney, Australia, December 4-7, 2012.
+
+*2011*
 * Price, R. W. (2011). [_Hierarchical Temporal Memory Cortical Learning Algorithm for Pattern Recognition on Multi-core Architectures_](http://pdxscholar.library.pdx.edu/open_access_etds/202/). (Doctoral Dissertation).
 
 ## Websites, ML and other
