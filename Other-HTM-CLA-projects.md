@@ -38,6 +38,6 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [zacg/htm](https://github.com/zacg/htm) (Go)
 
 ## Papers
-* [HTM\CLA for pattern recognition](http://pdxscholar.library.pdx.edu/open_access_etds/202/)
+* Price, R. W. (2011). [_Hierarchical Temporal Memory Cortical Learning Algorithm for Pattern Recognition on Multi-core Architectures_](http://pdxscholar.library.pdx.edu/open_access_etds/202/). (Doctoral Dissertation).
 
 ## Websites, ML and other
