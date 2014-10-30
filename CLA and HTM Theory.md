@@ -1,5 +1,7 @@
 So you've read [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) and the [CLA White Paper](http://numenta.org/cla-white-paper.html), and you're still itching to get more details about cortical learning algorithms, hierarchical temporal memory, sequence memory, spatial pooling, and sparse distributed representations? This is the right page for you.
 
+Another great resource for learning more about HTM theory is [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com). 
+
 ### The NuPIC-Theory Mailing List
 
 We have several mailing list for the NuPIC community, one of which is dedicated entirely to the theory behind NuPIC. If you have questions about the theory, or just want to lurk and read others discuss it, you can sign up for the [nupic-theory mailing list here](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org). Jeff Hawkins is a regular poster on this list, so you can ask him questions about his ideas and he might answer as he has the time.
