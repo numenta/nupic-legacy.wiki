@@ -16,7 +16,7 @@ _Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail
 
 * O'Regan, J. Kevin. _Why Red Doesn't Sound Like a Bell._ 2011. ISBN-10: 0199775222 | ISBN-13: 978-0199775224
 
-_Notes: A book about consciousness.  His [paper](http://cogsci.uni-osnabrueck.de/~nbp/PDFs_Publications/ORegan.BBS.01pdf.pdf) presents the same idea as the book and may be easier to read._
+_Notes: A book about consciousness.  His 2001 paper "A sensorimotor account of vision and visual consciousness" presents the same idea as the book and may be easier to read._
 
 
 ## Neuroscience Papers
