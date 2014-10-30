@@ -28,7 +28,7 @@ _Notes: A book about consciousness.  His [paper](http://cogsci.uni-osnabrueck.de
 
 _Notes: These papers by Thomson are dense but contain a lot of detailed information about the connections into, out of, and within the various cortical layers._
 
-* Buxhoevenden and Casanova. _The minicolumn hypothesis in neuroscience._ Brain (2002)
+* Buxhoeveden and Casanova. _The minicolumn hypothesis in neuroscience._ Brain (2002)
 
 _Note from Jeff: this is the best review article I know about mini-columns. Start here._
 
