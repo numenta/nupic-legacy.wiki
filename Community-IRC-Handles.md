@@ -25,5 +25,6 @@ Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general 
 <tr><td>James Moore</td><td>moorejpdx</td></tr>
 <tr><td>David Ray</td><td>cogmission</td></tr>
 <tr><td>Maxim Krymchak</td><td>zeropoid</td></tr>
+<tr><td>Helge Stahlmann</td><td>hstm</td></tr>
 <!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
 </tbody></table>
