@@ -1,4 +1,4 @@
-[VIDEO](https://www.youtube.com/watch?v=sEz8vPdU9VM)
+[![Video](http://img.youtube.com/vi/sEz8vPdU9VM/hqdefault.jpg)](http://www.youtube.com/watch?v=sEz8vPdU9VM)
 
 ## Community Questions / Topics
 
