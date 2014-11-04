@@ -1,3 +1,5 @@
+[VIDEO](https://www.youtube.com/watch?v=sEz8vPdU9VM)
+
 ## Community Questions / Topics
 
 ### Pattern Stability
