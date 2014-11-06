@@ -2,6 +2,13 @@ Thank you for your interest in helping NuPIC improve and evolve. We are a passio
 
 ## Contents
 - [Current Development Progress](#current-development-progress)
+- [The NuPIC Road Map](#the-nupic-road-map)
+- [Developer Communication](#developer-communication)
+- [Ways to Contribute](#ways-to-contribute)
+- [Protocol and Processes](#protocols-and-processes)
+- [Developer Resources](#developer-resources)
+- [Other References](#other-references)
+
 
 ### Current Development Progress
 
@@ -23,7 +30,7 @@ We have several mailing list for the NuPIC community, one of which is dedicated 
 
 ### Ways to Contribute
 
-### Bounties
+#### Bounties
 
 [![Bountysource](https://www.bountysource.com/badge/team?team_id=2156&style=bounties_received)](https://www.bountysource.com/teams/numenta/issues?utm_source=numenta&utm_medium=shield&utm_campaign=bounties_received)
 
@@ -84,8 +91,6 @@ Provide technical details about how code changes are vetted, tested, approved, a
 - [Contributor Model](Contributor-Model)
 - [Agile Planning](Agile-Planning)
 - [How to update numenta.org](How-to-update-numenta.org)
-
-### Resources
 - [All NuPIC-related Repositories](NuPIC-Repositories)
 - [Issue Trackers](Issue-Trackers)
 - [Travis CI](Travis-CI)
