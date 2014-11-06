@@ -1,6 +1,6 @@
 A CHANGELOG is a file that sits along with the source code that defines the major changes that occur within a project's releases. 
 
-## Sample CHANGELOG
+## Sample `CHANGELOG.md`
 
 ```
 # Changelog
@@ -26,6 +26,7 @@ A CHANGELOG is a file that sits along with the source code that defines the majo
 
 ## Guidelines
 
+- CHANGELOG is markdown.
 - New lines are added to the top of the CHANGELOG. 
 - The current version being worked upon is the top entry.
 - As developers add features and fix bugs, they add entries to the CHANGELOG under the currently-developed version. 
