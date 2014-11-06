@@ -30,3 +30,4 @@ A CHANGELOG is a file that sits along with the source code that defines the majo
 - New lines are added to the top of the CHANGELOG. 
 - The current version being worked upon is the top entry.
 - As developers add features and fix bugs, they add entries to the CHANGELOG under the currently-developed version. 
+- A new `in progress` version is added to the top of the CHANGELOG as a part of the release process, after a release as been pushed.
