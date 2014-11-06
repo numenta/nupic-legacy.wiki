@@ -71,6 +71,10 @@ If you have a change you want to make, a bug you'd like to fix, or a new feature
 
 Provide technical details about how code changes are vetted, tested, approved, and eventually integrated into the master branch of our repositories.
 
+#### [Release Process](Release-Process)
+
+Learn more about how NuPIC is released through the wiki linked above. 
+
 ### Developer Resources
 - [Development Tips](Development-Tips)
 - [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
