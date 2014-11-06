@@ -5,7 +5,7 @@ Thank you for your interest in helping NuPIC improve and evolve. We are a passio
 - [The NuPIC Road Map](#the-nupic-road-map)
 - [Developer Communication](#developer-communication)
 - [Ways to Contribute](#ways-to-contribute)
-- [Protocol and Processes](#protocols-and-processes)
+- [Protocol and Processes](#protocol-and-processes)
 - [Developer Resources](#developer-resources)
 - [Other References](#other-references)
 
