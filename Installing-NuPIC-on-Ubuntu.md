@@ -22,7 +22,7 @@ These may already be installed, depending on your system.
 - `g++`: GNU C++ compiler
 - `cmake`: cross-platform, open-source make system
 - `mysql-server`: Used for swarming
-- `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below)
+- `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below, only required for 32b systems)
 
 ### Install GCC 4.7+
 
