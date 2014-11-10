@@ -11,6 +11,8 @@ These may already be installed, depending on your system.
 
     sudo apt-get install git python-dev python-pip automake libtool libssl-dev cmake mysql-server libpcre3-dev
 
+> **NOTE**: During this installation, you may be prompted to enter a MySQL password for the `root` user. If you provide your own root password, you will need to [update your MySQL settings in the NuPIC configuration file](MySQL-Settings). 
+
 - `git`: for cloning the NuPIC repository
 - `python-dev`: to get Python headers for compiling C++ with SWIG
 - `python-pip`: for python package installation of required NuPIC python dependencies
