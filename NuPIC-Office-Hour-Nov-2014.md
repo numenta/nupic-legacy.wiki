@@ -11,3 +11,27 @@
   One suggestion is to take inspiration from the [academic community of agent research](http://www.springer.com/computer/ai/journal/10458). (As an aside, from single agents you can also quickly scale up to multi-agent systems, allowing tackling problems in larger scope without resorting to yet unsolved problem of hierarchy.)
 
   Another suggestion is to take inspiration from the practitioner community of [reactive programming](http://en.wikipedia.org/wiki/Reactive_programming). _Rik_
+
+4. I would like to ask Jeff to comment on the work done by Felix Andrews and [posted on October's Theory list](http://lists.numenta.org/pipermail/nupic-theory_lists.numenta.org/2014-October/001447.html ).
+
+
+  It appears that this "generalising on common context" or some very similar mechanism makes a lot of sense considering how humans generalise, not only in language but probably vision too. 
+
+  The mechanism appears simple and straightforward both from the biological and the theoretical prospective so i would like to hear what Jeff has to say about it. 
+
+  A similar mechanism was suggested a few months ago by Fergal/Rob Freeman but it didn't get any attention it appears, quoted below:
+
+  One possible way to pool based on common context is as Fergal described
+  > earlier -- if cells that are predictive (depolarized) were to be given a
+  > competitive advantage toward being activated by the spatial pooler, then
+  > the SDR that is activated for a particular sequence element would be biased
+  > toward incorporating part of the representation of what was expected to be
+  > in that position in the sequence, due to prior learning. So, say the
+  > sequence ABC is presented repeatedly, and then ABD is presented. The SDR
+  > created for D by the spatial pooler would then incorporate some of the "on
+  > bits" (active cells) that are part of the representation for "C", because
+  > "C" would be strongly predicted at that sequence location and so the cells
+  > that make up its representation would be depolarized and biased toward
+  > activating.
+
+  __Kevin Mendley__
