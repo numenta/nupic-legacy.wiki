@@ -73,3 +73,7 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 ## Build NuPIC
 
     python setup.py install --cmake_options="-DSWIG_EXECUTABLE=`which swig`" --user
+
+# Troubleshooting
+
+If you have problems with the `python setup.py install` command, try cleaning out your local checkout by running `git clean -dfx`. WARNING: This will clear out any local files that are not controlled by git. 
