@@ -1,10 +1,5 @@
 > This was tested on [Ubuntu 12.04.5](http://releases.ubuntu.com/precise/) 32bit and 64bit install. It assumes you have nothing except what was installed along with the Ubuntu ISO.
 
-- [32 Bit](#32-bit)
-- [64 Bit](#64-bit)
-
-# 32 Bit
-
 ## Update `apt-get`
 
     sudo apt-get update
@@ -14,7 +9,7 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ gcc-4.7 cmake mysql-server libpcre3-dev
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev cmake mysql-server libpcre3-dev
 
 - `git`: for cloning the NuPIC repository
 - `python-dev`: to get Python headers for compiling C++ with SWIG
@@ -22,14 +17,13 @@ These may already be installed, depending on your system.
 - `automake`: for C++ build
 - `libtool`: GNU tool for creating portable compiled binaries
 - `libssl-dev`: encryption libraries
-- `g++`: GNU C++ compiler
 - `cmake`: cross-platform, open-source make system
 - `mysql-server`: Used for swarming
 - `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below)
 
 ### Install GCC 4.7+
 
-You may do this however you like. But here are some instructions for one way of doing it.
+`gcc4.7` or higher is required for C++11. You may do this however you like. But here are some instructions for one way of doing it.
 
 1. `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
 2. `sudo apt-get update`
@@ -76,5 +70,3 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 ## Build NuPIC
 
     python setup.py install --cmake_options="-DSWIG_EXECUTABLE=`which swig`" --user
-
-# 64Bit
