@@ -1,4 +1,9 @@
-> This was tested on a fresh [Precise Pangolin](http://releases.ubuntu.com/precise/) 64bit install. It assumes you have nothing except what was installed along with the Ubuntu ISO.
+> This was tested on [Ubuntu 12.04.5](http://releases.ubuntu.com/precise/) 32bit and 64bit install. It assumes you have nothing except what was installed along with the Ubuntu ISO.
+
+- [32 Bit](#32-bit)
+- [64 Bit](#64-bit)
+
+# 32 Bit
 
 ## Update `apt-get`
 
@@ -71,3 +76,5 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 ## Build NuPIC
 
     python setup.py install --cmake_options="-DSWIG_EXECUTABLE=`which swig`" --user
+
+# 64Bit
