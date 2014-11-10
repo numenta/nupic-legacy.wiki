@@ -9,7 +9,7 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev cmake mysql-server libpcre3-dev
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server libpcre3-dev
 
 > **NOTE**: During this installation, you may be prompted to enter a MySQL password for the `root` user. If you provide your own root password, you will need to [update your MySQL settings in the NuPIC configuration file](MySQL-Settings). 
 
@@ -19,6 +19,7 @@ These may already be installed, depending on your system.
 - `automake`: for C++ build
 - `libtool`: GNU tool for creating portable compiled binaries
 - `libssl-dev`: encryption libraries
+- `g++`: GNU C++ compiler
 - `cmake`: cross-platform, open-source make system
 - `mysql-server`: Used for swarming
 - `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below)
