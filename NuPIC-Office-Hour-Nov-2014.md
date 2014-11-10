@@ -34,4 +34,4 @@
   > that make up its representation would be depolarized and biased toward
   > activating.
 
-  __Kevin Mendley__
+  _Kevin Mendley_
