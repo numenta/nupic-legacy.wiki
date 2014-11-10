@@ -39,7 +39,7 @@ These may already be installed, depending on your system.
 
 1. Download [SWIG 3.0.2 or greater](http://sourceforge.net/projects/swig/files/latest/download?source=files)
 2. Extract the `swig-3.0.2.tar.gz` file somewhere
-3. `cd` into the `swig-3.0.2.tar.gz` directory
+3. `cd` into the `swig-3.0.2` directory
 4. `./configure`
 5. `make`
 6. `sudo make install`
