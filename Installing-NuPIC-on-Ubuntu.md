@@ -1,4 +1,4 @@
-> This was tested on [Ubuntu 12.04.5](http://releases.ubuntu.com/precise/) 32bit and 64bit install. It assumes you have nothing except what was installed along with the Ubuntu ISO.
+> This was tested on [Ubuntu 12.04.5](http://releases.ubuntu.com/precise/) for both **32bit** and **64bit**. It assumes you have nothing except what was installed along with the Ubuntu ISO.
 
 ## Update `apt-get`
 
