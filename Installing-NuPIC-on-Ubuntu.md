@@ -9,7 +9,7 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ gcc-4.7 cmake mysql-server libpcre3-dev
 
 - `git`: for cloning the NuPIC repository
 - `python-dev`: to get Python headers for compiling C++ with SWIG
@@ -19,6 +19,28 @@ These may already be installed, depending on your system.
 - `libssl-dev`: encryption libraries
 - `g++`: GNU C++ compiler
 - `cmake`: cross-platform, open-source make system
+- `mysql-server`: Used for swarming
+- `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below)
+
+### Install GCC 4.7+
+
+You may do this however you like. But here are some instructions for one way of doing it.
+
+1. `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
+2. `sudo apt-get update`
+3. `sudo apt-get install gcc-4.7 g++-4.7`
+4. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.6`
+5. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7`
+6. `sudo update-alternatives --config gcc` (Choose the option for the new 4.7 compiler)
+
+### Install SWIG
+
+1. Download [SWIG 3.0.2 or greater](http://sourceforge.net/projects/swig/files/latest/download?source=files)
+2. Extract the `swig-3.0.2.tar.gz` file somewhere
+3. `cd` into the `swig-3.0.2.tar.gz` directory
+4. `./configure`
+5. `make`
+6. `sudo make install`
 
 ## Clone the NuPIC repo
 
@@ -46,4 +68,6 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 
 > Using `--user` with `pip install ...` will install to an area local to the user, usually `$HOME/.local` This should mean there are no permission problems. 
 
-You can now build and test NuPIC by following the remaining instructions from the [README](https://github.com/numenta/nupic#installing-nupic). 
+## Build NuPIC
+
+    python setup.py install --cmake_options="-DSWIG_EXECUTABLE=`which swig`" --user
