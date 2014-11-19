@@ -78,6 +78,7 @@ Learn more about how NuPIC is released through the wiki linked above.
 ### Developer Resources
 - [Development Tips](Development-Tips)
 - [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
+- [C++ Development Workflow](https://github.com/numenta/nupic.core/wiki/C++-Development-Workflow)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
 - [External Libraries](External-Libraries)
 - [Planning Meeting Notes](sprint-planning-meetings)
