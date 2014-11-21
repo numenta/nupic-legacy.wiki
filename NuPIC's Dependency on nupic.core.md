@@ -26,13 +26,14 @@ During the course of development, a user may want to experiment with different v
         git clone https://github.com/numenta/nupic.core
         mkdir -p nupic.core/build/scripts
         cd nupic.core/build/scripts
-        cmake ../../src
-        make
+        cmake ../../src -DCMAKE_INSTALL_PREFIX=../release
+        make -j4
+        make install
 
     At this point, the built installation will be at `../release` (relative to the `scripts` directory used during the build).  Should the user want to install to an alternative location, they can do so by specifying `-DCMAKE_INSTALL_PREFIX` CLI option to `cmake`.  For example: `cmake -DCMAKE_INSTALL_PREFIX=/opt/nupic.core ../../src`, in which case the nupic.core binaries will be in `/opt/nupic.core/bin`, the library at `/opt/nupic.core/lib/libnupic_core.*`, and headers in `/opt/nupic.core/include/nta`.  Then, to build and install nupic:
         
         cd $NUPIC
-        python setup.py develop --cmake_options="-DNUPIC_CORE=<path to nupic.core described above>/build/release -DNUPIC_CORE_SOURCE=<path to nupic.core described above>"
+        python setup.py develop --cmake_options="-DNUPIC_CORE=<path to nupic.core described above>/build/release"
 
 Submitting changes upstream
 ---------------------------
