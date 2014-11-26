@@ -2,7 +2,7 @@ The NuPIC CMake-based build system depends on binary files created from the [nup
 
 `nupic.core` binary files are located at `https://s3-us-west-2.amazonaws.com/artifacts.numenta.org/numenta/nupic.core/nupic_core-<SHA>-<PLATFORM><BIT>.tar.gz`, where `SHA` is the `nupic.core` commit, `PLATFORM` is either "darwin" or "linux", and `BIT` is "64" (we do not publish 32b binaries at this time).
 
-When NuPIC builds via `python setup.py`, the appropriate binary for `nupic.core` is fetched specified by the commit SHA specified by the `NUPIC_CORE_COMMITISH` configuration variable in `.nupic_modules`. `NUPIC_CORE_COMMITISH` can be any git revision that was published previously to S3 by the `nupic.core` build system. 
+When NuPIC builds via `python setup.py`, the appropriate binary for `nupic.core` is fetched by the commit SHA specified by the `NUPIC_CORE_COMMITISH` configuration variable in `.nupic_modules`. `NUPIC_CORE_COMMITISH` can be any git revision that was published previously to S3 by the `nupic.core` build system. 
 
 If the binary download fails for any reason, the failover process is to clone `nupic.core` locally using the `NUPIC_CORE_REMOTE` and `NUPIC_CORE_COMMITISH` configuration variables specified in `.nupic_modules`.  `NUPIC_CORE_REMOTE` can be any git repository url, including a local file path. For example, the default case will be a specific commit SHA, but `NUPIC_CORE_COMMITISH` can also be a branch ("master" vs "my-feature-branch"), or a reference, like `HEAD` or `FETCH_HEAD`.
 
