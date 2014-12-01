@@ -23,9 +23,9 @@ The first row consists of the names of the fields, which are used to identify in
     - `%Y-%m-%dT%H:%M:%S.%fZ`
     - `%Y-%m-%dT%H:%M:%SZ`
     - `%Y-%m-%dT%H:%M:%S`
-- `integer`
+- `int`
 - `float`
-- `boolean`
+- `bool`
 - `list` - third-party - not supported
 
 #### Row 3: Flags
@@ -37,7 +37,7 @@ The allowed special flags are reset (R), sequence (S), timestamp (T), and catego
 Here is an example with two sequences, each with three records:
 
     reset,timestamp,value
-    boolean,datetime,float
+    bool,datetime,float
     R,T,
     1,2010-07-02 00:00:00,5.4
     0,2010-07-02 00:00:15,3.6
