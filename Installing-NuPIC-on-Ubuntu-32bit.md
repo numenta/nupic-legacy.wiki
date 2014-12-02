@@ -36,7 +36,7 @@ First clone the repo from https://github.com/numenta/nupic.core. Then
 
     mkdir -p nupic.core/build/scripts
     cd nupic.core/build/scripts
-    cmake -DLIB_STATIC_YAML_CPP_LOC="/path/to/yaml/installation/.../build/libyaml-cpp.a" -DLIB_STATIC_CAPNP_LOC="/path/to/capnp/installation/libcapnp.a" -DLIB_STATIC_YAML_KJ_LOC="/path/to/capnp/installation/libkj.a" ../../src -DCMAKE_INSTALL_PREFIX=../release
+    cmake -DLIB_STATIC_YAML_CPP_LOC="/usr/local/lib/libyaml-cpp.a" -DLIB_STATIC_CAPNP_LOC="/usr/local/lib/libcapnp.a" -DLIB_STATIC_YAML_KJ_LOC="/usr/local/lib/libkj.a" ../../src -DCMAKE_INSTALL_PREFIX=../release
     make -j4
     make install
 
