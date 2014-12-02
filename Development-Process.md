@@ -17,9 +17,20 @@ If you have a feature you'd like to add to NuPIC, that's great! To increase the 
 
 If the community doesn't understand your proposal, or disagrees with the direction you're going, there is less of a chance it will get merged into master.
 
-### 1.2 Log an [issue](https://github.com/numenta/nupic/issues)
+### 1.2 Log an [issue](https://github.com/numenta/nupic/issues), [issue-htm.java](https://github.com/numenta/htm.java/issues)
 
-This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker. 
+This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker.
+
+### 1.3 Issue Re-assignment
+
+Any issue assignments may undergo re-assignment if: 
+
+1. There has been no substantive activity on the issue in a 2 week period, and
+2. There has been no communication received about changes in the assigned developer's circumstances.
+
+In most cases, collaboration is encouraged and so in the above cases, you may be asked to collaborate on an issue with another developer, or in an extreme case, the issue could be re-assigned to another developer.
+
+The main concern is to ensure that developer's don't waste their time and that everyone gets a fair chance to contribute to the project - while also fostering an atmosphere where developers can learn and grow.
 
 ## 2. Do the work
 
