@@ -11,7 +11,7 @@
 
 Here's a few good places to start looking:
 
-* [The current NuPIC Core engine implementation](https://github.com/numenta/nupic.core/tree/master/src/main/engine), the headers are annotated in [Doxygen](Documenting-NuPIC-with-Doxygen) format
+* [The current NuPIC Core engine implementation](https://github.com/numenta/nupic.core/tree/master/src/nupic/engine), the headers are annotated in [Doxygen](Documenting-NuPIC-with-Doxygen) format
 * [The ongoing discussion on defining public Network API](https://github.com/numenta/nupic.core/issues/82)
 * [The ongoing `engine` API document improvement](https://github.com/numenta/nupic.core/issues/80)
 * [NuPIC Core engine unit tests](https://github.com/numenta/nupic.core/tree/master/src/test/testeverything/engine)
