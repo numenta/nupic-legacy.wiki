@@ -1,4 +1,4 @@
-> This was tested on [Ubuntu 12.04.5](http://releases.ubuntu.com/precise/) for both **32bit** and **64bit**. It assumes you have nothing except what was installed along with the Ubuntu ISO.  However, since the creation of this document, there have been changes to the nupic build configuration that invalidates these instructions for 32-bit systems.
+> This was tested on [Ubuntu 12.04.5](http://releases.ubuntu.com/precise/) for both **32bit** and **64bit**. It assumes you have nothing except what was installed along with the Ubuntu ISO.  However, since the creation of this document, there have been changes to the nupic build configuration that invalidates these instructions for 32-bit systems. See [Installing NuPIC on Ubuntu 32bit](Installing-NuPIC-on-Ubuntu-32bit) for more information on 32 bit install.
 
 ## Update `apt-get`
 
