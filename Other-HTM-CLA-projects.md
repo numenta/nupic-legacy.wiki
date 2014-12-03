@@ -16,6 +16,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [thesis](http://websvn.mohammadzadeh.info/listing.php?repname=Thesis)
 * [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (nice GUI)
 * [CortiCL](https://github.com/Jontte/CortiCL) (C++ / OpenCL)
+* [Adaptive Sequence Memorizer](https://github.com/softnhard/Adaptive-Sequence-Memorizer)
 
 *JVM*
 * [jhtm](https://github.com/timboudreau/jhtm) (incomplete)
