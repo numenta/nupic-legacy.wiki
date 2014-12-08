@@ -25,3 +25,7 @@ Is there more support for specific frameworks in the product roadmap.
 1. I’ve read that both motor signal and sensory signal are used in order to achieve sensory-motor transition representation. If this idea is overlaid on the HTM framework, how do these two inputs are added/mixed in a single region? This can be a question of multiple sources feeding the same region as well, in general. How Layer 4 knows the difference between sensory and motor signals to learn sensory-motor transitions?
 
     - _Dennis S. Sedov_
+
+1. Is there any biological significance to the relationship between sensory types that can be encoded/patterned more easily than others, and the order in which we biologically develop and create SDRs?
+
+- John Wingate
