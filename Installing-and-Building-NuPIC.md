@@ -16,7 +16,7 @@ If you're only interested in using NuPIC, do this.
 If you think you might contribute code back to NuPIC, do this.
 
 * Create a [Github account](https://github.com/) if you don't have one already.
-* Install [git](http://git-scm.com/).
+* Install [git](http://git-scm.com/). Learn more about git [here](https://www.atlassian.com/git/tutorials/).
 * [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
 * Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
 
