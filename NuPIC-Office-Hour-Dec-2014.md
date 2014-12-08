@@ -28,4 +28,4 @@ Is there more support for specific frameworks in the product roadmap.
 
 1. Is there any biological significance to the relationship between sensory types that can be encoded/patterned more easily than others, and the order in which we biologically develop and create SDRs?
 
-- John Wingate
+    - John Wingate
