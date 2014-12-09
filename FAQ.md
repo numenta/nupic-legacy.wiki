@@ -1,8 +1,16 @@
+# General FAQ
+
 - [Where can I ask for help?](#where-can-i-ask-for-help)
 - [I am having build problems!](#i-am-having-build-problems)
 - [Are there any CLA visualization tools?](#are-there-any-cla-visualization-tools)
 
+# Technical FAQ
+
+- [Can I save and restore models?](#can-i-save-and-restore-models)
+
 * * *
+
+## General FAQ
 
 ### Where can I ask for help?
 
@@ -19,3 +27,14 @@ Please refer to [Installing and Building NuPIC](Installing-and-Building-NuPIC), 
 ### Are there any CLA visualization tools?
 
 [Yes](https://github.com/numenta/nupic/wiki/Learning-NuPIC#visualization-tools).
+
+## Technical FAQ
+
+### Can I save and restore models?
+
+Yes. The [Model](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html) object has methods for saving and loading models to/from disk: 
+
+- [save](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html#aba0970ece8740693d3b82e656500a9c0)
+- [load](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html#a34b4d3a01c4a6233a80fcbda3ba28c7f)
+
+The [ModelFactory](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1modelfactory_1_1_model_factory.html) also has a [loadFromCheckpoint](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1modelfactory_1_1_model_factory.html#a73b1a13824e1990bd42deb288a594583) function. 
