@@ -1,3 +1,5 @@
+Useful reference: [HTM White Paper](http://numenta.org/htm-white-paper.html)
+
 1. What is high order and variable order sequence memory, and why do we need it?  
 2. Can the temporal memory learn an arbitrary sequence of inputs? 
 3. Once the temporal memory learns a sequence, how does it make predictions?
