@@ -1,4 +1,4 @@
-Useful reference: [HTM White Paper](http://numenta.org/htm-white-paper.html). You can see a video of some of these questions for our [Nov 12, 2013 Office Hour](https://www.youtube.com/watch?v=rSpYyUN4iP0).
+Useful reference: [HTM White Paper](http://numenta.org/htm-white-paper.html). 
 
 1. What is spatial pooling? How can we tell if the output of spatial pooling is good?
 2. Is an untrained spatial pooler just a "random hash" (random mapping from input to output vector)? Why or why not? What happens to the output of the spatial pooler if you change one bit in the input? Can untrained spatial poolers with randomly initialized input bit weights be useful or even better than a trained SP?
