@@ -2,8 +2,6 @@
 
 ## Creating a Release
 
-There are a few things to do before performing a release.
-
 1. Remove the `-dev` from the release number in the `/VERSION` file.
 1. Update the `/CHANGELOG`:
   - Remove the `-dev` from the current release number at to top of the file.
