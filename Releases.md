@@ -6,19 +6,23 @@
 
 The steps below will release a new version of NuPIC. Once the new release tag is pushed to `master`, the next Travis-CI build will automatically deploy a [wheel](http://pythonwheels.com) for NuPIC to <https://pypi.python.org/pypi/nupic>. As an example, before this process is complete, the version number might be `1.2.3-dev`. After it is complete, the version would be `1.2.3`.
 
-1. Remove the `-dev` from the release number in the `/VERSION` file.
-1. Update `/docs/Doxyfile` by removing the `-dev` from the `PROJECT_NUMBER` value.
+> NOTE: `X.Y.Z` must be replaced with the proper release number in the commands below. 
+
+1. Update `/VERSION`:
+  - Remove the `-dev` from the release number in the `/VERSION` file.
+1. Update `/docs/Doxyfile`:
+  - Remove the `-dev` from the `PROJECT_NUMBER` value.
 1. Update the `/CHANGELOG`:
   - Remove the `-dev` from the current release number at to top of the file.
-1. Create a PR with the title "Release X.Y.Z" that contains the previous changes.
-1. Immediately after that PR is merged, create a tag for the current release number (do this on `master` and make sure you have pulled the changes from the previous PR into master first):
+1. Commit your changes and create a PR with the title "Release X.Y.Z" that contains the previous changes.
+1. Create a tag for the current release number:
     
-        git checkout master
-        git pull upstream master
-        git tag -a X.Y.Z -m 'Third attempt at pypi deployment from Travis'
+        git tag -a X.Y.Z -m 'Description of release'
+
+1. After the above PR has been merged into master, push your tag to master:
+
         git push upstream master X.Y.Z
 
-    > NOTE: `X.Y.Z` must be replaced with the proper release number in the commands above. 
 1. Find the release you just created on the [GitHub Releases Page](https://github.com/numenta/nupic/releases) and edit it. Update the body of the release with the contents of the `CHANGELOG` for that release version.
 
 ### Reset `master` to development
