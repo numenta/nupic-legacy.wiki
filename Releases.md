@@ -25,7 +25,7 @@ The steps below will release a new version of NuPIC. Once the new release tag is
 
 1. Find the release you just created on the [GitHub Releases Page](https://github.com/numenta/nupic/releases) and edit it. Update the body of the release with the contents of the `CHANGELOG` for that release version.
 
-### Reset `master` to development
+### Reset `master` base to development state
 
 After release, `HEAD` of `master` needs to be reset back to a development state by updating the version number and adding a `-dev` behind it in the appropriate places. As an example, after creating a release as described above, the NuPIC version number might be `1.2.3`. After the following steps are taken, it would be updated to `1.2.4-dev` or `1.3.0.dev` if the next release is minor (not bugfix).
 
