@@ -28,7 +28,13 @@ Now unset NuPIC-related environment variables.
 
 ### Install [wheel](http://pythonwheels.com)
 
-    pip install wheel [--user]
+It's preferred to use the `--user` option:
+
+    pip install wheel --user
+
+or
+
+    sudo pip install wheel
 
 You might need to upgrade your pip version to use wheel. The best version is 1.5.X (I use 1.5.6). How you get pip 1.5.X on your system depends on your Linux distribution. The following commands worked on Ubuntu:
 
@@ -37,7 +43,13 @@ You might need to upgrade your pip version to use wheel. The best version is 1.5
 
 ### Install NuPIC wheel
 
-    pip install nupic --use-wheel [--user]
+It's preferred to use the `--user` option:
+
+    pip install nupic --use-wheel --user
+
+or
+
+    sudo pip install nupic --use-wheel
 
 This will download and install the latest NuPIC wheel from [pypi](https://pypi.python.org/pypi/nupic) (as of this writing, that is [0.0.9](https://pypi.python.org/pypi/nupic/0.0.9)).
 
