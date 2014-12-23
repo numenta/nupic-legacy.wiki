@@ -10,6 +10,11 @@ If you have any problems with any of the steps below, I'd greatly appreciate it 
 
 ## Installation Instructions
 
+### Dependencies
+
+- Python 2.7
+- Pip 1.5.X
+
 ### Clean up existing NuPIC installations
 
 Make sure you don't have any existing installations by running the command below. You should run this command several times (until you get a message that nupic cannot be found), because there are cases where you might have NuPIC installed into different locations. 
