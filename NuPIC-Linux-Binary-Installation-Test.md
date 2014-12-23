@@ -13,7 +13,7 @@ If you have any problems with any of the steps below, I'd greatly appreciate it 
 ### Dependencies
 
 - Python 2.7
-- Pip 1.5.X
+- Pip 1.5
 
 ### Clean up existing NuPIC installations
 
