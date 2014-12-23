@@ -9,9 +9,9 @@ The steps below will release a new version of NuPIC. Once the new release tag is
 > NOTE: `X.Y.Z` must be replaced with the proper release number in the commands below. 
 
 1. Update `/VERSION`:
-  - Remove the `-dev` from the release number in the `/VERSION` file.
+  - Remove the `-dev` from the release number.
 1. Update `/nupic/__init__.py`:
-  - Update version at `__version__="X.Y.Z"`
+  - Remove the `-dev` from the release number at `__version__="X.Y.Z"`
 1. Update the `/CHANGELOG`:
   - Remove the `-dev` from the current release number at to top of the file.
 1. Update `/docs/Doxyfile`:
