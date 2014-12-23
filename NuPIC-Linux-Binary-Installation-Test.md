@@ -4,7 +4,7 @@ The complete binary testing package can be downloaded at <https://dl.dropboxuser
 
 Thanks for helping us test NuPIC binary installations on Linux. Please follow the instructions below to test the NuPIC wheel. 
 
-> **NOTE**: This will **NOT** work on OS X.
+> **NOTE**: This will **NOT** work on OS X or 32bit Linux.
 
 If you have any problems with any of the steps below, I'd greatly appreciate it if you reported it to the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) mailing list with the subject "wheel installation problem (linux)" (or just email me at <matt@numenta.org>. Please include the command that failed, and the entire console output (if it is very long, use <http://pastebin.com> to dump the output). 
 
