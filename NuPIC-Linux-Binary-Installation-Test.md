@@ -25,9 +25,10 @@ Now unset NuPIC-related environment variables.
 
     pip install wheel [--user]
 
-You might need to upgrade your pip version to use wheel. The best version is 1.5.X (I use 1.5.6).
+You might need to upgrade your pip version to use wheel. The best version is 1.5.X (I use 1.5.6). How you get pip 1.5.X on your system depends on your Linux distribution. The following commands worked on Ubuntu:
 
-    pip install [--user] --upgrade pip==1.5.6
+    sudo apt-get install python-pip python-dev build-essential
+    sudo pip install --upgrade pip==1.5.6
 
 ### Install NuPIC wheel
 
