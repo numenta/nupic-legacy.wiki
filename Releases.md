@@ -10,10 +10,12 @@ The steps below will release a new version of NuPIC. Once the new release tag is
 
 1. Update `/VERSION`:
   - Remove the `-dev` from the release number in the `/VERSION` file.
-1. Update `/docs/Doxyfile`:
-  - Remove the `-dev` from the `PROJECT_NUMBER` value.
+1. Update `/nupic/__init__.py`:
+  - Update version at `__version__="X.Y.Z"`
 1. Update the `/CHANGELOG`:
   - Remove the `-dev` from the current release number at to top of the file.
+1. Update `/docs/Doxyfile`:
+  - Remove the `-dev` from the `PROJECT_NUMBER` value.
 1. Commit your changes and create a PR with the title "Release X.Y.Z" that contains the previous changes.
 1. Create a tag for the current release number:
     
@@ -30,7 +32,8 @@ The steps below will release a new version of NuPIC. Once the new release tag is
 After release, `HEAD` of `master` needs to be reset back to a development state by updating the version number and adding a `-dev` behind it in the appropriate places. As an example, after creating a release as described above, the NuPIC version number might be `1.2.3`. After the following steps are taken, it would be updated to `1.2.4-dev` or `1.3.0-dev` if the next release is minor (not bugfix).
 
 1. Create another PR with the title "Continuing development on X.Y.Z-dev", where `X.Y.Z` is the next version under development. This PR should contain the following changes:
-  - Add a new version number like `X.Y.Z-dev` at the top of the `/CHANGELOG` file with an empty change list for future changes.
   - Update the `/VERSION` file to also contain `X.Y.Z-dev` instead of the previous release version.
+  - Update the `/nupic/__init__.py` file to also contain `X.Y.Z-dev` instead of the previous release version.
+  - Add a new version number like `X.Y.Z-dev` at the top of the `/CHANGELOG` file with an empty change list for future changes.
   - Update `/docs/Doxyfile` by to also contain `X.Y.Z-dev` in the the `PROJECT_NUMBER` value.
 1. Merge the PR.
