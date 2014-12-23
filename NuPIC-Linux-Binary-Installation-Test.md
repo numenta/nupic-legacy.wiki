@@ -12,7 +12,7 @@ If you have any problems with any of the steps below, I'd greatly appreciate it 
 
 ### Clean up existing NuPIC installations
 
-Make sure you don't have any existing installations by running the command below. You should run several times, because there are cases where you might have NuPIC installed into different locations. 
+Make sure you don't have any existing installations by running the command below. You should run this command several times (until you get a message the nupic cannot be found), because there are cases where you might have NuPIC installed into different locations. 
 
     pip uninstall nupic -y
 
