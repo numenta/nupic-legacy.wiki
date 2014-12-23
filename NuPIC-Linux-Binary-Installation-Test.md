@@ -76,7 +76,7 @@ If you get an error similar to:
 
     ImportError: /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.18' not found (required by /home/matt/.local/lib/python2.7/site-packages/nupic/bindings/_math.so)
 
-That means you need to update to a gcc compiler that supports C++11. Instructions for this are different for different linux flavors. For Ubuntu:
+That means you need to update to a gcc compiler that supports C++11 ([we are working on a fix for this](https://github.com/numenta/nupic/pull/1656). Instructions for this are different for different linux flavors. For Ubuntu:
 
     sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
     sudo apt-get -qq update
