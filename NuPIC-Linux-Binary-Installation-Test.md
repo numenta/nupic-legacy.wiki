@@ -14,7 +14,7 @@ If you have any problems with any of the steps below, I'd greatly appreciate it 
 
 - Python 2.7
 - Pip 1.5
-- G++ 4.8 [we are working on removing this dependency](https://github.com/numenta/nupic/pull/1656)
+- G++ 4.8 ([we are working on removing this dependency](https://github.com/numenta/nupic/pull/1656))
 
 ### Clean up existing NuPIC installations
 
