@@ -6,7 +6,7 @@ See [Anomaly-Detection-and-Anomaly-Scores](Anomaly-Detection-and-Anomaly-Scores#
 
 ## NontemporalAnomaly
 
-See [Anomaly-Detection-and-Anomaly-Scores](Anomaly-Detection-and-Anomaly-Scores#computation) for computation details.
+See [Anomaly-Detection-and-Anomaly-Scores](Anomaly-Detection-and-Anomaly-Scores#computation-1) for computation details.
 
 ## History
 
