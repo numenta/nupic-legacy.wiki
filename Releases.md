@@ -2,6 +2,8 @@
 
 ## Creating a Release
 
+The manual steps for creating a new NuPIC release are detailed below. There is also [a python script that accomplishes all these steps](https://github.com/rhyolight/nupic.devtools/blob/master/bin/bugfix-release-nupic) (work in progress).
+
 ### Prepare and push release
 
 The steps below will release a new version of NuPIC. Once the new release tag is pushed to `master`, the next Travis-CI build will automatically deploy a [wheel](http://pythonwheels.com) for NuPIC to <https://pypi.python.org/pypi/nupic>. As an example, before this process is complete, the version number might be `1.2.3-dev`. After it is complete, the version would be `1.2.3`.
