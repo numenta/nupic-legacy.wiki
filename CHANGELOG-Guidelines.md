@@ -1,3 +1,9 @@
+# THIS PAGE IS DEPRECATED
+
+The `CHANGELOG` is now updated within the release process. 
+
+* * *
+
 A CHANGELOG is a file that sits along with the source code that defines the major changes that occur within a project's releases. 
 
 ## Sample `CHANGELOG.md`
