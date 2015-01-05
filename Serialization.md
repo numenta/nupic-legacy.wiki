@@ -11,3 +11,13 @@ The current format is implementation-specific. It uses a combination of Python p
 ## New Format
 
 The new format uses [Cap'n Proto](http://kentonv.github.io/capnproto/). It is usually implemented in `read` and `write` methods. These methods should primarily be implemented so they take `Reader` or `Builder` instances are arguments but can additionally be implemented to take iostreams (C++) or file objects (Python). It is currently integrated but is not yet implemented for all algorithm components (#1449).
+
+### Schema
+
+Cap'n Proto requires data formats be specified in `.capnp` files. These should be placed in `$NUPIC_CORE/src/nupic/proto/` (for C++ or shared files) or `$NUPIC/nupic/proto/` (for Python-only files). The `nupic.core` versions will be included in the `nupic` build at `$NUPIC/nupic/bindings/proto/`.
+
+See details on writing schema in the [Cap'n Proto documentation](http://kentonv.github.io/capnproto/language.html).
+
+### Conventions
+
+Please append schema names with `Proto` (like `SpatialPoolerProto`). There is an issue limiting our ability to wrap generated C++ code in namespaces so it is important to append with `Proto` to avoid collisions. The schema files should generally be named the same as the primary schema in the file.
