@@ -76,6 +76,7 @@ Provide technical details about how code changes are vetted, tested, approved, a
 Learn more about how NuPIC is released through the wiki linked above. 
 
 ### Developer Resources
+- [rhyolight](https://github.com/rhyolight)'s [nupic.devtools](https://github.com/rhyolight/nupic.devtools)
 - [Development Tips](Development-Tips)
 - [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
 - [C++ Development Workflow](https://github.com/numenta/nupic.core/wiki/C++-Development-Workflow)
