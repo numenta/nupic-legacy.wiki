@@ -20,7 +20,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 
 *JVM*
 * [jhtm](https://github.com/timboudreau/jhtm) (incomplete)
-* [clortex](https://github.com/nupic-community/clortex)
+* [clortex](https://github.com/nupic-community/clortex) is a design for HTM in Clojure which uses a Datomic database to store the state of synapses and neurons. Independent concurrent processes can simultaneously operate on the data, allowing complex multi-layer regions and multi-region hierarchies to be created. Author: Fergal Byrne ([inbits.com blog](http://inbits.com)). 
 * [htm](http://code.google.com/p/htm/)
 * [htm-cla](http://github.com/breznak/htm-cla) (stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P)
 * [j-htm](http://github.com/wealth/j-htm)
