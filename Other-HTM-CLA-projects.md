@@ -17,6 +17,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [HTMCLA](https://github.com/MichaelFerrier/HTMCLA) (nice GUI)
 * [CortiCL](https://github.com/Jontte/CortiCL) (C++ / OpenCL)
 * [Adaptive Sequence Memorizer](https://github.com/softnhard/Adaptive-Sequence-Memorizer)
+* [CHTMGPU](https://github.com/222464/ContinuousHTMGPU)
 
 *JVM*
 * [jhtm](https://github.com/timboudreau/jhtm) (incomplete)
