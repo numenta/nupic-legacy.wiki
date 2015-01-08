@@ -9,6 +9,10 @@
 - [Can I save and restore models?](#can-i-save-and-restore-models)
 - [Can I disable learning?](#can-i-disable-learning)
 
+# Build FAQ
+
+- [`python setup.py develop` fails because of missing capnp include](#python-setup-py-develop-fails-because-of-missing-capnp-include)
+
 * * *
 
 ## General FAQ
@@ -43,3 +47,9 @@ The [ModelFactory](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf
 ### Can I disable learning?
 
 Yes, with the [Model.disableLearning](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html#ae3efe32f87f56e9fd3edfb499b87263f). When learning is disabled, the model's representation of the data is not changed as it sees new patterns. You can enable learning with [Model.enableLearning](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html#af9756982485e3d520db6b1c99f4d1e39).
+
+# Build FAQ
+
+### `python setup.py develop` fails because of missing capnp include
+
+See <https://github.com/numenta/nupic/issues/1719>.
