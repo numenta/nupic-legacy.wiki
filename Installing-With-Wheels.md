@@ -1,6 +1,6 @@
 # Installation
 
-> **NOTE**: The instructions below do **not** work with 32b systems. 
+> **NOTE**: NuPIC does **not** work with 32b systems. 
 
 ## OS X (10.9 & 10.10)
 
