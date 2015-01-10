@@ -1,7 +1,12 @@
-## Linux
+### Linux
 
     pip install --use-wheel https://s3-us-west-2.amazonaws.com/artifacts.numenta.org/numenta/nupic/releases/nupic-0.0.37-cp27-none-linux_x86_64.whl [--user]
 
-## OS X (10.9 & 10.10)
+### OS X (10.9 & 10.10)
 
     pip install --use-wheel nupic [--user]
+
+## Important Notes!
+- If you already have NuPIC installed (via pip or `python setup.py install` from the source code), you will need to either uninstall it (`pip uninstall nupic`) or use the `--ignore-installed` flag.
+- You may need to use the `--user` flag for the commands above to install in a non-system location (depends on your environment).
+- You may need to `pip install wheel` and add the `--use-wheel` option if you have an older pip version (wheels are now the default binary package format for pip)
