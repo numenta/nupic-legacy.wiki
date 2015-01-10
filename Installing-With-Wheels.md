@@ -1,12 +1,14 @@
 > **NOTE**: The instructions below do **not** work with 32b systems. 
 
-### Linux
-
-    pip install --use-wheel https://s3-us-west-2.amazonaws.com/artifacts.numenta.org/numenta/nupic/releases/nupic-0.0.37-cp27-none-linux_x86_64.whl [--user]
-
 ### OS X (10.9 & 10.10)
 
-    pip install --use-wheel nupic [--user]
+    pip install --use-wheel nupic
+
+### Linux
+
+    pip install --use-wheel https://s3-us-west-2.amazonaws.com/artifacts.numenta.org/numenta/nupic/releases/nupic-0.0.37-cp27-none-linux_x86_64.whl
+
+> The Linux wheel file is hosted on AWS S3 instead of on the standard PyPi servers because of [Linux wheels are not allowed to be uploaded to pypi](https://bitbucket.org/pypa/pypi-metadata-formats/issue/15/enhance-the-platform-tag-definition-for) yet. 
 
 ## Important Notes!
 - If you already have NuPIC installed (via pip or `python setup.py install` from the source code), you will need to either uninstall it (`pip uninstall nupic`) or use the `--ignore-installed` flag.
