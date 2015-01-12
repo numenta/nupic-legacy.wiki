@@ -22,7 +22,36 @@ If you think you might contribute code back to NuPIC, do this.
 
 ## NuPIC Installation
 
-First, see the [installation instructions](https://github.com/numenta/nupic/blob/master/README.md#installation).
+### Currently supported platforms:
+
+ * 64-bit Linux
+ * Mac OS X
+ * [VM images](https://github.com/numenta/nupic/wiki/Running-Nupic-in-a-Virtual-Machine)
+
+### Dependencies:
+
+ * Python 2.7 (with development headers)
+ * Compiler toolchain with support for C++11 such as GCC >= 4.7 (Linux-only), or llvm/clang
+ * Make
+ * CMake
+
+The _python_ dependencies are included in platform-specific repositories for convenience. Installing from these repositories is not required if the dependencies defined above have been manually installed or already exist on your system.
+
+* [nupic-linux64](https://github.com/numenta/nupic-linux64) for 64-bit Linux systems
+* [nupic-darwin64](https://github.com/numenta/nupic-darwin64) for 64-bit OS X systems
+
+Complete set of python requirements are documented in [requirements.txt](/external/common/requirements.txt),
+compatible with [pip](http://www.pip-installer.org/en/latest/cookbook.html#requirements-files):
+
+### Installing Python Dependencies
+
+    pip install -r external/common/requirements.txt
+
+> _Note_: If using pip 1.5 or later:
+
+    pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r external/common/requirements.txt
+
+> _Note_: If you get a "permission denied" error when using pip, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run pip with `sudo`.
 
 Separate instructions are available for Running NuPIC on: 
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
