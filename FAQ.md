@@ -1,5 +1,5 @@
-## [NuPIC Usage FAQ](NuPIC-Usage-FAQ)
 ## [Build and Installation FAQ](Build-and-Installation-FAQ)
+## [NuPIC Usage FAQ](NuPIC-Usage-FAQ)
 
 ### Where can I ask for help?
 
