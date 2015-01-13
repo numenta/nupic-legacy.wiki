@@ -59,6 +59,10 @@ Move into the NuPIC installation directory and run the following command to buil
     cd $NUPIC
     python setup.py install
 
+If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-arch x86_64"` before the python call:
+
+    ARCHFLAGS="-arch x86_64" python setup.py install
+
 Alternatively, you can use the `develop` command to link to Python source code in place. This is useful if you are changing NuPIC Python code because you don't need to recompile between changes.
 
     python setup.py develop
