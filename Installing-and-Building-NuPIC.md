@@ -10,14 +10,14 @@ For binary installations, please see the [README](https://github.com/numenta/nup
 
 ### Read-Only
 
-If you're only interested in using NuPIC, do this.
+If you're only interested in using NuPIC, you don't need a GitHub account to get a read-only checkout.
 
 * Follow the [Github instructions](https://help.github.com/articles/set-up-git) to set up git.
 * Clone the repository: `git clone https://github.com/numenta/nupic.git`
 
 ### For Potential Contributors
 
-If you think you might contribute code back to NuPIC, do this.
+If you think you might contribute code back to NuPIC, follow the instructions below.
 
 * Create a [Github account](https://github.com/) if you don't have one already.
 * Install [git](http://git-scm.com/). Learn more about git [here](https://www.atlassian.com/git/tutorials/).
