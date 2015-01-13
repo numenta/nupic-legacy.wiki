@@ -114,3 +114,23 @@ The `nupic` repo is directly dependent on `nupic.core`. This relationship is def
 ## Questions?
 
 First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
+
+<table>		
+<tr>		
+  <td>		
+    <a href="CLA-and-HTM-Theory"><strong>CLA / HTM Theory</strong></a>		
+  </td>		
+  <td>		
+    <a href="CLA-and-HTM-Theory"><img src="images/icons/left-arrow.png"/></a>		
+  </td>		
+  <td>		
+    <a href="Home"><img src="images/icons/home.png"/></a>		
+  </td>		
+  <td>		
+    <a href="Using-NuPIC"><img src="images/icons/right-arrow.png"/></a>		
+  </td>		
+  <td>		
+    <a href="Using-NuPIC"><strong>Using NuPIC</strong></a>		
+  </td>		
+</tr>		
+</table>
