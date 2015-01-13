@@ -5,6 +5,7 @@
 - [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
 - [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
 
+* * *
 
 ### permissions errors on installation
 
