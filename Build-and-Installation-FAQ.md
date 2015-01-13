@@ -8,7 +8,7 @@ If these FAQ do not address your build/installation problem, please email the [n
 - [RegionTest failure](#regiontest-failure)
 - [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
 - [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
-- [cmake: command not found](cmake-command-not-found)
+- [cmake: command not found](#cmake-command-not-found)
 
 * * *
 
