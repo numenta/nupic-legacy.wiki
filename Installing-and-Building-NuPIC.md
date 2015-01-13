@@ -6,7 +6,7 @@ We have several mailing list for the NuPIC community, one of which is general di
 
 For binary installations, please see the [README](https://github.com/numenta/nupic/blob/master/README.md).
 
-## Get the code
+## Installation from Source Code
 
 ### Read-Only
 
