@@ -19,8 +19,10 @@ If you think you might contribute code back to NuPIC, do this.
 * Install [git](http://git-scm.com/). Learn more about git [here](https://www.atlassian.com/git/tutorials/).
 * [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
 * Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
+* Clone your fork of `nupic` into your file system.
 
-## NuPIC Installation
+
+## Build & Installation
 
 ### Currently supported platforms:
 
@@ -30,28 +32,42 @@ If you think you might contribute code back to NuPIC, do this.
 
 ### Dependencies:
 
- * Python 2.7 (with development headers)
+ * [Python 2.7 & development headers](https://docs.python.org/devguide/setup.html#build-dependencies)
  * Compiler toolchain with support for C++11 such as GCC >= 4.7 (Linux-only), or llvm/clang
  * Make
  * CMake
 
-The _python_ dependencies are included in platform-specific repositories for convenience. Installing from these repositories is not required if the dependencies defined above have been manually installed or already exist on your system.
+The `python` dependencies are included in platform-specific repositories for convenience. Installing from these repositories is not required if the dependencies defined above have been manually installed or already exist on your system.
 
 * [nupic-linux64](https://github.com/numenta/nupic-linux64) for 64-bit Linux systems
 * [nupic-darwin64](https://github.com/numenta/nupic-darwin64) for 64-bit OS X systems
 
-Complete set of python requirements are documented in [requirements.txt](/external/common/requirements.txt),
-compatible with [pip](http://www.pip-installer.org/en/latest/cookbook.html#requirements-files):
+### Environment
 
-### Installing Python Dependencies
+Set the `NUPIC` environment variable to the absolute path to your local checkout of NuPIC.
 
-    pip install -r external/common/requirements.txt
+    export NUPIC=<repo-path>
 
-> _Note_: If using pip 1.5 or later:
+### Installation
 
-    pip install --allow-all-external --allow-unverified PIL --allow-unverified psutil -r external/common/requirements.txt
+Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
 
-> _Note_: If you get a "permission denied" error when using pip, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run pip with `sudo`.
+    cd $NUPIC
+    python setup.py install
+
+Alternatively, you can use the `develop` command to link to Python source code in place. This is useful if you are changing NuPIC Python code because you don't need to recompile between changes.
+
+    python setup.py develop
+
+> _Note_: If you get a "permission denied" error when using the setup commands above, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run this with `sudo` (not recommended).
+
+Once it is installed, you can import NuPIC library to your python script using:
+
+    import nupic
+
+For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC) wiki page.
+
+### Platform-Specific Build Instructions
 
 Separate instructions are available for Running NuPIC on: 
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
@@ -61,9 +77,35 @@ Separate instructions are available for Running NuPIC on:
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [Virtual Machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
-* [Crouton (Ubuntu), Chromebook] (Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
+* [Crouton (Ubuntu), Chromebook](Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
 For advanced build options, see [Development Tips](Development-Tips).
+
+#### To run the tests:
+
+    # Python HTM Network API tests
+    $NUPIC/bin/py_region_test
+
+    # Python unit tests
+    $NUPIC/scripts/run_nupic_tests -u --coverage
+
+    # Python integration tests
+    $NUPIC/scripts/run_nupic_tests -i --coverage
+
+    # Python swarming tests (requires mysql)
+    $NUPIC/scripts/run_nupic_tests -w --coverage
+
+    # Run all tests!
+    $NUPIC/scripts/run_nupic_tests --all --coverage
+
+### Using an IDE
+
+See our [Development Tips](https://github.com/numenta/nupic/wiki/Development-Tips) wiki page for details.
+
+#### To run the tests:
+
+ * Run any [test](#run-the-tests) project from your IDE (check `output` panel to see the results).
+
 
 ## Relationship with `nupic.core`
 
@@ -72,24 +114,3 @@ The `nupic` repo is directly dependent on `nupic.core`. This relationship is def
 ## Questions?
 
 First, please see our [Build FAQ](Build-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
-
-
-<table>
-<tr>
-  <td>
-    <a href="CLA-and-HTM-Theory"><strong>CLA / HTM Theory</strong></a>
-  </td>
-  <td>
-    <a href="CLA-and-HTM-Theory"><img src="images/icons/left-arrow.png"/></a>
-  </td>
-  <td>
-    <a href="Home"><img src="images/icons/home.png"/></a>
-  </td>
-  <td>
-    <a href="Using-NuPIC"><img src="images/icons/right-arrow.png"/></a>
-  </td>
-  <td>
-    <a href="Using-NuPIC"><strong>Using NuPIC</strong></a>
-  </td>
-</tr>
-</table>
