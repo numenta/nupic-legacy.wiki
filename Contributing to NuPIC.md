@@ -3,7 +3,6 @@ Thank you for your interest in helping NuPIC improve and evolve. We are a passio
 For instructions on building and installing NuPIC from source code in your environment, please see [Installing and Building NuPIC](Installing-and-Building-NuPIC).
 
 ## Contents
-- [Current Development Progress](#current-development-progress)
 - [The NuPIC Road Map](#the-nupic-road-map)
 - [Developer Communication](#developer-communication)
 - [Ways to Contribute](#ways-to-contribute)
