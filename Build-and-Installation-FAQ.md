@@ -1,3 +1,5 @@
+> [Back to Main FAQ](FAQ)
+
 If these FAQ do not address your build/installation problem, please email the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) list for additional help. 
 
 - [permissions errors on installation](#permissions-errors-on-installation)
