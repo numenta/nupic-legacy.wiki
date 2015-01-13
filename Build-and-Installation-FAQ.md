@@ -4,6 +4,7 @@
 - [RegionTest failure](#regiontest-failure)
 - [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
 - [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
+- [cmake: command not found](cmake-command-not-found)
 
 * * *
 
@@ -56,3 +57,7 @@ If you have a `.bashrc` or `.bash_profile` script that is setting `$NTA`, edit i
 ### Build failure - cannot find glibtoolize
 
 Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) if you don't have it, then run `brew install libtool`.
+
+### cmake: command not found
+
+Install `cmake`.
