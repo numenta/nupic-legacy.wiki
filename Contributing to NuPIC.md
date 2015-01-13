@@ -12,10 +12,6 @@ For instructions on building and installing NuPIC from source code in your envir
 - [Other References](#other-references)
 
 
-### Current Development Progress
-
-[![Throughput Graph](https://graphs.waffle.io/numenta/nupic/throughput.svg)](https://waffle.io/numenta/nupic/metrics)
-
 ### [The NuPIC Road Map](Road-Map)
 
 ### Developer Communication
