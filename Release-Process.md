@@ -4,7 +4,7 @@ NuPIC projects use [Semantic Versioning](http://semver.org/).
 
 ## Creating a Release
 
-The manual steps for creating a new NuPIC release are detailed below. There is also [a python script that accomplishes all these steps](https://github.com/rhyolight/nupic.devtools/blob/master/bin/bugfix-release-nupic) (work in progress).
+The manual steps for creating a new NuPIC release are detailed below. There is also [a python script that accomplishes all these steps](https://github.com/rhyolight/nupic.devtools/blob/master/bin/release) (work in progress).
 
 ### Prepare and push release
 
