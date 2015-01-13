@@ -1,14 +1,5 @@
 ## [NuPIC Usage FAQ](NuPIC-Usage-FAQ)
 ## [Build and Installation FAQ](Build-and-Installation-FAQ)
-## General FAQ
-
-- [Where can I ask for help?](#where-can-i-ask-for-help)
-
-
-
-* * *
-
-## General FAQ
 
 ### Where can I ask for help?
 
