@@ -14,7 +14,7 @@ These pages list all messages currently being held for moderation for any reason
 
 ## Rejecting SPAM
 
-You can usually tell whether a messages is spam just by the subject line. If it is spam, check the box by "Add <email-address> to one of these sender filters:", which is "Defer" by default. Once you've marked all the spam messages, you must check the "Discard all messages marked _Defer_" box before pushing the "Submit All Data" button.
+You can usually tell whether a messages is spam just by the subject line. If it is spam, check the box by "Add <email-address> to one of these sender filters:", which is "Discards" by default. This means that any further messages from this email address will be discarded instead of held for moderation. Once you've marked all the spam messages, you must check the "Discard all messages marked _Defer_" box before pushing the "Submit All Data" button.
 
 * * *
 
