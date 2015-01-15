@@ -37,7 +37,7 @@ Most of the messages that end up held for moderation are SPAM, but sometimes the
 1. the user sending the message has not subscribed to the list
 1. the message content is larger than allowed
 
-If the user has not subscribed to the list, you should send them an email with instructions on subscribing and a link to the main mailing list page where they can subscribe. These pagas are listed here:
+If the user has not subscribed to the list, you should send them an email with instructions on subscribing and a link to the main mailing list page where they can subscribe. These pages are listed here:
 
 - <http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org>
 - <http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org>
