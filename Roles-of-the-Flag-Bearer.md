@@ -13,16 +13,6 @@ The OS Community Manager (OSCM) deals directly with individual personalities of 
 
 Some other responsibilities of an Open Source Community Manager are below.
 
-### Process Contributor Licenses
-
-As new users sign the contributor license to become NuPIC contributors, the OSCM is responsible for processing their forms and taking the following actions:
-
-1. Review the executed PDF to ensure the validity of all user-entered text (Github username, full name, email address, etc.).
-1. Save the executed PDF into Google Docs (the "numenta.org" account), adhering to the current file name structure, which includes the contributor name.
-1. Update the [contributor list](https://github.com/numenta/numenta.org/blob/gh-pages/resources/contributors.csv) with the new contributor information.
-1. Invite the new contributor to the [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list
-1. Add the contributor to the [Open Source Contributors](https://github.com/orgs/numenta/teams/open-source-contributors) Github Team
-
 ### Handle Committer Promotions
 
 1. Hold or moderate votes on [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org).
