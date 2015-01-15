@@ -13,5 +13,6 @@
 
 * [NuPIC Code Repositories](https://github.com/numenta/nupic/wiki/NuPIC-Repositories)
 * [Issue Trackers](https://github.com/numenta/nupic/wiki/Issue-Trackers)
+* [FAQ](https://github.com/numenta/nupic/wiki/FAQ)
 
 **Please read [Contributing to the Wiki](https://github.com/numenta/nupic/wiki/Contributing-to-the-Wiki) before editing any wiki pages.**
