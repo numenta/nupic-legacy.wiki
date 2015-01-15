@@ -27,5 +27,6 @@ Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general 
 <tr><td>Maxim Krymchak</td><td>zeropoid</td></tr>
 <tr><td>Helge Stahlmann</td><td>hstm</td></tr>
 <tr><td>Dennis S. Sedov</td><td>Dennis_Sedov</td></tr>
+<tr><td>Valter Heger</td><td>heger-valter</td></tr>
 <!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
 </tbody></table>
