@@ -44,7 +44,7 @@ Not all messages deserve a response, but open questions should be answered. Some
 
 This also includes recognizing when a [VOTE](Contributor-Model#52-voting) needs to occur over a issues, monitoring votes carefully, and ruling over any contention involved in voting situations.
 
-Mailing list management responsibilities also include dealing with spam messages, helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
+Mailing list management responsibilities also include [dealing with spam messages](Mailman-Spam-Filtering), helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
 
 ### Maintain Standard of Documentation
 
