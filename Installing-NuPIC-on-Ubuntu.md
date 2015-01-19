@@ -35,17 +35,6 @@ These may already be installed, depending on your system.
 5. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7`
 6. `sudo update-alternatives --config gcc` (Choose the option for the new 4.7 compiler)
 
-### Install SWIG (32 Bit Only!)
-
-You do NOT have to do this if you are on a 64 bit system. 
-
-1. Download [SWIG 3.0.2 or greater](http://sourceforge.net/projects/swig/files/latest/download?source=files)
-2. Extract the `swig-3.0.2.tar.gz` file somewhere
-3. `cd` into the `swig-3.0.2` directory
-4. `./configure`
-5. `make`
-6. `sudo make install`
-
 ## Clone the NuPIC repo
 
 Change to the directory where you want to keep the nupic repo:
@@ -73,14 +62,6 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 > Using `--user` with `pip install ...` will install to an area local to the user, usually `$HOME/.local` This should mean there are no permission problems. 
 
 ## Build NuPIC
-
-### 32 Bit:
-
-32 Bit systems must have SWIG installed manually, so the extra option allows you to pass in the `swig` executable to the build. 
-
-    python setup.py install --cmake_options="-DSWIG_EXECUTABLE=`which swig`" --user
-
-### 64 Bit:
 
     python setup.py install --user
 
