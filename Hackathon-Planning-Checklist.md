@@ -41,11 +41,16 @@ This is a reference page for people planning hackathons for NuPIC (currently onl
 - Presentations on different topics during hackathon by community experts
 
 ## A/V Requirements
-- PA system for local sound amplification
-- Wireless headworn microphone for lavalier (for presenters)
-- Wireless handhelp microphone for audience
-- A/V Mixer for live-streaming
+
+Presentations given on Saturday and Sunday will need to be recorded. Demos Sunday evening also need to be recorded. The presentations are usually about an hour long. Demos consist of 10-25 presentations from the audience. Each short presentation should be captured individually (cut between demos). 
+
+- local sound amplification
+- Video recording of speakers (would be nice, but not essential, to get video of audience when questions are asked)
+- Audio recording of speakers and audience
+  - Lavalier or headset mic for speakers
+  - Wireless handhelp microphone for audience
 - Extra lighting for presentation area if needed
   - If daylight is a lighting source, be sure to view the area at night to identify if extra lighting is necessary
-
+- Ability to capture the screens of presenters, or at least record the projection of their screens to be spliced into the published video during editing. 
+  - Ideally, one recording of the presenter's screen, and one of the presenter while presenting
 
