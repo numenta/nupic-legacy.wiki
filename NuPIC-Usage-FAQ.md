@@ -4,6 +4,7 @@
 - [Can I disable learning?](#can-i-disable-learning)
 - [Are there any CLA visualization tools?](#are-there-any-cla-visualization-tools)
 - [Swarming runs for long time and does not complete](#swarming runs for long time and does not complete)
+
 * * *
 
 ### Can I save and restore models?
@@ -27,6 +28,6 @@ Yes, with the [Model.disableLearning](http://numenta.org/docs/nupic/classnupic_1
 ### Swarming runs for long time and does not complete
 This happens when the iteration count parameter in the swarm description is not set.
 - Look for the swarm_description.py file.
-- Look for the parameter "iterationCount": -1,"
-- Change this to "iterationCount": 1000,"
+- Look for the parameter "iterationCount": -1,
+- Change this to "iterationCount": 1000,
 - re-run the swarm
