@@ -93,7 +93,7 @@ Learn more about how NuPIC is released through the wiki linked above.
 ### Other References
 - [Contributor Model](Contributor-Model)
 - [Agile Planning](Agile-Planning)
-- [How to update numenta.org](How-to-update-numenta.org)
+- [How to update numenta.org](https://github.com/numenta/numenta.org/wiki)
 - [All NuPIC-related Repositories](NuPIC-Repositories)
 - [Issue Trackers](Issue-Trackers)
 - [Travis CI](Travis-CI)
