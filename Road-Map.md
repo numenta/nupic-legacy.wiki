@@ -15,7 +15,7 @@ In order for the [Road Map](http://status.numenta.org/roadmap) to work properly,
 The Road Map is not an editable document. It is populated with data entirely from GitHub. In order for an issue to display properly in the Road Map, you must:
 
 - create an issue in a primary repo ([`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), or [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64))
-- apply the `super` label
+- apply the `super` or `stand-alone` label
 - assign the issue to a milestone
 - provide a high-level description of the initiative at the top of the issue description
 - provide a list of sub-tasks that must be complete for the initiative to be considered done
