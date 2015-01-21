@@ -1,1 +1,0 @@
-See https://github.com/numenta/numenta.org/wiki.
