@@ -4,3 +4,4 @@
 - [heger-valter](https://github.com/heger-valter)
 - [JustinSteventon](https://github.com/JustinSteventon)
 - [jshahbazi](https://github.com/jshahbazi)
+- [chessweb01](https://github.com/chessweb01)
