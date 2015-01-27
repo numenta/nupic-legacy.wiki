@@ -8,11 +8,15 @@ Tasks related to Appveyor integration with current build pipelines and tooling w
 
 ### State of current tickets in 0.2.0
 
-There is some overlap in tickets in the current [Roadmap]() for 0.2.0. Specifically, the two super tasks both provide `nupic.core` subtasks. I would like to rearrange these tickets so that all `nupic.core` issues are defined under one super task. 
+There is some overlap in tickets in the current [Roadmap]() for 0.2.0. Specifically, the two super tasks both provide `nupic.core` subtasks. I would like to rearrange these tickets so that all `nupic.core` issues are defined under one super task (same with NuPIC). 
 
 [David Ragazzi](https://github.com/david-ragazzi) has created all the necessary PRs to close out [nupic.core#266](https://github.com/numenta/nupic.core/issues/266) if they were all merged. These PRs build upon each other, which has caused a little confusion for us. For example, [nupic.core-PR#322](https://github.com/numenta/nupic.core/pull/322) builds upon [nupic.core-PR#276](https://github.com/numenta/nupic.core/pull/276), which builds upon [nupic.core-PR#318](https://github.com/numenta/nupic.core/pull/318), etc. This is not a problem as long as all these pull requests declare that they are building upon other PRs, so in the future PR authors will need ensure their PRs have these declarations. 
 
-#### Questions
+#### Serialization [Windows build: Include NTA_SERIALIZATION_ON](https://github.com/numenta/nupic.core/pull/318)
+
+We would like to close [Windows build: Include NTA_SERIALIZATION_ON](https://github.com/numenta/nupic.core/pull/318) in favor of fixing up Cap'n Proto properly for Windows builds. I've replaced it with [Ensure Cap'n Proto doesn't break Windows builds](https://github.com/numenta/nupic.core/issues/321), which presents a broader problem to solve. [Richard Crowder](https://github.com/rcrowder) has already commented on this, and we agree with his assessment. 
+
+### Questions
 - What Windows versions are we going to target?
 - What tests should be run on Appveyor before we decide to release? (unit, integration, swarming)
 - Do we need to set up a `nupic.core` Appveyor build that publishes Windows-specific binary files to S3 for the NuPIC build to use when running on Appveyor?
