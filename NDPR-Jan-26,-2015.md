@@ -16,6 +16,10 @@ There is some overlap in tickets in the current [Roadmap]() for 0.2.0. Specifica
 
 We would like to close [Windows build: Include NTA_SERIALIZATION_ON](https://github.com/numenta/nupic.core/pull/318) in favor of fixing up Cap'n Proto properly for Windows builds. I've replaced it with [Ensure Cap'n Proto doesn't break Windows builds](https://github.com/numenta/nupic.core/issues/321), which presents a broader problem to solve. [Richard Crowder](https://github.com/rcrowder) has already commented on this, and we agree with his assessment. 
 
+### Next Steps
+
+The ball is in the court of NuPIC Reviewers to review [Windows build: Discard NTA_PLATFORM_* in favor of NTA_OS_* and NTA_ARCH_* macro variables](https://github.com/numenta/nupic.core/pull/313), because it is a bottleneck for further PRs (as described above). 
+
 ### Questions
 - What Windows versions are we going to target?
 - What tests should be run on Appveyor before we decide to release? (unit, integration, swarming)
