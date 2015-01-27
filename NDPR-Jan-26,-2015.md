@@ -10,7 +10,7 @@ Tasks related to Appveyor integration with current build pipelines and tooling w
 
 There is some overlap in tickets in the current [Roadmap]() for 0.2.0. Specifically, the two super tasks both provide `nupic.core` subtasks. I would like to rearrange these tickets so that all `nupic.core` issues are defined under one super task. 
 
-@david-ragazzi has created all the necessary PRs to close out https://github.com/numenta/nupic.core/issues/266 if they were all merged. These PRs build upon each other, which has caused a little confusion for us. For example, https://github.com/numenta/nupic.core/pull/322 builds upon https://github.com/numenta/nupic.core/pull/276, which builds upon https://github.com/numenta/nupic.core/pull/318, etc. This is not a problem as long as all these pull requests declare that they are building upon other PRs, so in the future PR authors will need ensure their PRs have these declarations. 
+[david-ragazzi](https://github.com/david-ragazzi) has created all the necessary PRs to close out https://github.com/numenta/nupic.core/issues/266 if they were all merged. These PRs build upon each other, which has caused a little confusion for us. For example, https://github.com/numenta/nupic.core/pull/322 builds upon https://github.com/numenta/nupic.core/pull/276, which builds upon https://github.com/numenta/nupic.core/pull/318, etc. This is not a problem as long as all these pull requests declare that they are building upon other PRs, so in the future PR authors will need ensure their PRs have these declarations. 
 
 #### Questions
 - What Windows versions are we going to target?
