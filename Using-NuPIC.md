@@ -86,7 +86,7 @@ Try this [interesting example](https://github.com/numenta/nupic/tree/master/exam
 
 ### Multiple Hierarchical Levels with Classifiers and Anomaly Detection
 
-Check out this example (https://github.com/numenta/nupic/blob/master/examples/network/hierarchy_network_demo.py) of a network with two hierarchical levels (no feedback), each with a Spatial Pooler and a Temporal Memory. It also illustrates how to add classifiers and also how to compute anomaly scores.
+Check out this [example] (https://github.com/numenta/nupic/blob/master/examples/network/hierarchy_network_demo.py) of a network with two hierarchical levels (no feedback), each with a Spatial Pooler and a Temporal Memory. It also illustrates how to add classifiers and also how to compute anomaly scores.
 
 ### [Other Projects Using NuPIC](Projects)
 
