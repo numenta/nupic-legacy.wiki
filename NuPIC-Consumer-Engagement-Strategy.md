@@ -1,5 +1,5 @@
 ### Goals
-The primary goal of Numenta is to increase the adoption and usage of the Cortical Learning Algorithm (CLA). With regards to the NuPIC project, this translates into two very clear objectives:
+The primary goal of Numenta is to increase the adoption and usage of the Hierarchical Temporal Memory (HTM). With regards to the NuPIC project, this translates into two very clear objectives:
 
 1. Increase the number of productive developers of NuPIC
 2. Increase the number of code contributors to NuPIC
@@ -47,13 +47,13 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 
 #### Watcher ⟹ Builder Obstacles
 - doesn't understand what NuPIC is
-- doesn't agree that the CLA is a viable and useful technology, and would rather pursue traditional AI
+- doesn't agree that the HTM is a viable and useful technology, and would rather pursue traditional AI
 - can't find what they're looking for, for example:
   - an answer to a specific question
   - a place to start a conversation on a topic
   - the codebase itself
   - confirmation that this project is the same project hinted at in Jeff's book, _On Intelligence_
-- will not consider the CLA until it has been published in a peer-reviewed journal
+- will not consider the HTM until it has been published in a peer-reviewed journal
 - NuPIC does not have an interface for their desired environment or programming language
 
 #### Builder ⟹ Experimenter Obstacles
@@ -67,10 +67,10 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 - confusion about how to set up model parameters
 - results are too hard to interpret
 - results are not good enough or unexpected
-  - CLA might not see any patterns, but Experimenter cannot tell if that is the case
+  - HTM might not see any patterns, but Experimenter cannot tell if that is the case
   - data may be noisy and require aggregation or cleanup
 - can't figure out how to properly set up anomoly detection
-- can't understand the CLA representation of the data stream
+- can't understand the HTM representation of the data stream
 
 
 ### Addressing Obstacles
@@ -78,9 +78,9 @@ As shown it the above graphic, various obstacles restrict unfettered flow of con
 #### Watcher ⟹ Builder Obstacles
 1. Refocus <http://numenta.org> towards engaging *Watchers* and converting them into *Builders*
   - **Landing page** should draw in new watchers to consume as much content as possible.
-  - **Top-level "CLA primer" page** should give a high-level overview of concepts, to include details visualizations, animations, etc. This should be entirely theory, and not mention NuPIC code at all. This audience is laymen interesting in biologically-inspired machine intelligence. At the end, we can link to the white paper.
-  - **NuPIC Code Primer page** should give a high-level overview of what the  NuPIC codebase is. It should not explain CLA concepts, but be focused on describing the software engineering aspects of the codebase. The audience here are Watchers with coding experience who want to find out more about the structure of the codebase.
-  - **Why this is important page** will explain to laymen, academics, and software engineer audiences alike why we think this is the only pathway towards truly intelligent machines. It should also describe why and how this technology will benefit humanity, as well as putting NuPIC and the CLA in perspective with respect to the upcoming advancements required for truly intelligence machines to appear.
+  - **Top-level "HTM primer" page** should give a high-level overview of concepts, to include details visualizations, animations, etc. This should be entirely theory, and not mention NuPIC code at all. This audience is laymen interesting in biologically-inspired machine intelligence. At the end, we can link to the white paper.
+  - **NuPIC Code Primer page** should give a high-level overview of what the  NuPIC codebase is. It should not explain HTM concepts, but be focused on describing the software engineering aspects of the codebase. The audience here are Watchers with coding experience who want to find out more about the structure of the codebase.
+  - **Why this is important page** will explain to laymen, academics, and software engineer audiences alike why we think this is the only pathway towards truly intelligent machines. It should also describe why and how this technology will benefit humanity, as well as putting NuPIC and HTM in perspective with respect to the upcoming advancements required for truly intelligence machines to appear.
   - **FAQ** page should be highly visible and fully populated with categorized Q/A
 2. Introduce a "buildless" options for **Watcher** installation, like pip or easy_install. This essentially removes the **Builder** phase entirely.
 
