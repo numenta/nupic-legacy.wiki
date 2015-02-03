@@ -22,17 +22,17 @@ For the commands below, you will need to enter these through your SSH client.
 sudo docker pull numenta/nupic
 ```
 
-## Test it out make python_unit_tests
+## Test it out
 Run the Python unit tests:
 ```
-sudo docker run numenta/nupic /bin/bash -c "cd /usr/local/src/nupic/build/scripts; make python_unit_tests"
+sudo docker run numenta/nupic /usr/local/src/nupic/scripts/run_nupic_tests -u --coverage
 ```
-Run the C++ unit tests:
+Run the Python HTM Network API tests:
 ```
-sudo docker run numenta/nupic /bin/bash -c "cd /usr/local/src/nupic/build/scripts; make cpp_unit_tests"
+sudo docker run numenta/nupic /usr/local/src/nupic/bin/py_region_test
 ```
 
-You can similarly run the other tests, but it will fail the Python OPF integration tests (`make python_integration_tests`), unless you install MySQL in your container.
+You can similarly run the other tests, but it will fail the Python swarming tests, unless you install MySQL in your container.
 
 Run the hotgym example:
 ```
