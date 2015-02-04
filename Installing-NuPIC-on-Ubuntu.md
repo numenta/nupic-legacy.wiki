@@ -71,4 +71,4 @@ If you have problems with the `python setup.py install` command, try cleaning ou
 
 ## Not enough memory for compilation
 
-If you run in VM (or on a system with quite low RAM), for compilation it seems the `gcc` requires atleast 2GB RAM memory, otherwise you can see errors like in this (thread)[https://github.com/numenta/nupic/issues/1803#issuecomment-72925615]
+If you run in VM (or on a system with quite low RAM), for compilation it seems the `gcc` requires atleast 2GB RAM memory, otherwise you can see errors like in [this thread](https://github.com/numenta/nupic/issues/1803#issuecomment-72925615)
