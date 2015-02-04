@@ -48,7 +48,7 @@ Presentations given on Saturday and Sunday will need to be recorded. Demos Sunda
 - Video recording of speakers (would be nice, but not essential, to get video of audience when questions are asked)
 - Audio recording of speakers and audience
   - Lavalier or headset mic for speakers
-  - Wireless handhelp microphone for audience
+  - Wireless handheld microphone for audience
 - Extra lighting for presentation area if needed
   - If daylight is a lighting source, be sure to view the area at night to identify if extra lighting is necessary
 - Ability to capture the screens of presenters, or at least record the projection of their screens to be spliced into the published video during editing. 
