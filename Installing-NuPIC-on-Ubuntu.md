@@ -68,3 +68,7 @@ After you've removed the package, run `pip install --user -r $NUPIC/external/com
 # Troubleshooting
 
 If you have problems with the `python setup.py install` command, try cleaning out your local checkout by running `git clean -dfx`. WARNING: This will clear out any local files that are not controlled by git. 
+
+## Not enough memory for compilation
+
+If you run in VM (or on a system with quite low RAM), for compilation it seems the `gcc` requires atleast 2GB RAM memory, otherwise you can see errors like in this (thread)[https://github.com/numenta/nupic/issues/1803#issuecomment-72925615]
