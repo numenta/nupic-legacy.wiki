@@ -24,6 +24,6 @@ d) Alter the HTM algorithms to allow 'locking-in' of synapses once they have rea
 
 
 
-3. 
+3. Enter your question
 
     - _Your Name_
