@@ -12,19 +12,17 @@
 
     - Michael Roy Ames
 
-Background:  People can remember things that they learned years previously whilst continuing to learn new things. The current HTM implementation does not do this automatically because the permanence values of connectedSynapses are decremented during learning when they are not active, also a cell's connectedSynapses may be recycled (by boosting) if their activity falls below the minDutyCycle. Newer learning will overwrite older learning that has not been active in a while, and though this is tunable by changing permanenceDec and minDutyCycle() values, older learning will eventually be recycled.
-
-Possible answers (no particular order):
-
-a) Save older learning by saving a copy of the NuPIC network. This requires no reprogramming, but it does require operator intervention.
-
-b) Build NuPIC networks large enough so that past learning is rarely 'forgotten'.   This requires no reprogramming, but the needed computing resources appear to be impractical for larger networks.
-
-c) When learning is needed within an already valuable NuPIC network, expand the network by adding a new sets of regions, then allow learning to occur only on the new regions. This requires operator intervention, and some reprogramming to enable region-specific learning flags.
-
-d) Alter the HTM algorithms to allow 'locking-in' of synapses once they have reached a certain combination of permanence, activity, and duration so that the synapses are not recycled. This requires some reprogramming, zero operator intervention, but will result in some NuPIC regions that become 'full' of locked-in synapses.
-
-
+> Background:  People can remember things that they learned years previously whilst continuing to learn new things. The current HTM implementation does not do this automatically because the permanence values of connectedSynapses are decremented during learning when they are not active, also a cell's connectedSynapses may be recycled (by boosting) if their activity falls below the minDutyCycle. Newer learning will overwrite older learning that has not been active in a while, and though this is tunable by changing permanenceDec and minDutyCycle() values, older learning will eventually be recycled.
+> 
+> Possible answers (no particular order):
+> 
+> a) Save older learning by saving a copy of the NuPIC network. This requires no reprogramming, but it does require operator intervention.
+> 
+> b) Build NuPIC networks large enough so that past learning is rarely 'forgotten'.   This requires no reprogramming, but the needed computing resources appear to be impractical for larger networks.
+> 
+> c) When learning is needed within an already valuable NuPIC network, expand the network by adding a new sets of regions, then allow learning to occur only on the new regions. This requires operator intervention, and some reprogramming to enable region-specific learning flags.
+> 
+> d) Alter the HTM algorithms to allow 'locking-in' of synapses once they have reached a certain combination of permanence, activity, and duration so that the synapses are not recycled. This requires some reprogramming, zero operator intervention, but will result in some NuPIC regions that become 'full' of locked-in synapses.
 
 
 3. I've heard that the "proper" temporal pooling implementation is the missing critical feature, holding people back from doing great things with Nupic. Is that true? If yes, is this task being planned/worked on? I looked at the roadmap (http://status.numenta.org/roadmap), and I don't see anything about that. Is there a different roadmap with the conceptual development plan? 
