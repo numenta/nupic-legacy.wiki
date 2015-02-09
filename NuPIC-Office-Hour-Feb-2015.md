@@ -24,6 +24,7 @@ d) Alter the HTM algorithms to allow 'locking-in' of synapses once they have rea
 
 
 
+
 3. I've heard that the "proper" temporal pooling implementation is the missing critical feature, holding people back from doing great things with Nupic. Is that true? If yes, is this task being planned/worked on? I looked at the roadmap (http://status.numenta.org/roadmap), and I don't see anything about that. Is there a different roadmap with the conceptual development plan? 
 
     - Michael Klachko
