@@ -2,7 +2,7 @@
 
 ## Community Questions / Topics
 
-- A good opportunity to plug the IRC channel again once in a while. Those who enjoy live interaction of the office hours kind probably also enjoy live chat on IRC but may not know about it. -- Rik
+- A good opportunity to plug the IRC channel again once in a while. Those who enjoy live interaction of the office hours kind probably also enjoy live chat on IRC but may not know about it. -- Rik-who-has-an-IRC-client-implanted-in-his-forehead
 
 1. When a column sees new input for the first time all the cells in the column become active.  Once that input becomes part of a predicted pattern only one of the cells will be in a predicted or active state.  How does a column choose which cell is going to represent the expected input?  Is it based on connections to cells in different columns?
 
