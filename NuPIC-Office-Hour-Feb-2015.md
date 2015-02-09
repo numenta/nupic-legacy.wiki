@@ -23,7 +23,6 @@ c) When learning is needed within an already valuable NuPIC network, expand the 
 d) Alter the HTM algorithms to allow 'locking-in' of synapses once they have reached a certain combination of permanence, activity, and duration so that the synapses are not recycled. This requires some reprogramming, zero operator intervention, but will result in some NuPIC regions that become 'full' of locked-in synapses.
 
 
+3. I've heard that the "proper" temporal pooling implementation is the missing critical feature, holding people back from doing great things with Nupic. Is that true? If yes, is this task being planned/worked on? I looked at the roadmap (http://status.numenta.org/roadmap), and I don't see anything about that. Is there a different roadmap with the conceptual development plan? 
 
-3. Enter your question
-
-    - _Your Name_
+    - Michael Klachko
