@@ -2,6 +2,10 @@
 
 - [Matt Taylor](https://github.com/rhyolight)
 
+### [HTM.Java](https://github.com/numenta/htm.java) Lead
+
+- [David Ray](https://github.com/cogmission)
+
 ### Virtualization
 
 - [Jeff Fohl](https://github.com/jefffohl) (VMs)
