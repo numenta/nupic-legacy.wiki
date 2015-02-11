@@ -1,6 +1,6 @@
 ## Prerequisites
 
-1. Read the [HTM White Paper]http://numenta.org/htm-white-paper.html).
+1. Read the [HTM White Paper](http://numenta.org/htm-white-paper.html).
 1. Review content about [NuPIC Theory](CLA-and-HTM-Theory).
 3. Check out the [NuPIC Walkthrough](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb) ([source](http://github.com/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb))
 
