@@ -120,9 +120,9 @@ No:
 
 Imports should be grouped in the following order:
 
-1 standard library imports, e.g., libraries that come with Python such as `collections`
+1 Standard library imports, e.g., libraries that come with Python such as `collections`
 
-2 related third party imports, i.e., anything non-nupic that we would have to add to `external/common/requirements.txt`
+2 Related third party imports, i.e., anything non-nupic that we would have to add to `external/common/requirements.txt`
 
 3 NuPIC imports (only if in a non-nupic repository)
 
