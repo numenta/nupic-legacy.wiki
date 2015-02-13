@@ -27,8 +27,7 @@
 A detailed introduction to the components of NuPIC. Includes encoders, the spatial pooler, and swarming. Contains live code running in an iPython Notebook, which is included as a reference.
 
 - [Slides](http://www.slideshare.net/numenta/beginners-guide-to-nupic)
-- [iPython Notebook Static](http://nbviewer.ipython.org/url/fer.io/~scott/nupic_overview.ipynb)
-- [iPython Notebook](http://fer.io/~scott/nupic_overview.ipynb)
+- [iPython Notebook](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb)
 
 ## Tutorials
 
