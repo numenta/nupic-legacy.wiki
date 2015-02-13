@@ -108,13 +108,24 @@ Yes:
                                  myFunc2,
                                  myVeryLongFunc3)
 
-### import *
+### Wildcard imports
 
 Do not use import *.  It pollutes the global namespace and makes it difficult to determine where symbols are defined.
 
 No:
 
     from subprocess import *
+ 
+### Import Grouping
+
+Imports should be grouped in the following order:
+
+1 standard library imports, e.g., libraries that come with Python such as `collections`
+2 related third party imports, i.e., anything non-nupic that we would have to add to `external/common/requirements.txt`
+3 NuPIC imports (only if in a non-nupic repository)
+4 Local imports (other packages from current repository)
+
+Within each group the imports should be ordered alphabetically. There should be a blank line between each group of imports. 
 
 ## Quotes
 
