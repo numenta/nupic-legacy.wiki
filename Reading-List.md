@@ -18,6 +18,10 @@ _Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail
 
 _Notes: A book about consciousness.  His 2001 paper "A sensorimotor account of vision and visual consciousness" focuses on perception and is a harder read._
 
+* Kandel, Eric. _Principles of Neural Science._ 2013. ISBN-10: 0071390111 | ISBN-13:978-0071390118
+
+_Notes: General neuroscience reference book._
+
 ## Neuroscience Papers
 
 #### Laminar and Columnar Structure
