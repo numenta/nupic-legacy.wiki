@@ -33,7 +33,7 @@ Each of these 3 components is in a separate set of modules. Metrics and writing 
 
 ### The Model Interface
 
-The OPF defines the abstract "Model" interface for the implementation of any online learning model. Implementers typically subclass the [base class](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/model.py) provided. All models must implement the following methods:
+The OPF defines the abstract "Model" interface for the implementation of any online learning model. Implementers typically subclass the [base class](https://github.com/numenta/nupic/blob/master/nupic/frameworks/opf/model.py) provided. All models must implement the following methods:
 
 -   **\_\_init\_\_(modelDescription, inferenceType)**
 
@@ -108,7 +108,7 @@ Additionally, for some model types (such as the CLA model), the translated input
 The ModelResult object is the main data container in the OPF. When a record is fed to a model, it instantiates a new ModelResult instance, which contains model input and inferences, and is shuttled around to the various OPF modules. Below is a description of each of the ModelResult attributes. They default to **None** when the ModelResult is instantiated, and must be populated by the Model object.
 
 - **rawInput**: This is the exact record that is fed into the model. It is a dictionary-like object where the keys are the input field names, and the values are input values of the fields. All the input values maintain their original types.
-- **sensorInput**: The tranlated input record, as well as auxillary information about the input (See below)
+- **sensorInput**: The translated input record, as well as auxiliary information about the input (See below)
 - **inferences**: A dictionary that contains the output of a model (i.e. it's inference). The keys are InferenceElement values (described below), and the values are the corresponding inference values
 - **metrics**: A dictionary where the keys are the unique metric labels, and the values are the metric values (a single float). This is the only element that is not populated by the model object, but by the surrounding code.
 
