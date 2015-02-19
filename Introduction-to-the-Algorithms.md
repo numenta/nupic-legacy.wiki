@@ -9,8 +9,8 @@
  - His current working code is here: [helloworld.py](https://github.com/lonesword/nupichelloworld/blob/master/helloworld.py)
 
 - For doing classification, take a look at:
- - [KNNClassifier.py -- LINK BROKEN](https://github.com/numenta/nupic/blob/master/py/nupic/algorithms/KNNClassifier.py)
- - [classifier examples -- LINK BROKEN](https://github.com/numenta/nupic/blob/master/tests/integration/py2/nupic/algorithms/knn_classifier_test/)
+ - [KNNClassifier.py](https://github.com/numenta/nupic/blob/master/nupic/algorithms/KNNClassifier.py)
+ - [classifier examples -- LINK BROKEN](https://github.com/numenta/nupic/tree/master/tests/integration/nupic/algorithms/knn_classifier_test)
 
 - The hotgym client is probably the easiest one to use if you want an end to end system.
  - [opf clients](https://github.com/numenta/nupic/tree/master/examples/opf/clients)
