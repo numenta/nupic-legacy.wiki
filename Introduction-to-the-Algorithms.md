@@ -10,7 +10,7 @@
 
 - For doing classification, take a look at:
  - [KNNClassifier.py](https://github.com/numenta/nupic/blob/master/nupic/algorithms/KNNClassifier.py)
- - [classifier examples -- LINK BROKEN](https://github.com/numenta/nupic/tree/master/tests/integration/nupic/algorithms/knn_classifier_test)
+ - [classifier examples](https://github.com/numenta/nupic/tree/master/tests/integration/nupic/algorithms/knn_classifier_test)
 
 - The hotgym client is probably the easiest one to use if you want an end to end system.
  - [opf clients](https://github.com/numenta/nupic/tree/master/examples/opf/clients)
