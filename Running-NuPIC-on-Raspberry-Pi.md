@@ -1,3 +1,14 @@
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/building-nupic.png"/>
+  </td>
+  <td>
+    <strong>UNDER CONSTRUCTION:</strong> This section needs some work. Matt is building NuPIC on a new Raspberry Pi 2 after recent NuPIC build changes, so the instructions below will be changing significantly. 
+  </td>
+</tr>
+</table>
+
 ### Requirements
 * Minimum of 8GB SD card
 * Download and install a [Raspbian image](http://www.raspberrypi.org/downloads)
