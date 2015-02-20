@@ -21,3 +21,10 @@ See details on writing schema in the [Cap'n Proto documentation](http://kentonv.
 ### Conventions
 
 Please append schema names with `Proto` (like `SpatialPoolerProto`). There is an issue limiting our ability to wrap generated C++ code in namespaces so it is important to append with `Proto` to avoid collisions. The schema files should generally be named the same as the primary schema in the file.
+
+Also pay attention to data types. You may need to explicitly cast values when deserializing in Python.
+
+### Sample Integrations
+
+- [C++ Spatial Pooler](https://github.com/numenta/nupic.core/pull/248)
+- [Python Spatial Pooler](https://github.com/numenta/nupic/pull/1837)
