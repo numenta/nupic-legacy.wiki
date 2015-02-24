@@ -4,8 +4,13 @@
     <img src="https://github.com/numenta/nupic/wiki/images/icons/building-nupic.png"/>
   </td>
   <td>
-    <strong>UNDER CONSTRUCTION:</strong> This section needs some work. Matt is building NuPIC on a new Raspberry Pi 2 after recent NuPIC build changes, so the instructions below will be changing significantly. 
+    <strong>UNDER CONSTRUCTION:</strong> This section needs some work. Matt is building NuPIC on a new Raspberry Pi 2 after recent NuPIC build changes, so the instructions below will be changing significantly. To be clear...
   </td>
+</tr>
+<tr>
+<td colspan=2>
+<h2>THESE INSTRUCTIONS DON'T WORK</h2>
+</td>
 </tr>
 </table>
 
