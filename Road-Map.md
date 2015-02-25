@@ -29,7 +29,7 @@ The Road Map is not an editable document. It is populated with data entirely fro
 Use the following ["task list" markdown syntax](https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments) to define sub-tasks. Each line of markdown in the task list must either contain the issue number using the `#1234` syntax, or the URL to the issue. For example, the tasks defined below will link properly to the super issue:
 
 ```
-- [ ] Derived implementations of SP (`FlatSpatialPooler.*`): This removal already was discussed. Issue: https://github.com/numenta/nupic.core/issues/350
+- [ ] Derived implementations of SP: https://github.com/numenta/nupic.core/issues/350
 - [ ] Vision code. Issue: #1863 
 ```
 
