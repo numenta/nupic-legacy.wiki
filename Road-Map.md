@@ -4,7 +4,7 @@ Our Road Map is dynamically generated from GitHub Issues.
 
 It reflects the state of our primary NuPIC repositories: [`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64).
 
-Only **super issues** are displayed within Road Map Milestones. These are the primary high-level initiatives to be completed. They should group together sub-tasks.
+There are two sections displayed within Road Map Milestones. The <u>Major Initiatives</u> section contains "super issues", which are the primary high-level initiatives to be completed. They should define a high-level goal and contain a list of sub-tasks, which are also GitHub issues.
 
 ## Proper Issue Formatting
 
@@ -16,28 +16,26 @@ The Road Map is not an editable document. It is populated with data entirely fro
 
 - create an issue in a primary repo ([`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), or [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64))
 - apply the `super` label if this is a super issue
-- assign the issue to a milestone
+- assign the issue to an existing milestone like `0.2.0`, `0.2.1`, or `0.5.0`, etc. 
 - provide a high-level description of the initiative at the top of the issue description
 - provide a list of sub-tasks that must be complete for the initiative to be considered done
-- format the list of sub-tasks properly
-- separate the description from the list of sub-tasks with the `* * *` markdown line (horizontal rule syntax)
+  - format the list of sub-tasks properly ([see below](#proper-sub-task-formatting))
+  - each sub-task issue should be assigned to the same milestone as the super issue
 
 > **NOTE**: If you do not have the permissions to do the tasks above, contact a [committer](numenta.org/committers/) for help. 
 
 #### Proper Sub-Task Formatting
 
-Use the following syntax when listing issue sub-tasks within super issues:
+Use the following ["task list" markdown syntax](https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments) to define sub-tasks. Each line of markdown in the task list must either contain the issue number using the `#1234` syntax, or the URL to the issue. For example, the tasks defined below will link properly to the super issue:
 
-    - [ ] [TITLE OF ISSUE 1](URL TO ISSUE 1)
-    - [ ] [TITLE OF ISSUE 2](URL TO ISSUE 2)
+```
+- [ ] Derived implementations of SP (`FlatSpatialPooler.*`): This removal already was discussed. Issue: https://github.com/numenta/nupic.core/issues/350
+- [ ] Vision code. Issue: #1863 
+```
 
-OR
+You may also include "task list" items that do not link to a sub-task issue (as a placeholder, or because the subtask is too trivial to create an issue). 
 
-    - [X] #2345
-
-If you do this correctly, the progress indicators on the [Road Map](http://status.numenta.org/roadmap) will be automatically updated, and a list of subtasks will populate within super issues. 
-
-If there are sub-tasks within a super issue that do not have associated issues, you should still use the `- [ ]` checkbox syntax so the progress indicators are valid.
+If you do this correctly, the progress indicators on the [Road Map](http://status.numenta.org/roadmap) will be automatically updated, and a list of subtask links will populate below each super issue. 
 
 #### Super Issue Formatting Example
 
