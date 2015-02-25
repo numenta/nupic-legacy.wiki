@@ -22,7 +22,7 @@ The Road Map is not an editable document. It is populated with data entirely fro
   - format the list of sub-tasks properly ([see below](#proper-sub-task-formatting))
   - each sub-task issue should be assigned to the same milestone as the super issue
 
-> **NOTE**: If you do not have the permissions to do the tasks above, contact a [committer](numenta.org/committers/) for help. 
+> **NOTE**: If you do not have the permissions to do the tasks above, contact a [committer](http://numenta.org/committers/) for help. 
 
 #### Proper Sub-Task Formatting
 
