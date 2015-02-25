@@ -31,6 +31,7 @@ Use the following ["task list" markdown syntax](https://github.com/blog/1375%0A-
 ```
 - [ ] Derived implementations of SP: https://github.com/numenta/nupic.core/issues/350
 - [ ] Vision code. Issue: #1863 
+- [ ] [move randomSP from flat spatial pooler to SP and remove FlatSP](https://github.com/numenta/nupic.core/issues/350)
 ```
 
 You may also include "task list" items that do not link to a sub-task issue (as a placeholder, or because the subtask is too trivial to create an issue). 
