@@ -1,13 +1,15 @@
-Functions: _lower_case_ name. Ex: 
+# Naming
+
+**Functions**: _lower_case_ name. Ex: 
 `do_something(...)`
 
-Global variables: _UPPER_CASE_ name. Ex: 
+**Global variables**: _UPPER_CASE_ name. Ex: 
 `set(SOMEVARIABLE "...")`
 
-Local variables: _lower_case_ name. Ex: 
+**Local variables**: _lower_case_ name. Ex: 
 `set(some_variable "...")`
 
-Control statements: _lower_case_ name without repeat the condition in the closing brackets. Ex:
+**Control statements**: _lower_case_ name without repeat the condition in the closing brackets. Ex:
 ```
 if(condition)
   ...
@@ -16,13 +18,13 @@ else() # not repeat condition
 endif() # not repeat condition
 ```
 
-Operators: _UPPER_CASE_ name. Ex: 
+**Operators**: _UPPER_CASE_ name. Ex: 
 `if(condition STREQUAL "")`
 
-Directives and/or extra options:  _UPPER_CASE_ name. Ex: 
+**Directives and/or extra options**:  _UPPER_CASE_ name. Ex: 
 `do_something(... USE_THIS)`
 
-===
+# Examples
 
 An real-world example:
 
