@@ -1,4 +1,4 @@
-# Naming
+## Naming
 
 **Functions**: _lower_case_ name. Ex: 
 `do_something(...)`
@@ -24,7 +24,7 @@ endif() # not repeat condition
 **Directives and/or extra options**:  _UPPER_CASE_ name. Ex: 
 `do_something(... USE_THIS)`
 
-# Examples
+## Examples
 
 An real-world example:
 
