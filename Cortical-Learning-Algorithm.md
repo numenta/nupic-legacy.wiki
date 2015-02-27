@@ -1,4 +1,4 @@
-Primary documentation for the CLA is in the [white paper](http://numenta.org/cla-white-paper.html).
+Primary documentation for the CLA is in the [white paper - 404 not found](http://numenta.org/cla-white-paper.html).
 
 See also:
 - [Encoders](Encoders)
