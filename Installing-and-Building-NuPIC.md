@@ -37,7 +37,7 @@ If you think you might contribute code back to NuPIC, follow the instructions be
 ### Dependencies:
 
  * [Python 2.7 & development headers](https://docs.python.org/devguide/setup.html#build-dependencies)
- * Compiler toolchain with support for C++11 such as GCC >= 4.7 (Linux-only), or llvm/clang
+ * Compiler toolchain with support for C++11 such as GCC >= 4.8 (Linux-only), or llvm/clang
  * Make
  * CMake
 
