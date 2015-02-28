@@ -4,8 +4,8 @@ This level contains implementations of the Spatial and
 Temporal Poolers. If you just want to work with the raw algorithms, this is
 the easiest level to use.  The file spatial_pooler.py contains a clean
 implementation of the spatial pooler that can be used directly. See
-hello_tp.py for how to use the temporal pooler directly. Matt used this for
-his nupic_nlp implementation.
+`hello_tp.py` for how to use the temporal pooler directly. Matt used this for
+his `nupic_nlp` implementation.
 
 #Network API
 
