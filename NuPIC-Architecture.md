@@ -22,13 +22,13 @@ The design goals of the Network Engine were:
 
 -	Provide all essential functionality for using HTM Networks, but no more.
 Additional functionality will be provided by layered libraries. 
--	Excellent performance
+-	Excellent performance.
 The Network Engine should add negligible overhead.
 -	Easy to understand and use. 
 The API should be consistent and easy to learn; it should not use fancy or obscure language features.
--	Clean architecture and transparent behavior
+-	Clean architecture and transparent behavior.
 A "Network" is a Network, not a proxy; no asynchronous operation; exceptions propagate directly to the caller and the call stack is visible and comprehensible. 
--	Easy to add support for new algorithms
+-	Easy to add support for new algorithms.
 Modular architecture for algorithms; isolate algorithm developers from needing to know much about Network Engine internals. 
 
 ### 3	Overview of the Network Engine
