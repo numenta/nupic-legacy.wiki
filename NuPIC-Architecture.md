@@ -127,7 +127,7 @@ These values are not needed for any computation.
 
 Most of the real work of a Region (`compute()` and `execute()` methods, getting and setting parameters) is delegated to a `RegionImpl`.
 Each Region contains a single `RegionImpl`, which is gets from the `RegionImplFactory`.
-A RegionImpl determines what inputs, outputs, and parameters a Region has. 
+A `RegionImpl` determines what inputs, outputs, and parameters a Region has. 
 
 The Region can profile itself, recording accumulated time in `compute()` and in `execute()` methods. 
 
@@ -159,20 +159,20 @@ The `RegionSpec` includes a list of inputs, outputs, parameters, and execute met
 
 ### 4.4	Output
 
-An Output is essentially a contiguous buffer of typed data (in the data_ member), plus a list of Links whose source is that Output.
+An Output is essentially a contiguous buffer of typed data (in the `data_` member), plus a list of Links whose source is that Output.
 The buffer is not allocated when the Output is created, but in the `initialize()` method, which is called (indirectly) at Network initialization time. 
 
 Output objects are allocated in the Region constructor, which creates an Output for each output specified in the `RegionSpec`. 
 
 The size of the Output buffer is specified by the `RegionImpl` (via `getNodeOutputElementCount`), i.e.:
 
--	Region creates Output
--	Region creates `RegionImpl`
--	Region queries `RegionImpl` for output buffer size
--	During initialization, Region asks Output to allocate buffer of given size
+-	Region creates Output.
+-	Region creates `RegionImpl`.
+-	Region queries `RegionImpl` for output buffer size.
+-	During initialization, Region asks Output to allocate buffer of given size.
 
 (Note: currently, the output size is calculated from the `NodeOutputElementCount` times the number of nodes in the Region.
-If we move to one node per Region, the output size will be given directly by the RegionImpl). 
+If we move to one node per Region, the output size will be given directly by the `RegionImpl`). 
 
 The Output has a list of pointers to Links for which it is the source, but it does not own those links (links are owned by the Input on the other side). 
 
