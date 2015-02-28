@@ -4,7 +4,7 @@
 
 ### 1	Introduction
 
-The Numenta Platform for Intelligent Computing (NuPIC) allows programmers to design, create, train, test and deploy Hierarchical Temporary Memory (HTM) technology. As described in the NuPIC 2 Overview document, NuPIC consists of a Network Engine library along with layered software including examples and frameworks. Core HTM functionality is provided by the Network Engine, which can create and manipulate HTM Networks. 
+The Numenta Platform for Intelligent Computing (NuPIC) allows programmers to design, create, train, test, and deploy Hierarchical Temporary Memory (HTM) technology. As described in the NuPIC 2 Overview document, NuPIC consists of a Network Engine library along with layered software including examples and frameworks. Core HTM functionality is provided by the Network Engine, which can create and manipulate HTM Networks. 
 
 ### 2	Goals and Technical Requirements
 
@@ -19,7 +19,7 @@ The design goals of the Network Engine were:
 -	Provide all essential functionality for using HTM Networks, but no more.
 Additional functionality provided by layered libraries. 
 -	Excellent performance
-The Network Engine should add negligible overhead
+The Network Engine should add negligible overhead.
 -	Easy to understand and use. 
 The API should be consistent and easy to learn; it should not use fancy or obscure language features.
 -	Clean architecture and transparent behavior
@@ -31,30 +31,30 @@ Modular architecture for algorithms; isolate algorithm developers from needing t
 
 ### 3.1	Network Structure
 
-An example  HTM network is shown in Figure 1.
+An example HTM network is shown in Figure 1.
 
-[Needs to place example htm network here]
+[Needs to place example HTM network here]
 
 The key structural features of this network are:
--	A network is composed of zero or more named regions
--	A region has zero or more named inputs and zero or more named outputs
+-	A network is composed of zero or more named regions.
+-	A region has zero or more named inputs and zero or more named outputs.
 -	The output of one region may be connected to the input of another region with a link. 
 While the figure does not show it, an input may be linked to multiple outputs and vice-versa. 
 
 ### 3.2	Object Model
 
-The Network Engine is a library written in C++ using an object-oriented design. 
+The Network Engine is a library written in C++, using an object-oriented design. 
 
-The Network Engine defines a class corresponding to each of the components shown in Figure 1. Each of which is discussed in more detail in the next section. They are:
+The Network Engine defines a class corresponding to each of the components shown in Figure 1. Each of these is discussed in more detail in the next section:
 -	Network
 -	Region
 -	Input
 -	Output
 -	Link
 
-Additionally, the RegionImpl class provides a base class for different region types (which of which can implement a separate algorithm) and the LinkPolicy class provides a base class for different link behaviors. 
+Additionally, the RegionImpl class provides a base class for different region types (each of which can implement a separate algorithm). The LinkPolicy class provides a base class for different link behaviors. 
 
-A few other auxiliary classes are present in the API, including the NodeSpec, Collections and Dimensions.
+A few other auxiliary classes are present in the API, including the NodeSpec, Collections, and Dimensions.
 
 Note: as of 10/2010, a Region is logically a collection of one or more nodes, and there is a corresponding node class. It is possible that we will remove nodes from the object model. Because of this, nodes and region functionality related to nodes are not described in this document. 
 
@@ -94,19 +94,19 @@ A Region caches the following values. These values are not needed for any comput
 -	network -- needed by inspectors that start with one region but can open inspectors for other regions
 -	phase -- needed for serialization (more convenient to store with the region than with the network) and region.getPhases()
 
-Most of the real work of a Region (compute(), execute() methods, getting and setting parameters) is delegated to a RegionImpl. Each Region contains a single RegionImpl, which is gets from the RegionImplFactory.  A RegionImpl determines what inputs, outputs and parameters a Region has. 
+Most of the real work of a Region (compute(), execute() methods, getting and setting parameters) is delegated to a RegionImpl. Each Region contains a single RegionImpl, which is gets from the RegionImplFactory.  A RegionImpl determines what inputs, outputs, and parameters a Region has. 
 
 The Region can profile itself, recording accumulated time in compute() and in execute() methods. 
 
-Region has a set of setParameter/getParameter methods. These methods are typed (e.g. getParameterInt32) but not templated for several interacting reasons. They are typed because a typed interface is much faster an untyped interface (as in NuPIC 1) in which all values are converted to/from strings. The typed methods could have been overloaded (for setParameter only) but swig generates very slow code in this case. They could not be templated because they are passed through to RegionImpl, and templated methods on RegionImpl could not be overridden by subclasses (which is the whole point). 
+Region has a set of setParameter/getParameter methods. These methods are typed (e.g. getParameterInt32) but not templated for several interacting reasons. They are typed because a typed interface is much faster an untyped interface (as in NuPIC 1) in which all values are converted to/from strings. The typed methods could have been overloaded (for setParameter only) but SWIG generates very slow code in this case. They could not be templated because they are passed through to RegionImpl, and templated methods on RegionImpl could not be overridden by subclasses (which is the whole point). 
 
 The prepareInputs() method of Region evaluates all of the incoming links and copies necessary data into each of the Region's inputs. 
 
 ### 4.3	RegionImpl
 
-The RegionImpl does all of the algorithm-specific work of a region. It is a base class from which the actual algorithm-specific class is derived. Regions types implemented in C++ are derived directly from RegionImpl. The PyNodeBase class, which can load any Region type defined in Python, is also derived from RegionImpl. 
+The RegionImpl does all of the algorithm-specific work of a region. It is a base class from which the actual algorithm-specific class is derived. Region types implemented in C++ are derived directly from RegionImpl. The PyNodeBase class, which can load any Region type defined in Python, is also derived from RegionImpl. 
 
-All of the setup of inputs and outputs are done by the Region container, so that RegionImpl can focus just on computation and parameter management. 
+All of the setup of inputs and outputs is done by the Region container, allowing RegionImpl to focus on computation and parameter management. 
 
 A call to Network::run() goes to Region::compute() and then to RegionImpl::compute() -- these will all be visible in a stack trace from inside RegionImpl::compute(). In this sense, network computation is transparent, which was one of the design goals -- there are no proxies and no asynchronous behavior (unlike in the previous version of NuPIC). 
 
@@ -149,7 +149,7 @@ An Input or Output may have multiple links. An example of an Input with multiple
 
 The link also keeps track of its offset within its destination input buffer. The offset is calculated at Network initialization time, when all linking is complete. 
 
-Note: in the current Region model, where a Region is a collection of nodes, a Link performs the node-level mapping between Ouput and Input -- specifically, it can generate a splitter map, or directly generate the input for a specific destination node. This functionality is not described here because it may be removed.  A Link contains a LinkPolicy, also not described here, which is responsible for generating the splitter map. 
+Note: in the current Region model, where a Region is a collection of nodes, a Link performs the node-level mapping between Output and Input -- specifically, it can generate a splitter map, or directly generate the input for a specific destination node. This functionality is not described here because it may be removed.  A Link contains a LinkPolicy, also not described here, which is responsible for generating the splitter map. 
 
 ### 4.7	Collection
 
@@ -159,20 +159,20 @@ A Collection is a templatized container used throughout the API instead of STL c
 
 ### 5.1	Network serialization
 
-Networks are serialized into a "bundle", which is a directory with several files. Automatic zip support (so that the network bundle can be distributed as a single file) is anticipated, but won't be implemented until there is a demonstrated need. 
+Networks are serialized into a "bundle", which is a directory with several files. Automatic Zip support (so that the network bundle can be distributed as a single file) is anticipated, but won't be implemented until there is a demonstrated need. 
 
 Each network bundle contains:
 
--	A network structure file, network.yaml. This is a yaml-formatted file that specifies all of the regions and links in the file, but not the internal (RegionImpl) state of a region. 
+-	A network structure file, network.yaml. This is a YAML-formatted file that specifies all of the regions and links in the file, but not the internal (RegionImpl) state of a region. 
 
 -	One or more files for each RegionImpl, containing the state of the RegionImpl. For regions implemented in Python, this is usually the pickled state of the region. (Network bundles containing such pickled state cannot be safely shared because they essentially contain arbitrary code). The state of the first region is saved in files with a prefix "R0-"; the state of the next region is saved in files with the prefix "R1-", and so on. The region name is not part of the filename, so that region names are not restricted to names allowed by the filesystem. 
 
 Network serialization proceeds as follows:
 
 - The Network serializes its structure to the network.yaml file. 
--	Iterates through its Regions, asking them to serialize their state (exclusive of RegionImpl state)
+-	Iterates through its Regions, asking them to serialize their state (exclusive of RegionImpl state).
 -	Iterations through all of the links on all of the inputs on all of the regions, asking them to serialize their state. 
-- The Network asks each region to serialize its RegionImpl state to the bundle
+- The Network asks each region to serialize its RegionImpl state to the bundle.
 
 Network de-serialization is the reverse of the serialization process. 
 
@@ -203,5 +203,5 @@ A network callback is an arbitrary user-specified function that is called at eve
 
 ### 6	History, Implementation Status and Future Plans
 
-* Currently a Region is logically composed of one or more Nodes. The Node class may be removed as it does not appear to be necessary with the new algorithms. If Node is removed, Dimensions and NodeSet will also be removed. 
+* Currently a Region is logically composed of one or more Nodes. The Node class may be removed, as it does not appear to be necessary with the new algorithms. If Node is removed, Dimensions and NodeSet will also be removed. 
 * The Network Engine design allows "zero copy" links, in which a Region's input is a reference to an output of another region. 
