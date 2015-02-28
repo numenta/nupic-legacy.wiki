@@ -13,7 +13,7 @@ Core HTM functionality is provided by the Network Engine, which can create and m
 An HTM Network is a collection of Regions that implement HTM algorithms and other algorithms.
 The Network Engine allows users to create and manipulate HTM Networks, including:
 
--	Creating, saving and loading networks
+-	Creating, saving, and loading networks
 -	Configuring networks
 -	Running networks
 -	Querying networks
