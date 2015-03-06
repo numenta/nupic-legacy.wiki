@@ -65,3 +65,18 @@ Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) 
 ### cmake: command not found
 
 Install `cmake`.
+
+### undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'
+
+If you see this error during a build:
+
+```
+/System/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7/object.h:116:56: note: expanded from macro 'Py_SIZE'
+#define Py_SIZE(ob)             (((PyVarObject*)(ob))->ob_size)
+                                ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+_imagingft.c:237:34: error: use of undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'
+...
+error: command 'cc' failed with exit status 1
+```
+
+You might have a [FreeType](www.freetype.org) installation on your system that needs to be updated or uninstalled. 
