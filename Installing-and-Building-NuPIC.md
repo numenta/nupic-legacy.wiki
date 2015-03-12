@@ -52,6 +52,8 @@ Set the `NUPIC` environment variable to the absolute path to your local checkout
 
     export NUPIC=<repo-path>
 
+If you are going to run tests, you might need to add `py.test` to your `$PATH` for tests to run. This will be in different locations depending on your python environment, so we'll leave this up to you. 
+
 ### Installation
 
 Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
