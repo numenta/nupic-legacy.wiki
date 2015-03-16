@@ -69,3 +69,7 @@ Alternatively, you can change the model parameters in [examples/opf/clients/hotg
 The example mentioned is using a hybrid Python/C++ temporal memory implementation. The Python class is called `TP10X2` and some of the state is stored in a C++ class called `Cells4`:
 - https://github.com/numenta/nupic/blob/master/nupic/research/TP10X2.py
 - https://github.com/numenta/nupic.core/blob/master/src/nupic/algorithms/Cells4.hpp
+
+A good example to look at is this file in the Cerebro 2 project that extracts a bunch of relevant information from the Spatial Pooler and Temporal Memory:
+
+- https://github.com/numenta/nupic.cerebro2.server/blob/master/py/cerebro2/patcher.py
