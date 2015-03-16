@@ -4,6 +4,7 @@
 - [Can I disable learning?](#can-i-disable-learning)
 - [Are there any CLA visualization tools?](#are-there-any-cla-visualization-tools)
 - [Swarming runs for long time and does not complete](#swarming runs for long time and does not complete)
+- [How do I extract details about the HTM's internal cellular state?]()
 
 * * *
 
@@ -31,3 +32,40 @@ This happens when the iteration count parameter in the swarm description is not 
 - Look for the parameter "iterationCount": -1,
 - Change this to "iterationCount": 1000,
 - re-run the swarm
+
+### How do I extract details about the HTM's internal cellular state?
+
+> The following answer comes from the [mailing list](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2015-March/010512.html).
+
+For example, in the examples/opf/clients/hotgym/simple example, after running the CLA with the inputs, you might like to extract these parameters from the model:
+
+- Connections between bits of the input vector and columns
+- Connections between cell outputs and segments
+- Number of segments on a cell
+- Segment thresholds
+
+If you are using the OPF, then you're using using the `CLAModel`, which is an OPF wrapper around a `Network` instance. A `Network` has a set of `Regions` that are linked together and each `Region` is a single algorithm component (like encoders, a spatial pooler, or a temporal memory instance). To get the data you are interested in, the first step is to extract the algorithm instances from the network, specifically the temporal memory (called TP in the code) and the spatial pooler. Here is a sample:
+
+```
+# Extract the spatial pooler
+spRegion = model._getSPRegion()
+
+# Extract the temporal memory
+tmRegion = model._getTPRegion()
+tm = tmRegion.getSelf()._tfdr
+
+# Get the active cells
+tm.infActiveState["t"]
+```
+
+**Spatial Pooler** - for connections between columns and inputs.
+
+From here, you can look at the implementations of the algorithms to see how to get each of the pieces of information that you need. The spatial pooler is a Python wrapper around a C++ class. The implementation is in [`nupic.core/blob/master/src/nupic/algorithms/SpatialPooler.hpp`](https://github.com/numenta/nupic.core/blob/master/src/nupic/algorithms/SpatialPooler.hpp) and the wrapper code is in [`nupic/bindings/algorithms.i#L1829`](https://github.com/numenta/nupic/blob/284f53d55aeb948857267246661a617caf8848fe/nupic/bindings/algorithms.i#L1829).
+
+Alternatively, you can change the model parameters in [examples/opf/clients/hotgym/simple/model_params.py#L99](https://github.com/numenta/nupic/blob/284f53d55aeb948857267246661a617caf8848fe/examples/opf/clients/hotgym/simple/model_params.py#L99) to set spatialImp to "py", which will use [this pure-Python implementation](https://github.com/numenta/nupic/blob/master/nupic/research/spatial_pooler.py).
+
+**Temporal Memory** - for connections between cells, active cells, predicted cells, anomaly score.
+
+The example mentioned is using a hybrid Python/C++ temporal memory implementation. The Python class is called `TP10X2` and some of the state is stored in a C++ class called `Cells4`:
+- https://github.com/numenta/nupic/blob/master/nupic/research/TP10X2.py
+- https://github.com/numenta/nupic.core/blob/master/src/nupic/algorithms/Cells4.hpp
