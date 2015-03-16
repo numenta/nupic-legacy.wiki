@@ -3,8 +3,8 @@
 - [Can I save and restore models?](#can-i-save-and-restore-models)
 - [Can I disable learning?](#can-i-disable-learning)
 - [Are there any CLA visualization tools?](#are-there-any-cla-visualization-tools)
-- [Swarming runs for long time and does not complete](#swarming runs for long time and does not complete)
-- [How do I extract details about the HTM's internal cellular state?]()
+- [Swarming runs for long time and does not complete](#swarming-runs-for-long-time-and-does-not-complete)
+- [How do I extract details about the HTM's internal cellular state?](#how-do-i-extract-details-about-the-htms-internal-cellular-state)
 
 * * *
 
