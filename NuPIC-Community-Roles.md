@@ -21,6 +21,7 @@ Mailing list management responsibilities include dealing with spam messages, hel
 - [nupic-theory](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org)
 - [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org)
 - [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org)
+
 ## Unfilled Roles
 
 I'm looking for volunteers for the following roles in the NuPIC community. If you are interested in learning more about the responsibilities involved, or would like to volunteer your time, please contact <matt@numenta.org>.
@@ -29,3 +30,10 @@ I'm looking for volunteers for the following roles in the NuPIC community. If yo
 
 Manages content on the primary NuPIC website: <http://numenta.org>. Repository: <https://github.com/numenta/numenta.org>
 
+### Release Manager
+
+Helps organize tickets into milestones and line them up for release.
+
+### Build Manager
+
+Helps debug failing builds on all NuPIC projects. 
