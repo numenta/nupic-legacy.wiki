@@ -48,7 +48,7 @@ We're missing a lot of documentation. Here are some places to learn about how au
 
 #### Fix Issues
 
-We tag issues with a "help wanted" label when we are looking for community contributions. [You can see all these tickets here](https://github.com/numenta/nupic/labels/help%20wanted).
+We tag issues with a "help wanted" label when we are looking for community contributions. [You can see all these tickets here](https://github.com/numenta/nupic/labels/status%3Ahelp%20wanted).
 
 ### Protocol and Processes
 
