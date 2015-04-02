@@ -63,6 +63,9 @@ If you replace any of the predicted field values with None, the OPF will perform
 
 As mentioned in the introduction, a spatial classification model does not need historical inputs in order to correctly classify the current input. An important distinction however is that a Nupic model is generally always online learning (unless you have disabled learning for a specific record by putting in None for the predicted value). So, even though the prior history is not strictly used to classify the current input, the prior history still impacts the learned state of the model after each record. 
 
+## Text classification and prediction with NuPIC
+
+See our example for a [text-based word classification](https://github.com/numenta/nupic/tree/master/examples/category_prediction).
 
 ## Future work
 
