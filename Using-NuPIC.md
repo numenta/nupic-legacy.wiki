@@ -79,9 +79,9 @@ NuPIC contains an [example of feeding data](https://github.com/numenta/nupic/tre
 
 NuPIC contains several [examples of feeding data](https://github.com/numenta/nupic/tree/master/examples/tp) directly into the [Temporal Pooler](Temporal-Pooler). 
 
-### Classification with NUPIC
+### Classification with NuPIC
 
-NuPIC can also be used for various classification-problems.
+NuPIC can also be used for various classification-problems. \n
 See our example for a [text-based word classification](https://github.com/numenta/nupic/tree/master/examples/category_prediction).
 ### Audio Stream
 
