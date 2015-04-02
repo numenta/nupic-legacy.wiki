@@ -81,7 +81,7 @@ NuPIC contains several [examples of feeding data](https://github.com/numenta/nup
 
 ### Classification with NuPIC
 
-NuPIC can also be used for various classification-problems. \n
+NuPIC can also be used for various classification-problems.
 See our example for a [text-based word classification](https://github.com/numenta/nupic/tree/master/examples/category_prediction).
 ### Audio Stream
 
