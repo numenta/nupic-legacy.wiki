@@ -50,4 +50,4 @@ __TODO__
 
 ## Datasets
 
-* [Hannah](https://research.technicolor.com/rennes/hannah-home/)
+* [Hannah](http://www.technicolor.com/en/innovation/research-innovation/scientific-data-sharing/hannah-dataset)
