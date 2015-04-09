@@ -76,7 +76,7 @@ Learn more about how NuPIC is released through the wiki linked above.
 - [rhyolight](https://github.com/rhyolight)'s [nupic.devtools](https://github.com/rhyolight/nupic.devtools)
 - [Development Tips](Development-Tips)
 - [NuPIC's Dependency on `nupic.core`](NuPIC's-Dependency-on-nupic.core)
-- [C++ Development Workflow](https://github.com/numenta/nupic.core/wiki/C++-Development-Workflow)
+- [C++ Development Workflow](https://github.com/numenta/nupic.core/wiki/Development-Workflow)
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
 - [External Libraries](External-Libraries)
 - [Planning Meeting Notes](sprint-planning-meetings)
