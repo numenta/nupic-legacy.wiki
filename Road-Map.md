@@ -2,19 +2,19 @@
 
 The following are the various projects and their relative priorities. This is a very high level list that is used to determine what should go into each milestone and encourage community contributors to work on high-priority projects.
 
-| Priority | Project                        |
-|----------|--------------------------------|
-| High     | Serialization                  |
-| High     | Pluggable Components           |
-| High     | Flexible Network Configuration |
-| High     | Code Hygiene and Tooling       |
-| Medium   | Decoupling Hypersearch         |
-| Medium   | Complete C++ API               |
-| Medium   | Application Examples           |
-| Low      | Windows Build                  |
-| Low      | Binary Distributions           |
-| Low      | Python 3 Compatibility         |
-| N/A      | GPU Support                    |
+| Priority | Project                        | Issue                               |
+|----------|--------------------------------|-------------------------------------|
+| High     | Serialization                  | [#1450](/numenta/nupic/issues/1450) |
+| High     | Pluggable Components           |                                     |
+| High     | Flexible Network Configuration |                                     |
+| High     | Code Hygiene and Tooling       |                                     |
+| Medium   | Decoupling Hypersearch         | [#1236](/numenta/nupic/issues/1450) |
+| Medium   | Complete C++ API               |                                     |
+| Medium   | Application Examples           |                                     |
+| Low      | Windows Build                  |                                     |
+| Low      | Binary Distributions           |                                     |
+| Low      | Python 3 Compatibility         |                                     |
+| N/A      | GPU Support                    |                                     |
 
 ## [NuPIC Road Map](http://status.numenta.org/roadmap)
 
