@@ -6,19 +6,23 @@ Serialization is an important part of NuPIC.  Saving trained models is important
 
 ## New Format - Cap'n Proto
 
-The new format uses [Cap'n Proto](http://kentonv.github.io/capnproto/). It is usually implemented in `read` and `write` methods. These methods should primarily be implemented so they take `Reader` or `Builder` instances are arguments but can additionally be implemented to take iostreams (C++) or file objects (Python). It is currently integrated but is not yet implemented for all algorithm components (#1449).
+The new format uses [Cap'n Proto](http://kentonv.github.io/capnproto/). It is usually implemented in `read` and `write` methods. These methods should primarily be implemented so they take `Reader` or `Builder` instances are arguments but can additionally be implemented to take iostreams/file descriptors (C++) or file objects (Python). It is currently integrated but is not yet implemented for all algorithm components (#1449).
 
 ### Schema
 
-Cap'n Proto requires data formats be specified in `.capnp` files. These should be placed in `$NUPIC_CORE/src/nupic/proto/` (for C++ or shared files) or `$NUPIC/nupic/proto/` (for Python-only files). The `nupic.core` versions will be included in the `nupic` build at `$NUPIC/nupic/bindings/proto/`. And to aid portability, imports in nupic.core should be relative.
+Cap'n Proto requires data formats be specified in `.capnp` files. These should be placed in `$NUPIC_CORE/src/nupic/proto/` (for C++ or shared files) or within the `nupic` Python package (for Python-only files). The `nupic.core` versions will be included in the `nupic` build at `$NUPIC/nupic/bindings/proto/`. And to aid portability, imports in nupic.core should be relative.
 
 See details on writing schema in the [Cap'n Proto documentation](http://kentonv.github.io/capnproto/language.html).
 
 ### Conventions
 
-Please append schema names with `Proto` (like `SpatialPoolerProto`). There is an issue limiting our ability to wrap generated C++ code in namespaces so it is important to append with `Proto` to avoid collisions. The schema files should generally be named the same as the primary schema in the file.
+Please append schema names with `Proto` (like `SpatialPoolerProto`). There is an issue limiting our ability to wrap generated C++ code in namespaces so it is important to append with `Proto` to avoid collisions with the corresponding C++ classes. The schema files should generally be named the same as the primary schema in the file. And sub-structs that don't need to be exported [can be nested](https://github.com/numenta/nupic.core/blob/2deb61f1fadabc6ef96318effceace8bbfbc691f/src/nupic/proto/ClaClassifier.capnp#L25).
 
-Also pay attention to data types. You may need to explicitly cast values when deserializing in Python.
+Also pay attention to data types. You may need to explicitly cast values when deserializing in Python. Notably, there is an issue with MSVC that (requires you to explicitly cast string types](https://capnproto.org/cxx.html#blobs-text-and-data).
+
+### Data Types
+
+In general, use the minimum size needed but don't be too aggressive. For general purpose numeric values, the 32 bit versions usually make sense. This may cause some slight change in the value after deserialization since Python (and some C++) attributes are stored using 64 bits.
 
 ### Sample Integrations
 
