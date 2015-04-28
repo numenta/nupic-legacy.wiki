@@ -1,6 +1,24 @@
-Our Road Map is dynamically generated from GitHub Issues. 
+## Project Priorities
 
-## [NuPIC Road Map](http://status.numenta.org/roadmap) 
+The following are the various projects and their relative priorities. This is a very high level list that is used to determine what should go into each milestone and encourage community contributors to work on high-priority projects.
+
+| Priority | Project                        |
+|----------|--------------------------------|
+| High     | Serialization                  |
+| High     | Pluggable Components           |
+| High     | Flexible Network Configuration |
+| High     | Code Hygiene and Tooling       |
+| Medium   | Decoupling Hypersearch         |
+| Medium   | Complete C++ API               |
+| Medium   | Application Examples           |
+| Low      | Windows Build                  |
+| Low      | Binary Distributions           |
+| Low      | Python 3 Compatibility         |
+| N/A      | GPU Support                    |
+
+## [NuPIC Road Map](http://status.numenta.org/roadmap)
+
+Our Road Map is dynamically generated from GitHub Issues. 
 
 It reflects the state of our primary NuPIC repositories: [`nupic`](https://github.com/numenta/nupic), [`nupic.core`](https://github.com/numenta/nupic.core), [`nupic-linux64`](https://github.com/numenta/nupic-linux64), [`nupic-darwin64`](https://github.com/numenta/nupic-darwin64).
 
