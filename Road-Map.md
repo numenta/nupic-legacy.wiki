@@ -7,7 +7,7 @@ The following are the various projects and their relative priorities. This is a 
 | High     | Serialization                  | [#1450](/numenta/nupic/issues/1450) |
 | High     | Pluggable Components           | [#2093](/numenta/nupic/issues/2093) |
 | High     | Flexible Network Configuration | [#2094](/numenta/nupic/issues/2094) |
-| High     | Code Hygiene and Tooling       |                                     |
+| High     | Code Hygiene and Tooling       | [#2095](/numenta/nupic/issues/2095) |
 | Medium   | Decoupling Hypersearch         | [#1236](/numenta/nupic/issues/1450) |
 | Medium   | Complete C++ API               |                                     |
 | Medium   | Application Examples           |                                     |
