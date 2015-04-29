@@ -12,6 +12,8 @@ The new format uses [Cap'n Proto](http://kentonv.github.io/capnproto/). It is us
 
 Cap'n Proto requires data formats be specified in `.capnp` files. These should be placed in `$NUPIC_CORE/src/nupic/proto/` (for C++ or shared files) or within the `nupic` Python package (for Python-only files). The `nupic.core` versions will be included in the `nupic` build at `$NUPIC/nupic/bindings/proto/`. And to aid portability, imports in nupic.core should be relative.
 
+After adding a new schema file to `nupic.core`, add it to `src/CMakeLists.txt` in the section titled "Generate Cap'n Proto C++ files" to have it be included in the build.
+
 See details on writing schema in the [Cap'n Proto documentation](http://kentonv.github.io/capnproto/language.html).
 
 ### Conventions
