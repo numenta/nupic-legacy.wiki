@@ -9,7 +9,7 @@
 </tr>
 </table>
 
-- [Road Map](Road-Map)
+- [Roadmap](Roadmap)
 - [2014 Goals For NuPIC](2014-Goals-For-NuPIC)
 - [Serialization](serialization)
 - [Temporal Classification](temporal-classification)
