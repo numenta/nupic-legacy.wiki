@@ -5,7 +5,7 @@ The following are the various projects and their relative priorities. This is a 
 | Priority | Project                        | Issue                               |
 |----------|--------------------------------|-------------------------------------|
 | High     | Serialization                  | [#1450](/numenta/nupic/issues/1450) |
-| High     | Pluggable Components           |                                     |
+| High     | Pluggable Components           | [#2093](/numenta/nupic/issues/2093) |
 | High     | Flexible Network Configuration |                                     |
 | High     | Code Hygiene and Tooling       |                                     |
 | Medium   | Decoupling Hypersearch         | [#1236](/numenta/nupic/issues/1450) |
