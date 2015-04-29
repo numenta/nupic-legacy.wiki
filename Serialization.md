@@ -18,7 +18,7 @@ See details on writing schema in the [Cap'n Proto documentation](http://kentonv.
 
 Please append schema names with `Proto` (like `SpatialPoolerProto`). There is an issue limiting our ability to wrap generated C++ code in namespaces so it is important to append with `Proto` to avoid collisions with the corresponding C++ classes. The schema files should generally be named the same as the primary schema in the file. And sub-structs that don't need to be exported [can be nested](https://github.com/numenta/nupic.core/blob/2deb61f1fadabc6ef96318effceace8bbfbc691f/src/nupic/proto/ClaClassifier.capnp#L25).
 
-Also pay attention to data types. You may need to explicitly cast values when deserializing in Python. Notably, there is an issue with MSVC that (requires you to explicitly cast string types](https://capnproto.org/cxx.html#blobs-text-and-data).
+Also pay attention to data types. You may need to explicitly cast values when deserializing in Python. Notably, there is an issue with MSVC that [requires you to explicitly cast string types](https://capnproto.org/cxx.html#blobs-text-and-data).
 
 ### Data Types
 
