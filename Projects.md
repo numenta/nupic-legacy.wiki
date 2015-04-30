@@ -1,4 +1,8 @@
-## [HTM Ports](HTM-Ports)
+## HTM Ports 
+
+* [HTM Ports](HTM-Ports)
+
+## Open Source Apps
 
 Here is a list of open source applications using NuPIC.
 
