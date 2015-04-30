@@ -2,6 +2,11 @@
 
 We believe the technology behind NuPIC is an important advance in machine learning and will be a critical component of machine intelligence. We want to share it with everyone and support research and further development of these algorithms. There are many directions the algorithms within NuPIC could take, and we encourage you to get involved. Please read below to find out how you can interact with our development team and existing community members to push this technology into the future.
 
+You can find out more about the mechanics of contributions by watching the 
+[NuPIC Development Tutorial](http://www.youtube.com/watch?v=Yc3PKaT1knU).
+
+Before your [pull requests](https://help.github.com/articles/using-pull-requests) will be reviewed by our team of committers, you'll need to sign our [Contributor License](http://numenta.org/licenses/cl/). You can see the current list of [committers](http://numenta.org/committers/) and [contributors](http://numenta.org/contributors/) who've signed our CL. 
+
 ## [Mailing Lists](http://numenta.org/lists/)
 
 - [Mailing List Etiquette](mailing-list-etiquette)
@@ -22,8 +27,6 @@ These meetings are help live on Google Hangout, and are posted as events on the 
 ## Open Office Hours
 
 One a month, Numenta holds an online meeting where anyone in the community can attend and ask questions to Jeff Hawkins, Subutai Ahmad, and other engineers. These are held on the second Monday of each month at 2PM PST. All past NuPIC Office Hours are [archived on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqsqo6hytKjhrkfFNEYDqfn).
-
-## [NuPIC Community Roles](NuPIC-Community-Roles)
 
 ## NuPIC in Social Media
 
@@ -55,7 +58,7 @@ Below are some pages created to support events we've had in the past.
    - [nupic-office-hour-sep-2014](nupic-office-hour-sep-2014)
 
 
-For general information about the NuPIC community, see the [community page on numenta.org](http://numenta.org/community.html). 
+For general information about the NuPIC community:
 
 - [NuPIC Community Roles](NuPIC-Community-Roles)
 - [Community IRC Handles](Community-IRC-Handles)
