@@ -59,6 +59,8 @@ See our [Issue Tracking](https://github.com/numenta/nupic/wiki/Issue-Trackers) p
 
 We have an active and growing community, which provides some content supporting NuPIC and its ideas. This content can be found on our [Community Content]() wiki page. If you have your own content you think should be listed here, please go ahead and add it.
 
+* [Community Content]()
+
 
 ## Events
 
