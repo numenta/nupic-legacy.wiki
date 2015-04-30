@@ -34,6 +34,7 @@ We have several mailing list for the NuPIC community, one of which is dedicated 
 
 #### Developer Chat on Gitter
 
+Separate from the [public Gitter chat room](https://github.com/numenta/nupic/wiki/NuPIC-Community#public-chat-room-on-gitter), we have a developer-only room also:
 [![Gitter chat](https://badges.gitter.im/numenta.png)](https://gitter.im/numenta)
 
 > _Only NuPIC contributors are allowed to enter this chat room._
