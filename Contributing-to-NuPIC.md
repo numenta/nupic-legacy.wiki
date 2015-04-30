@@ -7,7 +7,14 @@ Before your [pull requests](https://help.github.com/articles/using-pull-requests
 
 For instructions on building and installing NuPIC from source code in your environment, please see [Installing and Building NuPIC](Installing-and-Building-NuPIC).
 
+
+## [NuPIC Community](https://github.com/numenta/nupic/wiki/NuPIC-Community)
+
+Learn about the other contributors who you'll be working alongside.
+
+
 ## Contents
+
 - [The NuPIC Roadmap](#the-nupic-roadmap)
 - [Developer Communication](#developer-communication)
 - [Ways to Contribute](#ways-to-contribute)
@@ -15,8 +22,9 @@ For instructions on building and installing NuPIC from source code in your envir
 - [Developer Resources](#developer-resources)
 - [Other References](#other-references)
 
-
 ### [The NuPIC Roadmap](Roadmap)
+
+What the future holds for NuPIC.
 
 ### Developer Communication
 
