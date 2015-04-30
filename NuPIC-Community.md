@@ -13,17 +13,21 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 - [Mailing List Etiquette](mailing-list-etiquette)
 - [Mailing List Status](mailing-list-status)
 
+![Mailman Logo](http://numenta.org/images/mailman_logo.png)
+
 ### Live Chat
 
 #### Public chat room on Gitter
 
-![Gitter Logo](http://numenta.org/images/gitter_logo.png)
+We have a public chat room on Gitter that anyone with a GitHub account can join. There is also a [developer-focused room](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC#developer-chat-on-gitter).
 
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
 
-We have a public chat room on Gitter that anyone with a GitHub account can join. There is also a [developer-focused room](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC#developer-chat-on-gitter).
+![Gitter Logo](http://numenta.org/images/gitter_logo.png)
 
 #### IRC
+
+Prefer IRC for chat? We monitor the **[#nupic](irc://irc.freenode.net/nupic)** IRC channel on `irc.freenode.net`. This channel is for general NuPIC discussion. Drop in for a chat anytime. A list of community member IRC handlers is <a href="https://github.com/numenta/nupic/wiki/Community-IRC-Handles">on our wiki</a>. You can also <a href="https://irc.gitter.im">interact with our Gitter chat rooms through IRC</a>.
 
 ![IRC Logo](http://numenta.org/images/irc_logo.png)
 
