@@ -1,5 +1,13 @@
 We believe the technology behind NuPIC is an important advance in machine learning and will be a critical component of machine intelligence. We want to share it with everyone and support research and further development of these algorithms. There are many directions the algorithms within NuPIC could take, and we encourage you to get involved. Please read below to find out how you can interact with our development team and existing community members to push this technology into the future.
 
+## Contents
+
+* [Get Involved](#get-involved)
+* [Contact](#contact)
+* [Community Content](#community-content)
+* [Events](#events)
+* [Other](#other)
+
 
 ## Get Involved
 
@@ -87,7 +95,8 @@ Below are some pages created to support events we've had in the past.
 - Office Hour Notes
    - [nupic-office-hour-sep-2014](nupic-office-hour-sep-2014)
 
-## Other Community Pages
+
+## Other
 
 - [NuPIC Community Roles](NuPIC-Community-Roles)
 - [Community IRC Handles](Community-IRC-Handles)
