@@ -1,5 +1,10 @@
 Thank you for your interest in helping NuPIC improve and evolve. We are a passionate collection of developers interested in neocortical machine intelligence implementations from all over the globe. You must [sign our Contributor License](http://numenta.org/licenses/cl/) before you contribute.
 
+You can find out more about the mechanics of contributions by watching the 
+[NuPIC Development Tutorial](http://www.youtube.com/watch?v=Yc3PKaT1knU).
+
+Before your [pull requests](https://help.github.com/articles/using-pull-requests) will be reviewed by our team of committers, you'll need to sign our [Contributor License](http://numenta.org/licenses/cl/). You can see the current list of [committers](http://numenta.org/committers/) and [contributors](http://numenta.org/contributors/) who've signed our CL. 
+
 For instructions on building and installing NuPIC from source code in your environment, please see [Installing and Building NuPIC](Installing-and-Building-NuPIC).
 
 ## Contents
