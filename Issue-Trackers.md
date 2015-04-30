@@ -1,3 +1,5 @@
+Need to quickly [File A Bug](http://numenta.org/bug-report.html)?
+
 Each repository has its own issue tracker in Github. A [consolidated issue view across projects is here](http://status.numenta.org/issues).
 
 - [`nupic.core`](https://github.com/numenta/nupic.core/issues)
