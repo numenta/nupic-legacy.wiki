@@ -1,11 +1,6 @@
 ## Get Involved
 
-We believe the technology behind NuPIC is an important advance in machine learning and will be a critical component of machine intelligence. We want to share it with everyone and support research and further development of these algorithms. There are many directions the algorithms within NuPIC could take, and we encourage you to get involved. Please read below to find out how you can interact with our development team and existing community members to push this technology into the future.
-
-You can find out more about the mechanics of contributions by watching the 
-[NuPIC Development Tutorial](http://www.youtube.com/watch?v=Yc3PKaT1knU).
-
-Before your [pull requests](https://help.github.com/articles/using-pull-requests) will be reviewed by our team of committers, you'll need to sign our [Contributor License](http://numenta.org/licenses/cl/). You can see the current list of [committers](http://numenta.org/committers/) and [contributors](http://numenta.org/contributors/) who've signed our CL. 
+Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC) section.
 
 ## [Mailing Lists](http://numenta.org/lists/)
 
