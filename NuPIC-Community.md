@@ -17,6 +17,11 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
 
+### Issue Tracking
+
+See our [Issue Tracking](https://github.com/numenta/nupic/wiki/Issue-Trackers) page, or
+[File a Bug](http://numenta.org/bug-report.html).
+
 ### NuPIC in Social Media
 
 - [Facebook](https://www.facebook.com/pages/Numenta/321559142118)
