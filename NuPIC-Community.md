@@ -17,6 +17,8 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 
 #### Public chat room on Gitter
 
+We have a public chat room on Gitter that anyone with a GitHub account can join. There is also a [developer-focused room](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC#developer-chat-on-gitter).
+
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
 
 #### IRC
