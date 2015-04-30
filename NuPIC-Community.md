@@ -1,6 +1,6 @@
-## Get Involved
-
 We believe the technology behind NuPIC is an important advance in machine learning and will be a critical component of machine intelligence. We want to share it with everyone and support research and further development of these algorithms. There are many directions the algorithms within NuPIC could take, and we encourage you to get involved. Please read below to find out how you can interact with our development team and existing community members to push this technology into the future.
+
+## Get Involved
 
 Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC) section.
 
