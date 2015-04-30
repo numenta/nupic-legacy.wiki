@@ -4,28 +4,19 @@ We believe the technology behind NuPIC is an important advance in machine learni
 
 Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC) section.
 
-## [Mailing Lists](http://numenta.org/lists/)
+## Contact
+
+### [Mailing Lists](http://numenta.org/lists/)
 
 - [Mailing List Etiquette](mailing-list-etiquette)
 - [Mailing List Status](mailing-list-status)
 
-## Public chat room on Gitter
+### Public chat room on Gitter
 
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
 
-## Online Sprint Planning Meetings
 
-NuPIC projects have 2-week sprints, and each planning meeting is held online, available for anyone to join in and participate. All past sprint planning meetings are archived on YouTube for reference.
-
-- [All NuPIC Sprint Planning Meetings on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDrtAuw9jJCNbaJmW3nSD3hC)
-
-These meetings are help live on Google Hangout, and are posted as events on the [Numenta Google+ Page](https://plus.google.com/+NumentaOrg).
-
-## Open Office Hours
-
-One a month, Numenta holds an online meeting where anyone in the community can attend and ask questions to Jeff Hawkins, Subutai Ahmad, and other engineers. These are held on the second Monday of each month at 2PM PST. All past NuPIC Office Hours are [archived on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqsqo6hytKjhrkfFNEYDqfn).
-
-## NuPIC in Social Media
+### NuPIC in Social Media
 
 - [Facebook](https://www.facebook.com/pages/Numenta/321559142118)
 - [Twitter](https://twitter.com/)
@@ -36,6 +27,22 @@ One a month, Numenta holds an online meeting where anyone in the community can a
 - [StackOverflow](http://stackoverflow.com/questions/tagged/nupic)
 
 ## Events
+
+### Online Sprint Planning Meetings
+
+NuPIC projects have 2-week sprints, and each planning meeting is held online, available for anyone to join in and participate. All past sprint planning meetings are archived on YouTube for reference.
+
+- [All NuPIC Sprint Planning Meetings on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDrtAuw9jJCNbaJmW3nSD3hC)
+
+These meetings are help live on Google Hangout, and are posted as events on the [Numenta Google+ Page](https://plus.google.com/+NumentaOrg).
+
+### Open Office Hours
+
+One a month, Numenta holds an online meeting where anyone in the community can attend and ask questions to Jeff Hawkins, Subutai Ahmad, and other engineers. These are held on the second Monday of each month at 2PM PST. All past NuPIC Office Hours are [archived on YouTube](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqsqo6hytKjhrkfFNEYDqfn).
+
+### Past Events
+
+Please see the [Events](http://numenta.org/events/) page on our website.
 
 Below are some pages created to support events we've had in the past.
 
@@ -53,7 +60,6 @@ Below are some pages created to support events we've had in the past.
   - [son-2014-final-report](son-2014-final-report)
 - Office Hour Notes
    - [nupic-office-hour-sep-2014](nupic-office-hour-sep-2014)
-
 
 For general information about the NuPIC community:
 
