@@ -13,9 +13,15 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 - [Mailing List Etiquette](mailing-list-etiquette)
 - [Mailing List Status](mailing-list-status)
 
-### Public chat room on Gitter
+### Live Chat
+
+#### Public chat room on Gitter
 
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
+
+#### IRC
+
+IRC here soon. TBD
 
 ### Issue Tracking
 
