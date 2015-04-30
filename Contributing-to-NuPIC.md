@@ -34,7 +34,7 @@ We have several mailing list for the NuPIC community, one of which is dedicated 
 
 #### Developer Chat on Gitter
 
-Separate from the [public Gitter chat room](https://github.com/numenta/nupic/wiki/NuPIC-Community#public-chat-room-on-gitter), we have a developer-only room also:
+Separate from the [public Gitter chat room](https://github.com/numenta/nupic/wiki/NuPIC-Community#public-chat-room-on-gitter), we have a developer-only room. This channel includes real-time updates from GitHub and Travis-CI.
 
 [![Gitter chat](https://badges.gitter.im/numenta.png)](https://gitter.im/numenta)
 
