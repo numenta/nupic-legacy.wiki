@@ -1,8 +1,10 @@
 We believe the technology behind NuPIC is an important advance in machine learning and will be a critical component of machine intelligence. We want to share it with everyone and support research and further development of these algorithms. There are many directions the algorithms within NuPIC could take, and we encourage you to get involved. Please read below to find out how you can interact with our development team and existing community members to push this technology into the future.
 
+
 ## Get Involved
 
 Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC) section.
+
 
 ## Contact
 
@@ -15,7 +17,6 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 
 [![Gitter chat](https://badges.gitter.im/numenta/public.png)](https://gitter.im/numenta/public)
 
-
 ### NuPIC in Social Media
 
 - [Facebook](https://www.facebook.com/pages/Numenta/321559142118)
@@ -25,6 +26,7 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 - [YouTube](http://www.youtube.com/channel/UC8-ttzWLgXZOGuhUyrPlUuA)
 - [Meetup](http://www.meetup.com/Numenta-Platform-for-Intelligent-Computing-Events/)
 - [StackOverflow](http://stackoverflow.com/questions/tagged/nupic)
+
 
 ## Events
 
@@ -61,12 +63,9 @@ Below are some pages created to support events we've had in the past.
 - Office Hour Notes
    - [nupic-office-hour-sep-2014](nupic-office-hour-sep-2014)
 
-For general information about the NuPIC community:
+## Other Community Pages
 
 - [NuPIC Community Roles](NuPIC-Community-Roles)
 - [Community IRC Handles](Community-IRC-Handles)
-
-## Other Community Pages
-
 - [Other HTM / CLA Projects](Other-HTM-CLA-projects)
 - [Pearls from the Mailing Lists](Pearls-from-the-ML)
