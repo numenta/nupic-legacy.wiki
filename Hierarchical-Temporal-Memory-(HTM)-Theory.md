@@ -2,6 +2,8 @@ So you've read [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins
 
 Another great resource for learning more about HTM theory is [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com). 
 
+**Note:** You may notice old references in our documents to the "Cortical Learning Algorithm", or "CLA". These are simply older terms used to describe our Hierarchical Temporal Memory (HTM) technology, which we no longer use.
+
 ### The NuPIC-Theory Mailing List
 
 We have several mailing list for the NuPIC community, one of which is dedicated entirely to the theory behind NuPIC. If you have questions about the theory, or just want to lurk and read others discuss it, you can sign up for the [nupic-theory mailing list here](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org). Jeff Hawkins is a regular poster on this list, so you can ask him questions about his ideas and he might answer as he has the time.
