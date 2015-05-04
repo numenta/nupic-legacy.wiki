@@ -14,7 +14,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </td>
     <td>
          <h3><a href="Hierarchical-Temporal-Memory-Theory">HTM Theory</a></h3>
-         <p>Learn about the Cortical Learning Algorithm, spatial pooling, temporal memory, etc.</p>
+         <p>Learn about the Hierarchical Temporal Memory (HTM), sparse distributed representations, spatial pooling, temporal memory, etc.</p>
 
     </td>
     </tr>
