@@ -8,12 +8,11 @@ In humans, these capabilities are largely performed by the neocortex. Hierarchal
 
 **Note:** You may notice old references in our documents to the "Cortical Learning Algorithm", or "CLA". These are simply older terms used to describe our Hierarchical Temporal Memory (HTM) technology, which we no longer use.
 
-Here are some great resources for learning more about Hierarchical Temporal Memory (HTM), sparse distributed representations, spatial pooling, and temporal sequence memory:
+Here are some great resources for learning more about Hierarchical Temporal Memory (HTM), [Sparse Distributed Representations (SDRs)](Sparse-Distributed-Representations), [Online Learning](Online-Learning), Spatial Pooling, Temporal Sequence Memory, etc:
 
 * [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com)
 * [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) book
 * [HTM White Paper](http://numenta.com/learn/hierarchical-temporal-memory-white-paper.html)
-* [Online Learning](Online-Learning)
 
 ### The NuPIC-Theory Mailing List
 
