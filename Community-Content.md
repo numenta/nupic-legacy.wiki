@@ -9,7 +9,7 @@ open source project and others interested in HTM theory.
 
 NuPIC Studio is an all­-in-­one tool that allows users create a HTM neural network from scratch, train it, collect statistics, and share it among the members of the community.
 
-> David Ragazzi and Team<br/>j
+> David Ragazzi and Team <br/>
 > https://github.com/david-ragazzi
 
 * * *
