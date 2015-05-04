@@ -5,16 +5,6 @@ open source project and others interested in HTM theory.
 
 * * *
 
-## [Toward a Universal Cortical Algorithm](https://drive.google.com/a/numenta.org/file/d/0B0RWGGOoommKM0llNUF3V2JJYTg/view?pli=1)
-
-Toward a Universal Cortical Algorithm: Examining Hierarchical Temporal Memory in Light of Frontal Cortical Function. Paper on Google Docs, Nov 2014.
-
-> Michael R. Ferrier <br/>
-> Dept. of Cognitive Linguistic and Psychological Sciences <br/>
-> Brown University
-
-* * *
-
 ## [Hierarchal Temporal Memory - Persian](http://numenta.org/resources/community-content/Hierarchical%20Temporal%20Memory%20-%20Persian.pdf)
 
 From a student in Artificial Intelligence with a Neural Network course in fall
