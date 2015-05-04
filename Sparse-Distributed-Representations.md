@@ -1,4 +1,23 @@
+## Sparse Distributed Representations (SDRs)
+
+> The Brain's Data Structure
+
+Computers store information in “dense” representations such as a 32 bit word where all combinations of 1s and 0s are possible.
+
+By contrast, brains use sparse distributed representations. The human neocortex has roughly 100 billion neurons, but at any given time only a small percent are active. The activity of neurons are like bits in a computer, and therefore the representation is sparse.  HTM also uses SDRs.  A typical implementation of HTM might have 2048 columns and 64K artificial neurons where as few as 40 might be active at once.  There are many mathematical advantages of using SDRs.  HTM and the brain could not work otherwise.
+
 Sparse Distributed Representations are binary representations of data comprised of many bits with a small percentage of the bits active (1's).  The bits in these representations have semantic meaning and that meaning is distributed across the bits.
+
+<div class="image-wrapper">
+  <img alt="Example of a sparse distributed representation in an array of cells" src="http://numenta.org/images/sdr.png" />
+  <p>This diagram represents sparsity: two thousand circles with a small number of red circles active.</p>
+</div>
+
+This diagram represents a sparse distributed representation: two thousand circles with a small number of red circles active.
+
+In SDRs, unlike in a dense representations, each bit has meaning. This means that if two vectors have 1s in the same position they are semantically similar in that attribute. SDRs are how brains solve the problem of knowledge
+representation that has plagued AI for decades.
+
 
 ## SDR Properties
 
