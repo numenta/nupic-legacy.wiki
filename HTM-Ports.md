@@ -1,4 +1,4 @@
-NuPIC is open source and GPLv3. We encourage others to port our implementation of HTM into their language of choice. Below is a list of active ports the NuPIC community has been working on in other programming languages and environments.
+NuPIC is [open source and GPLv3](http://numenta.org/licenses/). We encourage others to port our implementation of HTM into their language of choice. Below is a list of active ports the NuPIC community has been working on in other programming languages and environments.
 
 ### NuPIC Ports
 
