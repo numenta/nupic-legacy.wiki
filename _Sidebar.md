@@ -1,5 +1,5 @@
 * [Home](https://github.com/numenta/nupic/wiki/Home)
-  * [CLA / HTM Theory](https://github.com/numenta/nupic/wiki/CLA-and-HTM-Theory)
+  * [HTM Theory](https://github.com/numenta/nupic/wiki/Hierarchical-Temporal-Memory-Theory)
   * [Installing and Building](https://github.com/numenta/nupic/wiki/Installing-and-Building-NuPIC)
   * [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC)
   * [Learning NuPIC](https://github.com/numenta/nupic/wiki/Learning-NuPIC)
