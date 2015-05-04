@@ -1,9 +1,17 @@
-
-NuPIC Community Content
-===========
+# NuPIC Community Content
 
 The following resources have been provided by community members of the NuPIC
 open source project and others interested in HTM theory.
+
+* * *
+
+## [Toward a Universal Cortical Algorithm](https://drive.google.com/a/numenta.org/file/d/0B0RWGGOoommKM0llNUF3V2JJYTg/view?pli=1)
+
+Toward a Universal Cortical Algorithm: Examining Hierarchical Temporal Memory in Light of Frontal Cortical Function. Paper on Google Docs.
+
+> Michael R. Ferrier <br/>
+> Dept. of Cognitive Linguistic and Psychological Sciences <br/>
+> Brown University
 
 * * *
 
