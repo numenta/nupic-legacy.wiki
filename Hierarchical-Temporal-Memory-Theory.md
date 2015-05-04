@@ -1,10 +1,16 @@
-# HTM Theory
+# Hierarchical Temporal Memory (HTM) Theory
 
-## Hierarchical Temporal Memory
+## About
 
-So you've read [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) and the [HTM White Paper](http://numenta.org/htm-white-paper.html), and you're still itching to get more details about cortical learning algorithms, hierarchical temporal memory, sequence memory, spatial pooling, and sparse distributed representations? This is the right page for you.
+There are many things humans find easy to do that computers are currently unable to do. Tasks such as visual pattern recognition, understanding spoken language, recognizing and manipulating objects by touch, and navigating in a complex world are easy for humans. Yet despite decades of research, we have few viable algorithms for achieving human-like performance on a computer.
 
-Another great resource for learning more about HTM theory is [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com). 
+In humans, these capabilities are largely performed by the neocortex. Hierarchal Temporal Memory (HTM) is a technology modeled on how the neocortex performs these functions. It offers the groundwork for building machines that approach or exceed human level performance for many cognitive tasks. HTM is implemented within the [NuPIC](http://numenta.org) open source project. NuPIC can run anywhere, including on embedded systems and distributed sensors.
+
+Here are some great resources for learning more about Hierarchical Temporal Memory (HTM), sparse distributed representations, spatial pooling, and temporal sequence memory:
+
+* [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com)
+* [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) book
+* [HTM White Paper](http://numenta.com/learn/hierarchical-temporal-memory-white-paper.html)
 
 **Note:** You may notice old references in our documents to the "Cortical Learning Algorithm", or "CLA". These are simply older terms used to describe our Hierarchical Temporal Memory (HTM) technology, which we no longer use.
 
