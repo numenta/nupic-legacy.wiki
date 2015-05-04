@@ -67,6 +67,8 @@ We have an active and growing community, which provides some content supporting 
 
 ## Events
 
+We strive for the best community experience possible, please help us in this effort by following our [Community Code of Conduct](Code-of-Conduct) during Event participation.
+
 ### Online Sprint Planning Meetings
 
 NuPIC projects have 2-week sprints, and each planning meeting is held online, available for anyone to join in and participate. All past sprint planning meetings are archived on YouTube for reference.
