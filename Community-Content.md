@@ -5,6 +5,15 @@ open source project and others interested in HTM theory.
 
 * * *
 
+## [NuPIC Studio](https://github.com/nupic-community/nupic.studio)
+
+NuPIC Studio is an all­-in-­one tool that allows users create a HTM neural network from scratch, train it, collect statistics, and share it among the members of the community.
+
+> David Ragazzi and Team<br/>j
+> https://github.com/david-ragazzi
+
+* * *
+
 ## [Hierarchal Temporal Memory - Persian](http://numenta.org/resources/community-content/Hierarchical%20Temporal%20Memory%20-%20Persian.pdf)
 
 From a student in Artificial Intelligence with a Neural Network course in fall
