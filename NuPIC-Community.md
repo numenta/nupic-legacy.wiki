@@ -13,6 +13,9 @@ We believe the technology behind NuPIC is an important advance in machine learni
 
 Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC) section.
 
+#### Community Code of Conduct
+
+We strive for the best community experience possible, please help us in this effort by following our [Community Code of Conduct](Code-of-Conduct) in all your community interactions, especially in-person during Events.
 
 ## Contact
 
