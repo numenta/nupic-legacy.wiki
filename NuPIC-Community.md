@@ -15,7 +15,7 @@ Please see our [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Con
 
 #### Community Code of Conduct
 
-We strive for the best community experience possible, please help us in this effort by following our [Community Code of Conduct](Code-of-Conduct) in all your community interactions, especially in-person during Events.
+We strive for the best community experience possible, please help us in this effort by following our [Community Code of Conduct](http://numenta.org/code.html) in all your community interactions, especially in-person during Events.
 
 ## Contact
 
@@ -67,7 +67,7 @@ We have an active and growing community, which provides some content supporting 
 
 ## Events
 
-We strive for the best community experience possible, please help us in this effort by following our [Community Code of Conduct](Code-of-Conduct) during Event participation.
+We strive for the best community experience possible, please help us in this effort by following our [Community Code of Conduct](http://numenta.org/code.html) during Event participation.
 
 ### Online Sprint Planning Meetings
 
