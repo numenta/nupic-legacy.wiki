@@ -5,5 +5,5 @@ NuPIC is open source and GPLv3. We encourage others to port our implementation o
 Name | Language | Link | About
 -----|----------|------|------
 **[htm.java](https://github.com/numenta/htm.java)** | Java | [Link](https://github.com/numenta/htm.java) | This is a direct port of the NuPIC Python API implemented in Java, led by [David Ray](https://github.com/cogmission). This codebase is a controlled and guided by Numenta, but is entirely implemented by the NuPIC community.
-**[comportex](https://github.com/nupic-community/comportex)** | Clojure | HTM implementation (not based directly on the NuPIC codebase) in Clojure, by [Felix Andrews](https://github.com/floybix)
-**[clortex](https://github.com/nupic-community/clortex)** | Clojure | HTM implementation (not based directly on the NuPIC codebase) in Clojure, by [Fergal Byrne](https://github.com/fergalbyrne).
+**[comportex](https://github.com/nupic-community/comportex)** | Clojure | [Link](https://github.com/nupic-community/comportex) | HTM implementation (not based directly on the NuPIC codebase) in Clojure, by [Felix Andrews](https://github.com/floybix)
+**[clortex](https://github.com/nupic-community/clortex)** | Clojure | [Link](https://github.com/nupic-community/clortex) | HTM implementation (not based directly on the NuPIC codebase) in Clojure, by [Fergal Byrne](https://github.com/fergalbyrne).
