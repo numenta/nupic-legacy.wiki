@@ -135,10 +135,10 @@ First, please see our [Build and Installation FAQ](Build-and-Installation-FAQ). 
 <table>		
 <tr>		
   <td>		
-    <a href="CLA-and-HTM-Theory"><strong>CLA / HTM Theory</strong></a>		
+    <a href="Hierarchical-Temporal-Memory-Theory"><strong>HTM Theory</strong></a>		
   </td>		
   <td>		
-    <a href="CLA-and-HTM-Theory"><img src="images/icons/left-arrow.png"/></a>		
+    <a href="Hierarchical-Temporal-Memory-Theory"><img src="images/icons/left-arrow.png"/></a>		
   </td>		
   <td>		
     <a href="Home"><img src="images/icons/home.png"/></a>		
