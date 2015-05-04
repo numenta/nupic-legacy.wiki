@@ -1,3 +1,7 @@
+# HTM Theory
+
+## Hierarchical Temporal Memory
+
 So you've read [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) and the [HTM White Paper](http://numenta.org/htm-white-paper.html), and you're still itching to get more details about cortical learning algorithms, hierarchical temporal memory, sequence memory, spatial pooling, and sparse distributed representations? This is the right page for you.
 
 Another great resource for learning more about HTM theory is [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com). 
