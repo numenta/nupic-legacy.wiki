@@ -1,1 +1,1 @@
-### Moved to [HTM Theory](HTM-Theory).
+### Moved to [Hierarchical Temporal Memory Theory](Hierarchical-Temporal-Memory-Theory) page.
