@@ -1,1 +1,1 @@
-Moved to [HTM Theory](CLA-and-HTM-Theory).
+### Moved to [HTM Theory](CLA-and-HTM-Theory).
