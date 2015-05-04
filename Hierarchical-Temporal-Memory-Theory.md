@@ -14,6 +14,22 @@ Here are some great resources for learning more about Hierarchical Temporal Memo
 
 **Note:** You may notice old references in our documents to the "Cortical Learning Algorithm", or "CLA". These are simply older terms used to describe our Hierarchical Temporal Memory (HTM) technology, which we no longer use.
 
+## Online Learning
+
+Most machine learning techniques are relatively static.  A model is constructed
+from a training data set, verified on a testing data set, and then applied to
+real-world data. However the patterns and structure in the world changes over
+time. Therefore previously accurate models must be regularly retrained with new
+data, repeating the time and expense of the original process.
+
+HTM on the other hand is an online learning system.  It does not require
+conventional training and testing data sets. Instead, HTM learns continuously
+with each new data point.  HTM is constantly making predictions which are
+continually verified as more data arrives.  As the underlying patterns in the
+data change HTM adjusts accordingly.  An online learning system such as HTM
+forces you to think about many things differently than you do with algorithms
+that rely on static training data sets.
+
 ### The NuPIC-Theory Mailing List
 
 We have several mailing list for the NuPIC community, one of which is dedicated entirely to the theory behind NuPIC. If you have questions about the theory, or just want to lurk and read others discuss it, you can sign up for the [nupic-theory mailing list here](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org). Jeff Hawkins is a regular poster on this list, so you can ask him questions about his ideas and he might answer as he has the time.
