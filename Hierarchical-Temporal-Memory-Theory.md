@@ -1,6 +1,6 @@
-# Hierarchical Temporal Memory (HTM) Theory
+# Hierarchical Temporal Memory
 
-## About
+## About HTM Theory
 
 There are many things humans find easy to do that computers are currently unable to do. Tasks such as visual pattern recognition, understanding spoken language, recognizing and manipulating objects by touch, and navigating in a complex world are easy for humans. Yet despite decades of research, we have few viable algorithms for achieving human-like performance on a computer.
 
