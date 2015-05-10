@@ -26,6 +26,7 @@ The first row consists of the names of the fields, which are used to identify in
 - `int`
 - `float`
 - `bool`
+- `string`
 - `list` - third-party - not supported
 
 #### Row 3: Flags
