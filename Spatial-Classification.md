@@ -65,7 +65,7 @@ As mentioned in the introduction, a spatial classification model does not need h
 
 ## Text classification and prediction with NuPIC
 
-See our example for a [text-based word classification](https://github.com/numenta/nupic/tree/master/examples/category_prediction).
+See our example for a [text-based word classification](https://github.com/numenta/nupic/tree/master/examples/prediction/category_prediction).
 
 ## Future work
 
