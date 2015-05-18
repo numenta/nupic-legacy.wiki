@@ -52,13 +52,25 @@ To submit a patch, create a pull request back to the project that references the
 
 To discuss a patch, people may comment on the pull request, on the commit, or elsewhere. (Major discussions about the validity of the initial idea should have been vetted on the [NuPIC mailing list](http://numenta.org/lists), however.)
 
-If your pull request contains ANY significant change, you must update the `CHANGELOG.md` file at the root of the checkout directory with your changes. See CHANGELOG guidelines [here](CHANGELOG-Guidelines).
-
 Once you think your pull request is ready to be merged, add a comment referencing a [reviewer](https://github.com/orgs/numenta/teams/nupic-reviewers) letting us know it's ready to merge, and a Committer will tag it as "[ready](http://status.numenta.org/search/labels/ready)". This will indicate to Reviewers that your PR is prepared for master. If you fail to tell us your PR is ready for review, we might forget to look at it in a timely fashion. 
 
 Soon, a Reviewer will probably come along to look at your work. It's their job to ask for improvements to incorrect patches, and will reject your patch if you don't respond constructively. Reviewers are there to keep the standards of the project in place, so don't take offense to someone asking you to adhere to our coding standards or add more test coverage. 
 
 If another Contributor disagrees with your implementation of the patch, they might express that by submitting a pull request to your patch with changes. Now it's your job to review their changes. If you like their changes, you can merge that PR into yours. This is how we improve each others' code and collaborate for a better project.
+
+#### 2.2 Pull Request Protocols
+
+1. Pull Requests should be ready for review when created. Do not create "work in progress" pull requests. You can easily compare your progress on a remote branch to `master` with the GitHub UI. It is completely fine to add a link to your WIP branch on the issue itself. 
+
+1. During the review cycle, the tags [`status:in progress`](https://github.com/numenta/nupic/labels/status%3Ain%20progress) and [`status:ready`](https://github.com/numenta/nupic/labels/status%3Aready) will indicate whether the PR requires further review or needs work from the PR author(s).
+  - PRs labeled "status:in progress" will not be reviewed until author
+takes further action
+  - PRs labeled "status:ready" will be prioritized for review
+
+1. Open PRs labeled [`status:in progress`](https://github.com/numenta/nupic/labels/status%3Ain%20progress) with no activity for over a
+month will be closed automatically.
+  - PR will receive a comment "ping" at least 5 days before the PR is closed.
+  - Author is free to open another PR.
 
 ## 3. Prosper!
 
