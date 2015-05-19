@@ -36,7 +36,7 @@ If you think you might contribute code back to NuPIC, follow the instructions be
 
 ### Currently supported platforms:
 
- * 64-bit Linux
+ * 64-bit Linux (but Ubuntu 14.10 does not compile)
  * Mac OS X
  * [VM images](https://github.com/numenta/nupic/wiki/Running-Nupic-in-a-Virtual-Machine)
 
