@@ -10,7 +10,7 @@ It is useful for understanding and debugging to visualize the state of the CLA a
 
 - [Cerebro](https://github.com/numenta/nupic.cerebro) (no longer maintained)
 - [Cerebro2](https://github.com/numenta/nupic.cerebro2) ([see this video introduction from the 2014 Spring Hackathon](https://www.youtube.com/watch?v=8ITw_80NRys&list=UU8-ttzWLgXZOGuhUyrPlUuA))
-- [NuPIC Studio](https://github.com/DavidRagazzi/nupic.studio) provides an HTM construction toolkit and 3D visualizations. Check out the [wiki for tutorials](https://github.com/DavidRagazzi/nupic.studio/wiki).
+- [NuPIC Studio](https://github.com/DavidRagazzi/nupic.studio) provides an intuitive HTM construction toolkit and 3D visualizations. Check out the [wiki for tutorials](https://github.com/nupic-community/nupic.studio/wiki).
 
 ### Videos
 
