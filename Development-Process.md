@@ -62,12 +62,13 @@ If another Contributor disagrees with your implementation of the patch, they mig
 
 1. Pull Requests should be ready for review when created. Do not create "work in progress" pull requests. You can easily compare your progress on a remote branch to `master` with the GitHub UI. It is completely fine to add a link to your WIP branch on the issue itself. 
 
-1. During the review cycle, the tags [`status:in progress`](https://github.com/numenta/nupic/labels/status%3Ain%20progress) and [`status:ready`](https://github.com/numenta/nupic/labels/status%3Aready) will indicate whether the PR requires further review or needs work from the PR author(s).
+1. During the review cycle, the tags [`status:in progress`](https://github.com/numenta/nupic/labels/status%3Ain%20progress), [`status:ready`](https://github.com/numenta/nupic/labels/status%3Aready), and [`status:help wanted`](https://github.com/numenta/nupic/labels/status%3Ahelp%20wanted) will indicate whether the PR requires further review, needs work from the PR author(s), or is stalled and needs assistance.
   - PRs labeled "status:in progress" will not be reviewed until author
 takes further action
   - PRs labeled "status:ready" will be prioritized for review
+  - PRs labeled "status: help wanted" indicates PR author is stuck and needs assistance
 
-1. Open PRs labeled [`status:in progress`](https://github.com/numenta/nupic/labels/status%3Ain%20progress) with no activity for over a
+1. Open PRs labeled [`status:in progress`](https://github.com/numenta/nupic/labels/status%3Ain%20progress) or [`status:help wanted`](https://github.com/numenta/nupic/labels/status%3Ahelp%20wanted) with no activity for over a
 month will be closed automatically.
   - PR will receive a comment "ping" at least 5 days before the PR is closed.
   - Author is free to open another PR.
