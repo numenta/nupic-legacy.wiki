@@ -48,4 +48,3 @@
   - Francisco will gather the most frequent words in language and create another mapping file
 - Experiment: Train on the raw cept sdrs through the SP with the pass-through encoder, also train on normalized sdrs with fixed density, compare results
 
-You can see all unresolved JIRA tickets related to the upcoming hackathon [here](https://issues.numenta.org/issues/?jql=labels%20%3D%20hackathon%20and%20resolution%3Dunresolved).

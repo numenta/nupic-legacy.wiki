@@ -36,7 +36,7 @@ This is a Node.js application used as a one-stop location to view the status of 
 
 #### [`nupic.tools`](https://github.com/numenta/nupic.tools) [![Build Status](https://travis-ci.org/numenta/nupic.tools.png?branch=master)](https://travis-ci.org/numenta/nupic.tools) [![Coverage Status](https://coveralls.io/repos/numenta/nupic.tools/badge.png?branch=master)](https://coveralls.io/r/numenta/nupic.tools?branch=master)
 
-Server for tooling around the development process for the NuPIC project. Currently deployed to <http://issues.numenta.org:8081>.
+Server for tooling around the development process for the NuPIC project. Currently deployed to <http://tooling.numenta.org/status/>.
 
 ## Demo Applications
 
