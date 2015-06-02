@@ -29,7 +29,7 @@ In On Intelligence I wrote that temporal pooling occurs between regions in the c
  
 In this diagram the dots represent SDRs and the row of dots represents a sequence of SDRs over time.
 
-I now believe that temporal pooling is also occurring between layers of cells within a region.  The canonical feedforward flow of information in a cortical region is from layer 4 to layer 3 then to layer 4 of the next higher region.  Layer 4 also projects to layer 5 and then to layer 6.  I believe layers 5 and 6 are using the same basic mechanism and I am making some progress in understanding them.   For now I will restrict my comments to layers 4 and 3Here is what I think is happening in layers 4 and 3.
+I now believe that temporal pooling is also occurring between layers of cells within a region.  The canonical feedforward flow of information in a cortical region is from layer 4 to layer 3 then to layer 4 of the next higher region.  Layer 4 also projects to layer 5 and then to layer 6.  I believe layers 5 and 6 are using the same basic mechanism and I am making some progress in understanding them.   For now I will restrict my comments to layers 4 and 3. Here is what I think is happening in layers 4 and 3.
  
 ![Diagram 2](images/new_tp_2.png)
  
