@@ -12,3 +12,4 @@ Useful reference: [HTM White Paper](http://numenta.org/htm-white-paper.html).
     b. What happens to the SDR representation if we add noise to the patterns?
     c. What happens if we add occlusions?
 7. How does online learning happen in the SP?
+8. What is boosting and how does it work? Is it necessary?
