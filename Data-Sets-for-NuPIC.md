@@ -70,6 +70,10 @@
 - http://www.basketball-reference.com/ (Basketball)
 - http://db.humanconnectome.org/ (Neuroimaging)
  
+## Traffic
+- Colorado: http://www.cotrip.org/xmlFeed.htm
+- NYC: http://www.nyc.gov/html/dot/html/about/datafeeds.shtml#realtime
+
 ## Data Stream Sources
  
 - Pachube - http://www.pachube.com/ - Store, share & discover realtime sensor, energy and environment data from objects, devices & buildings around the world.
