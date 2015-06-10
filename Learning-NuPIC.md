@@ -1,5 +1,7 @@
 ## Prerequisites
 
+The NuPIC source code is used by Numenta as a part of a commercial product development. Because of this, it is no longer a “pure” implementation of the HTM algorithms. We have made optimizations, added tweaks, and taken some short cuts to improve performance. For those interested in studying and characterizing a purer form of the HTM, please be aware of these changes. If your interest is using NuPIC in a product, then you may be happy with the code as-is or you may want to make additional changes.
+
 1. Read the [HTM White Paper](http://numenta.org/htm-white-paper.html).
 1. Review content about [HTM Theory](Hierarchical-Temporal-Memory-Theory).
 3. Check out the [NuPIC Walkthrough](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb) ([source](http://github.com/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb))
