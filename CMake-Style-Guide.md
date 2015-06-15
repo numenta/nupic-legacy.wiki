@@ -37,7 +37,7 @@ function(set_platform system_name)
   else()
     set(PLATFORM "")
   endif()
-endmacro()
+endfunction()
 
 cmake_minimum_required(VERSION 3.0)
 set_platform(${CMAKE_SYSTEM_NAME})
