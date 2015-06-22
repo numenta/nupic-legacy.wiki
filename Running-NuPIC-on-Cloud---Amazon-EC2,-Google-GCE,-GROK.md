@@ -1,3 +1,9 @@
+### Most common cloud alternatives for deploying/testing NuPIC
+
+1. Amazon AWS EC2
+2. Google GCE
+3. GROK
+
 ### Community Image
 
 1. From the main AWS console select the US West (Oregon) region
