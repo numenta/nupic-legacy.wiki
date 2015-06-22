@@ -28,6 +28,8 @@ These may already be installed, depending on your system.
 
 `gcc4.7` or higher is required for C++11. You may do this however you like. But here are some instructions for one way of doing it.
 
+** gcc-4.8 is required by NuPIC now ** and it is also default on most Ubuntu systems (14.04 LTS +)
+
 1. `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
 2. `sudo apt-get update`
 3. `sudo apt-get install gcc-4.7 g++-4.7`
