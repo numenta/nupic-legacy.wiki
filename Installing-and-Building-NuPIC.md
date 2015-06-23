@@ -96,7 +96,7 @@ Separate instructions are available for Running NuPIC on:
 * [Windows](running-nupic-on-windows) (experimental)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [Virtual Machine](Running-NuPIC-in-a-Virtual-Machine)
-* [Amazon EC2](Running-NuPIC-on-Amazon-EC2)
+* [Cloud VPS - Amazon EC2, Google GCE, GROK](Running-NuPIC-on-Cloud---Amazon-EC2,-Google-GCE,-GROK)
 * [Crouton (Ubuntu), Chromebook](Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
 For advanced build options, see [Development Tips](Development-Tips).
