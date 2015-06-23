@@ -54,10 +54,6 @@ The `python` dependencies are included in platform-specific repositories for con
 
 ### Environment
 
-Set the `NUPIC` environment variable to the absolute path to your local checkout of NuPIC.
-
-    export NUPIC=<repo-path>
-
 If you are going to run tests, you might need to add `py.test` to your `$PATH` for tests to run. This will be in different locations depending on your python environment, so we'll leave this up to you. 
 
 ### Installation
