@@ -24,6 +24,8 @@ These may already be installed, depending on your system.
 - `mysql-server`: Used for swarming
 - `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below, only required for 32b systems)
 
+> **NOTE**: You may also need to install numpy to get your installation to work. Personally, I used     sudo apt-get install numpy* since I didn't know exactly which package caused the install to complain.
+
 ### Install GCC 4.7+
 
 `gcc4.7` or higher is required for C++11. You may do this however you like. But here are some instructions for one way of doing it.
