@@ -82,6 +82,10 @@ Please note that this does no sanity checking, it hands your settings off to Vir
 
 # Preset VM image
 
+******************************************************************************************
+NOTE: This is a severely outdated VM image. Don't waste your time, like I did. If you are just getting started, you should build a clean VM with Ubuntu 14.04, and follow the instructions here: https://github.com/numenta/nupic/wiki/Installing-NuPIC-on-Ubuntu
+******************************************************************************************
+
 This is really a `1-click and run` method, but the download is 6GB. 
 
 Works for Virtualbox, VM Player or any other virtualization solution (Win, Linux, OSX). It's a prepared Ubuntu (13.04) with all the NuPIC repositories (and some more), development tools and Netbeans IDE (tuned for C++/Python development), also contains ROS packages. 
