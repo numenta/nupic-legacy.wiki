@@ -80,7 +80,7 @@ To be able to dynamically set CPU and RAM by setting environment variables, add 
 Please note that this does no sanity checking, it hands your settings off to VirtualBox and lets it deal with them.
 
 
-# Preset VM image
+# Preset VM image (Outdated)
 
 ******************************************************************************************
 NOTE: This is a severely outdated VM image. Don't waste your time, like I did. If you are just getting started, you should build a clean VM with Ubuntu 14.04, and follow the instructions here: https://github.com/numenta/nupic/wiki/Installing-NuPIC-on-Ubuntu
