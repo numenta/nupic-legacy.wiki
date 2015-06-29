@@ -25,11 +25,7 @@ There are extensive instructions for commenting code on the [Doxygen website](ht
 
 ### Python
 
-Python code must be documented within a `"""` triple quoted multiline comment, just like normal.
-
-    """ 
-    ... text ...
-    """
+Python code must be documented within a `"""` triple quoted multiline comment, just like [PEP-257](https://www.python.org/dev/peps/pep-0257/).
 
 ### C++
 
@@ -74,13 +70,13 @@ Here is an example of the docstring within the python code for the `Segment` cla
       this segment. This is a measure of how often this segment is
       providing good predictions.
 
-      @param active   True if segment just provided a good prediction
+      @param active True if segment just provided a good prediction
       
       @param readOnly If True, compute the updated duty cycle, but don't change
-                 the cached value. This is used by debugging print statements.
+          the cached value. This is used by debugging print statements.
 
       @returns The duty cycle, a measure of how often this segment is
-      providing good predictions.
+          providing good predictions.
 
       **NOTE:** This method relies on different schemes to compute the duty cycle
       based on how much history we have. In order to support this tiered
