@@ -95,6 +95,7 @@ Learn more about how NuPIC is released through the wiki linked above.
 - [Documenting Code](Documenting-NuPIC-with-Doxygen)
 - [External Libraries](External-Libraries)
 - [Planning Meeting Notes](sprint-planning-meetings)
+- [Profiling and Optimization for Speed](https://github.com/numenta/nupic/wiki/Optimization-&-Profiling,-Speed)
 
 #### Coding Standards and Guides
 
