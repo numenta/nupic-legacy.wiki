@@ -2,6 +2,10 @@
 
 * [HTM Ports](HTM-Ports)
 
+## [Nupic-community](https://github.com/nupic-community)
+
+Several projects (HTM implementations, HTM use-cases for specific tasks - NLP, vision, audio,...)
+
 ## Open Source Apps
 
 Here is a list of open source applications using NuPIC.
