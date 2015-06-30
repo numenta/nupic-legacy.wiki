@@ -23,3 +23,4 @@ Here is a list of open source applications using NuPIC.
 ## Vision
 
 - [Object Recognition Using NuPIC](Vision%3A-Object-Recognition-Using-NuPIC)
+- [Nupic.vision community](https://github.com/nupic-community/nupic.vision)
