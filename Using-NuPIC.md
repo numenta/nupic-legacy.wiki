@@ -82,7 +82,7 @@ NuPIC contains several [examples of feeding data](https://github.com/numenta/nup
 ### Classification with NuPIC
 
 NuPIC can also be used for various classification-problems.
-See our example for a [text-based word classification](https://github.com/numenta/nupic/tree/master/examples/category_prediction).
+See our example for a [text-based word classification](https://github.com/numenta/nupic/blob/master/examples/prediction/category_prediction/README.md).
 ### Audio Stream
 
 Try this [interesting example](https://github.com/numenta/nupic/tree/master/examples/audiostream) of using NuPIC to analyze an audio stream from your computer's microphone.
