@@ -420,6 +420,22 @@ Yes:
 
 Use list comprehensions instead of map, filter, and reduce.  In Python, list comprehensions are highly optimized.  HOFs are deprecated.
 
+## String Formatting
+
+Use the `str.format` method.
+
+Good:
+
+```
+"Category = {cat}".format(cat=categoryOut)
+```
+
+Bad:
+
+```
+"Category = %s" % categoryOut
+```
+
 ## Enums
 
 Use the `enum.Enum` class provided by the [enum34](https://pypi.python.org/pypi/enum34) package.
