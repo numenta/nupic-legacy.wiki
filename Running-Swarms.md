@@ -109,7 +109,7 @@ Finally, the _swarmSize_ setting controls how exhaustive the swarm should be. Th
 
 ### The Data File
 
-Whenever the swarm tool or the OPF tries to open up an input csv file, it searches a list of paths described by the NTA_DATA_PATH environment variable. By default, $NUPIC/env.sh sets up this path to include the examples/prediction/data sub-directory of the nupic repo. For the example we are looking at, the input csv file was specified to be "file://extra/hotgym/hotgym.csv" (as specified in the _streamDef_ section of the search_def.json file) which can be found at $NUPIC/examples/prediction/data/extra/hotgym/hotgym.csv.  You can also put your data file in a subdirectory called "data".
+Each `stream` object in the `streamDef` configuration object should contain a `source` value that is a path to the input CSV data file. This may be an absolute or relative path, but must start with the `file://` descriptor.
 
 See [NuPIC Input Data File Format](NuPIC-Input-Data-File-Format) for more details.
 
