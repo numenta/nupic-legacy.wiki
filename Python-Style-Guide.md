@@ -419,3 +419,7 @@ Yes:
 ## List Comprehensions
 
 Use list comprehensions instead of map, filter, and reduce.  In Python, list comprehensions are highly optimized.  HOFs are deprecated.
+
+## Enums
+
+Use the `enum.Enum` class provided by the [enum34](https://pypi.python.org/pypi/enum34) package.
