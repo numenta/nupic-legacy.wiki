@@ -9,7 +9,7 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server libpcre3-dev
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server libpcre3-dev python-numpy
 
 > **NOTE**: During this installation, you may be prompted to enter a MySQL password for the `root` user. If you provide your own root password, you will need to [update your MySQL settings in the NuPIC configuration file](MySQL-Settings). 
 
@@ -23,6 +23,7 @@ These may already be installed, depending on your system.
 - `cmake`: cross-platform, open-source make system
 - `mysql-server`: Used for swarming
 - `libpcre3-dev`: Perl Compatible Regular Expressions development library (for SWIG compilation below, only required for 32b systems)
+- `numpy`: Python math package
 
 > **NOTE**: You may also need to install numpy to get your installation to work. Personally, I used `sudo apt-get install numpy` since I didn't know exactly which package caused the install to complain.
 
