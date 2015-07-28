@@ -46,6 +46,7 @@ If you think you might contribute code back to NuPIC, follow the instructions be
  * Compiler toolchain with support for C++11 such as GCC == 4.8 (Linux-only), or llvm/clang
  * Make
  * CMake
+ * [Numpy](http://www.numpy.org/)
 
 The `python` dependencies are included in platform-specific repositories for convenience. Installing from these repositories is not required if the dependencies defined above have been manually installed or already exist on your system.
 
