@@ -5,7 +5,7 @@ The following are the various projects and their relative priorities. This is a 
 | Priority | Project                        | Issue                                  |
 |----------|--------------------------------|----------------------------------------|
 | High     | Serialization                  | [#1450](/numenta/nupic/issues/1450)    |
-| High     | Windows Build                  |                                        |
+| High     | Windows Build                  | [#1786](/numenta/nupic/issues/1786)    |
 | High     | Pluggable Components           | [#2093](/numenta/nupic/issues/2093)    |
 | High     | Code Hygiene and Tooling       | [#2095](/numenta/nupic/issues/2095)    |
 | Medium   | Complete C++ API               | [#367](/numenta/nupic.core/issues/367) |
@@ -13,7 +13,7 @@ The following are the various projects and their relative priorities. This is a 
 | Medium   | Decoupling Hypersearch         | [#1236](/numenta/nupic/issues/1236)    |
 | Medium   | Application Examples           |                                        |
 | Low      | Binary Distributions           |                                        |
-| Low      | Python 3 Compatibility         |                                        |
+| Low      | Python 3 Compatibility         | [#2378](/numenta/nupic/issues/2378)    |
 | N/A      | GPU Support                    |                                        |
 
 ## [NuPIC Roadmap](http://status.numenta.org/roadmap)
