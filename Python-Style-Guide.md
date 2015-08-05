@@ -34,7 +34,7 @@ At the top of each source file (after the shebang, if any), include the followin
 
     # ----------------------------------------------------------------------
     # Numenta Platform for Intelligent Computing (NuPIC)
-    # Copyright (C) 2013, Numenta, Inc.  Unless you have purchased from
+    # Copyright (C) 2015, Numenta, Inc.  Unless you have purchased from
     # Numenta, Inc. a separate commercial license for this software code, the
     # following terms and conditions apply:
     #
@@ -61,7 +61,7 @@ After the legal notice, include a docstring to describe the contents of the file
 
 ## Tests
 
-Do not include tests in source files. All tests should be in the tests directory at the top level of the repository.
+Do not include tests in source files. All tests should be in a tests package inside the top-level Python package. So in NuPIC, `nupic.tests` should contain all tests. This allows test utilities and base tests to be imported by tests. Nothing outside `nupic.tests` should import modules inside `nupic.tests`.
 
 # Coding Style
 
