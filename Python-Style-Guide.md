@@ -6,7 +6,7 @@ It's meant to be succinct.  Generally, we wish to remain close to the best pract
 
 ## Python Version
 
-As of March 2012, Numenta software requires Python 2.6.7.
+Numenta software requires Python 2.7.
 
 ## Pylint
 
