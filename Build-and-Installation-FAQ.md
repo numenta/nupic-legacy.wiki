@@ -4,6 +4,7 @@ If these FAQ do not address your build/installation problem, please email the [n
 
 - [permissions errors on installation](#permissions-errors-on-installation)
 - [missing `Python.h` file](#missing-pythonh-file)
+- [clang: error: invalid deployment target](#clang-error-invalid-deployment-target)
 - [`python setup.py develop` fails because of missing capnp include](#python-setuppy-develop-fails-because-of-missing-capnp-include)
 - [RegionTest failure](#regiontest-failure)
 - [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
@@ -24,6 +25,10 @@ You must install Python 2.7 development headers. This will be different dependin
 - [OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
 - Ubuntu: `sudo apt-get python-dev`
 - Debian: `sudo yum install python-dev`
+
+### `clang: error: invalid deployment target`
+
+Try: `export MACOSX_DEPLOYMENT_TARGET=10.10`. See <https://github.com/numenta/nupic/issues/2061>
 
 ### `python setup.py develop` fails because of missing capnp include
 
