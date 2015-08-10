@@ -27,6 +27,7 @@
  
 ## Topic Specific Collections
  
+- http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml (NYC Taxi and Limo trip records)
 - http://crawdad.org/ (Wireless data and traces)
 - http://data.cityofchicago.org/ (Chicago government data)
 - http://data.govloop.com/ (National government data)
