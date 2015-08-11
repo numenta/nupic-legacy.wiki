@@ -126,6 +126,9 @@ Learn more about how NuPIC is released through the wiki linked above.
     <a href="Home"><img src="images/icons/home.png"/></a>
   </td>
   <td>
+    <a href="Creating-Applications"><img src="images/icons/right-arrow.png"/></a>
+  </td>
+  <td>
     <a href="Creating-Applications"><strong>Creating Applications</strong></a>
   </td>
 </tr>
