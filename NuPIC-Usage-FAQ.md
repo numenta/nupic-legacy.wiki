@@ -73,3 +73,21 @@ The example mentioned is using a hybrid Python/C++ temporal memory implementatio
 A good example to look at is this file in the Cerebro 2 project that extracts a bunch of relevant information from the Spatial Pooler and Temporal Memory:
 
 - https://github.com/numenta/nupic.cerebro2.server/blob/master/py/cerebro2/patcher.py
+
+### How far ahead can a NuPIC model predict?
+
+It can predict as many steps ahead as you like, but keep in mind that the more steps ahead, the less performant the model will become.
+
+### How many steps ahead can a model predict at one time?
+
+As many as you like with multi-step predictions. Steps can be specified as an array of integers within model parameters.
+
+### Can an anomaly model also return predictions?
+
+Yes, an anomaly model returns predictions. But non-anomaly models cannot return anomalies.
+
+### How many input fields can I pass into one model?
+
+Theoretically, as many as you want, but realistically, not many. The performance suffers exponentially with every new field introduced into the mix if they are encoded and processed as potentially affecting the predicted field. 
+
+We generally discourage people from using more than a few fields per model.
