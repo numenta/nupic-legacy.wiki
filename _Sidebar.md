@@ -4,6 +4,7 @@
   * [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC)
   * [Learning NuPIC](https://github.com/numenta/nupic/wiki/Learning-NuPIC)
   * [Contributing to NuPIC](https://github.com/numenta/nupic/wiki/Contributing-to-NuPIC)
+  * [Creating Applications](https://github.com/numenta/nupic/wiki/Creating-Applications)
 * [NuPIC Community](https://github.com/numenta/nupic/wiki/NuPIC-Community)
 * [NuPIC Projects](https://github.com/numenta/nupic/wiki/Projects)
 * [Future Plans](https://github.com/numenta/nupic/wiki/Future-Plans)
