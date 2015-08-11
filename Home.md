@@ -66,6 +66,19 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
          <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
     </td>
     </tr>
+
+    <tr>
+    <td>
+        <a href="Creating-Applications">
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/creating-apps.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Creating-Applications">Creating Applications</a></h3>
+         <p>Helpful tools and guides for creating your own HTM applications with NuPIC.</p>
+    </td>
+    </tr>
+
 </table>
 
 ## Other Topics
