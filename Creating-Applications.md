@@ -9,15 +9,32 @@
 </tr>
 </table>
 
+* * *
 
+# Data
+
+- what kind of data to get
+- where to get it
 
 # Tools
 
-## HTM Engine
+- HTM.Java
+- Comportex
+- NuPIC
+- HTM Engine
+- Taurus
 
-# Complete Products
+- Cortical.IO
 
-# Data
+- Fluent
+
+# Ideas
+
+
+
+
+
+* * *
 
 <table>
 <tr>
