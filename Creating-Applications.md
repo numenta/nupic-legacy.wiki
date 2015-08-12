@@ -22,7 +22,7 @@
 <table>
 <tr>
   <td>
-    <a href="Learning-NuPIC"><strong>Contributing to NuPIC</strong></a>
+    <a href="Learning-NuPIC"><strong>Learning NuPIC</strong></a>
   </td>
   <td>
     <a href="Learning-NuPIC"><img src="images/icons/left-arrow.png"/></a>
