@@ -85,6 +85,18 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 <table>
     <tr>
     <td>
+        <a href="NuPIC-Challenge">
+            <img src="https://github.com/numenta/nupic/wiki/images/icons/hackathon.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="NuPIC-Challenge">NuPIC Challenge</a></h3>
+         <p>Information about the NuPIC Challenge, past hackathons, and related events.</p>
+    </td>
+    </tr>
+
+    <tr>
+    <td>
         <a href="NuPIC-Community">
             <img src="https://github.com/numenta/nupic/wiki/images/icons/nupic-community.png"/>
         </a>
