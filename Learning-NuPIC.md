@@ -62,10 +62,10 @@ Chetan Surpur describes the new Random Distributed Scalar Encoder in NuPIC.
     <a href="Home"><img src="images/icons/home.png"/></a>
   </td>
   <td>
-    <a href="Contributing-to-NuPIC"><img src="images/icons/right-arrow.png"/></a>
+    <a href="Creating-Applications"><img src="images/icons/right-arrow.png"/></a>
   </td>
   <td>
-    <a href="Contributing-to-NuPIC"><strong>Contributing to NuPIC</strong></a>
+    <a href="Creating-Applications"><strong>Creating Applications</strong></a>
   </td>
 </tr>
 </table>
