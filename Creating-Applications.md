@@ -18,9 +18,16 @@
 
 # Tools
 
-- HTM.Java
+## Community Led HTMs
 - Comportex
+
+## Numenta Supported HTMs
+
 - NuPIC
+- HTM.Java
+
+## NuPIC Tools
+
 - HTM Engine
 - Taurus
 
