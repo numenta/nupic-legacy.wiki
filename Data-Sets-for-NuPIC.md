@@ -1,3 +1,9 @@
+## Live Streaming Temporal Data
+- http://data.numenta.org (lots of different data, curated by the NuPIC community)
+- https://data.sparkfun.com/streams/ (IoT data, live & free)
+
+
+
 ## General Data Sets
 
 - http://webscope.sandbox.yahoo.com/catalog.php
@@ -15,7 +21,7 @@
 - http://www.guardian.co.uk/news/datablog
 - http://www.kaggle.com/
 - http://www.nationalarchives.gov.uk/records/catalogues-and-online-records.htm 
-- http://robjhyndman.com/TSDL/ (Time series datasets)
+- https://datamarket.com/data/list/?q=provider:tsdl (Time series datasets)
 - http://ckan.net/
 - http://www.delicious.com/pskomoroch/redistributable+dataset
 - http://www.reddit.com/r/datasets/
@@ -27,7 +33,6 @@
  
 ## Topic Specific Collections
  
-- https://data.sparkfun.com/streams/ (IoT data, live & free)
 - http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml (NYC Taxi and Limo trip records)
 - http://crawdad.org/ (Wireless data and traces)
 - http://data.cityofchicago.org/ (Chicago government data)
