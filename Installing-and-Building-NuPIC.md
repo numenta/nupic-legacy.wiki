@@ -64,7 +64,7 @@ Move into the NuPIC installation directory and run the following command to buil
     cd $NUPIC
     python setup.py install
 
-If you get a gcc exit code 1, you may consider running thus instead:
+If you get a gcc exit code 1, you may consider running this instead:
 
      [sudo] CC=clang CXX=clang++ python setup.py install --user
 
