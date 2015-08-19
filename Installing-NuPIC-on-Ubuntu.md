@@ -9,7 +9,9 @@
 
 These may already be installed, depending on your system.
 
-    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server libpcre3-dev python-numpy
+    sudo apt-get install git python-dev python-pip automake libtool libssl-dev g++ cmake mysql-server libpcre3-dev
+
+    pip install numpy
 
 > **NOTE**: During this installation, you may be prompted to enter a MySQL password for the `root` user. If you provide your own root password, you will need to [update your MySQL settings in the NuPIC configuration file](MySQL-Settings). 
 
