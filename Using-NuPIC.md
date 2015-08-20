@@ -4,6 +4,7 @@
 - [Tutorials](#tutorials)
   - [One Hot Gym Prediction Tutorial](#one-hot-gym-prediction-tutorial)
   - [One Hot Gym Anomaly Tutorial](#one-hot-gym-anomaly-tutorial)
+  - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
   - [Predicting Sine Waves with NuPIC](#predicting-sine-waves-with-nupic)
   - [Geospatial Tracking Tutorial](#nupic-geospatial-tracking-tutorial)
 - [Code Examples](#code-examples)
@@ -48,6 +49,14 @@ This tutorial shows how to take that data file, create a [swarm](https://github.
 **[Source Code & README](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/anomaly/one_gym)**
 
 Following where the One Hot Gym Prediction Tutorial leaves off, this screencast and example app shows you how to convert to an anomaly detection model using the same data set.
+
+### [HTM Engine Traffic Tutorial](https://www.youtube.com/watch?v=lzJd_a6y6-E)
+
+[![HTM Engine Traffic Tutorial](http://img.youtube.com/vi/lzJd_a6y6-E/hqdefault.jpg)](https://www.youtube.com/watch?v=lzJd_a6y6-E)
+
+A walkthrough of the HTM Engine, which allows users to create and run hundreds of anomaly detection NuPIC models simultaneously, with an example application of New York City live traffic speeds.
+
+**[Source Code & README](https://github.com/nupic-community/htmengine-traffic-tutorial)
 
 ### [Predicting Sine Waves with NuPIC](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
