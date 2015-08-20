@@ -56,7 +56,7 @@ Following where the One Hot Gym Prediction Tutorial leaves off, this screencast 
 
 A walkthrough of the HTM Engine, which allows users to create and run hundreds of anomaly detection NuPIC models simultaneously, with an example application of New York City live traffic speeds.
 
-**[Source Code & README](https://github.com/nupic-community/htmengine-traffic-tutorial)
+**[Source Code & README](https://github.com/nupic-community/htmengine-traffic-tutorial)**
 
 ### [Predicting Sine Waves with NuPIC](http://www.youtube.com/watch?v=KuFfm3ncEwI)
 
