@@ -2,22 +2,29 @@ This page details the proper process for submitting code into the NuPIC codebase
 
 ## General Guidelines
 
+- Ensure your contribution fits into the [Project Roadmap](Roadmap).
 - Modularize your contributions into small packages.
 - Include detailed commit messages.
 - Pull requests should only address one issue in the issue tracker.
 - Discuss ➡ Log ➡ Patch ➡ Review
 
-## 1. Define the proposed change
+## 1. Review the [Roadmap](Roadmap)
+
+As defined in our [Contributor Model](Contributor-model), the [Project Roadmap](Roadmap) defines the strategic direction of development for NuPIC and associated projects. Please review this document to ensure that your contribution fits within this stragetic direction. If it does not, your proposal may be immediately rejected.
+
+The Roadmap is maintained by project Reviewers. If you think it needs to be updated in a way that includes room for your contribution, email the [NuPIC Hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list to plead your case.
+
+## 2. Define the proposed change
 
 We don't like to see pull requests pop up with no explanation. So if one does, we'll generally close it and ask the author to describe the proposed new feature or bugfix to the community.
 
-### 1.1 Discuss your proposal
+### 2.1 Discuss your proposal
 
 If you have a feature you'd like to add to NuPIC, that's great! To increase the chances it will be merged into master, it's a good idea to build some community support and discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. If you have code to reference, keep this on your own fork until you feel there is enough support and feedback to submit a pull request. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
 
 If the community doesn't understand your proposal, or disagrees with the direction you're going, there is less of a chance it will get merged into master.
 
-### 1.2 Log an [issue](https://github.com/numenta/nupic/issues), [issue-htm.java](https://github.com/numenta/htm.java/issues)
+### 2.2 Log an [issue](https://github.com/numenta/nupic/issues), [issue-htm.java](https://github.com/numenta/htm.java/issues)
 
 You can use the links below to create new issues.
 
@@ -27,7 +34,7 @@ You can use the links below to create new issues.
 
 This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker.
 
-### 1.3 Issue Re-assignment
+### 2.3 Issue Re-assignment
 
 Any issue assignments may undergo re-assignment if: 
 
@@ -38,13 +45,13 @@ In most cases, collaboration is encouraged and so in the above cases, you may be
 
 The main concern is to ensure that developer's don't waste their time and that everyone gets a fair chance to contribute to the project - while also fostering an atmosphere where developers can learn and grow.
 
-## 2. Do the work
+## 3. Do the work
 
-### 2.1 Fork the repository
+### 3.1 Fork the repository
 
 We don't do any work on topic branches in NuPIC. There is only one branch, and that's `master`. Once you've forked NuPIC, you can create as many topic branches on your local checkout as you like. That's probably where you'll do most of your work. This process is described in detail on the [Developer Workflow](Developer-Workflow) wiki page.
 
-### 2.2 Create a pull request
+### 3.2 Create a pull request
 
 Contributors should never push their changes directly into the project.
 
@@ -58,7 +65,7 @@ Soon, a Reviewer will probably come along to look at your work. It's their job t
 
 If another Contributor disagrees with your implementation of the patch, they might express that by submitting a pull request to your patch with changes. Now it's your job to review their changes. If you like their changes, you can merge that PR into yours. This is how we improve each others' code and collaborate for a better project.
 
-#### 2.2 Pull Request Protocols
+#### 3.2 Pull Request Protocols
 
 1. Every Pull Request must be associated to one Issue using a [keyword](https://help.github.com/articles/closing-issues-via-commit-messages/#keywords-for-closing-issues), for example `Fixes #123` indicates that this PR fixes issue number 123. PRs that do not fix an issue will not be merged. 
 
@@ -75,6 +82,6 @@ month will be closed automatically.
   - PR will receive a comment "ping" at least 5 days before the PR is closed.
   - Author is free to open another PR.
 
-## 3. Prosper!
+## 4. Prosper!
 
 Not just you, for contributing to an awesome open source machine intelligence platform, but the entire NuPIC community for working towards a common goal. :)
