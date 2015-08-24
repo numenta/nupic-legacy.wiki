@@ -1,11 +1,14 @@
 ## Style Guides
 
+Code contributions must adhere to the following style guides.
+
 * [Python Style Guide](Python-Style-Guide)
 * [C Coding Guide](C-Coding-Guide)
+* [Javascript Coding Guide](https://github.com/numenta/numenta-apps/wiki/Javascript-Coding-Standards)
 
 ## Unit tests
 
-You should always run the unit tests before making commits.  If modifying C++ code, make sure you build the code after making the changes and run the relevant C++ tests (testeverything).
+You should always run the unit tests before making commits.  If modifying C++ code, make sure you build the code after making the changes and run the relevant C++ tests.
 
 ## Lint
 
