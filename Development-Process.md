@@ -10,7 +10,7 @@ This page details the proper process for submitting code into the NuPIC codebase
 
 ## 1. Review the [Roadmap](Roadmap)
 
-As defined in our [Contributor Model](Contributor-model), the [Project Roadmap](Roadmap) defines the strategic direction of development for NuPIC and associated projects. Please review this document to ensure that your contribution fits within this stragetic direction. If it does not, your proposal may be immediately rejected.
+As defined in our [Contributor Model](Contributor-model), the [Project Roadmap](Roadmap) defines the strategic direction of development for NuPIC and associated projects. Please review this document to ensure that your contribution fits within this stratetic direction. If it does not, your proposal may be immediately rejected.
 
 The Roadmap is maintained by project Reviewers. If you think it needs to be updated in a way that includes room for your contribution, email the [NuPIC Hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list to plead your case.
 
