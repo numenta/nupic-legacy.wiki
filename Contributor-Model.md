@@ -50,7 +50,7 @@ Contributors should review NuPIC's [Contribution Standards](Contribution-Standar
 We expect our community to self-regulating in a friendly, cooperative, and collaborative manner. We are all here to learn from one another, and disrespectful conduct is unnecessary and unacceptable.
 
 ## 5. Decision making process
-Technical discussions are conducted on GitHub, the bug tracker, and the Contributor Mailing List. Occasionally, sensitive discussions may occur on the private Reviewers' Mailing List.
+Technical discussions are conducted on the [NuPIC Hackers Mailing List](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org/) and within GitHub issues. See [Development Process](Development-Process) for more details. Occasionally, sensitive discussions may occur on the private Reviewers' Mailing List.
 
 In order to ensure that the project is not bogged down by endless discussion and continual voting, the project operates a policy of lazy consensus. This allows the majority of decisions to be made without resorting to a formal vote.
 
@@ -62,7 +62,7 @@ Decision making typically involves the following steps:
    * Vote (if consensus is not reached through discussion)
    * Decision
 
-Any voting community member (Contributor, Committer, or Reviewer) can make a technical proposal for consideration by the community. In order to initiate a discussion about a new idea, they should submit a pull request on GitHub or post to the Contributor Mailing List. This will prompt a review and, if necessary, a discussion of the idea. The goal of this review and discussion is to gain approval for the contribution. Since most people in the project community have a shared vision, there is often little need for discussion in order to reach consensus.
+Any voting community member (Contributor, Committer, or Reviewer) can make a technical proposal for consideration by the community. If the idea is simpler to explain in code instead of words, it may be appropriate to submit a pull request on GitHub in addition to posting the idea to the [NuPIC Hackers Mailing List](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org/). This will prompt a review and, if necessary, a discussion of the idea. The goal of this review and discussion is to gain approval for the contribution. Since most people in the project community have a shared vision, there is often little need for discussion in order to reach consensus.
 
 In general, as long as nobody explicitly opposes a proposal or patch, it is recognized as having the support of the community. This is called lazy consensus -- that is, those who have not stated their opinion explicitly have implicitly agreed to the implementation of the proposal.
 Lazy consensus is a very important concept within the project. It is this process that allows a large group of people to efficiently reach consensus, as someone with no objections to a proposal need not spend time stating their position, and others need not spend time reading such mails.
