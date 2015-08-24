@@ -1,29 +1,26 @@
-Welcome to the NuPIC project! We look forward to your involvement and participation. We try to keep everything as simple as possible, but we have a few ground rules to help us all work together. Normally these guidelines are not needed -- the project just gets on with its day-to-day operation -- but they enable everyone to understand how the project operates, what to expect, and, most importantly, how to get involved!
+Welcome to the NuPIC project! We look forward to your involvement and participation. We try to keep everything as simple as possible, but we have a few ground rules to help us all work together. Normally these guidelines are not needed － the project just gets on with its day-to-day operation － but they enable everyone to understand how the project operates, what to expect, and, most importantly, how to get involved!
 
 ## 1. Overview
-This is a meritocratic, consensus-based community project. Anyone with an interest in the project can join the community, contribute to the project design and participate in technical decisions. This document describes how that participation takes place and how to set about earning merit within the project community.
+This is a meritocratic, consensus-based community project. Anyone with an interest in the project can join the community, contribute to the project and participate in technical decisions as long as they adhere to the guidelines within this document. This document describes how that participation takes place and how to set about earning merit within the project community.
 
 ## 2. Roles and responsibilities
 
-<a id="users"></a>
 ### 2.1. Users
 Users are community members who have a need for the project. Anyone can be a User; there are no special requirements. Common User contributions include evangelizing the project (e.g., display a link on a website and raise awareness through word-of-mouth), informing developers of strengths and weaknesses from a new user perspective, or providing moral support (a "thank you" goes a long way).
 
 Users who continue to engage with the project and its community will often become more and more involved. Such Users may find themselves becoming Contributors, as described in the next section.
 
-<a id="contributors"></a>
-###2.2. Contributors
+### 2.2. Contributors
 Contributors are community members who contribute in concrete ways to the project, most often in the form of code and/or documentation. Anyone can become a Contributor, and contributions can take many forms. There is no expectation of commitment to the project, no specific skill requirements, and no selection process.
 
-Contributors engage with the project through the [NuPIC Issue Tracker](https://github.com/numenta/nupic/issues), and the [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/). They submit changes via [pull requests](https://github.com/numenta/nupic/pulls), which will be considered for inclusion in the project by existing Committers (see next section). The [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) or #nupic IRC channel on Freenode are the most appropriate places to ask for help when making that first contribution.
+Contributors engage with the project through NuPIC [Issue](https://github.com/numenta/nupic/issues) [Trackers](https://github.com/numenta/nupic.core/issues), the [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/), and the [Gitter chat room](http://gitter.im/numenta/public). They submit changes via [pull requests](Development-Process#2-do-the-work), which will be considered for inclusion in the project by existing Committers (see next section). The [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) or [Gitter chat room](http://gitter.im/numenta/public) are the most appropriate places to ask for help when making that first contribution.
 
 All NuPIC Contributors are required to sign the [Contributor License](http://numenta.org/licenses/cl/). Why? The CL ensures that everyone who submits a work of authorship to the NuPIC project is contributing work that is their own or for which they can authoritatively speak. This protects the researchers and academics who use NuPIC, all of whom rely on NuPIC's [license](https://github.com/numenta/nupic/blob/master/LICENSE.txt) to appropriately cover their use of the NuPIC code.
 
 As Contributors gain experience and familiarity with the project, their profile within, and commitment to, the community will increase. At some stage, they may find themselves being nominated for committership by an existing Committer.
 
-<a id="committer"></a>
 ### 2.3. Committers
-Committers are community members who have shown that they are committed to the continued development of the project through ongoing engagement with the community. Committers must abide by the project's [Contribution Standards](Contribution-Standards), including milestones such as feature complete and code freeze.
+Committers are community members who have shown that they are committed to the continued development of the project through ongoing engagement with the community. Committers must abide by the project's [Contribution Standards](Contribution-Standards).
 
 While committership indicates a valued member of the community who has demonstrated a healthy respect for the project's aims and objectives, their work continues to be reviewed by Reviewers (see below) before acceptance in an official release.
 
@@ -35,7 +32,6 @@ It is important to recognize that committership is a privilege, not a right. Tha
 
 A Committer who shows an above-average level of contribution to the project, particularly with respect to its strategic direction and long-term health, may be nominated to become a Reviewer, described below.
 
-<a id="reviewer"></a>
 ### 2.4. Reviewers
 Reviewers are individuals identified as "project admins" for the project on GitHub. Reviewers have additional responsibilities over and above those of a Committer. These responsibilities ensure the smooth running of the project. Reviewers are expected to review code contributions, approve changes to this document, and manage the copyrights within the project outputs.
 
