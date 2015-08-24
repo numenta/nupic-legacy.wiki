@@ -33,28 +33,32 @@ It is important to recognize that committership is a privilege, not a right. Tha
 A Committer who shows an above-average level of contribution to the project, particularly with respect to its strategic direction and long-term health, may be nominated to become a Reviewer, described below.
 
 ### 2.4. Reviewers
-Reviewers are individuals identified as "project admins" for the project on GitHub. Reviewers have additional responsibilities over and above those of a Committer. These responsibilities ensure the smooth running of the project. Reviewers are expected to review code contributions, approve changes to this document, and manage the copyrights within the project outputs.
+Reviewers are individuals identified as "project admins" for the project on GitHub. Reviewers have additional responsibilities over and above those of a Committer. These responsibilities ensure the smooth running of the project. Reviewers are expected to review code contributions, maintain the strategic direction of the project by keeping the [Project Roadmap](Roadmap) up to date, approve changes to this document, and manage the copyrights within the project outputs.
 
 Reviewers' contributions can be reviewed by other Reviewers, but this is not explicitly required. Reviewers do not have significant authority over other members of the community, although it is the Reviewers that vote on new Committers. They also make decisions when community consensus cannot be reached. In addition, the Reviewers have access to the project's private Reviewers' Mailing List and its archives. This list is used for sensitive issues, such as votes for new Committers and legal matters that cannot be discussed in public. It is never used for project management, planning, or discussion of technical matters.
 
 A Committer is invited to become a Reviewer by existing Reviewers. A nomination will result in discussion and then a vote by the existing Reviewers.
 
-## 3. Support
+## 3. Strategic Direction
+
+The strategic direction of NuPIC is defined in the [Roadmap](Roadmap), which is maintained by project **Reviewers**. This Roadmap defines the initiatives currently open for work in a prioritized list. The [Roadmap](Roadmap) should provide guidance for contributors about what work needs to be done. Issues that do not align with the priorities defined in the Roadmap will not be prioritized for execution. In addition, pull requests that fix issues outside the scope of the Roadmap are not prioritized for code-review.
+
+## 4. Support
 All participants in the community are encouraged to provide support for new Users as a way of growing the community. Those seeking support should recognize that all support activity within the project is voluntary and is therefore provided as and when time allows. A User requiring guaranteed response times or results should therefore seek to purchase a support contract from a community member. However, for those willing to engage with the project on its own terms, and willing to help support other users, the community support channels are ideal.
 
-## 4. Contribution process
+## 5. Contribution process
 Anyone can contribute to the project, regardless of their skills, as there are many ways to contribute. For instance, a Contributor might be active on the [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) and [Issue Tracker](https://github.com/numenta/nupic/issues), or might supply patches via pull requests. The [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) is the most appropriate place for a Contributor to ask for help when making their first contribution.
 
 Contributors should review NuPIC's [Contribution Standards](Contribution-Standards) and get familiar with the project’s [Developer Workflow](Developer-Workflow).
 
 We expect our community to self-regulating in a friendly, cooperative, and collaborative manner. We are all here to learn from one another, and disrespectful conduct is unnecessary and unacceptable.
 
-## 5. Decision making process
+## 6. Decision making process
 Technical discussions are conducted on the [NuPIC Hackers Mailing List](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org/) and within GitHub issues. See [Development Process](Development-Process) for more details. Occasionally, sensitive discussions may occur on the private Reviewers' Mailing List.
 
 In order to ensure that the project is not bogged down by endless discussion and continual voting, the project operates a policy of lazy consensus. This allows the majority of decisions to be made without resorting to a formal vote.
 
-### 5.1. Lazy consensus
+### 6.1. Lazy consensus
 Decision making typically involves the following steps:
 
    * Proposal
@@ -71,7 +75,7 @@ For lazy consensus to be effective, it is necessary to allow at least 72 hours (
 
 If a Reviewer approves a proposal, then the 72 hour waiting period may be waived, at the Reviewer’s discretion.
 
-### 5.2. Voting
+### 6.2. Voting
 Not all technical decisions can be made using lazy consensus. Larger issues such as those that may affect the strategic direction of the project must gain explicit approval in the form of a vote. This section describes how a vote is conducted. Section 5.4 discusses when a vote is needed.
 
 All Contributors, Committers, and Reviewers have a vote. The project encourages open discussions prior to voting. However, only Committers and Reviewers have binding votes for the purposes of decision making. It is therefore their responsibility to ensure that the opinions of all community members are considered. While only Committers and Reviewers have a binding vote, a well-justified “-1” from a Contributor must be considered by the community, and if appropriate, supported by a binding “-1”.
@@ -93,7 +97,7 @@ In summary:
    * Those who agree should vote “+1”; it is hoped they will actively assist in implementing the proposal.
 
 
-## 6. Conclusion
+## 7. Conclusion
 _This project is your project._ The point of this document is to grow the project by enabling, facilitating, and securing contributions in a manner that satisfies everyone. Let us know through the [NuPIC Mailing List](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org/) if you have any comments!
 
 ***
