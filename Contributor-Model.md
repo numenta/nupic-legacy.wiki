@@ -62,7 +62,7 @@ Decision making typically involves the following steps:
    * Vote (if consensus is not reached through discussion)
    * Decision
 
-Any voting community member (Contributor, Committer, or Reviewer) can make a technical proposal for consideration by the community. If the idea is simpler to explain in code instead of words, it may be appropriate to submit a pull request on GitHub in addition to posting the idea to the [NuPIC Hackers Mailing List](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org/). This will prompt a review and, if necessary, a discussion of the idea. The goal of this review and discussion is to gain approval for the contribution. Since most people in the project community have a shared vision, there is often little need for discussion in order to reach consensus.
+Any voting community member (Contributor, Committer, or Reviewer) can make a technical proposal for consideration by the community. If the idea is simpler to explain in code instead of words, it may be appropriate to implement a portion or all of the proposed change in a remote branch on GitHub in addition to posting the idea to the [NuPIC Hackers Mailing List](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org/). This will allow discussions to reference concrete examples. Doing the up-front work to implement a proposed idea can lead to wasted time and effort, however, if the proposal is denied. For this reason, it is best not to provide a detail and time-consuming reference implementation.
 
 In general, as long as nobody explicitly opposes a proposal or patch, it is recognized as having the support of the community. This is called lazy consensus -- that is, those who have not stated their opinion explicitly have implicitly agreed to the implementation of the proposal.
 Lazy consensus is a very important concept within the project. It is this process that allows a large group of people to efficiently reach consensus, as someone with no objections to a proposal need not spend time stating their position, and others need not spend time reading such mails.
@@ -76,13 +76,12 @@ Not all technical decisions can be made using lazy consensus. Larger issues such
 
 All Contributors, Committers, and Reviewers have a vote. The project encourages open discussions prior to voting. However, only Committers and Reviewers have binding votes for the purposes of decision making. It is therefore their responsibility to ensure that the opinions of all community members are considered. While only Committers and Reviewers have a binding vote, a well-justified “-1” from a Contributor must be considered by the community, and if appropriate, supported by a binding “-1”.
 
-If a formal vote on a proposal is called (signaled simply by sending an email to the Contributor Mailing List with “[VOTE]” in the subject line), all participants may express an opinion and vote. They do this by replying to the original “[VOTE]” email:
+If a formal vote on a proposal is called (signaled simply by sending an email to the [NuPIC Hackers Mailing List](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org/) with “[VOTE]” in the subject line), all participants may express an opinion and vote. They do this by replying to the original “[VOTE]” email:
 
    * +1: meaning “yes”, “agree”: the voter may also be willing to help bring about the proposed action,
    * -1: meaning “no”, “disagree”: opposes the action’s going forward. The voter should propose an alternative action to address the issue (or a justification for not addressing the issue)
 
 To abstain from the vote, participants simply do not respond to the email.
-
 
 A “-1” can also indicate a veto, depending on the type of vote and who is using it. Someone without a binding vote cannot veto a proposal, so in their case a “-1” would simply indicate an objection.
 
