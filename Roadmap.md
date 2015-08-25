@@ -6,7 +6,6 @@ The following are the various projects and their relative priorities. This is a 
 |----------|--------------------------------|----------------------------------------|
 | High     | Serialization                  | [#1450](/numenta/nupic/issues/1450)    |
 | High     | Windows Build                  | [#1786](/numenta/nupic/issues/1786)    |
-| High     | Pluggable Components           | [#2093](/numenta/nupic/issues/2093)    |
 | High     | Code Hygiene and Tooling       | [#2095](/numenta/nupic/issues/2095)    |
 | Medium   | Complete C++ API               | [#367](/numenta/nupic.core/issues/367) |
 | Medium   | Flexible Network Configuration | [#2094](/numenta/nupic/issues/2094)    |
