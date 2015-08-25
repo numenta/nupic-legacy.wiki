@@ -7,7 +7,6 @@ If these FAQ do not address your build/installation problem, please email the [n
 - [clang: error: invalid deployment target](#clang-error-invalid-deployment-target)
 - [`python setup.py develop` fails because of missing capnp include](#python-setuppy-develop-fails-because-of-missing-capnp-include)
 - [RegionTest failure](#regiontest-failure)
-- [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
 - [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
 - [cmake: command not found](#cmake-command-not-found)
 - [undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'](#undeclared-identifier-ft_glyph_bbox_subpixels)
@@ -48,21 +47,6 @@ This happens when there's a problem in linking the right version of python durin
     -DPYTHON_LIBRARY=<path to libpython2.7.so>
 
 You may need to `apt-get install python-devel` or whatever the right ubuntu package is for the python development libs.
-
-### $NTA cannot be the same as $NUPIC
-
-Build error:
-```
-CMake Error at CMakeLists.txt:181 (message):
-  $NTA environment variable cannot be the same as the $NUPIC environment
-  variable!
-```
-
-Solution: unset the `$NTA` variable.
-
-    export NTA=
-
-If you have a `.bashrc` or `.bash_profile` script that is setting `$NTA`, edit it and remove that export.
 
 ### Build failure - cannot find glibtoolize
 
