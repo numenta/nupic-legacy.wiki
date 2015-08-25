@@ -4,10 +4,10 @@ If these FAQ do not address your build/installation problem, please email the [n
 
 - [permissions errors on installation](#permissions-errors-on-installation)
 - [missing `Python.h` file](#missing-pythonh-file)
+- [OS X: incorrect missing `Python.h` message](#os-x-incorrect-missing-pythonh-message)
 - [clang: error: invalid deployment target](#clang-error-invalid-deployment-target)
 - [`python setup.py develop` fails because of missing capnp include](#python-setuppy-develop-fails-because-of-missing-capnp-include)
 - [RegionTest failure](#regiontest-failure)
-- [$NTA cannot be the same as $NUPIC](#nta-cannot-be-the-same-as-nupic)
 - [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
 - [cmake: command not found](#cmake-command-not-found)
 - [undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'](#undeclared-identifier-ft_glyph_bbox_subpixels)
@@ -25,6 +25,26 @@ You must install Python 2.7 development headers. This will be different dependin
 - [OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
 - Ubuntu: `sudo apt-get python-dev`
 - Debian: `sudo yum install python-dev`
+
+### OS X: incorrect missing `Python.h` message
+
+On OS X you might get an error message like this:
+
+    SystemError: Cannot compile 'Python.h'. Perhaps you need to install python-dev|python-devel.
+
+but maybe you actually do have them.  One possible problem here is your numpy installation. Try this:
+
+    python -c "import numpy; print numpy.__file__; print numpy.__version__"
+
+do you get back something like this:
+
+    /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/numpy/__init__.pyc
+    1.8.0rc1
+
+If so, the build is getting confused with an old version of numpy that is preinstalled on your Mac. You need to manually install numpy first. We would recommend downloading the latest stable version of numpy (1.9.2 as of this edit) and installing from source using something like this:
+
+    python setup.py build
+    python setup.py install --user
 
 ### `clang: error: invalid deployment target`
 
@@ -48,21 +68,6 @@ This happens when there's a problem in linking the right version of python durin
     -DPYTHON_LIBRARY=<path to libpython2.7.so>
 
 You may need to `apt-get install python-devel` or whatever the right ubuntu package is for the python development libs.
-
-### $NTA cannot be the same as $NUPIC
-
-Build error:
-```
-CMake Error at CMakeLists.txt:181 (message):
-  $NTA environment variable cannot be the same as the $NUPIC environment
-  variable!
-```
-
-Solution: unset the `$NTA` variable.
-
-    export NTA=
-
-If you have a `.bashrc` or `.bash_profile` script that is setting `$NTA`, edit it and remove that export.
 
 ### Build failure - cannot find glibtoolize
 
