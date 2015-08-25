@@ -4,6 +4,7 @@ If these FAQ do not address your build/installation problem, please email the [n
 
 - [permissions errors on installation](#permissions-errors-on-installation)
 - [missing `Python.h` file](#missing-pythonh-file)
+- [OS X: incorrect missing `Python.h` message]
 - [clang: error: invalid deployment target](#clang-error-invalid-deployment-target)
 - [`python setup.py develop` fails because of missing capnp include](#python-setuppy-develop-fails-because-of-missing-capnp-include)
 - [RegionTest failure](#regiontest-failure)
@@ -24,6 +25,26 @@ You must install Python 2.7 development headers. This will be different dependin
 - [OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
 - Ubuntu: `sudo apt-get python-dev`
 - Debian: `sudo yum install python-dev`
+
+### OS X: incorrect missing `Python.h` message
+
+On OS X you might get an error message like this:
+
+    SystemError: Cannot compile 'Python.h'. Perhaps you need to install python-dev|python-devel.
+
+but maybe you actually do have them.  One possible problem here is your numpy installation. Try this:
+
+    python -c "import numpy; print numpy.__file__; print numpy.__version__"
+
+do you get back something like this:
+
+    /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/numpy/__init__.pyc
+    1.8.0rc1
+
+If so, the build is getting confused with an old version of numpy that is preinstalled on your Mac. You need to manually install numpy first. We would recommend downloading the latest stable version of numpy (1.9.2 as of this edit) and installing from source using something like this:
+
+    python setup.py build
+    python setup.py install --user
 
 ### `clang: error: invalid deployment target`
 
