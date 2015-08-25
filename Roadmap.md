@@ -15,7 +15,7 @@ Bug fixes and documentation improvements are always welcome.
 | Medium   | Application Examples           |                                        |
 | Low      | Binary Distributions           |                                        |
 | Low      | Python 3 Compatibility         | [#2378](/numenta/nupic/issues/2378)    |
-| Low      | Improve Readability of Python algorithms |                              |
+| Low      | Improve Readability of Python algorithms | [#2499](https://github.com/numenta/nupic/issues/2499)                             |
 | N/A      | GPU Support                    |                                        |
 
 
