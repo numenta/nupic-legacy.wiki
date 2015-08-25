@@ -4,7 +4,7 @@ If these FAQ do not address your build/installation problem, please email the [n
 
 - [permissions errors on installation](#permissions-errors-on-installation)
 - [missing `Python.h` file](#missing-pythonh-file)
-- [OS X: incorrect missing `Python.h` message]
+- [OS X: incorrect missing `Python.h` message]()
 - [clang: error: invalid deployment target](#clang-error-invalid-deployment-target)
 - [`python setup.py develop` fails because of missing capnp include](#python-setuppy-develop-fails-because-of-missing-capnp-include)
 - [RegionTest failure](#regiontest-failure)
