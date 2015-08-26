@@ -29,18 +29,18 @@ These may already be installed, depending on your system.
 
 > **NOTE**: You may also need to install numpy to get your installation to work. Personally, I used `sudo apt-get install numpy` since I didn't know exactly which package caused the install to complain.
 
-### Install GCC 4.7+
+### Install GCC 4.8
 
-`gcc4.7` or higher is required for C++11. You may do this however you like. But here are some instructions for one way of doing it.
+`gcc4.8` is required for C++11. You may do this however you like. But here are some instructions for one way of doing it.
 
 ** gcc-4.8 is required by NuPIC now ** and it is also default on most Ubuntu systems (14.04 LTS +)
 
 1. `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
 2. `sudo apt-get update`
-3. `sudo apt-get install gcc-4.7 g++-4.7`
+3. `sudo apt-get install gcc-4.8 g++-4.8`
 4. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.6`
-5. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7`
-6. `sudo update-alternatives --config gcc` (Choose the option for the new 4.7 compiler)
+5. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.8`
+6. `sudo update-alternatives --config gcc` (Choose the option for the new 4.8 compiler)
 
 ## Clone the NuPIC repo
 
