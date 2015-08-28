@@ -9,3 +9,12 @@ HTM can be applied to many forms of temporal data. The following subject matters
 * internet of things
 * human behavior
 * geophysical
+
+## HTM Implementations
+
+You may use any HTM implementation to build your HTM Challenge application. 
+
+* [NuPIC](https://github.com/numenta/nupic)
+* [HTM.Java](https://github.com/numenta/htm.java)
+* [Comportex](https://github.com/nupic-community/comportex)
+* (please add more if you know any)
