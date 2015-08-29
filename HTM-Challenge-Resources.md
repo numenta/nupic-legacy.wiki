@@ -21,6 +21,7 @@
   - [HTM.Java](#htmjava)
   - [Comportex](#comportex)
 * [Communication](#communication)
+* [Finding Data](#finding-data)
 
 ## Application Topics
 
@@ -53,3 +54,10 @@ If you have chosen the Numenta Platform for Intelligent Computing to build your 
 - [DevPost Discussions](http://htmchallenge.devpost.com/forum_topics)
 - [Gitter](https://gitter.im/numenta/nupic-challenge) (live chat, must have GitHub account)
 - [NuPIC mailing lists](http://numenta.org/lists/)
+
+## Finding Data
+
+Streaming temporal data can be hard to uncover sometimes, but here are some resources you can take advantage of. If you find an interesting data set, please share it with others on the NuPIC mailing list, Gitter, or by adding it to the [Data Set List](Data-Sets-for-NuPIC).
+
+- [River View](http://data.numenta.org)
+- [Data Set List](Data-Sets-for-NuPIC)
