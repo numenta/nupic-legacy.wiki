@@ -27,11 +27,15 @@ HTM can be applied to many forms of temporal data. The following subject matters
 
 You may use any HTM implementation to build your HTM Challenge application. 
 
-* [NuPIC](https://github.com/numenta/nupic)
-* [HTM.Java](https://github.com/numenta/htm.java)
-* [Comportex](https://github.com/nupic-community/comportex)
-* (please add more if you know any)
-
-## Using NuPIC?
+### [NuPIC](https://github.com/numenta/nupic)
 
 If you have chosen the Numenta Platform for Intelligent Computing to build your HTM Challenge application, you might want to start at the beginning. Give our [main wiki page a good read](Home). After installing and looking through some tutorials, you should end up on the [Creating Applications](Creating-Applications) wiki page. 
+
+### [HTM.Java](https://github.com/numenta/htm.java)
+
+> Hi David Ray. This is where you should put some jazz. 
+
+### [Comportex](https://github.com/nupic-community/comportex)
+
+> Hi Felix. This is where you should put some jazz. 
+
