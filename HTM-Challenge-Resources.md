@@ -18,7 +18,7 @@
 * [Application Topics](#application-topics)
 * [HTM Implementations](#htm-implementations)
   - [NuPIC](#nupic)
-  - [HTM.Java](#htm-java)
+  - [HTM.Java](#htmjava)
   - [Comportex](#comportex)
 * [Communication](#communication)
 
