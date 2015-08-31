@@ -8,7 +8,7 @@ We have several mailing list for the NuPIC community, one of which is general di
 - [Installation from Source Code](#installation-from-source-code)
   - [Ready-Only](#read-only)
   - [For Potential Contributors](#for-potential-contributors)
-- [Build & Installation](#build-&-installation)
+- [Build & Installation](#build--installation)
   - [Currently supported platforms](#currently-supported-platforms)
   - [Dependencies](#dependencies)
   - [Environment](#environment)
