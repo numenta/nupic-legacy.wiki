@@ -11,6 +11,7 @@ If these FAQ do not address your build/installation problem, please email the [n
 - [Build failure - cannot find glibtoolize](#build-failure---cannot-find-glibtoolize)
 - [cmake: command not found](#cmake-command-not-found)
 - [undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'](#undeclared-identifier-ft_glyph_bbox_subpixels)
+- [error: command 'gcc' failed with exit status 1](#error-command-gcc-failed-with-exit-status-1)
 
 * * *
 
@@ -91,3 +92,9 @@ error: command 'cc' failed with exit status 1
 ```
 
 You might have a [FreeType](www.freetype.org) installation on your system that needs to be updated or uninstalled. 
+
+### error: command 'gcc' failed with exit status 1
+
+If you are on OS X, you may need to set the following environment variable.
+
+    export MACOSX_DEPLOYMENT_TARGET=10.10
