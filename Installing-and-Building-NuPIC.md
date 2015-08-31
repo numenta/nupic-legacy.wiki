@@ -15,7 +15,7 @@ We have several mailing list for the NuPIC community, one of which is general di
   - [Installation](#installation)
   - [Platform-Specific Build Instructions](#platform-specific-build-instructions)
   - [Using an IDE](#using-an-ide)
-- [Relationship with `nupic.core`](#relationship-with-nupic-core)
+- [Relationship with `nupic.core`](#relationship-with-nupiccore)
 
 ## Binary Installation
 
