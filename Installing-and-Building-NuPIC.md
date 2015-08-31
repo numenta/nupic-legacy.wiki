@@ -2,6 +2,20 @@
 
 We have several mailing list for the NuPIC community, one of which is general discussion of NuPIC, which includes installation and build questions. If you have questions about getting NuPIC up-and-running, or just want to lurk and read others discuss it, you can sign up for the [nupic-discuss mailing list here](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org). This is the most active mailing list, and you should get a response to your question soon.
 
+# Contents
+- [Binary Installation](#binary-installation)
+  - [Ports](#ports)
+- [Installation from Source Code](#installation-from-source-code)
+  - [Ready-Only](#read-only)
+  - [For Potential Contributors](#for-potential-contributors)
+- [Build & Installation](#build-&-installation)
+  - [Currently supported platforms](#currently-supported-platforms)
+  - [Dependencies](#dependencies)
+  - [Environment](#environment)
+  - [Installation](#installation)
+  - [Platform-Specific Build Instructions](#platform-specific-build-instructions)
+  - [Using an IDE](#using-an-ide)
+- [Relationship with `nupic.core`](#relationship-with-nupic-core)
 
 ## Binary Installation
 
@@ -10,7 +24,6 @@ For binary installations, please see the [README](https://github.com/numenta/nup
 #### Ports
 
 We support several official [NuPIC HTM Ports](HTM-Ports), in languages such as Java and Clojure, and welcome many more!
-
 
 ## Installation from Source Code
 
