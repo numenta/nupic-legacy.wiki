@@ -12,6 +12,7 @@ If these FAQ do not address your build/installation problem, please email the [n
 - [cmake: command not found](#cmake-command-not-found)
 - [undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'](#undeclared-identifier-ft_glyph_bbox_subpixels)
 - [error: command 'gcc' failed with exit status 1](#error-command-gcc-failed-with-exit-status-1)
+- [Fatal Python error: PyThreadState_Get: no current thread](#fatal-python-error-pythreadstate_get-no-current-thread)
 
 * * *
 
@@ -98,3 +99,7 @@ You might have a [FreeType](www.freetype.org) installation on your system that n
 If you are on OS X, you may need to set the following environment variable.
 
     export MACOSX_DEPLOYMENT_TARGET=10.10
+
+### Fatal Python error: PyThreadState_Get: no current thread
+
+This means you have two or more versions of Python installed on your system, and there is a mismatch somewhere. The only known solution is to uninstall one or more version until you have one single version of Python on your system. 
