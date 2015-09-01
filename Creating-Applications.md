@@ -44,10 +44,14 @@
   - [Swarming](#swarming)
 
 * * *
+[☝︎ Table of Contents](#contents)
 
 ## Introduction
 
 So, you want to build an application with NuPIC? This page provides practical guidance and advice for the budding NuPIC application developer. 
+
+* * *
+[☝︎ Table of Contents](#contents)
 
 ## Data
 
