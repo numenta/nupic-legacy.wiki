@@ -61,9 +61,6 @@ Where to find new data.
 
 How to look for data. 
 
-* * *
-[☝︎ Table of Contents](#contents)
-
 ### River View
 
 What it is, links to data.
