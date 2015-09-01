@@ -4,7 +4,7 @@
     <img src="http://i.imgur.com/U7RUbqX.gif"/>
   </td>
   <td>
-    WORK IN PROGRESS
+    <h2>WORK IN PROGRESS</h2>
   </td>
 </tr>
 </table>
