@@ -16,6 +16,7 @@
 - [Data](#data)
   - [River View](#river-view)
   - [Other Public Data Sets](#other-public-data-sets)
+  - [Portable Device Sensors](#portable-device-sensors)
 - [NuPIC APIs](#nupic-apis)
   - [Swarming](#swarming)
   - [The Online Prediction Framework (OPF)](#the-online-prediction-framework-opf)
@@ -26,6 +27,11 @@
   - [Cortical.IO](#corticalio)
   - [Taurus](#taurus)
 - [Example Applications](#example-applications)
+  - Hot Gym
+  - Rogue
+  - Geospatial Tracking
+  - Audio Signal Analysis
+  - EEG Analysis
   - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
 - [Ideas](#ideas)
   - [Biometric](#biometric)
@@ -53,6 +59,10 @@ What it is, links to data.
 ### Other Public Data Sets
 
 Explain where the list is, possibly curate the list.
+
+### Portable Device Sensors
+
+Examples of hardware devices like Muse, SmartThings, etc. that are hackable and can produce streaming data.
 
 ## NuPIC APIs
 
