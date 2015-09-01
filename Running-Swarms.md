@@ -209,7 +209,7 @@ Now type:
 
 ## Advanced Usage
 
-This section covers some advanced topics: running a swarm from a permutations.py file and using custom error metrics. 
+This section covers some advanced topics: running a swarm from a permutations.py file, using custom error metrics, and running a swarm in a Docker container. 
 
 ### Running a Swarm Using a permutations.py File
 
