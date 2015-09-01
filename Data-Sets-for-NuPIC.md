@@ -11,7 +11,6 @@
 - http://archive.ics.uci.edu/ml/
 - http://aws.amazon.com/datasets?_encoding=UTF8&jiveRedirect=1
 - http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets
-- https://datamarket.azure.com/
 - http://www.data.gov/
 - http://www.data.gc.ca 
 - http://www.factual.com/
