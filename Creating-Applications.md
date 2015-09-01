@@ -102,6 +102,8 @@ There are a lot of potential public data sources that have not been exploited. W
 
 #### Portable Device Sensors
 
+https://data.sparkfun.com/streams/
+
 Examples of hardware devices like Muse, SmartThings, etc. that are hackable and can produce streaming data.
 
 * * *
