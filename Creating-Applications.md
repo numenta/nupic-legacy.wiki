@@ -32,7 +32,7 @@
     - [Geospatial Tracking](#geospatial-tracking)
     - [Audio Signal Analysis](#audio-signal-analysis)
     - [EEG Analysis](#eeg-analysis)
-  - [Tutorial Applications](#tutorial-applications)
+  - [Tutorial Apps](#tutorial-apps)
     - [Hot Gym](#hot-gym)
     - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
 - [Ideas](#ideas)
@@ -56,6 +56,9 @@ Where to find new data.
 
 How to look for data. 
 
+* * *
+[TOP](#contents)
+
 ### River View
 
 What it is, links to data.
@@ -67,6 +70,9 @@ Explain where the list is, possibly curate the list.
 ### Portable Device Sensors
 
 Examples of hardware devices like Muse, SmartThings, etc. that are hackable and can produce streaming data.
+
+* * *
+[TOP](#contents)
 
 ## NuPIC APIs
 
@@ -84,6 +90,9 @@ Summary.
 
 Link to Wiki (?).
 
+* * *
+[TOP](#contents)
+
 ## Tools
 
 These are tools outside of the core NuPIC codebase. Explain how they work.
@@ -93,6 +102,9 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 ### Cortical.IO
 
 ### Fluent
+
+* * *
+[TOP](#contents)
 
 ## Example Apps
 
@@ -116,6 +128,9 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 
 #### HTM Engine Traffic Anomalies
 
+* * *
+[TOP](#contents)
+
 ## Ideas
 
 Add some cool ideas for applications, like:
@@ -128,6 +143,9 @@ Add some cool ideas for applications, like:
 
 ### Human Behavior
 
+* * *
+[TOP](#contents)
+
 ## Advanced
 
 ### Swarming
@@ -137,6 +155,8 @@ Summary.
 Links to Swarming wikis.
 
 
+* * *
+[TOP](#contents)
 
 
 * * *
