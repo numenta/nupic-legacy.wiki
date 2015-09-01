@@ -371,8 +371,10 @@ Now that you know how to run a swarm in Docker, consider using the `-v` `docker 
 docker run \
   -e NTA_CONF_PROP_nupic_cluster_database_passwd=nupic \
   -e NTA_CONF_PROP_nupic_cluster_database_host=mysql \
-  -v /Users/foobar/swarmdef:/swarmdef
+  -v <local dir>:/swarmdef \
   --link nupic-mysql:mysql \
   numenta/nupic \
   /usr/local/src/nupic/scripts/run_swarm.py /swarmdef/search_def.json --maxWorkers=4
 ```
+
+Where `<local dir>` above is the absolute path on your local file system to a directory containing `search_def.json`.
