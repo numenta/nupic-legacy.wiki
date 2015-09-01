@@ -340,7 +340,7 @@ This pulls the latest official numenta/nupic image from the docker hub and drops
 From the interactive shell above, run the following command to verify that swarming works:
 
 ```
-${NUPIC}/scripts/run_swarm.py $NUPIC/examples/swarm/simple/search_def.json --maxWorkers=4
+${NUPIC}/scripts/run_swarm.py ${NUPIC}/examples/swarm/simple/search_def.json --maxWorkers=4
 ```
 
 You should see some output that ends with something like the following:
