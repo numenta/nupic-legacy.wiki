@@ -28,10 +28,10 @@
   - [Reference Apps](#reference-apps)
     - [Taurus](#taurus)
     - [HTM for IT](#htm-for-it)
-    - Rogue Behavior
-    - Geospatial Tracking
-    - Audio Signal Analysis
-    - EEG Analysis
+    - [Rogue Behavior](#rogue-behavior)
+    - [Geospatial Tracking](#geospatial-tracking)
+    - [Audio Signal Analysis](#audio-signal-analysis)
+    - [EEG Analysis](#eeg-analysis)
   - [Tutorial Applications](#tutorial-applications)
     - [Hot Gym](#hot-gym)
     - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
