@@ -11,21 +11,89 @@
 
 * * *
 
-# Data
+## Contents
+- [Introduction](#introduction)
+- [Data](#data)
+  - [River View](#river-view)
+  - [Other Public Data Sets](#other-public-data-sets)
+- [NuPIC APIs](#nupic-apis)
+  - [Swarming](#swarming)
+  - [The Online Prediction Framework (OPF)](#the-online-prediction-framework--opf)
+  - [The Network API](#the-network-api)
+- [Tools](#tools)
+  - [HTM Engine](#htm-engine)
+  - [Fluent](#fluent)
+  - [Cortical.IO](#corticalio)
+  - [Taurus](#taurus)
+- [Example Applications](#example-applications)
+  - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
 
-- what kind of data to get
-- where to get it
 
-# Tools
+## Introduction
 
-- HTM Engine
-- Taurus
+So, you want to build an application with NuPIC? This page provides practical guidance and advice for the budding NuPIC application developer. 
 
-- Cortical.IO
+## Data
 
-- Fluent
+What kind of data works. 
 
-# Ideas
+Where to find new data. 
+
+How to look for data. 
+
+### River View
+
+What it is, links to data.
+
+### Other Public Data Sets
+
+Explain where the list is, possibly curate the list.
+
+## NuPIC APIs
+
+Explain different between interfaces.
+
+### Swarming
+
+Summary.
+
+Links to Swarming wikis.
+
+### The Online Prediction Framework (OPF)
+
+Summary.
+
+Link to OPF wiki.
+
+### The Network API
+
+Summary.
+
+Link to Wiki (?).
+
+## Tools
+
+These are tools outside of the core NuPIC codebase. Explain how they work.
+
+### HTM Engine
+
+### Taurus
+
+### Cortical.IO
+
+### Fluent
+
+## Ideas
+
+Add some cool ideas for applications, like:
+
+### Biometric
+
+### Geospatial
+
+### Earth Science
+
+### Human Behavior
 
 
 * * *
