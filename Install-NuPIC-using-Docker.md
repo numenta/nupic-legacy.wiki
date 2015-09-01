@@ -17,7 +17,7 @@ Allan Costa, a member of the NuPIC community built a [Dockerfile](https://github
 - [Ubuntu](http://docs.docker.com/installation/ubuntulinux/)
 - [Windows](http://docs.docker.com/installation/windows/)
 
-
+There is a [Vagrant](https://www.vagrantup.com/) configuration with instructions at https://github.com/numenta/nupic/tree/master/coreos-vagrant for running [CoreOS](https://coreos.com/), a linux distribution well-suited for running Docker containers.
 
 For the commands below, you will need to enter these through your SSH client.
 
@@ -87,3 +87,7 @@ You will now be logged into the freshly built Docker image containing NuPIC and 
 
 ## Update Your Docker Image
 If you want to update your image, you can just rebuild it after pulling the latest NuPIC files. If you think it's worth the trouble, you can also update it from inside a container and then commit the changes to the image.
+
+## Running swarms
+
+See https://github.com/numenta/nupic/wiki/Running-Swarms#running-a-swarm-with-docker for complete instructions for running swarms in Docker.
