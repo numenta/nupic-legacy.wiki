@@ -15,9 +15,10 @@
 - [Introduction](#introduction)
   - [Requirements](#requirements)
 - [Data](#data)
-  - [River View](#river-view)
-  - [Other Public Data Sets](#other-public-data-sets)
-  - [Portable Device Sensors](#portable-device-sensors)
+  - [Getting Data](#getting-data)
+    - [River View](#river-view)
+    - [Other Public Data Sets](#other-public-data-sets)
+    - [Portable Device Sensors](#portable-device-sensors)
 - [NuPIC APIs](#nupic-apis)
   - [The Online Prediction Framework (OPF)](#the-online-prediction-framework-opf)
   - [The Network API](#the-network-api)
@@ -72,21 +73,32 @@ The nature of the brain and HTM dictate the best form of data for NuPIC: streami
 
 Note that every example above has changing values of data over time. The patterns in this data are temporal patterns. For example, the energy consumption of a building will have obvious daily and weekly patterns, depending on the purpose of the building. These patterns can be learned by NuPIC models and acted upon given NuPIC's predictions of future data and anomaly indications.
 
-What kind of data works. 
+### Getting Data
 
-Where to find new data. 
+It can be difficult to find high quality streaming temporal data in a format that is easy to consume. The NuPIC community has been collecting possible data sources for a long time. Below are some resources we've put together to help provide data for NuPIC applications. 
 
-How to look for data. 
+#### River View
 
-### River View
+[**River View**](http://data.numenta.org/) collects publicly accessible temporal data streams over time and caches them in an easy-to-query interface. Many public data streams only expose real-time data, neglecting to allow the querying of historical data. River View caches data from the source, making near-real-time data available as well as up to 3 months of historical data. The [data.numenta.org](http://data.numenta.org/) River View instance is currently caching over 6,000 data streams, including:
 
-What it is, links to data.
+- weather and water quality data
+- New York City traffic
+- Minnesota traffic
+- stock prices and other stock metrics
+- earthquake activity
+- crimes in San Francisco, CA
+- 911 calls in Portland, OR
+- energy demand and consumption for the state of Texas
 
-### Other Public Data Sets
+This are just some "Rivers". Anyone can add a new River to River View by following [these instructions](https://github.com/nupic-community/river-view/wiki/Creating-a-River). As soon as the new river is merged into the codebase and redeployed to `data.numenta.org`, the River will start collecting data. Give it a few weeks and see what kinds of temporal patterns you can uncover!
+
+
+
+#### Other Public Data Sets
 
 Explain where the list is, possibly curate the list.
 
-### Portable Device Sensors
+#### Portable Device Sensors
 
 Examples of hardware devices like Muse, SmartThings, etc. that are hackable and can produce streaming data.
 
