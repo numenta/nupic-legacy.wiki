@@ -18,7 +18,7 @@
   - [Other Public Data Sets](#other-public-data-sets)
 - [NuPIC APIs](#nupic-apis)
   - [Swarming](#swarming)
-  - [The Online Prediction Framework (OPF)](#the-online-prediction-framework--opf)
+  - [The Online Prediction Framework (OPF)](#the-online-prediction-framework-opf)
   - [The Network API](#the-network-api)
 - [Tools](#tools)
   - [HTM Engine](#htm-engine)
