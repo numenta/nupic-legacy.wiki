@@ -54,16 +54,16 @@ So, you want to build an application with NuPIC? This page provides practical gu
 
 ### Requirements
 
-This reference is mean to support NuPIC application development, so you will need to have [NuPIC](https://github.com/numenta/nupic) installed. For some sections below, you should have some Python experience. However, if you don't have Python experience, you can do a lot by use the [HTM Engine](#htm-engine), which allows you to create your own NuPIC client application in any programming environment you like. 
+This reference is meant to support NuPIC application development, so you will need to have [NuPIC](https://github.com/numenta/nupic) installed. For some sections below, you should have some Python experience. However, if you don't have Python experience, you can do a lot by use the [HTM Engine](#htm-engine), which allows you to create your own NuPIC client application in any programming environment you like. 
 
-For some apps, you may need to run a [Swarm](#swarming), which requires that you have MySQL installed and running. 
+For some apps, you may need to run a [Swarm](#swarming), which requires that you have MySQL installed and running. In general, individual tools listed below may have additional requirements, so be sure to check their README pages for installation instructions.
 
 * * *
 [☝︎ Table of Contents](#contents)
 
 ## Data
 
-The nature of the brain and HTM dictate the best form of data for NuPIC: streaming temporal data. Good data for NuPIC is data with a strong temporal component that change continuously. Some examples:
+The nature of the brain and HTM dictate the best form of data for NuPIC: streaming temporal data. Good data for NuPIC is data with a strong temporal component that changes continuously. Some examples:
 
 - a path of coordinates an object takes over time
 - a sensor reading of water temperature taken every 5 minutes on a beach
@@ -98,7 +98,7 @@ If you think you might need to set up a River to collect data for your NuPIC app
 
 #### Other Public Data Sets
 
-Explain where the list is, possibly curate the list.
+There are a lot of potential public data sources that have not been exploited. We've been keeping a list of them at [Data Sets for NuPIC](Data-Sets-for-NuPIC).
 
 #### Portable Device Sensors
 
