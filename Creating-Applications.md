@@ -116,13 +116,20 @@ Spark also offers a data service much like [River View](#river-view) that allows
 
 ## NuPIC APIs
 
-Explain different between interfaces.
+NuPIC exposes two primary interfaces: the [Network API](#the-network-api) and the [Online Prediction Framework](#the-online-prediction-framework) (OPF). The OPF is an easier-to-use interface, but compromises the flexibility to create new network structures. The Network API is a lower-level API designed to allow users the power and flexibility to construction hierarchical structures of nodes. 
+
+The OPF takes a typical network design and wraps it in a model class so it can be easily created. Many of our examples use the OPF because it is easier to set up new experiments. 
 
 ### The Online Prediction Framework (OPF)
 
-Summary.
+> Online Prediction Framework (OPF) is a framework for working with and deriving predictions from online learning algorithms, including HTM. OPF is designed to work in conjunction with a larger architecture, as well as in a standalone mode (i.e. directly from the command line). It is also designed such that new model algorithms and functionalities can be added with minimal code changes.
 
-Link to OPF wiki.
+More complete documentation on the OPF can be found on the [Online Prediction Framework](Online-Prediction-Framework) wiki page. Here are some examples of applications using the OPF interface:
+
+- [`examples/opf/clients/cpu`](https://github.com/numenta/nupic/tree/master/examples/opf/clients/cpu)
+- [`examples/opf/clients/hotgym/prediction/one_gym`](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/prediction/one_gym)
+- [`examples/opf/clients/hotgym/anomaly`](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/anomaly)
+- [`examples/opf/clients/hotgym/anomaly/one_gym`](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/anomaly/one_gym)
 
 ### The Network API
 
