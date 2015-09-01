@@ -24,15 +24,17 @@
   - [HTM Engine](#htm-engine)
   - [Fluent](#fluent)
   - [Cortical.IO](#corticalio)
-- [Example Applications](#example-applications)
-  - [Taurus](#taurus)
-  - [HTM for IT](#htm-for-it)
-  - Hot Gym
-  - Rogue Behavior
-  - Geospatial Tracking
-  - Audio Signal Analysis
-  - EEG Analysis
-  - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
+- [Example Apps](#example-apps)
+  - [Reference Apps](#reference-apps)
+    - [Taurus](#taurus)
+    - [HTM for IT](#htm-for-it)
+    - Rogue Behavior
+    - Geospatial Tracking
+    - Audio Signal Analysis
+    - EEG Analysis
+  - [Tutorial Applications](#tutorial-applications)
+    - [Hot Gym](#hot-gym)
+    - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
 - [Ideas](#ideas)
   - [Biometric](#biometric)
   - [Geospatial](#geospatial)
@@ -92,13 +94,27 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 
 ### Fluent
 
-## Example Applications
+## Example Apps
 
-### Taurus
+### Reference Apps
 
-### HTM for IT
+#### Taurus
 
-### HTM Engine Traffic Anomalies
+#### HTM for IT
+
+#### Rogue Behavior
+
+#### Geospatial Tracking
+
+#### Audio Signal Analysis
+
+#### EEG Analysis
+
+### Tutorial Apps
+
+#### Hot Gym
+
+#### HTM Engine Traffic Anomalies
 
 ## Ideas
 
