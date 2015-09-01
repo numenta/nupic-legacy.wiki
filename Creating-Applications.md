@@ -27,6 +27,11 @@
   - [Taurus](#taurus)
 - [Example Applications](#example-applications)
   - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
+- [Ideas](#ideas)
+  - [Biometric](#biometric)
+  - [Geospatial](#geospatial)
+  - [Earth Science](#earth-science)
+  - [Human Behavior](#human-behavior)
 
 
 ## Introduction
@@ -82,6 +87,10 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 ### Cortical.IO
 
 ### Fluent
+
+## Example Applications
+
+### HTM Engine Traffic Tutorial
 
 ## Ideas
 
