@@ -102,9 +102,14 @@ There are a lot of potential public data sources that have not been exploited. W
 
 #### Portable Device Sensors
 
-https://data.sparkfun.com/streams/
+There are a plethora of hackable sensor devices today with APIs for getting streams of live data. Here are a few examples:
 
-Examples of hardware devices like Muse, SmartThings, etc. that are hackable and can produce streaming data.
+- [SmartThings](https://www.smartthings.com/developers/)
+- [Muse](http://www.choosemuse.com/developer-kit/)
+- [OpenBCI](http://www.openbci.com/)
+- [Spark](https://www.sparkfun.com/)
+
+Spark also offers a data service much like [River View](#river-view) that allows Spark device users to upload their own data sets for anyone to use: <https://data.sparkfun.com/streams/>
 
 * * *
 [☝︎ Table of Contents](#contents)
