@@ -81,18 +81,18 @@ It can be difficult to find high quality streaming temporal data in a format tha
 
 [**River View**](http://data.numenta.org/) collects publicly accessible temporal data streams over time and caches them in an easy-to-query interface. Many public data streams only expose real-time data, neglecting to allow the querying of historical data. River View caches data from the source, making near-real-time data available as well as up to 3 months of historical data. The [data.numenta.org](http://data.numenta.org/) River View instance is currently caching over 6,000 data streams, including:
 
-- weather and water quality data
-- New York City traffic
-- Minnesota traffic
-- stock prices and other stock metrics
-- earthquake activity
-- crimes in San Francisco, CA
-- 911 calls in Portland, OR
-- energy demand and consumption for the state of Texas
+- Chicago beaches [weather](http://data.numenta.org/chicago-beach-weather/63rd%20Street%20Weather%20Station/data.html?limit=500) and [water quality](http://data.numenta.org/chicago-beach-water-quality/63rd%20Street%20Beach/data.html?limit=500) data
+- [New York City traffic](http://data.numenta.org/nyc-traffic/keys.html)
+- [Minnesota traffic](http://data.numenta.org/mn-traffic-sensors/T4013/data.html?limit=500) (this is just a sample, there are over 6,000 other traffic sensor data streams)
+- [stock prices](http://data.numenta.org/yahoo-finance-prices/AAPL/data.html?limit=500) and [other stock metrics](http://data.numenta.org/yahoo-finance-stats/AAPL/data.html?limit=500)
+- [global earthquake activity](http://data.numenta.org/usgs-earthquakes/usgs-earthquakes/data.html?limit=500) from USGS
+- [crimes in San Francisco, CA](http://data.numenta.org/sfpd-incidents/sfpd-incidents/data.html?limit=500)
+- [911 calls in Portland, OR](http://data.numenta.org/portland-911/portland-911/data.html?limit=500)
+- [energy demand](http://data.numenta.org/ercot-demand/system_wide_demand/data.html?limit=500) and [load](http://data.numenta.org/ercot-loads/actual_loads_of_weather_zones/data.html?limit=500) for the state of Texas
 
-This are just some "Rivers". Anyone can add a new River to River View by following [these instructions](https://github.com/nupic-community/river-view/wiki/Creating-a-River). As soon as the new river is merged into the codebase and redeployed to `data.numenta.org`, the River will start collecting data. Give it a few weeks and see what kinds of temporal patterns you can uncover!
+This are just some examples of existing "Rivers" available for anyone to consume. Anyone can add a new River to River View by following [these instructions](https://github.com/nupic-community/river-view/wiki/Creating-a-River). As soon as the new river is merged into the codebase and redeployed to `data.numenta.org`, the River will start collecting data. Give it a few weeks and see what kinds of temporal patterns you can uncover!
 
-
+If you think you might need to set up a River to collect data for your NuPIC application, don't delay! We are accepting pull requests at <https://github.com/nupic-community/river-view>. The sooner you get your River started, the more accumulated data you'll have to use. 
 
 #### Other Public Data Sets
 
