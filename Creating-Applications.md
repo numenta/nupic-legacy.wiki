@@ -43,6 +43,7 @@
 - [Advanced](#advanced)
   - [Swarming](#swarming)
 
+* * *
 
 ## Introduction
 
