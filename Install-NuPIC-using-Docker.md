@@ -17,7 +17,7 @@ Allan Costa, a member of the NuPIC community built a [Dockerfile](https://github
 - [Ubuntu](http://docs.docker.com/installation/ubuntulinux/)
 - [Windows](http://docs.docker.com/installation/windows/)
 
-There is a [Vagrant](https://www.vagrantup.com/) configuration with instructions at https://github.com/numenta/nupic/tree/master/coreos-vagrant for running [CoreOS](https://coreos.com/), a linux distribution well-suited for running Docker containers.
+Furthermore, there is a [Vagrant](https://www.vagrantup.com/) configuration with instructions at https://github.com/numenta/nupic/tree/master/coreos-vagrant for running [CoreOS](https://coreos.com/), a linux distribution well-suited for running Docker containers.  If you already have virtualbox and vagrant setup, this may be a good option for you.
 
 For the commands below, you will need to enter these through your SSH client.
 
