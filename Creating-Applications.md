@@ -62,6 +62,16 @@ For some apps, you may need to run a [Swarm](#swarming), which requires that you
 
 ## Data
 
+The nature of the brain and HTM dictate the best form of data for NuPIC: streaming temporal data. Good data for NuPIC is data with a strong temporal component that change continuously. Some examples:
+
+- a path of coordinates an object takes over time
+- a sensor reading of water temperature taken every 5 minutes on a beach
+- stock volume
+- energy consumption of a building or appliance over time
+- machine temperature readings over time
+
+Note that every example above has changing values of data over time. The patterns in this data are temporal patterns. For example, the energy consumption of a building will have obvious daily and weekly patterns, depending on the purpose of the building. These patterns can be learned by NuPIC models and acted upon given NuPIC's predictions of future data and anomaly indications.
+
 What kind of data works. 
 
 Where to find new data. 
