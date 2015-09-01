@@ -8,7 +8,6 @@
 
 - http://webscope.sandbox.yahoo.com/catalog.php
 - http://www.quandl.com
-- http://junar.com/ (also a dataset search engine)
 - http://archive.ics.uci.edu/ml/
 - http://aws.amazon.com/datasets?_encoding=UTF8&jiveRedirect=1
 - http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets
