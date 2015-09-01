@@ -1,7 +1,7 @@
 <table>
 <tr>
   <td>
-    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+    <img src="http://i.imgur.com/U7RUbqX.gif"/>
   </td>
   <td>
     WORK IN PROGRESS
