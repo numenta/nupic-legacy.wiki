@@ -13,6 +13,7 @@
 
 ## Contents
 - [Introduction](#introduction)
+  - [Requirements](#requirements)
 - [Data](#data)
   - [River View](#river-view)
   - [Other Public Data Sets](#other-public-data-sets)
@@ -49,6 +50,12 @@
 ## Introduction
 
 So, you want to build an application with NuPIC? This page provides practical guidance and advice for the budding NuPIC application developer. 
+
+### Requirements
+
+This reference is mean to support NuPIC application development, so you will need to have NuPIC installed. For some sections below, you should have some Python experience. However, if you don't have Python experience, you can do a lot by use the [HTM Engine](#htm-engine), which allows you to create your own NuPIC client application in any programming environment you like. 
+
+For some apps, you may need to run a [Swarm](#swarming), which requires that you have MySQL installed and running. 
 
 * * *
 [☝︎ Table of Contents](#contents)
