@@ -116,7 +116,7 @@ Spark also offers a data service much like [River View](#river-view) that allows
 
 ## NuPIC APIs
 
-NuPIC exposes two primary interfaces: the [Network API](#the-network-api) and the [Online Prediction Framework](#the-online-prediction-framework) (OPF). The OPF is an easier-to-use interface, but compromises the flexibility to create new network structures. The Network API is a lower-level API designed to allow users the power and flexibility to construction hierarchical structures of nodes. 
+NuPIC exposes two primary interfaces: the [Network API](#the-network-api) and the [Online Prediction Framework](#the-online-prediction-framework-opf) (OPF). The OPF is an easier-to-use interface, but compromises the flexibility to create new network structures. The Network API is a lower-level API designed to allow users the power and flexibility to construction hierarchical structures of nodes. 
 
 The OPF takes a typical network design and wraps it in a model class so it can be easily created. Many of our examples use the OPF because it is easier to set up new experiments. 
 
