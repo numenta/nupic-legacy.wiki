@@ -18,17 +18,17 @@
   - [Other Public Data Sets](#other-public-data-sets)
   - [Portable Device Sensors](#portable-device-sensors)
 - [NuPIC APIs](#nupic-apis)
-  - [Swarming](#swarming)
   - [The Online Prediction Framework (OPF)](#the-online-prediction-framework-opf)
   - [The Network API](#the-network-api)
 - [Tools](#tools)
   - [HTM Engine](#htm-engine)
   - [Fluent](#fluent)
   - [Cortical.IO](#corticalio)
-  - [Taurus](#taurus)
 - [Example Applications](#example-applications)
+  - [Taurus](#taurus)
+  - [HTM for IT](#htm-for-it)
   - Hot Gym
-  - Rogue
+  - Rogue Behavior
   - Geospatial Tracking
   - Audio Signal Analysis
   - EEG Analysis
@@ -38,6 +38,8 @@
   - [Geospatial](#geospatial)
   - [Earth Science](#earth-science)
   - [Human Behavior](#human-behavior)
+- [Advanced](#advanced)
+  - [Swarming](#swarming)
 
 
 ## Introduction
@@ -68,12 +70,6 @@ Examples of hardware devices like Muse, SmartThings, etc. that are hackable and 
 
 Explain different between interfaces.
 
-### Swarming
-
-Summary.
-
-Links to Swarming wikis.
-
 ### The Online Prediction Framework (OPF)
 
 Summary.
@@ -92,15 +88,17 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 
 ### HTM Engine
 
-### Taurus
-
 ### Cortical.IO
 
 ### Fluent
 
 ## Example Applications
 
-### HTM Engine Traffic Tutorial
+### Taurus
+
+### HTM for IT
+
+### HTM Engine Traffic Anomalies
 
 ## Ideas
 
@@ -113,6 +111,16 @@ Add some cool ideas for applications, like:
 ### Earth Science
 
 ### Human Behavior
+
+## Advanced
+
+### Swarming
+
+Summary.
+
+Links to Swarming wikis.
+
+
 
 
 * * *
