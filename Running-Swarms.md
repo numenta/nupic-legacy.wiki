@@ -281,3 +281,96 @@ After encoding the above function, your JSON file will look like this:
       "customExpr": "\\nif tools.getData(\\'num\\') is None:\\n  tools.storeData(\\'num\\', 0)\\nif tools.getData(\\'den\\') is None:\\n  tools.storeData(\\'den\\', 0)\\ntools.storeData(\\'num\\', tools.getData(\\'num\\') + prediction * groundTruth)\\ntools.storeData(\\'den\\', tools.getData(\\'den\\') + abs(prediction))\\nif tools.getData(\\'den\\') == 0:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / 0.0001)\\nelse:\\n  tools.storeData(\\'result\\', -1 * tools.getData(\\'num\\') / tools.getData(\\'den\\'))\\ntools.getData(\\'result\\')\\n",
       "errorWindow": 500
     }
+
+### Running a swarm with Docker
+
+NuPIC includes a Dockerfile for use with [Docker](http://docker.io/), as well as publishes an official Docker image at the [Docker Hub](https://hub.docker.com/r/numenta/nupic/).  The instructions below demonstrate how you could use Docker to run a swarm in an isolated environment.  
+
+#### Before you begin
+
+You must have access to a Docker host, and a basic familiarity with the `docker run` command (see https://docs.docker.com/reference/run/ for additional details).  Additionally, there are instructions at https://github.com/numenta/nupic/tree/master/coreos-vagrant for running Docker in a Virtual Machine with [Vagrant](https://www.vagrantup.com/) and [CoreOS](https://coreos.com/).
+
+#### Start MySQL container
+
+We'll use the official MySQL 5.6 image from https://hub.docker.com/_/mysql/.
+
+```
+docker run \
+  --name nupic-mysql \
+  -e MYSQL_ROOT_PASSWORD=nupic \
+  -p 3306:3306 \
+  -d \
+  mysql:5.6
+```
+
+Run `docker ps` and you should see something similar to:
+```
+CONTAINER ID        IMAGE               COMMAND                CREATED             STATUS              PORTS                    NAMES
+e0098ef3aae9        mysql:5.6           "/entrypoint.sh mysq   2 hours ago         Up 2 hours          0.0.0.0:3306->3306/tcp   nupic-mysql
+```
+
+A few salient points in the above `docker ps` output in relation to the `docker run` command:
+
+1. We named the container "nupic-mysql" with the `--name` argument.  
+2. We specified the password to be "nupic" for the default user ("root") using the `-e` argument to override default environment variable value for `MYSQL_ROOT_PASSWORD`.  You may specify additional credentials with additional `-e` arguments.  See https://github.com/docker-library/docs/blob/master/mysql/README.md#environment-variables for additional details.
+3. We're listening on port 3306 on the docker host.  You should be able to connect to it from the command line or other clients.  For example, `mysql -u root -p -h <docker host>`
+4. Finally, the image is `mysql:5.6`, indicating that we are running the `5.6` tag of the `mysql` docker repository, which correlates with a 5.6.x version of mysql.
+
+#### Start nupic container
+
+```
+docker run \
+  --name nupic \
+  -e NTA_CONF_PROP_nupic_cluster_database_passwd=nupic \
+  -e NTA_CONF_PROP_nupic_cluster_database_host=mysql \
+  --link nupic-mysql:mysql \
+  -ti \
+  numenta/nupic
+```
+
+This pulls the latest official numenta/nupic image from the docker hub and drops you into a shell in a container in which nupic has already been built and installed.  A few points to consider:
+
+1. We named it "nupic"
+2. NuPIC has a configuration scheme that allows the user to specify configuration directives in the environment.  `NTA_CONF_PROP_nupic_cluster_database_passwd` overrides the `nupic.cluster.database.passwd` configuration defaults in `nupic/support/nupic-default.xml`.  If you specified any additional credentials when you started mysql, be sure to include the matching correlating NuPIC configuration override.
+3. We linked the "nupic" container to "nupic-mysql" by virtue of the `--link` argument, which sets the "mysql" hostname to point to the "nupic-mysql" container.  We also set the `NTA_CONF_PROP_nupic_cluster_database_host` environment override to point to "mysql".
+4. `-ti` indicates that this will be interactive, as opposed to a daemon.  This is how you get to a shell in the container.
+
+#### Run a swarm
+
+From the interactive shell above, run the following command to verify that swarming works:
+
+```
+${NUPIC}/scripts/run_swarm.py $NUPIC/examples/swarm/simple/search_def.json --maxWorkers=4
+```
+
+You should see some output that ends with something like the following:
+
+```
+Total number of Records processed: 2175
+
+Total wall time for all models: 53
+
+Generating description files for top 1 models...
+Generating description file for model 1915 at /usr/local/src/nupic/examples/swarm/simple/model_0
+Generating model params file...
+
+Report csv saved in /usr/local/src/nupic/examples/swarm/simple/search_def_Report.csv
+Elapsed time (h:mm:ss): 0:00:22
+Hypersearch ClientJobs job ID:  1002
+```
+
+The output is in `/usr/local/src/nupic/examples/swarm/simple/search_def_Report.csv`
+
+#### Next steps
+
+Now that you know how to run a swarm in Docker, consider using the `-v` `docker run` argument to mount a directory in the container to another local directory that contains your swarm definition.  This will allow you run arbitrary swarms in a transient Docker container and save the results for later use.  You can also run a swarm without having to drop into an interactive shell by appending the command to your `docker run` command.  For example:
+
+```
+docker run \
+  -e NTA_CONF_PROP_nupic_cluster_database_passwd=nupic \
+  -e NTA_CONF_PROP_nupic_cluster_database_host=mysql \
+  -e /Users/foobar/swarmdef:/swarmdef
+  --link nupic-mysql:mysql \
+  numenta/nupic \
+  /usr/local/src/nupic/scripts/run_swarm.py /swarmdef/search_def.json --maxWorkers=4
+```
