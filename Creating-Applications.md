@@ -57,7 +57,7 @@ Where to find new data.
 How to look for data. 
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 ### River View
 
@@ -72,7 +72,7 @@ Explain where the list is, possibly curate the list.
 Examples of hardware devices like Muse, SmartThings, etc. that are hackable and can produce streaming data.
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 ## NuPIC APIs
 
@@ -91,7 +91,7 @@ Summary.
 Link to Wiki (?).
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 ## Tools
 
@@ -104,7 +104,7 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 ### Fluent
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 ## Example Apps
 
@@ -129,7 +129,7 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 #### HTM Engine Traffic Anomalies
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 ## Ideas
 
@@ -144,7 +144,7 @@ Add some cool ideas for applications, like:
 ### Human Behavior
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 ## Advanced
 
@@ -156,7 +156,7 @@ Links to Swarming wikis.
 
 
 * * *
-[TOP](#contents)
+[☝︎ Table of Contents](#contents)
 
 
 * * *
