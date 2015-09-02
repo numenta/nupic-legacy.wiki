@@ -248,6 +248,9 @@ A couple of projects may be of interest in this area:
 - [nupic.critic](https://github.com/nupic-community/nupic.critic)
 - [nupic.audio](https://github.com/nupic-community/nupic.audio)
 
+* * *
+[☝︎ Table of Contents](#contents)
+
 ### Tutorial Apps
 
 #### Hot Gym
