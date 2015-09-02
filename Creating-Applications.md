@@ -304,9 +304,12 @@ Add some cool ideas for applications, like:
 
 ### Swarming
 
-Summary.
+> Swarming is a process that automatically determines the best model for a given dataset. By "best", we mean the model that most accurately produces the desired output. Swarming figures out which optional components should go into a model (encoders, spatial pooler, temporal pooler, classifier, etc.), as well as the best parameter values to use for each component.
 
-Links to Swarming wikis.
+[![Swarming in NuPIC](http://img.youtube.com/vi/xYPKjKQ4YZ0/hqdefault.jpg)](http://www.youtube.com/watch?v=xYPKjKQ4YZ0)
+
+- [Running Swarms](Running-Swarms)
+- [Swarming Algorithm](Swarming-Algorithm)
 
 
 * * *
