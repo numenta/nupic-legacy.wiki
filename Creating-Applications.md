@@ -181,9 +181,31 @@ Details coming soon...
 
 ## Example Apps
 
+The NuPIC community keeps several experiments and example applications on the [NuPIC Community GitHub Organization](https://github.com/nupic-community). Anyone interested in sharing their example application is welcome to chat with us on the [nupic-discuss](http://numenta.org/lists/) mailing list or our [Gitter chat room](https://gitter.im/numenta/public?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
+
 ### Reference Apps
 
+These are sample applications that don't include detailed tutorials. They are more for reference. You might want to use them as examples for how to do certain things with NuPIC. 
+
 #### Taurus
+
+This application includes several components:
+
+##### [taurus](https://github.com/numenta/numenta-apps/tree/master/taurus)
+
+A server application that implements HTM Engine for the purpose of collecting and reporting on company metrics. Custom metrics are used for Stock Price, Stock Volume, and Twitter handle tweet volume. A RESTful API is provided to support the Taurus Mobile application.
+
+##### [taurus.monitoring](https://github.com/numenta/numenta-apps/tree/master/taurus.monitoring)
+
+Implements several monitors of the Taurus infrastructure and a supporting database.
+
+##### [taurus.metric_collectors](https://github.com/numenta/numenta-apps/tree/master/taurus.metric_collectors)
+
+Implements metric collection agents for twitter and xignite data sources which forward data to a running Taurus instance.
+
+##### [taurus-mobile](https://github.com/numenta/numenta-apps/tree/master/taurus-mobile)
+
+The Android source code for the mobile app.
 
 #### HTM for IT
 
