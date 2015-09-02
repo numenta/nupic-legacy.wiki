@@ -120,6 +120,8 @@ NuPIC exposes two primary interfaces: the [Network API](#the-network-api) and th
 
 The OPF takes a typical network design and wraps it in a model class so it can be easily created. Many of our examples use the OPF because it is easier to set up new experiments. 
 
+There is also a third API for [Swarming](#swarming), which allows users to find the best model parameters for a particular data set using a particle swarm optimization algorithm. This API is not always needed, however, so it is listed in the [Advanced](#advanced) section.
+
 ### The Online Prediction Framework (OPF)
 
 The OPF is a Python-only convenience library that uses the [Network API](#network-api). The primary classes it exposes to users are the [`Model`](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html) and the [`ModelFactory`](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1modelfactory_1_1_model_factory.html).
