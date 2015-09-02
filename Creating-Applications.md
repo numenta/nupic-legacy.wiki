@@ -266,9 +266,11 @@ This collection of tutorials uses the "Hot Gym" premise to illustrate many ways 
 
 This tutorial application comes complete with an instructional video, fully commented example codebase, and a runtime that pulls live data from River View.
 
-#### [Geospatial Tracking](https://github.com/numenta/nupic.geospatial)
+#### Geospatial Tracking
 
 Shows examples of geospatial anomaly detection using canned and manually recorded GPS paths.
+
+[![NuPIC Geospatial Tracking Application Tutorial](http://img.youtube.com/vi/M4dD9wCQLkA/hqdefault.jpg)](https://github.com/numenta/nupic.geospatial)
 
 * * *
 [☝︎ Table of Contents](#contents)
