@@ -28,7 +28,7 @@
   - [Cortical.IO](#corticalio)
 - [Example Apps](#example-apps)
   - [Reference Apps](#reference-apps)
-    - [Taurus](#taurus)
+    - [Taurus](#taurus) (Grok for Stocks)
     - [HTM for IT](#htm-for-it)
     - [Rogue Behavior](#rogue-behavior)
     - [Geospatial Tracking](#geospatial-tracking)
@@ -189,7 +189,13 @@ These are sample applications that don't include detailed tutorials. They are mo
 
 #### Taurus
 
-This application includes several components:
+"Taurus" is the development code word for [Grok for Stocks](http://numenta.com/grok-for-stocks/). 
+
+> Grok for Stocks is an example HTM application that continually monitors hundreds of publicly traded companies and alerts you if something unusual is happening to any of them. Grok for Stocks uses HTM machine intelligence algorithms to model stock price, stock volume, and Twitter data related to 200 of the largest publicly traded companies. Companies monitored include Apple, Google, Amazon, and Starbucks. Grok for Stocks is a mobile application that runs on Android-based phones.
+
+This complete application is available for free download on the [Google Play Store](https://play.google.com/store/apps/details?id=com.numenta.taurus) for Android devices.
+
+The complete source code for Grok for Stocks includes several components:
 
 ##### [taurus](https://github.com/numenta/numenta-apps/tree/master/taurus)
 
