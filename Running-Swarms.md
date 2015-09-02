@@ -286,7 +286,9 @@ After encoding the above function, your JSON file will look like this:
 
 NuPIC includes a Dockerfile for use with [Docker](http://docker.io/), as well as publishes an official Docker image at the [Docker Hub](https://hub.docker.com/r/numenta/nupic/).  The instructions below demonstrate how you could use Docker to run a swarm in an isolated environment.
 
-[TL;DR] Watch the video at https://youtu.be/BtkGn22KSrQ
+[TL;DR] Watch the [video](https://youtu.be/BtkGn22KSrQ).
+
+[![Swarming in NuPIC video thumbnail](http://img.youtube.com/vi/BtkGn22KSrQ/hqdefault.jpg)](https://youtu.be/BtkGn22KSrQ)
 
 #### Before you begin
 
