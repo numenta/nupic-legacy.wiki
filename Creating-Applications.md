@@ -162,7 +162,19 @@ See the [README](https://github.com/numenta/numenta-apps/tree/master/htmengine) 
 
 ### Cortical.IO
 
+[Cortical.IO](http://www.cortical.io/) is a partner of Numenta. Their basic API provides SDRs for words, sentences, and paragraphs. They have additional services for more advanced processing. The [demos on their website](http://www.cortical.io/demos.html) are comprehensive.  You can sign up for a [free API key](http://www.cortical.io/resources_apikey.html) for experimentation. 
+
+There are two Python clients for the Cortical.IO API:
+- [Official Cortical.IO Python Client](https://github.com/cortical-io/python-client-sdk)
+- [cortipy](https://github.com/numenta/cortipy) (Numenta's client)
+
+The SDRs returned from Cortical.IO's APIs can be used directly by NuPIC. You can see an example of this in the [Fluent](#fluent) library.
+
 ### Fluent
+
+Fluent is a platform for building language / NLP-based applications using NuPIC and Cortical.io's API. This project is currently in research-mode, so it is not stable enough to promote to NuPIC application developers yet. We have future plans to release a version of Fluent that does not depend on `nupic.research`. 
+
+Details coming soon...
 
 * * *
 [☝︎ Table of Contents](#contents)
