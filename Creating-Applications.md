@@ -189,7 +189,7 @@ These are sample applications that don't include detailed tutorials. They are mo
 
 #### Taurus
 
-"Taurus" is the development code word for [Grok for Stocks](http://numenta.com/grok-for-stocks/). 
+"Taurus" is the development code word for _[Grok for Stocks](http://numenta.com/grok-for-stocks/)_. 
 
 > Grok for Stocks is an example HTM application that continually monitors hundreds of publicly traded companies and alerts you if something unusual is happening to any of them. Grok for Stocks uses HTM machine intelligence algorithms to model stock price, stock volume, and Twitter data related to 200 of the largest publicly traded companies. Companies monitored include Apple, Google, Amazon, and Starbucks. Grok for Stocks is a mobile application that runs on Android-based phones.
 
@@ -211,9 +211,33 @@ Implements metric collection agents for twitter and xignite data sources which f
 
 ##### [taurus-mobile](https://github.com/numenta/numenta-apps/tree/master/taurus-mobile)
 
-The Android source code for the mobile app.
+Application-specific Android source code for the mobile app.
+
+##### [mobile-core](https://github.com/numenta/numenta-apps/tree/master/mobile-core)
+
+The Mobile App is composed of reusable components that are used by all Numenta mobile client applications.
 
 #### HTM for IT
+
+"Grok" is the development codeword for [HTM for IT](http://numenta.com/grok/). 
+
+The complete source code for _HTM for IT_ includes several components:
+
+##### [grok](https://github.com/numenta/numenta-apps/tree/master/grok)
+
+Grok is an application for monitoring IT infrastructure and notifying on anomalous behavior. This is the server running HTM Engine.
+
+##### [grok-cli](https://github.com/numenta/numenta-apps/tree/master/grok-cli)
+
+This repository contains the Grok Command line interface (CLI). grokcli allows you to easily interact with a Grok server through the command line including creating instances, etc.
+
+##### [grok-mobile](https://github.com/numenta/numenta-apps/tree/master/grok-mobile)
+
+Application-specific Android source code for the mobile app.
+
+##### [mobile-core](https://github.com/numenta/numenta-apps/tree/master/mobile-core)
+
+The Mobile App is composed of reusable components that are used by all Numenta mobile client applications.
 
 #### Rogue Behavior
 
