@@ -152,6 +152,14 @@ These are tools outside of the core NuPIC codebase. Explain how they work.
 
 ### HTM Engine
 
+> [HTM Engine](https://github.com/numenta/numenta-apps/tree/master/htmengine) is a framework used for creating and running hundreds of NuPIC anomaly detection models simultaneously. It manages memory and CPU usage by serializing models to disk when they are inactive. This means models only utilize system resources when they are learning new data and returning anomaly indications.
+
+It only runs anomaly detection models. Predictions cannot currently be extracted from HTM Engine. Each model can only monitor one field of data and generate anomalies on that field only. Models do not use each other's data.
+
+That said, HTM Engine is a very useful tool for anomaly detection problems when hundreds of potential scalar metrics are involved. 
+
+See the [README](https://github.com/numenta/numenta-apps/tree/master/htmengine) for complete installation instructions, including a tutorial screencast ([mentioned below](#htm-engine-traffic-tutorial)).
+
 ### Cortical.IO
 
 ### Fluent
