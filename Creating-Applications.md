@@ -31,12 +31,12 @@
     - [Taurus](#taurus) (Grok for Stocks)
     - [HTM for IT](#htm-for-it)
     - [Rogue Behavior](#rogue-behavior)
-    - [Geospatial Tracking](#geospatial-tracking)
     - [Audio Signal Analysis](#audio-signal-analysis)
     - [EEG Analysis](#eeg-analysis)
   - [Tutorial Apps](#tutorial-apps)
     - [Hot Gym](#hot-gym)
     - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
+    - [Geospatial Tracking](#geospatial-tracking)
 - [Ideas](#ideas)
   - [Biometric](#biometric)
   - [Geospatial](#geospatial)
@@ -239,9 +239,9 @@ Application-specific Android source code for the mobile app.
 
 The Mobile App is composed of reusable components that are used by all Numenta mobile client applications.
 
-#### Rogue Behavior
+#### [Rogue Behavior](https://github.com/numenta/nupic.rogue)
 
-#### Geospatial Tracking
+> Metrics collection agent for the Numenta Rogue showcase application and consists of two primary components: A long-running metric collection agent, which periodically polls various metrics and records the results to a local database, and a separate process for forwarding metrics to a Grok server for analysis.
 
 #### Audio Signal Analysis
 
@@ -252,6 +252,10 @@ The Mobile App is composed of reusable components that are used by all Numenta m
 #### Hot Gym
 
 #### HTM Engine Traffic Anomalies
+
+#### [Geospatial Tracking](https://github.com/numenta/nupic.geospatial)
+
+Shows examples of geospatial anomaly detection using canned and manually recorded GPS paths.
 
 * * *
 [☝︎ Table of Contents](#contents)
