@@ -34,7 +34,7 @@
     - [Audio Signal Analysis](#audio-signal-analysis)
   - [Tutorial Apps](#tutorial-apps)
     - [Hot Gym](#hot-gym)
-    - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
+    - [HTM Engine Traffic Anomalies](#htm-engine-traffic-anomalies)
     - [Geospatial Tracking](#geospatial-tracking)
 - [Ideas](#ideas)
   - [Biometric](#biometric)
@@ -261,6 +261,10 @@ This collection of tutorials uses the "Hot Gym" premise to illustrate many ways 
 - [Anomaly Detection with OPF](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/anomaly/one_gym)
 
 #### HTM Engine Traffic Anomalies
+
+[![YouTube Screenshot of HTM Engine Tutorial](http://img.youtube.com/vi/lzJd_a6y6-E/hqdefault.jpg)](https://github.com/nupic-community/htmengine-traffic-tutorial)
+
+This tutorial application comes complete with an instructional video, fully commented example codebase, and a runtime that pulls live data from River View.
 
 #### [Geospatial Tracking](https://github.com/numenta/nupic.geospatial)
 
