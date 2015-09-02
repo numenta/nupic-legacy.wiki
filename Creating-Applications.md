@@ -36,6 +36,7 @@
     - [Hot Gym](#hot-gym)
     - [HTM Engine Traffic Anomalies](#htm-engine-traffic-anomalies)
     - [Geospatial Tracking](#geospatial-tracking)
+    - [Predicting a Sine Wave](#predicting-a-sine-wave)
 - [Ideas](#ideas)
   - [Biometric](#biometric)
   - [Geospatial](#geospatial)
@@ -274,6 +275,12 @@ This tutorial application comes complete with an instructional video, fully comm
 Shows examples of geospatial anomaly detection using canned and manually recorded GPS paths.
 
 [![NuPIC Geospatial Tracking Application Tutorial](http://img.youtube.com/vi/M4dD9wCQLkA/hqdefault.jpg)](https://github.com/numenta/nupic.geospatial)
+
+#### Predicting a Sine Wave
+
+[![Predicting Sine Waves with NuPIC](http://img.youtube.com/vi/KuFfm3ncEwI/hqdefault.jpg)](https://github.com/rhyolight/nupic.examples/tree/master/sine-prediction)
+
+Not the most practical example, but an example nonetheless. 
 
 * * *
 [☝︎ Table of Contents](#contents)
