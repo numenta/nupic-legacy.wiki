@@ -32,7 +32,6 @@
     - [HTM for IT](#htm-for-it)
     - [Rogue Behavior](#rogue-behavior)
     - [Audio Signal Analysis](#audio-signal-analysis)
-    - [EEG Analysis](#eeg-analysis)
   - [Tutorial Apps](#tutorial-apps)
     - [Hot Gym](#hot-gym)
     - [HTM Engine Traffic Tutorial](#htm-engine-traffic-tutorial)
@@ -245,11 +244,21 @@ The Mobile App is composed of reusable components that are used by all Numenta m
 
 #### Audio Signal Analysis
 
-#### EEG Analysis
+A couple of projects may be of interest in this area:
+- [nupic.critic](https://github.com/nupic-community/nupic.critic)
+- [nupic.audio](https://github.com/nupic-community/nupic.audio)
 
 ### Tutorial Apps
 
 #### Hot Gym
+
+The ["hot gym"](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym) sample application has been around for a long time, and was one of the first real-world applications of NuPIC that actually worked. The data used is real energy consumption data from a gym in Australia, which simply contains a timestamp and float value for energy consumption.
+
+This collection of tutorials uses the "Hot Gym" premise to illustrate many ways users can set up and run a NuPIC application against real-world data.
+
+- [Basic Anomaly Client through OPF](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/anomaly)
+- [Prediction with OPF](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/prediction/one_gym)
+- [Anomaly Detection with OPF](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/anomaly/one_gym)
 
 #### HTM Engine Traffic Anomalies
 
