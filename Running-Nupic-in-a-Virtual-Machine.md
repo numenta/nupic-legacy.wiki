@@ -1,3 +1,9 @@
+* * *
+
+**DISCLAIMER**: The preferred VM installation method is with **[docker](Install-NuPIC-using-Docker)**. This document may be wrong or out-of-date.
+
+* * *
+
 Numenta provides a [Vagrant](http://vagrantup.com) virtual machine instance you can download and run locally on OS X, Windows, or Linux. It will provide an environment guaranteed to be set up to run NuPIC without any fiddling. You do not need to configure your own VM. A working VM is provided below.
 
 There're also instructions [How-to run NuPIC on Amazon EC cloud](Running-NuPIC-on-Amazon-EC2)
