@@ -50,4 +50,6 @@ __TODO__
 
 ## Datasets
 
-* [Hannah](http://www.technicolor.com/en/innovation/research-innovation/scientific-data-sharing/hannah-dataset)
+* [Hannah](http://www.technicolor.com/en/innovation/research-innovation/scientific-data-sharing/hannah-dataset) - This dataset is based on the movie “Hannah and her sisters” by Woody Allen. The full movie (153,825 frames) has been manually annotated by a single annotator for several types of audio and visual information. Audio annotation indicates speech segments and associated speaker identification (consistent with face identification). Visual annotation concerns all shot boundaries and all identified face tracks within shots.
+
+* [MPI Sintel Dataset](http://sintel.is.tue.mpg.de/) - A naturalistic open source movie for optical flow evaluation.
