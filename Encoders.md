@@ -24,7 +24,7 @@ When creating an encoder, the main focus is to make sure the semantics of the pa
 
 Our scalar encoders use a few parameters to determine the encoding for a given value.  There is a `minval` and a `maxval` that determines the absolute value range.  Then there is a number of bits, `n`, and a width, `w`.  The encoding will have `n` total bits with `w` on bits (1's).  Values are put into buckets.  There are `(n-w)+1` buckets that each represent an equally-sized value range between `minval` and `maxval`.  The smallest bucket is represented with the first `w` bits on and the rest off.  The next larger bucket is represented by shifting the on bits to the right by one position.  In this way, adjacent buckets have the most overlap which helps to capture the semantics of scalar values.
 
-Example: A scalar encoder with a range from `0` to `100` with `n=12` and `w=3` will produce the following encoders:
+Example: A scalar encoder with a range from `0` to `100` with `n=12` and `w=3` will produce the following encodings:
 
 - `1` becomes `111000000000`
 - `7` becomes `111000000000`
