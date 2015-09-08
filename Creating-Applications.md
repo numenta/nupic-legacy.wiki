@@ -291,9 +291,24 @@ Add some cool ideas for applications, like:
 
 ### Biometric
 
+- Look for anomalies in human heartbeats. You can get this data from [sound recordings](http://www.med.umich.edu/lrc/psb_open/repo/primer_heartsound/primer_heartsound.html) (there are more online if you poke around), electrocardiograms (EKG), or other heart monitoring devices. Try it identify the onset of an irregular heartbeat. 
+- Electroencephalogram (EEG) data from devices like [OpenBCI](http://www.openbci.com/) or [Muse](http://www.choosemuse.com/).
+- Collect accelerometer data from human movements. Attempt to classify the movements.
+
 ### Geospatial
 
+- Attach a location-tracking device to a pet. See if you can correlate high anomaly indications with abnormal behaviors.
+- Attach a GPS device to your car to identify anomalies in your routine.
+- Track satellites through space and identify anomalies in their movements.
+
 ### Earth Science
+
+- Identify weather anomalies in one or more of several weather feeds in [River View](#river-view):
+  - [Chicago beach water quality](http://data.numenta.org/chicago-beach-water-quality/meta.html)
+  - [Chicago beach weather](http://data.numenta.org/chicago-beach-weather/meta.html)
+  - [Missouri flood levels](http://data.numenta.org/mo-water-levels/meta.html)
+  - [Air quality from US cities](http://data.numenta.org/airnow/meta.html)
+  - [Worldwide earthquake data from USGS](http://data.numenta.org/usgs-earthquakes/meta.html)
 
 ### Human Behavior
 
