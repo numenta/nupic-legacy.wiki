@@ -68,7 +68,7 @@ It can be difficult to find high quality streaming temporal data in a format tha
 
 [![River View](http://data.numenta.org/static/images/river-view.jpg)](http://data.numenta.org/)
 
-[**River View**](http://data.numenta.org/) collects publicly accessible temporal data streams over time and caches them in an easy-to-query interface. Many public data streams only expose real-time data, neglecting to allow the querying of historical data. River View caches data from the source, making near-real-time data available as well as up to 3 months of historical data. The [data.numenta.org](http://data.numenta.org/) River View instance is currently caching over 6,000 data streams, including:
+[**River View**](http://data.numenta.org/) collects publicly accessible temporal data streams over time and caches them in an easy-to-query interface. Many public data streams only expose real-time data, neglecting to allow the querying of historical data. River View caches data from the source, making near-real-time data available as well as up to 3 months of historical data. The [data.numenta.org](http://data.numenta.org/) River View instance is currently caching nearly 7,000 data streams, including:
 
 - Chicago beaches [weather](http://data.numenta.org/chicago-beach-weather/63rd%20Street%20Weather%20Station/data.html?limit=500) and [water quality](http://data.numenta.org/chicago-beach-water-quality/63rd%20Street%20Beach/data.html?limit=500) data
 - [New York City traffic](http://data.numenta.org/nyc-traffic/keys.html)
@@ -79,7 +79,7 @@ It can be difficult to find high quality streaming temporal data in a format tha
 - [911 calls in Portland, OR](http://data.numenta.org/portland-911/portland-911/data.html?limit=500)
 - [energy demand](http://data.numenta.org/ercot-demand/system_wide_demand/data.html?limit=500) and [load](http://data.numenta.org/ercot-loads/actual_loads_of_weather_zones/data.html?limit=500) for the state of Texas
 
-This are just some examples of existing "Rivers" available for anyone to consume. Anyone can add a new River to River View by following [these instructions](https://github.com/nupic-community/river-view/wiki/Creating-a-River). As soon as the new river is merged into the codebase and redeployed to `data.numenta.org`, the River will start collecting data. Give it a few weeks and see what kinds of temporal patterns you can uncover!
+These are just some examples of existing "Rivers" available for anyone to consume. Anyone can add a new River to River View by following [these instructions](https://github.com/nupic-community/river-view/wiki/Creating-a-River). As soon as the new river is merged into the codebase and redeployed to <http://data.numenta.org>, the River will start collecting data. Give it a few weeks and see what kinds of temporal patterns you can uncover!
 
 If you think you might need to set up a River to collect data for your NuPIC application, don't delay! We are accepting pull requests at <https://github.com/nupic-community/river-view>. The sooner you get your River started, the more accumulated data you'll have to use. 
 
