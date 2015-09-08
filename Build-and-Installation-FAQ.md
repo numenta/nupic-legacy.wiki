@@ -2,6 +2,7 @@
 
 If these FAQ do not address your build/installation problem, please email the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) list for additional help. 
 
+- [I'm having trouble updating to a newer version of NuPIC](#im-having-trouble-updating-to-a-newer-version-of-nupic)
 - [permissions errors on installation](#permissions-errors-on-installation)
 - [missing `Python.h` file](#missing-pythonh-file)
 - [OS X: incorrect missing `Python.h` message](#os-x-incorrect-missing-pythonh-message)
@@ -15,6 +16,15 @@ If these FAQ do not address your build/installation problem, please email the [n
 - [Fatal Python error: PyThreadState_Get: no current thread](#fatal-python-error-pythreadstate_get-no-current-thread)
 
 * * *
+
+### I'm having trouble updating to a newer version of NuPIC
+
+First, ensure you have uninstalled all old versions of NuPIC by running the following pip commands several times (until pip tells you there is nothing to uninstall):
+
+    pip uninstall nupic -y
+    pip uninstall nupic.bindings -y
+
+Now, try reinstalling either from [source](Installing-and-Building-NuPIC) or [binary files using the README instructions](https://github.com/numenta/nupic).
 
 ### permissions errors on installation
 
