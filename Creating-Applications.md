@@ -50,12 +50,12 @@ For some apps, you may need to run a [Swarm](#swarming), which requires that you
 
 ## Data
 
-The nature of the brain and HTM dictate the best form of data for NuPIC: _**streaming temporal data**_. Good data for NuPIC is data with a strong temporal component that changes continuously. Some examples:
+The nature of the brain and HTM dictate the best form of data for NuPIC: _**streaming temporal data**_. HTM works best with data having a strong temporal component that changes continuously. Some examples:
 
-- a path of coordinates an object takes over time
-- a sensor reading of water temperature taken every 5 minutes on a beach
-- stock volume
-- energy consumption of a building or appliance over time
+- [a path of coordinates an object takes over time](https://www.movebank.org/)
+- [a sensor reading of water temperature taken every hour on a beach](http://data.numenta.org/chicago-beach-water-quality/Calumet%20Beach/data.html?limit=500)
+- [stock volume](http://data.numenta.org/yahoo-finance-prices/MSFT/data.html?limit=500)
+- [energy consumption of a building or appliance over time](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/prediction/one_gym)
 - machine temperature readings over time
 
 Note that every example above has changing values of data over time. The patterns in this data are temporal patterns. For example, the energy consumption of a building will have obvious daily and weekly patterns, depending on the purpose of the building. These patterns can be learned by NuPIC models and acted upon given NuPIC's predictions of future data and anomaly indications.
