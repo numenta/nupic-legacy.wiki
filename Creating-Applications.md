@@ -103,7 +103,7 @@ Spark also offers a data service much like [River View](#river-view) that allows
 
 ## NuPIC APIs
 
-NuPIC exposes two primary interfaces: the [Network API](#the-network-api) and the [Online Prediction Framework](#the-online-prediction-framework-opf) (OPF). The OPF is an easier-to-use interface, but compromises the flexibility to create new network structures. The Network API is a lower-level API designed to allow users the power and flexibility to construction hierarchical structures of nodes. 
+NuPIC exposes two primary interfaces: the [Network API](#the-network-api) and the [Online Prediction Framework](#the-online-prediction-framework-opf) (OPF). The OPF is an easier-to-use interface, but compromises the flexibility to create new network structures. The Network API is a lower-level API designed to allow users the power and flexibility to construct hierarchical structures of nodes. 
 
 The OPF takes a typical network design and wraps it in a model class so it can be easily created. Many of our examples use the OPF because it is easier to set up new experiments. 
 
@@ -135,27 +135,30 @@ See the [Network API](Network-API) wiki page for a complete description. Example
 
 ## Tools
 
-These are tools outside of the core NuPIC codebase. Explain how they work.
+These tools exist outside of the core NuPIC codebase. They are not HTM implementations, but they can help users to create HTM applications.
 
 ### HTM Engine
 
 > [HTM Engine](https://github.com/numenta/numenta-apps/tree/master/htmengine) is a framework used for creating and running hundreds of NuPIC anomaly detection models simultaneously. It manages memory and CPU usage by serializing models to disk when they are inactive. This means models only utilize system resources when they are learning new data and returning anomaly indications.
 
-It only runs anomaly detection models. Predictions cannot currently be extracted from HTM Engine. Each model can only monitor one field of data and generate anomalies on that field only. Models do not use each other's data.
+First, some disclaimers. HTM Engine:
+- only runs anomaly detection models
+- does not generate predictions, only anomaly scores and likelihoods
+- provides a model interface that can only monitor one field of data per model
 
-That said, HTM Engine is a very useful tool for anomaly detection problems when hundreds of potential scalar metrics are involved. 
+That said, HTM Engine is a very useful tool for anomaly detection problems when hundreds of potential scalar metrics are involved because it allows you to easily stand up a server that handles scaling models automatically.
 
 See the [README](https://github.com/numenta/numenta-apps/tree/master/htmengine) for complete installation instructions, including a tutorial screencast ([mentioned below](#htm-engine-traffic-tutorial)).
 
 ### Cortical.IO
 
-[Cortical.IO](http://www.cortical.io/) is a partner of Numenta. Their basic API provides SDRs for words, sentences, and paragraphs. They have additional services for more advanced processing. The [demos on their website](http://www.cortical.io/demos.html) are comprehensive.  You can sign up for a [free API key](http://www.cortical.io/resources_apikey.html) for experimentation. 
+[Cortical.IO](http://www.cortical.io/) is a partner of Numenta. Their basic API provides SDRs (called _fingerprints_) for words, sentences, and paragraphs. They have additional services for more advanced processing. The [demos on their website](http://www.cortical.io/demos.html) are comprehensive.  You can sign up for a [free API key](http://www.cortical.io/resources_apikey.html) for experimentation. 
 
 There are two Python clients for the Cortical.IO API:
 - [Official Cortical.IO Python Client](https://github.com/cortical-io/python-client-sdk)
 - [cortipy](https://github.com/numenta/cortipy) (Numenta's client)
 
-The SDRs returned from Cortical.IO's APIs can be used directly by NuPIC. You can see an example of this in the [Fluent](#fluent) library.
+The SDRs returned from Cortical.IO's APIs can be used directly by NuPIC if passed into the temporal memory module or temporal pooler. You can see an example of this in the [Fluent](#fluent) library.
 
 ### Fluent
 
@@ -243,7 +246,7 @@ A couple of projects may be of interest in this area:
 
 #### Hot Gym
 
-The ["hot gym"](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym) sample application has been around for a long time, and was one of the first real-world applications of NuPIC that actually worked. The data used is real energy consumption data from a gym in Australia, which simply contains a timestamp and float value for energy consumption.
+The ["hot gym"](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym) sample application has been around for a long time, and was one of the first real-world applications of NuPIC that proved the value of cortically-inspired learning algorithms. The data used is real energy consumption data from a gym in Australia, which simply contains a timestamp and float value for energy consumption.
 
 This collection of tutorials uses the "Hot Gym" premise to illustrate many ways users can set up and run a NuPIC application against real-world data.
 
