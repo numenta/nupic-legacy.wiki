@@ -1,16 +1,3 @@
-<table>
-<tr>
-  <td>
-    <img src="http://i.imgur.com/U7RUbqX.gif"/>
-  </td>
-  <td>
-    <h2>WORK IN PROGRESS</h2>
-  </td>
-</tr>
-</table>
-
-* * *
-
 ## Contents
 - [Introduction](#introduction)
   - [Requirements](#requirements)
