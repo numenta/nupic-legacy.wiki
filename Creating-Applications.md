@@ -50,7 +50,7 @@ For some apps, you may need to run a [Swarm](#swarming), which requires that you
 
 ## Data
 
-The nature of the brain and HTM dictate the best form of data for NuPIC: streaming temporal data. Good data for NuPIC is data with a strong temporal component that changes continuously. Some examples:
+The nature of the brain and HTM dictate the best form of data for NuPIC: _**streaming temporal data**_. Good data for NuPIC is data with a strong temporal component that changes continuously. Some examples:
 
 - a path of coordinates an object takes over time
 - a sensor reading of water temperature taken every 5 minutes on a beach
