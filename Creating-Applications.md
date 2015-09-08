@@ -287,7 +287,13 @@ Not the most practical example, but an example nonetheless.
 
 ## Ideas
 
-Add some cool ideas for applications, like:
+Looking for inspiration? Check out these videos of demos from our previous hackathons:
+
+- [2014 Spring NuPIC Hackathon Demos](https://www.youtube.com/playlist?list=PL3yXMgtrZmDpMeCpPoJf7iMO2lHTTSvd-)
+- [2014 Fall NuPIC Hackathon](https://www.youtube.com/playlist?list=PL3yXMgtrZmDo4uTtO8Fqialyf6O1szHaT)
+- [2015 Spring NuPIC Hackathon](https://www.youtube.com/playlist?list=PL3yXMgtrZmDpDhDZvixTUubv9R9cpZK4T)
+
+Additionally, here are some topical suggestions for projects:
 
 ### Biometric
 
@@ -311,6 +317,17 @@ Add some cool ideas for applications, like:
   - [Worldwide earthquake data from USGS](http://data.numenta.org/usgs-earthquakes/meta.html)
 
 ### Human Behavior
+
+- Try to identify traffic accidents before the news media or DOT reports them:
+  - [NYC traffic](http://data.numenta.org/nyc-traffic/meta.html)
+  - [Twin Cities metro area traffic](http://data.numenta.org/mn-traffic-sensors/meta.html) (high quality data feed!)
+  - [Houston TX freeway traffic](http://data.numenta.org/houston-freeway-traffic/meta.html)
+- Find patterns in 911 calls
+  - [Portland OR 911 calls](http://data.numenta.org/portland-911/meta.html)
+- Find patterns in crime reports
+  - [San Francisco CA crime incident reports](http://data.numenta.org/sfpd-incidents/meta.html)
+- Find patterns in stock prices or volumes
+  - [Yahoo! stock data](http://data.numenta.org/yahoo-finance-prices/meta.html)
 
 * * *
 [☝︎ Table of Contents](#contents)
