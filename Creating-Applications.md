@@ -19,6 +19,7 @@
     - [HTM for IT](#htm-for-it)
     - [Rogue Behavior](#rogue-behavior)
     - [Audio Signal Analysis](#audio-signal-analysis)
+    - [Skeleton HTMEngine APP](#skeleton-htmengine-app)
   - [Tutorial Apps](#tutorial-apps)
     - [Hot Gym](#hot-gym)
     - [HTM Engine Traffic Anomalies](#htm-engine-traffic-anomalies)
@@ -238,6 +239,10 @@ The Mobile App is composed of reusable components that are used by all Numenta m
 A couple of projects may be of interest in this area:
 - [nupic.critic](https://github.com/nupic-community/nupic.critic)
 - [nupic.audio](https://github.com/nupic-community/nupic.audio)
+
+#### Skeleton HTMEngine App
+
+- [skeleton-htmengine-app](https://github.com/nupic-community/skeleton-htmengine-app)
 
 * * *
 [☝︎ Table of Contents](#contents)
