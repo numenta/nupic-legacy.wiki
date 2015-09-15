@@ -57,7 +57,4 @@ If you have chosen the Numenta Platform for Intelligent Computing to build your 
 
 ## Finding Data
 
-Streaming temporal data can be hard to uncover sometimes, but here are some resources you can take advantage of. If you find an interesting data set, please share it with others on the NuPIC mailing list, Gitter, or by adding it to the [Data Set List](Data-Sets-for-NuPIC).
-
-- [River View](http://data.numenta.org)
-- [Data Set List](Data-Sets-for-NuPIC)
+The best resources about possible HTM data sources exist [here on the Creating Applications wiki](https://github.com/numenta/nupic/wiki/Creating-Applications#data).
