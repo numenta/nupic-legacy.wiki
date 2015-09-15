@@ -25,13 +25,7 @@
 
 ## Application Topics
 
-HTM can be applied to many forms of temporal data. The following subject matters are particularly ripe for HTM applications, because of the streaming temporal nature of available data.
-
-* biometrics
-* geospatial
-* internet of things
-* human behavior
-* geophysical
+See [Creating Applications wiki section on "Ideas"](Creating-Applications#ideas).
 
 ## HTM Implementations
 
