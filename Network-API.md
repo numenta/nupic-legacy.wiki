@@ -1,3 +1,5 @@
+[![Thumbnail of Network API video](http://img.youtube.com/vi/g9yS9zFt3dM/hqdefault.jpg)](https://www.youtube.com/watch?v=g9yS9zFt3dM)
+
 ### Network Engine Architecture
 
 > Incomplete API docs are [here](http://numenta.org/docs/nupic.core/namespacenta.html).
