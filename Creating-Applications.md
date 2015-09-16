@@ -125,6 +125,8 @@ More complete documentation on the OPF can be found on the [Online Prediction Fr
 
 ### The Network API
 
+[![Thumbnail of Network API video](http://img.youtube.com/vi/g9yS9zFt3dM/hqdefault.jpg)](https://www.youtube.com/watch?v=g9yS9zFt3dM)
+
 The Network API interface is defined in C++, but also exported in a Python interface. So it can be used from either C++ or Python. 
 
 > An HTM Network is a collection of Regions that implement HTM algorithms and other algorithms. The Network Engine allows users to create and manipulate HTM Networks
