@@ -36,6 +36,8 @@ You may use any HTM implementation to build your HTM Challenge application. The 
 
 #### [NuPIC](https://github.com/numenta/nupic)
 
+**Python / C++**
+
 If you have chosen the Numenta Platform for Intelligent Computing to build your HTM Challenge application, you might want to start at the beginning. Give our [main wiki page a good read](Home). After installing and looking through some tutorials, you should end up on the [Creating Applications](Creating-Applications) wiki page. 
 
 ##### NuPIC Example Applications
@@ -53,6 +55,8 @@ NuPIC also has some community-created and maintained applications:
 
 #### [HTM.Java](https://github.com/numenta/htm.java)
 
+**Java**
+
 > Hi David Ray. This is where you should put some jazz. 
 
 ##### HTM.Java Example Applications
@@ -60,6 +64,8 @@ NuPIC also has some community-created and maintained applications:
 - [HTM.Java Examples](https://github.com/numenta/htm.java-examples)
 
 #### [Comportex](https://github.com/nupic-community/comportex)
+
+**Clojure / ClojureScript**
 
 > Hi Felix. This is where you should put some jazz. 
 
