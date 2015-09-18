@@ -12,7 +12,7 @@
     - [HTM.Java](#htmjava)
       - [HTM.Java Example Applications](#htmjava-example-applications)
     - [Comportex](#comportex)
-      - [Comportex / ComportexViz Example Applications](#comportex-comportexviz-example-applications)
+      - [Comportex / ComportexViz Example Applications](#comportex--comportexviz-example-applications)
 - [Challenge Communication](#challenge-communication)
 - [Application Ideas](#application-ideas)
 - [Where's the Data?](#wheres-the-data)
