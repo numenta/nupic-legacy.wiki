@@ -1,41 +1,89 @@
 > This page was supports participants of the [HTM Challenge](http://htmchallenge.devpost.com), which is an online HTM application contest. See <http://htmchallenge.devpost.com> for details about how you can submit a project. If you are not participating, but are interested in attending the on-site event that concludes the online contest, you can RSVP for the [HTM Challenge Meetup](http://www.meetup.com/numenta/events/224711586/). 
 
-## Table of Contents
+* * *
 
-* [Application Topics](#application-topics)
-* [HTM Implementations](#htm-implementations)
-  - [NuPIC](#nupic)
-  - [HTM.Java](#htmjava)
-  - [Comportex](#comportex)
-* [Communication](#communication)
-* [Finding Data](#finding-data)
+## Contents
 
-## Application Topics
+- [New to HTM?](#new-to-htm)
+  - [What is Hierarchical Temporal Memory?](#what-is-hierarchical-temporal-memory)
+  - [HTM Implementations](#htm-implementations)
+    - [NuPIC](#nupic)
+      - [NuPIC Example Applications](#nupic-example-applications)
+    - [HTM.Java](#htmjava)
+      - [HTM.Java Example Applications](#htmjava-example-applications)
+    - [Comportex](#comportex)
+      - [Comportex / ComportexViz Example Applications](#comportex-comportexviz-example-applications)
+- [Challenge Communication](#challenge-communication)
+- [Application Ideas](#application-ideas)
+- [Where's the Data?](#wheres-the-data)
 
-See [Creating Applications wiki section on "Ideas"](Creating-Applications#ideas).
+* * *
 
-## HTM Implementations
+## New to HTM?
 
-You may use any HTM implementation to build your HTM Challenge application. 
+_**Welcome to the NuPIC Wiki, HTM Challenge participants!**_ If you are new to HTM, this is the right place to learn more. One way to get started is to read through this Wiki, starting from the [Home](Home) page. While this wiki is primarily about one HTM implementation ([NuPIC](https://github.com/numenta/nupic)), there is a lot of info on HTM theory that is useful no matter what implementation you choose.
 
-### [NuPIC](https://github.com/numenta/nupic)
+### What is Hierarchical Temporal Memory?
+
+If you are totally new to HTM, our **[Learning Center](http://numenta.com/learn/)** is a great place to start. Have a look at the resources there before moving ahead. Then you can head over to our [Hierarchical-Temporal-Memory-Theory](HTM Theory) page to watch some more videos and read about details of ongoing research. 
+
+### HTM Implementations
+
+You may use any HTM implementation to build your HTM Challenge application. The following are the most prominent and widely-used implementations.
+
+#### [NuPIC](https://github.com/numenta/nupic)
 
 If you have chosen the Numenta Platform for Intelligent Computing to build your HTM Challenge application, you might want to start at the beginning. Give our [main wiki page a good read](Home). After installing and looking through some tutorials, you should end up on the [Creating Applications](Creating-Applications) wiki page. 
 
-### [HTM.Java](https://github.com/numenta/htm.java)
+##### NuPIC Example Applications
+
+For NuPIC, we have a [list of applications](http://numenta.com/#applications), including:
+- [Grok for IT](http://numenta.com/grok/) ([source code](https://github.com/numenta/numenta-apps/tree/master/grok))
+- [Grok for Stocks](http://numenta.com/grok-for-stocks/) ([source code](https://github.com/numenta/numenta-apps/tree/master/taurus))
+- [Rogue Behavior Detection](https://github.com/numenta/nupic.rogue)
+- [Geospatial Anomaly Detection](https://github.com/numenta/nupic.geospatial)
+
+NuPIC also has some community-created and maintained applications:
+- [HTM Engine Traffic Anomalies](https://github.com/nupic-community/htmengine-traffic-tutorial)
+- [NuPIC Studio](https://github.com/nupic-community/nupic.studio)
+- [nupic.critic](https://github.com/nupic-community/nupic.critic)
+
+#### [HTM.Java](https://github.com/numenta/htm.java)
 
 > Hi David Ray. This is where you should put some jazz. 
 
-### [Comportex](https://github.com/nupic-community/comportex)
+##### HTM.Java Example Applications
+
+- [HTM.Java Examples](https://github.com/numenta/htm.java-examples)
+
+#### [Comportex](https://github.com/nupic-community/comportex)
 
 > Hi Felix. This is where you should put some jazz. 
 
-## Communication
+##### Comportex / ComportexViz Example Applications
+
+- [Just look at amazing online demos that run in your browser](https://nupic-community.github.io/comportexviz/)
+
+## Challenge Communication
+
+During the submission period, Numenta personnel will be available to help on the following communication channels. 
 
 - [DevPost Discussions](http://htmchallenge.devpost.com/forum_topics)
-- [Gitter](https://gitter.im/numenta/nupic-challenge) (live chat, must have GitHub account)
+
+Please use the DevPost discussion forums for all communication about contest details, rules, judging, etc. We will be posting important information and updates there for participants, so please keep an eye on these forums.
+
+- [Gitter](https://gitter.im/numenta/htm-challenge) (live chat, must have GitHub account)
+
+For immediate technical assistance, this is the chatroom to join. If we cannot help you immediately here, please send your technical questions to the [nupic-discuss](http://numenta.org/lists/) mailing list (defined below).
+
 - [NuPIC mailing lists](http://numenta.org/lists/)
 
-## Finding Data
+Our mailing lists are our primary communication channels, particularly the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) list, which is where you should ask technical questions about getting your HTM application up and running. 
+
+## Application Ideas
+
+See [Creating Applications wiki section on "Ideas"](Creating-Applications#ideas).
+
+## Where's the Data?
 
 The best resources about possible HTM data sources exist [here on the Creating Applications wiki](https://github.com/numenta/nupic/wiki/Creating-Applications#data).
