@@ -57,7 +57,9 @@ NuPIC also has some community-created and maintained applications:
 
 **Java**
 
-> Hi David Ray. This is where you should put some jazz. 
+Official community-supported Java implementation of Hierarchal Temporal Memory (HTM), ported from the Numenta Platform for Intelligent Computing python project.
+
+> David Ray, please add details here as you desire.
 
 ##### HTM.Java Example Applications
 
@@ -67,7 +69,9 @@ NuPIC also has some community-created and maintained applications:
 
 **Clojure / ClojureScript**
 
-> Hi Felix. This is where you should put some jazz. 
+Functionally composable cortex, an implementation of Hierarchical Temporal Memory as a Clojure library.
+
+> Felix, please add details here as you desire.
 
 ##### Comportex / ComportexViz Example Applications
 
