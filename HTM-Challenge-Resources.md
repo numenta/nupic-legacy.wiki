@@ -1,7 +1,7 @@
 
 ![Numenta HTM Challenge image](images/htm-challenge-square.png)
 
-> This page was supports participants of the [HTM Challenge](http://htmchallenge.devpost.com), which is an online HTM application contest. See <http://htmchallenge.devpost.com> for details about how you can submit a project. If you are not participating, but are interested in attending the on-site event that concludes the online contest, you can RSVP for the [HTM Challenge Meetup](http://www.meetup.com/numenta/events/224711586/). 
+> This page supports participants of the [HTM Challenge](http://htmchallenge.devpost.com), which is an online HTM application contest. See <http://htmchallenge.devpost.com> for details about how you can submit a project. If you are not participating, but are interested in attending the on-site event that concludes the online contest, you can RSVP for the [HTM Challenge Meetup](http://www.meetup.com/numenta/events/224711586/). 
 
 * * *
 
