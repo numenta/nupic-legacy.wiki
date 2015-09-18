@@ -59,10 +59,10 @@ NuPIC also has some community-created and maintained applications:
 
 Official community-supported Java implementation of Hierarchal Temporal Memory (HTM), ported from the Numenta Platform for Intelligent Computing python project.
 
-> The Java version of NuPIC provides a very straight forward implementation that contains all of the core features of NuPIC necessary to build an application. There are demos that illustrate how to work with the [Cortical.io API](http://cortical.io) as well, if you would like to use **HTM.java** and the **Cortical.io API** to build an NLP application.
+> The Java version of NuPIC provides a very straight forward implementation that contains all of the core features of NuPIC necessary to build an application. [There are demos](https://github.com/numenta/htm.java-examples/tree/master/src/main/java/org/numenta/nupic/examples/cortical_io) that illustrate how to work with the [Cortical.io API](http://cortical.io) as well, if you would like to use **HTM.java** and the **Cortical.io API** to build an NLP application.
 
 > #### Easy Start
-To start out, take a look at the [Network API (NAPI) Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide), which shows a few quick steps for getting a network of your choosing up and running. For more in depth guidance, see the tests in the network package for variations on usage.
+To start out, take a look at the [Network API (NAPI) Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide), which shows a few quick steps for getting a network of your choosing up and running. For more in depth guidance, see the [tests in the network package](https://github.com/numenta/htm.java/tree/master/src/test/java/org/numenta/nupic/network) for variations on usage.
 
 > * To Download (Maven Central): [Go to Maven Central Search Page](http://search.maven.org/#search%7Cga%7C1%7Chtm.java) 
 * To Include in Maven Project use:
