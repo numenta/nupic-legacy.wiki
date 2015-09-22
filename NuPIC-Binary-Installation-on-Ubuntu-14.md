@@ -7,13 +7,15 @@
 
 This command requires administrator access.
 
-   sudo apt-get install build-essential python-dev libsqlite3-dev libreadline6-dev libgdbm-dev zlib1g-dev libbz2-dev sqlite3 zip
+    sudo apt-get install build-essential python-dev libsqlite3-dev libreadline6-dev libgdbm-dev zlib1g-dev libbz2-dev sqlite3 zip
 
 ## Install required packages
 
 These may already be installed, depending on your system. This command requires administrator access.
 
-    sudo apt-get install git python-pip automake libtool libssl-dev g++ cmake mysql-server libpcre3-dev
+    sudo apt-get install python-pip mysql-server
+
+Now that `pip` is installed, install `numpy`.
 
     pip install numpy
 
