@@ -23,7 +23,11 @@ We have several mailing list for the NuPIC community, one of which is general di
 
 ## Binary Installation
 
-For binary installations, please see the [README](https://github.com/numenta/nupic/blob/master/README.md).
+For binary installations, please see the [README](https://github.com/numenta/nupic/blob/master/README.md) instructions, or watch these videos:
+
+[![Installing NuPIC on OS X](http://img.youtube.com/vi/6OPTMDO17XI/hqdefault.jpg)](https://www.youtube.com/watch?v=6OPTMDO17XI)
+
+[![Installing NuPIC on Ubuntu](http://img.youtube.com/vi/1fIpgXHXAZA/hqdefault.jpg)](https://www.youtube.com/watch?v=1fIpgXHXAZA)
 
 #### Ports
 
