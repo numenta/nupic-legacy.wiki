@@ -2,7 +2,7 @@ Numenta Developer Setup
 =======================
 
 This document outlines the base Python and C++ development setup suitable for 
-NuPIC, and related projects.  Before you begine, make sure the following 
+NuPIC, and related projects.  Before you begin, make sure the following 
 applies to you:
 
 1. You have a C++ compiler installed.  For Numenta employees working on a local
