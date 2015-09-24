@@ -1,3 +1,7 @@
+# Yosemite
+
+[![Compiling NuPIC on OS X Yostemite](http://img.youtube.com/vi/sxb_Zrls7Zs/hqdefault.jpg)](http://www.youtube.com/watch?v=sxb_Zrls7Zs)
+
 # Mac OS X 10.9 Mavericks
 
 ### Fresh Install
