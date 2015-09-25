@@ -229,21 +229,31 @@ Q: _What should you do if you make changes to nupic files?_
 
 A: Nothing.
 
+***
+
 Q: _What should do you when you update nupic or switch to a different SHA of nupic?_  
 
 A: Answer: also need to update nupic.core according to dependencies file! Best to do a clean build.
+
+***
 
 Q: _What should you do when you update nupic.core or make any changes to it?_
 
 A: Rebuild everything, including bindings.
 
+***
+
 Q: _How can you do a completely clean build of nupic and nupic.core?_
 
 A: Remove appropriate files from home/local, git clean –fdx, rebuild.
 
+***
+
 Q: _I'm in trouble with dependencies, etc. What should I do?_
 
 A: remove $HOME/local and start over with a clean build. Or something like that
+
+***
 
 Q: _When should you do "sudo" when installing one of our Python packages?_
 
