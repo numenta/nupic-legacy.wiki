@@ -8,7 +8,7 @@ applies to you:
 1. You have a C++ compiler installed.  For Numenta employees working on a local
   development machine, this will come in the form of a recent version of Xcode.
   See https://developer.apple.com/xcode/ for details.
-2. You have Python 2.7 installed, including the development headers.
+2. Use the native Python in OS X.  Do not be tempted to use Homebrew, or other third-party Python distributions.
 3. You have git installed
 4. You have a recent git clone of https://github.com/numenta/nupic.core and 
   https://github.com/numenta/nupic
@@ -41,22 +41,33 @@ nupic.core
 
 `nupic.core` is a c++11 library that includes some optimized, and 
 standalone, implementations of algorithms in HTM theory.  We use CMake and make 
-to build `nupic.core`.  From within the `nupic.core` repository you cloned 
-earlier:
+to build `nupic.core`:
 
 ```
+cd <nupic.core directory>
 pip install -r bindings/py/requirements.txt --install-option="--prefix=${HOME}/local"
+rm –rf build (if exists)
 mkdir -p build/scripts
 cd build/scripts
 cmake ../../src -DCMAKE_INSTALL_PREFIX=${HOME}/local
 make -j6 install
+cd ../../bindings/py
+ARCHFLAGS=\"-arch x86_64\" python setup.py develop --nupic-core-dir=${HOME}/local --prefix=${HOME}/local
 ```
 
-Any time you make any changes to `nupic.core`, run `make -j6 install` from 
-inside the `build/scripts` directory.  If you add new files, you will need to
-re-run the `cmake` command above.  To be extra thorough, you can always remove
-the `build/scripts` directory and completely re-build `nupic.core` from 
-scratch with the commands above.
+At this point, the `nupic.core` library is installed at `${HOME}/local`, as is `nupic.bindings`, which implements the python bindings necessary to use `nupic.core` in the `nupic` python project.
+
+A few salient points from the above command(s):
+
+- `ARCHFLAGS=\"-arch x86_64\"` sets the `ARCHFLAGS` environment variable to 
+  "-arch x86_64".  This is required by setup.py on OS X.
+- `python setup.py develop` installs `nupic.bindings` in development mode.  
+- `--nupic-core-dir=${HOME}/local` is a required argument to setup.py which
+  specifies the location of your `nupic.core` installation.
+- `--prefix=${HOME}/local` is an optional argument that instructs python on
+  the location in which the `nupic.bindings` python package will be installed.
+
+Re-run the above commands any time you make changes to `nupic.bindings` or `nupic.core`.
 
 #### Git Tip
 
@@ -96,31 +107,6 @@ git pull upstream master
 
 It's important to regularly pull in changes from upstream so that your feature
 branch does not get too far out of sync with master. 
-
-nupic.bindings
---------------
-
-At this point, the `nupic.core` library is installed at `${HOME}/local`.  You 
-will also need to build and install `nupic.bindings`, which implements the 
-python bindings necessary to use `nupic.core` in the `nupic` python project:
-
-```
-cd bindings/py
-ARCHFLAGS=\"-arch x86_64\" python setup.py develop --nupic-core-dir=${HOME}/local --prefix=${HOME}/local
-```
-
-A few salient points from the above command(s):
-
-- `ARCHFLAGS=\"-arch x86_64\"` sets the `ARCHFLAGS` environment variable to 
-  "-arch x86_64".  This is required by setup.py on OS X.
-- `python setup.py develop` installs `nupic.bindings` in development mode.  
-- `--nupic-core-dir=${HOME}/local` is a required argument to setup.py which
-  specifies the location of your `nupic.core` installation.
-- `--prefix=${HOME}/local` is an optional argument that instructs python on
-  the location in which the `nupic.bindings` python package will be installed.
-
-Re-run the above command any time you make changes to `nupic.bindings`, and 
-when there are changes to `nupic.core`.
 
 nupic
 -----
@@ -235,3 +221,24 @@ pushd ${HOME}/nta/nupic
 python setup.py develop --prefix=${HOME}/local
 popd
 ```
+
+FAQ
+---
+
+Q: _What should you do if you make changes to nupic files?_
+A: Nothing.
+
+Q: _What should do you when you update nupic or switch to a different SHA of nupic?_  
+A: Answer: also need to update nupic.core according to dependencies file! Best to do a clean build.
+
+Q: _What should you do when you update nupic.core or make any changes to it?_
+A: Rebuild everything, including bindings.
+
+Q: _How can you do a completely clean build of nupic and nupic.core?_
+A: Remove appropriate files from home/local, git clean –fdx, rebuild.
+
+Q: _I'm in trouble with dependencies, etc. What should I do?_
+A: remove $HOME/local and start over with a clean build. Or something like that
+
+Q: _When should you do "sudo" when installing one of our Python packages?_
+A: Never!!
