@@ -40,8 +40,8 @@ nupic.core
 ----------
 
 `nupic.core` is a c++11 library that includes some optimized, and 
-standalone, implementations of algorithms in HTM theory.  We use CMake and make 
-to build `nupic.core`:
+standalone, implementations of algorithms in HTM theory. We use CMake and make 
+to build `nupic.core`; this requires you have [Cap'n Proto](https://capnproto.org/install.html) installed:
 
 ```
 cd <nupic.core directory>
