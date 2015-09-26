@@ -8,7 +8,7 @@
 - [Currently Supported Platforms](#currently-supported-platforms)
 - [Video Installation Guides](#video-installation-guides)
 - [Installation from Source Code](#installation-from-source-code)
-  - [Compile Dependencies](#dependencies)
+  - [Compile Dependencies](#compile-dependencies)
   - [Code Setup](#code-setup)
     - [Ready-Only](#read-only)
     - [For Potential Contributors](#for-potential-contributors)
