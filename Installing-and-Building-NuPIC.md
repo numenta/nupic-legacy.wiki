@@ -1,48 +1,74 @@
 ### The NuPIC-Discuss Mailing List
 
-We have several mailing list for the NuPIC community, one of which is general discussion of NuPIC, which includes installation and build questions. If you have questions about getting NuPIC up-and-running, or just want to lurk and read others discuss it, you can sign up for the [nupic-discuss mailing list here](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org). This is the most active mailing list, and you should get a response to your question soon.
+> We have several mailing lists for the NuPIC community, one of which is general discussion of NuPIC, which includes installation and build questions. If you have questions about getting NuPIC up-and-running, or just want to lurk and read others discuss it, you can sign up for the [nupic-discuss mailing list here](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org). This is the most active mailing list, and you should get a response to your question soon.
 
 * * *
 
 # Contents
-- [Binary Installation](#binary-installation)
-  - [Ports](#ports)
+- [Currently supported platforms](#currently-supported-platforms)
+- [Video Installation Guides](#video-installation-guides)
 - [Installation from Source Code](#installation-from-source-code)
-  - [Ready-Only](#read-only)
-  - [For Potential Contributors](#for-potential-contributors)
-- [Build & Installation](#build--installation)
-  - [Currently supported platforms](#currently-supported-platforms)
-  - [Dependencies](#dependencies)
-  - [Environment](#environment)
-  - [Installation](#installation)
-  - [Platform-Specific Build Instructions](#platform-specific-build-instructions)
-  - [Using an IDE](#using-an-ide)
+  - [Compile Dependencies](#dependencies)
+  - [Code Setup](#code-setup)
+    - [Ready-Only](#read-only)
+    - [For Potential Contributors](#for-potential-contributors)
+  - [Compiling](#compiling)
+    - [Video Compilation Guides](#video-compilation-guides)
+    - [NuPIC Core](#nupic-core)
+    - [NuPIC](#nupic)
+      - [Running Tests](#running-tests)
+- [Platform-Specific Build Instructions](#platform-specific-build-instructions)
+- [Using an IDE](#using-an-ide)
 - [Relationship with `nupic.core`](#relationship-with-nupiccore)
+- [Questions](#questions)
 
 * * *
 
-## Binary Installation
+## Currently supported platforms:
 
-For binary installations, please see the [README](https://github.com/numenta/nupic/blob/master/README.md) instructions, or watch these videos:
+ * 64-bit Linux
+ * Mac OS X
+ * [Docker](Install-NuPIC-using-Docker)
+
+## Video Installation Guides
+
+For binary installations (not from source code), please see the [NuPIC README](https://github.com/numenta/nupic/blob/master/README.md) instructions, or watch these videos:
 
 [![Installing NuPIC on OS X](http://img.youtube.com/vi/6OPTMDO17XI/hqdefault.jpg)](https://www.youtube.com/watch?v=6OPTMDO17XI)
 
 [![Installing NuPIC on Ubuntu](http://img.youtube.com/vi/1fIpgXHXAZA/hqdefault.jpg)](https://www.youtube.com/watch?v=1fIpgXHXAZA)
 
-#### Ports
-
-We support several official [NuPIC HTM Ports](HTM-Ports), in languages such as Java and Clojure, and welcome many more!
+If you have any problems with binary installation, you may need to [compile manually](#installation-from-source-code).
 
 ## Installation from Source Code
 
-### Read-Only
+### Compile Dependencies
 
-If you're only interested in using NuPIC, you don't need a GitHub account to get a read-only checkout.
+You will need to install the following dependencies in order to compile `nupic.core` and `nupic`:
+
+ * [Python 2.7 & development headers](https://docs.python.org/devguide/setup.html#build-dependencies)
+ * Compiler toolchain with support for C++11 such as GCC == 4.8 (Linux-only), or llvm/clang
+ * [Cap'n Proto](https://capnproto.org/)
+ * Make
+ * CMake
+ * [Numpy](http://www.numpy.org/)
+
+### Code Setup
+
+#### Read-Only
+
+If you're only interested in using NuPIC, you don't need a GitHub account to get a read-only checkout. You don't even need git. If you simply want to download the latest zip file with the complete source code, you can do so by following these links and extracting the resulting files to your files system:
+
+- https://github.com/numenta/nupic.core/archive/master.zip
+- https://github.com/numenta/nupic/archive/master.zip
+
+If you want to use git:
 
 * Follow the [Github instructions](https://help.github.com/articles/set-up-git) to set up git.
-* Clone the repository: `git clone https://github.com/numenta/nupic.git`
+* Clone the nupic.core repository: `git clone https://github.com/numenta/nupic.core.git`
+* Clone the nupic repository: `git clone https://github.com/numenta/nupic.git`
 
-### For Potential Contributors
+#### For Potential Contributors
 
 If you think you might contribute code back to NuPIC, follow the instructions below.
 
@@ -52,33 +78,25 @@ If you think you might contribute code back to NuPIC, follow the instructions be
 * Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
 * Clone your fork of `nupic` into your file system.
 
+You may also find the [Numenta Developer Setup](Numenta-Developer-Setup) useful, although this is primarily an internal Numenta engineering reference.
 
-## Build & Installation
+### Compiling
 
-### Currently supported platforms:
+#### Video Compilation Guides
 
- * 64-bit Linux (but Ubuntu 14.10 does not compile)
- * Mac OS X
- * [VM images](https://github.com/numenta/nupic/wiki/Running-Nupic-in-a-Virtual-Machine)
+We have prepared these videos to walk through compilation for Ubuntu and OS X:
 
-### Dependencies:
+[![Compiling NuPIC on OS X](http://img.youtube.com/vi/sxb_Zrls7Zs/hqdefault.jpg)](https://www.youtube.com/watch?v=sxb_Zrls7Zs)
 
- * [Python 2.7 & development headers](https://docs.python.org/devguide/setup.html#build-dependencies)
- * Compiler toolchain with support for C++11 such as GCC == 4.8 (Linux-only), or llvm/clang
- * Make
- * CMake
- * [Numpy](http://www.numpy.org/)
+[![Compiling NuPIC on Ubuntu](http://img.youtube.com/vi/BrnPQJKpcWo/hqdefault.jpg)](https://www.youtube.com/watch?v=BrnPQJKpcWo)
 
-The `python` dependencies are included in platform-specific repositories for convenience. Installing from these repositories is not required if the dependencies defined above have been manually installed or already exist on your system.
+#### NuPIC Core
 
-* [nupic-linux64](https://github.com/numenta/nupic-linux64) for 64-bit Linux systems
-* [nupic-darwin64](https://github.com/numenta/nupic-darwin64) for 64-bit OS X systems
+NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings. NuPIC depends opon NuPIC Core, so you must compile NuPIC Core first.
 
-### Environment
+**[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
-If you are going to run tests, you might need to add `py.test` to your `$PATH` for tests to run. This will be in different locations depending on your python environment, so we'll leave this up to you. 
-
-### Installation
+#### NuPIC
 
 Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
 
@@ -105,9 +123,17 @@ Once it is installed, you can import NuPIC library to your python script using:
 
 For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC) wiki page.
 
-### Platform-Specific Build Instructions
+##### Running Tests
 
-Separate instructions are available for Running NuPIC on: 
+If you are going to run tests, you might need to add `py.test` to your `$PATH` for tests to run. This will be in different locations depending on your python environment, so we'll leave this up to you. Then you can run tests with the following command:
+
+    ./scripts/run_nupic_tests [-u] [-i] [-w] [-a]
+
+The options are for `-u` unit tests, `-i` integration tests, `-w` swarming tests, and `-a` all tests. Swarming tests require MySQL.
+
+## Platform-Specific Build Instructions
+
+Separate instructions are available for Running NuPIC on:
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
 * [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
 * [Mac OSX](Running-NuPIC-on-OS-X)
@@ -119,28 +145,11 @@ Separate instructions are available for Running NuPIC on:
 
 For advanced build options, see [Development Tips](Development-Tips).
 
-#### To run the tests:
-
-    # Python HTM Network API tests
-    $NUPIC/bin/py_region_test
-
-    # Python unit tests
-    $NUPIC/scripts/run_nupic_tests -u --coverage
-
-    # Python integration tests
-    $NUPIC/scripts/run_nupic_tests -i --coverage
-
-    # Python swarming tests (requires mysql)
-    $NUPIC/scripts/run_nupic_tests -w --coverage
-
-    # Run all tests!
-    $NUPIC/scripts/run_nupic_tests --all --coverage
-
-### Using an IDE
+## Using an IDE
 
 See our [Development Tips](https://github.com/numenta/nupic/wiki/Development-Tips) wiki page for details.
 
-#### To run the tests:
+### To run the tests:
 
  * Run any [test](#run-the-tests) project from your IDE (check `output` panel to see the results).
 
