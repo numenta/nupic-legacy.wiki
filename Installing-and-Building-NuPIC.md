@@ -5,7 +5,7 @@
 * * *
 
 # Contents
-- [Currently supported platforms](#currently-supported-platforms)
+- [Currently Supported Platforms](#currently-supported-platforms)
 - [Video Installation Guides](#video-installation-guides)
 - [Installation from Source Code](#installation-from-source-code)
   - [Compile Dependencies](#dependencies)
@@ -24,7 +24,7 @@
 
 * * *
 
-## Currently supported platforms:
+## Currently Supported Platforms:
 
  * 64-bit Linux
  * Mac OS X
@@ -134,6 +134,7 @@ The options are for `-u` unit tests, `-i` integration tests, `-w` swarming tests
 ## Platform-Specific Build Instructions
 
 Separate instructions are available for Running NuPIC on:
+
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
 * [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
 * [Mac OSX](Running-NuPIC-on-OS-X)
