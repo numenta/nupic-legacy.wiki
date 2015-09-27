@@ -26,8 +26,8 @@ Our scalar encoders use a few parameters to determine the encoding for a given v
 
 Example: A scalar encoder with a range from `0` to `100` with `n=12` and `w=3` will produce the following encodings:
 
-- `1`  becomes `111000000000`
-- `7`  becomes `111000000000`
+- `1` &nbsp;&nbsp;becomes `111000000000`
+- `7` &nbsp;&nbsp;becomes `111000000000`
 - `15` becomes `011100000000`
 - `36` becomes `000111000000`
 
