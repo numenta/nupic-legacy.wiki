@@ -1,4 +1,4 @@
-Encoders turn different data types into [Sparse Distributed Representations](Sparse-Distributed-Representations).  They take external inputs and convert them into a binary representation understood by the [CLA](Cortical-Learning-Algorithm), similar to how the retina or cochlea turn external signals and convert them into binary neural representations.
+Encoders turn different data types into [Sparse Distributed Representations](Sparse-Distributed-Representations).  They take external inputs and convert them into a binary representation understood by the [CLA](Cortical-Learning-Algorithm), similar to how the retina or cochlea take external signals and convert them into binary neural representations.
 
 Video lecture: See [this part of the CLA Basics talk](http://youtu.be/3gjVVNPnPYA?t=2m40s) to understand how encoders work for scalars.
 
