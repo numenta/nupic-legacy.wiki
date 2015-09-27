@@ -6,7 +6,7 @@ Video lecture: See [this part of the CLA Basics talk](http://youtu.be/3gjVVNPnPY
 
 When creating an encoder, the main focus is to make sure the semantics of the particular data type are captured. Specifically, this means that similar values should have a lot of overlapping 1's in their encodings while values that are not similar should have very few or none.
 
-## Current Encoders ([see code](https://github.com/numenta/nupic/tree/master/nupic/encoders))
+## Current Encoders ([see code](https://github.com/numenta/nupic/tree/master/src/nupic/encoders))
 
 - Scalar
 - Adaptive Scalar
