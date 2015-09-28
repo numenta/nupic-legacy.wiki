@@ -100,6 +100,7 @@ If you take this path you should probably be comfortable with Clojure. We are ha
 
 - [Just look at amazing online demos that run in your browser](https://nupic-community.github.io/comportexviz/)
 - Check out the [sweet Notebooky goodness](https://github.com/nupic-community/comportexviz)
+  - Example: [Predicting power consumptions with HTM](http://mrcslws.com/gorilla/?path=hotgym.clj)
 
 ## Challenge Communication
 
