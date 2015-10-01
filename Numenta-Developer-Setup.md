@@ -49,7 +49,7 @@ pip install -r bindings/py/requirements.txt --install-option="--prefix=${HOME}/l
 rm –rf build (if exists)
 mkdir -p build/scripts
 cd build/scripts
-cmake ../../src -DCMAKE_INSTALL_PREFIX=${HOME}/local
+cmake ../.. -DCMAKE_INSTALL_PREFIX=${HOME}/local
 make -j6 install
 cd ../../bindings/py
 ARCHFLAGS=\"-arch x86_64\" python setup.py develop --nupic-core-dir=${HOME}/local --prefix=${HOME}/local
