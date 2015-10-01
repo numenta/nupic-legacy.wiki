@@ -29,7 +29,7 @@ sudo docker pull numenta/nupic
 ## Test it out
 Run the Python unit tests:
 ```
-sudo docker run numenta/nupic /usr/local/src/nupic/scripts/run_nupic_tests -u --coverage
+sudo docker run numenta/nupic /usr/local/src/nupic/scripts/run_nupic_tests.py -u --coverage
 ```
 Run the Python HTM Network API tests:
 ```
