@@ -127,7 +127,7 @@ For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC
 
 If you are going to run tests, you might need to add `py.test` to your `$PATH` for tests to run. This will be in different locations depending on your python environment, so we'll leave this up to you. Then you can run tests with the following command:
 
-    ./scripts/run_nupic_tests [-u] [-i] [-w] [-a]
+    ./scripts/run_nupic_tests.py [-u] [-i] [-w] [-a]
 
 The options are for `-u` unit tests, `-i` integration tests, `-w` swarming tests, and `-a` all tests. Swarming tests require MySQL.
 
