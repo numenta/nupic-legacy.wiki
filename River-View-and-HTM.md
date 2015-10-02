@@ -15,7 +15,6 @@ Here are some examples of simple aggregation by specified time duration for seve
 - [Chicago Tree Debris 311 Calls aggregated by 1 day since July 2, 2015](http://data.numenta.org/chicago-311/Tree%20Debris/data.html?aggregate=1%20day&since=1435852001)
 - [Chicago Garbage Cart 311 Calls aggregated by 1 day since July 2, 2015](http://data.numenta.org/chicago-311/Garbage%20Carts/data.html?aggregate=1%20day&since=1435852000)
 - [Chicago Pot Holes 311 Calls aggregated by 1 day since July 2, 2015](http://data.numenta.org/chicago-311/Pot%20Holes/data.html?aggregate=1%20day&since=1435852002)
-- [Portland 911 Calls aggregated by 1 day since July 2, 2015](http://data.numenta.org/portland-911/portland-911/data.html?aggregate=1%20day&since=1435852785)
 
 ### Going Further
 
