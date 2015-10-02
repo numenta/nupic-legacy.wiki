@@ -16,6 +16,8 @@ Here are some examples of simple aggregation by specified time duration for seve
 - [Chicago Garbage Cart 311 Calls aggregated by 1 day since July 2, 2015](http://data.numenta.org/chicago-311/Garbage%20Carts/data.html?aggregate=1%20day&since=1435852000)
 - [Chicago Pot Holes 311 Calls aggregated by 1 day since July 2, 2015](http://data.numenta.org/chicago-311/Pot%20Holes/data.html?aggregate=1%20day&since=1435852002)
 
+The aggregation duration and and temporal starting and ending points can be manipulated by the `aggregation=<duraction>`, `since=timestamp`, and `until=timestamp` query parameters. See the URLs of the examples above. 
+
 ### Going Further
 
 Each geospatial river could be further separated into localized geographical groupings and aggregated within these groupings, which would provide more relevant local analysis. For example, the USGS Earthquake river contains earthquakes from around the planet, but might be more meaningful if split up into continents. Likewise, rivers that contains city-wide data, like chicago-311, portland-911, and sfpd-incidents, could be broken up into geographical groups for "wards", "boroughs", or "villages". 
