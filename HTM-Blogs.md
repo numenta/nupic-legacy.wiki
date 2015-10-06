@@ -5,6 +5,7 @@
 - [Fergal Byrne](http://inbits.com/category/nupic/)
 - [Felix Andrews](http://floybix.github.io/)
 - [Zac Gross](http://zacg.github.io/blog/categories/hierarchical-temporal-memory/)
+- [Chetan Surpur](http://chetansurpur.com/)
 
 ## Video Blogs
 
