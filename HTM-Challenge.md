@@ -10,4 +10,4 @@ We hold two programming events a year. Up until Fall 2015, these events have bee
 
 ## Upcoming Challenge
 
-Details coming soon.
+[See DevPost](http://htmchallenge.devpost.com/).
