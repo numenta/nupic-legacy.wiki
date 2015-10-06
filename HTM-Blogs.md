@@ -1,5 +1,6 @@
 ## Text Blogs
 
+- [Numenta.org](http://numenta.org/blog/)
 - [David Ray](http://www.cogmission.ai/)
 - [Fergal Byrne](http://inbits.com/category/nupic/)
 - [Felix Andrews](http://floybix.github.io/)
