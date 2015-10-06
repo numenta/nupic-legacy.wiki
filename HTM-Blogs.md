@@ -1,0 +1,10 @@
+## Text Blogs
+
+- [David Ray](http://www.cogmission.ai/)
+- [Fergal Byrne](http://inbits.com/category/nupic/)
+- [Felix Andrews](http://floybix.github.io/)
+
+## Video Blogs
+
+- [Matt Taylor](https://www.youtube.com/watch?v=JGCqVGI5V7g&list=PLp6iOSu76HsVw_jiyxjWPjpkRajD6nEhJ)
+- [Richard Crowder](https://www.youtube.com/watch?v=H0UxfJLwkzw&list=PLKL1nX72xjrc1zLT-Cz3Rnupux7e1hplY)
