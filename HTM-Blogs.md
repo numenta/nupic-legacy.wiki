@@ -6,6 +6,7 @@
 - [Felix Andrews](http://floybix.github.io/)
 - [Zac Gross](http://zacg.github.io/blog/categories/hierarchical-temporal-memory/)
 - [Chetan Surpur](http://chetansurpur.com/)
+- [Eric Laukien](http://twistedkeyboardsoftware.com/)
 
 ## Video Blogs
 
