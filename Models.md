@@ -2,13 +2,13 @@ Models are used by the Online Prediction Framework (OPF). However, "The OPF does
 
 ## Important modules
 
-[`nupic.frameworks.opf.modelfactory`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/modelfactory.py)
+[`nupic.frameworks.opf.modelfactory`](https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/modelfactory.py)
 
 ## Types of Model
 
 ### CLAModel
 
-[`nupic.frameworks.opf.clamodel.CLAModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/clamodel.py)
+[`nupic.frameworks.opf.clamodel.CLAModel`](https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/clamodel.py)
 
 Standard model to apply the CLA to the OPF.
 
@@ -16,13 +16,13 @@ Standard model to apply the CLA to the OPF.
 
 ### TwoGramModel
 
-[`nupic.frameworks.opf.two_gram_model.TwoGramModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/two_gram_model.py)
+[`nupic.frameworks.opf.two_gram_model.TwoGramModel`](https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/two_gram_model.py)
 
 ...
 
 ### PreviousValueModel
 
-[`nupic.frameworks.opf.previousvaluemodel.PreviousValueModel`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/previousvaluemodel.py)
+[`nupic.frameworks.opf.previousvaluemodel.PreviousValueModel`](https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/previousvaluemodel.py)
 
 Takes the current sensor input and predicts that the next input will be that value, with the probability of 1.  
 
@@ -30,7 +30,7 @@ Takes the current sensor input and predicts that the next input will be that val
 
 ### Custom
 
-You can subclass [`nupic.frameworks.opf.model.Model`](https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/model.py) to create your own OPF model.
+You can subclass [`nupic.frameworks.opf.model.Model`](https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/model.py) to create your own OPF model.
 
 ## ModelFactory
 
@@ -52,9 +52,9 @@ model
 </dt>
 <dd>String field. Controls the type of model which will be created by ModelFactory. Values are case sensitive.<br> Legal values include:
 <ul>
-<li>"CLA" => <a href="https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/clamodel.py"><code>nupic.frameworks.opf.clamodel.CLAModel</code></a></li>
-<li>"TwoGram" => <a href="https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/two_gram_model.py"><code>nupic.frameworks.opf.two_gram_model.TwoGramModel</code></a></li>
-<li>"PreviousValue" => <a href="https://github.com/numenta/nupic/blob/master/py/nupic/frameworks/opf/previousvaluemodel.py"><code>nupic.frameworks.opf.previousvaluemodel.PreviousValueModel</code></a></li>
+<li>"CLA" => <a href="https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/clamodel.py"><code>nupic.frameworks.opf.clamodel.CLAModel</code></a></li>
+<li>"TwoGram" => <a href="https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/two_gram_model.py"><code>nupic.frameworks.opf.two_gram_model.TwoGramModel</code></a></li>
+<li>"PreviousValue" => <a href="https://github.com/numenta/nupic/blob/master/src/nupic/frameworks/opf/previousvaluemodel.py"><code>nupic.frameworks.opf.previousvaluemodel.PreviousValueModel</code></a></li>
 </ul>
 </dd>
 
