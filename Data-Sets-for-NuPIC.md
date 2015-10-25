@@ -5,6 +5,10 @@
 ## NLP
 - http://faculty.nps.edu/cmartell/NPSChat.htm
 
+## Biometrics
+- http://www.physionet.org/cgi-bin/atm/ATM (annotated, digitized physiologic signals and time series)
+
+
 ## General Data Sets
 
 - http://webscope.sandbox.yahoo.com/catalog.php
@@ -57,7 +61,6 @@
 - http://data.worldbank.org (World Bank)
 - https://wist.echo.nasa.gov/~wist/api/imswelcome/ (Earth Science Data) 
 - http://www.stats.com/ (Sports Data)
-- http://www.physionet.org/cgi-bin/atm/ATM (annotated, digitized physiologic signals and time series)
 - http://www.ldc.upenn.edu/Catalog/CatalogEntry.jsp?catalogId=LDC93S1 (The TIMIT dataset as mentioned by Andrew Ng in Unsupervised Feature Learning and Deep Learning. Note: available for purchase only; no free download. :( )
 - http://www.ncbi.nlm.nih.gov/genome/ (Genomic Data)
 - http://noticeboard.americascup.com/race-data/data-api-intro/ (America's Cup)
