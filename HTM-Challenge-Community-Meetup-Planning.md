@@ -1,7 +1,7 @@
 ## Short Talks
 
 - Matt: River View / Menorah
-- Subutai: he'll talk about whatever you want
+- Subutai: he'll talk about whatever you want. Possible topic (just an example) - what's going on in nupic.research? Current research topics at Numenta.
 
 ## Long Talks
 
