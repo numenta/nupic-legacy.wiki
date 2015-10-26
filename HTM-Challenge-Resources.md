@@ -7,6 +7,7 @@
 
 ## Contents
 
+- [Events](#events)
 - [New to HTM?](#new-to-htm)
   - [What is Hierarchical Temporal Memory?](#what-is-hierarchical-temporal-memory)
   - [HTM Implementations](#htm-implementations)
@@ -21,6 +22,15 @@
 - [Where's the Data?](#wheres-the-data)
 
 * * *
+
+## Events
+
+There are two physical events associated with the HTM Challenge:
+- [HTM Challenge Community Meetup](http://www.meetup.com/numenta/events/224711563/)
+- [Numenta HTM Challenge Onsite](http://www.meetup.com/numenta/events/224711586/)
+
+The HTM Challenge is being managed through DevPost at (create your submission here):
+- http://htmchallenge.devpost.com/
 
 ## New to HTM?
 
