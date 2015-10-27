@@ -11,10 +11,10 @@
 - [New to HTM?](#new-to-htm)
   - [What is Hierarchical Temporal Memory?](#what-is-hierarchical-temporal-memory)
   - [Quick Start Guide](#quick-start-guide)
-    - [Step 1: See What You Can Do](#Step-1-See-What-You-Can-Do)
-    - [Step 2: Try some code](#Step-2:-Try-some-code)
-    - [Step 3: Install Nupic and Try the Hot Gym example yourself](#Step-3:-Install-Nupic-and-Try-the-Hot-Gym-example-yourself)
-    - [Step 4: You are good to go](#Step-4:-You-are-good-to-go)
+    - [Step 1: See What You Can Do](#step-1-see-what-you-can-do)
+    - [Step 2: Try some code](#step-2-try-some-code)
+    - [Step 3: Install Nupic and Try the Hot Gym example yourself](#step-3-install-nupic-and-try-the-hot-gym-example-yourself)
+    - [Step 4: You are good to go](#step-4-You-are-good-to-go)
   - [HTM Implementations](#htm-implementations)
     - [NuPIC](#nupic)
       - [NuPIC Example Applications](#nupic-example-applications)
@@ -53,17 +53,17 @@ First lets see a video . In this video Matt, explains how to use Nupic to predic
 [![Thumbnail of One Hot Gym Tutorial video](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=S-0thrzOHTc)
 
 
-### Step 2: Try some code
+### Step 2- Try some code
 This Ipython notebook has step by step walkthrough of some of the building blocks of
 the nupic code. Lets try this . [ipython notebook](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb)
 
-### Step 3: Install Nupic and Try the Hot Gym example yourself
+### Step 3- Install Nupic and Try the Hot Gym example yourself
 Lets install Nupic, [Follow this link to install nupic](https://github.com/numenta/nupic)
 
 Let try the One Hot Gym Example
 [![Thumbnail of One Hot Gym Tutorial video](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=S-0thrzOHTc)
 
-### Step 4: You are good to go
+### Step 4- You are good to go
 Now that you have see an example, tried some code and tried some data yourself, you are a can repeat the same with other sets of data . You should feel confident to participate in the Nupic Challenge now . Are we ready?
 
 ### HTM Implementations
