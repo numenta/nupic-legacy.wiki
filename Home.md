@@ -85,7 +85,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 <table>
     <tr>
     <td>
-        <a href="HTM-Challenge">
+        <a href="http://htmchallenge.devpost.com">
             <img src="https://github.com/numenta/nupic/wiki/images/icons/hackathon.png"/>
         </a>
     </td>
