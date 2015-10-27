@@ -54,11 +54,14 @@ First lets see a video . In this video Matt, explains how to use Nupic to predic
 ### Step 2: Try some code
 This Ipython notebook has step by step walkthrough of some of the building blocks of
 the nupic code. Lets try this . [ipython notebook](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb)
+
 ### Step 3: Install Nupic and Try the Hot Gym example yourself
+Lets install Nupic, [Follow this link to install nupic](https://github.com/numenta/nupic)
 
-### Step 4: Play with the data 
+Let try the One Hot Gym Example
+[![Thumbnail of One Hot Gym Tutorial video](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=S-0thrzOHTc)
 
-### Step 5: You are good to go
+### Step 4: You are good to go
 Now that you have see an example, tried some code and tried some data yourself, you are a can repeat the same with other sets of data . You should feel confident to participate in the Nupic Challenge now . Are we ready?
 
 ### HTM Implementations
