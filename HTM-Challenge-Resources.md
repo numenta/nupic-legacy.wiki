@@ -11,7 +11,7 @@
 - [New to HTM?](#new-to-htm)
   - [What is Hierarchical Temporal Memory?](#what-is-hierarchical-temporal-memory)
   - [Quick Start Guide](#quick-start-guide)
-    - [Step 1: See What You Can Do](#Step-1:-See-What-You-Can-Do)
+    - [Step 1: See What You Can Do](#Step-1-See-What-You-Can-Do)
     - [Step 2: Try some code](#Step-2:-Try-some-code)
     - [Step 3: Install Nupic and Try the Hot Gym example yourself](#Step-3:-Install-Nupic-and-Try-the-Hot-Gym-example-yourself)
     - [Step 4: You are good to go](#Step-4:-You-are-good-to-go)
@@ -48,7 +48,7 @@ If you are totally new to HTM, our **[Learning Center](http://numenta.com/learn/
 
 ## Quick Start Guide
 If you are very new to Nupic, this section will help you get an idea of how to use Nupic, 
-### Step 1: See What You Can Do
+### Step 1- See What You Can Do
 First lets see a video . In this video Matt, explains how to use Nupic to predict power consumption in a gym. The Training data contains actual consumption information over a period of time.  Once you are done seeing this video for the first time. 
 [![Thumbnail of One Hot Gym Tutorial video](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=S-0thrzOHTc)
 
