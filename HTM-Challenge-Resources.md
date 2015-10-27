@@ -11,7 +11,7 @@
 - [New to HTM?](#new-to-htm)
   - [What is Hierarchical Temporal Memory?](#what-is-hierarchical-temporal-memory)
   - [Quick Start Guide](#quick-start-guide)
-    - See what you can do - HotGym Video (#sample-application-hotgym)
+    - See what you can do - HotGym Video (#see-what-you-can-do)
     - Try some code (#try-some-code)
   - [HTM Implementations](#htm-implementations)
     - [NuPIC](#nupic)
@@ -44,7 +44,20 @@ _**Welcome to the NuPIC Wiki, HTM Challenge participants!**_ If you are new to H
 If you are totally new to HTM, our **[Learning Center](http://numenta.com/learn/)** is a great place to start. Have a look at the resources there before moving ahead. Then you can head over to our [Hierarchical-Temporal-Memory-Theory](HTM Theory) page to watch some more videos and read about details of ongoing research. 
 
 
-### Quick Start Guide
+## Quick Start Guide
+If you are very new to Nupic, this section will help you get an idea of how to use Nupic, 
+### Step 1: See What You Can Do
+First lets see a video . In this video Matt, explains how to use Nupic to predict power consumption in a gym. The Training data contains actual consumption information over a period of time.  Once you are done seeing this video for the first time. 
+
+### Step 2: Try some code
+This Ipython notebook has step by step walkthrough of some of the building blocks of
+the nupic code. Lets try this . [ipython notebook](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb)
+### Step 3: Install Nupic and Try the Hot Gym example yourself
+
+### Step 4: Play with the data 
+
+### Step 5: You are good to go
+Now that you have see an example, tried some code and tried some data yourself, you are a can repeat the same with other sets of data . You should feel confident to participate in the Nupic Challenge now . Are we ready?
 
 ### HTM Implementations
 
