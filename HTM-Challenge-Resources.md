@@ -48,7 +48,7 @@ If you are totally new to HTM, our **[Learning Center](http://numenta.com/learn/
 If you are very new to Nupic, this section will help you get an idea of how to use Nupic, 
 ### Step 1: See What You Can Do
 First lets see a video . In this video Matt, explains how to use Nupic to predict power consumption in a gym. The Training data contains actual consumption information over a period of time.  Once you are done seeing this video for the first time. 
-[![Thumbnail of One Hot Gym Tutorial video](http://img.youtube.com/vi/0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=0thrzOHTc)
+[![Thumbnail of One Hot Gym Tutorial video](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=S-0thrzOHTc)
 
 
 ### Step 2: Try some code
