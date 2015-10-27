@@ -10,6 +10,9 @@
 - [Events](#events)
 - [New to HTM?](#new-to-htm)
   - [What is Hierarchical Temporal Memory?](#what-is-hierarchical-temporal-memory)
+  - [Quick Start Guide](#quick-start-guide)
+    - See what you can do - HotGym Video (#sample-application-hotgym)
+    - Try some code (#try-some-code)
   - [HTM Implementations](#htm-implementations)
     - [NuPIC](#nupic)
       - [NuPIC Example Applications](#nupic-example-applications)
@@ -39,6 +42,9 @@ _**Welcome to the NuPIC Wiki, HTM Challenge participants!**_ If you are new to H
 ### What is Hierarchical Temporal Memory?
 
 If you are totally new to HTM, our **[Learning Center](http://numenta.com/learn/)** is a great place to start. Have a look at the resources there before moving ahead. Then you can head over to our [Hierarchical-Temporal-Memory-Theory](HTM Theory) page to watch some more videos and read about details of ongoing research. 
+
+
+### Quick Start Guide
 
 ### HTM Implementations
 
