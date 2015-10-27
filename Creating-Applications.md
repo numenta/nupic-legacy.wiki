@@ -125,7 +125,7 @@ More complete documentation on the OPF can be found on the [Online Prediction Fr
 
 ### The Network API
 
-[![Thumbnail of Network API video](http://img.youtube.com/vi/g9yS9zFt3dM/hqdefault.jpg)](https://www.youtube.com/watch?v=g9yS9zFt3dM)
+[![Thumbnail of Network API video](http://img.youtube.com/vi/S-0thrzOHTc/hqdefault.jpg)](https://www.youtube.com/watch?v=S-0thrzOHTc)
 
 The Network API interface is defined in C++, but also exported in a Python interface. So it can be used from either C++ or Python. 
 
