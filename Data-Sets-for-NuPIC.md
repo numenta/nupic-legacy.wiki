@@ -1,6 +1,7 @@
 ## Live Streaming Temporal Data
 - http://data.numenta.org (lots of different data, curated by the NuPIC community)
 - https://data.sparkfun.com/streams/ (IoT data, live & free)
+- http://www.acleddata.com/ (Armed Conflict Location and Event Data Project)
 
 ## NLP
 - http://faculty.nps.edu/cmartell/NPSChat.htm
