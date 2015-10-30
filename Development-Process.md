@@ -67,7 +67,7 @@ If another Contributor disagrees with your implementation of the patch, they mig
 
 #### 3.2 Pull Request Protocols
 
-1. Every Pull Request must be associated to one Issue using a [keyword](https://help.github.com/articles/closing-issues-via-commit-messages/#keywords-for-closing-issues), for example `Fixes #123` indicates that this PR fixes issue number 123. PRs that do not fix an issue will not be merged. 
+1. Every Pull Request must be associated to **one** Issue using a [keyword](https://help.github.com/articles/closing-issues-via-commit-messages/#keywords-for-closing-issues), for example `Fixes #123` indicates that this PR fixes issue number 123. PRs that do not fix an issue will not be merged. 
 
 1. Pull Requests should be ready for review when created. Do not create "work in progress" pull requests. You can easily compare your progress on a remote branch to `master` with the GitHub UI. It is completely fine to add a link to your WIP branch on the issue itself. 
 
