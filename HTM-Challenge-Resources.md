@@ -96,9 +96,7 @@ To start out, take a look at the [Network API (NAPI) Quick Start Guide](https://
 
 **Clojure / ClojureScript**
 
-Functionally composable cortex, an implementation of Hierarchical Temporal Memory as a Clojure library.
-
-Comportex is not a port of NuPIC, it is a separate implementation based initially on the Numenta CLA white paper, and differs in many subtle ways from NuPIC. It was built primarily for understanding and developing HTM theory; as such a lot of effort was put into visualization, in the ComportexViz project.
+Comportex is an implementation of Hierarchical Temporal Memory as a Clojure library. It is not a port of NuPIC, it is a separate implementation based initially on the Numenta CLA white paper, and differs in many subtle ways from NuPIC. It was built primarily for understanding and developing HTM theory; as such a lot of effort was put into visualization, in the ComportexViz project.
 
 In the spirit of Clojure, Comportex is more a library than a framework. The user controls simulations, and decides what to do with them. If you want to take the set of active cells and use them to generate predictions or anomaly scores, that is up to you. It's not going to do it for you.
 
