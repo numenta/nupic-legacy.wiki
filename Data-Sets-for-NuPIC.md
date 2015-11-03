@@ -1,3 +1,9 @@
+## Awesome Public Data Sets
+
+This is a link to another list of public data sets maintained by other people. It looks really promising. 
+
+- https://github.com/caesar0301/awesome-public-datasets
+
 ## Live Streaming Temporal Data
 - http://data.numenta.org (lots of different data, curated by the NuPIC community)
 - https://data.sparkfun.com/streams/ (IoT data, live & free)
