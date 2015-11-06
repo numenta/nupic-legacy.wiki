@@ -12,6 +12,6 @@ Dynamical Systems Modeller
 
 # Rough Schedule?
 
-3-6PM: Networking, mingling
-6-8PM: Short talks?
-8-9PM: Fergal's talk?
+- 3-6PM: Networking, mingling
+- 6-8PM: Short talks?
+- 8-9PM: Fergal's talk?
