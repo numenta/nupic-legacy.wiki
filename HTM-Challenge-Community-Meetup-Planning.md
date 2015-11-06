@@ -9,3 +9,9 @@
 - Fergal: Symphony from Synapses: Neocortex as a Universal
 Dynamical Systems Modeller
 - Donna: Business of HTM
+
+# Rough Schedule?
+
+3-6PM: Networking, mingling
+6-8PM: Short talks?
+8-9PM: Fergal's talk?
