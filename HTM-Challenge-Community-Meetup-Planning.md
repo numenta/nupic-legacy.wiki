@@ -5,12 +5,12 @@
 - Sergey: We have recently found that neurons do weird things. Here are some of them.
 - Felix: A temporal pooling feedback experiment.
 - Chandan : Building a Nupic and using it in a product/production environment
+- Donna: Business of HTM
 
 ## Long Talks
 
 - Fergal: Symphony from Synapses: Neocortex as a Universal
 Dynamical Systems Modeller
-- Donna: Business of HTM
 
 # Rough Schedule?
 
