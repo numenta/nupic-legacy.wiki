@@ -8,7 +8,7 @@
  - Matt: [River View](https://github.com/nupic-community/river-view) / [Menorah](https://github.com/nupic-community/menorah)
  - Sergey: We have recently found that neurons do weird things. Here are some of them.
 
-#### Break for 5 minutes: 7:00PM - 7:00PM
+#### Break for 5 minutes: 7:00PM - 7:05PM
 
 #### Session 2: 7:05PM - 7:50PM 
 - Subutai: What's going on in nupic.research? Current research topics at Numenta.
