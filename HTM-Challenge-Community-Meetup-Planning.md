@@ -11,7 +11,7 @@
 #### Break for 5 minutes: 7:00PM - 7:00PM
 
 #### Session 2: 7:05PM - 7:50PM 
- - Subutai: What's going on in nupic.research? Current research topics at Numenta.
+- Subutai: What's going on in nupic.research? Current research topics at Numenta.
 - Felix: A temporal pooling feedback experiment.
 - Chandan : Using Nupic in a product/production environment
 
