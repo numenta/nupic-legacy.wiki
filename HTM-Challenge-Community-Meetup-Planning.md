@@ -1,21 +1,18 @@
-### Networking : 3:00PM - 6:00PM
+### Networking : 3:00PM - 5:00PM
 
-### Short Talks (15 minutes each including Q&A) : 6:00PM - 8:00PM
+### Talks: 5:00PM ~ 8:30PM
 
-#### Session 1: 6:00PM- 7:00PM
- - Donna: Business of HTM
- - Pascal: Anomaly detection in earth-observation data [via Hangout]
- - Matt: [River View](https://github.com/nupic-community/river-view) / [Menorah](https://github.com/nupic-community/menorah)
- - Sergey: We have recently found that neurons do weird things. Here are some of them.
+#### Session 1: 5:00PM ~ 6:45PM
+- Donna: Business of HTM
+- Pascal: Anomaly detection in earth-observation data (via Hangout)
+- Richard: Audio and HTM (via Hangout)
+- Fergal: Symphony from Synapses: Neocortex as a Universal Dynamical Systems Modeler (via Hangout)
 
-#### Break for 5 minutes: 7:00PM - 7:05PM
+Break: 15 minutes
 
-#### Session 2: 7:05PM - 7:50PM 
+#### Session 2: 7:00PM ~ 8:30PM 
 - Subutai: What's going on in nupic.research? Current research topics at Numenta.
 - Felix: A temporal pooling feedback experiment.
 - Chandan : Using Nupic in a product/production environment
-
-#### Break for 10 minutes: 7:50 PM - 8:00PM
-
-### Long Talk 8:00PM - 9:00PM
-- Fergal: Symphony from Synapses: Neocortex as a Universal Dynamical Systems Modeler [via Hangout]
+- Matt: [River View](https://github.com/nupic-community/river-view) / [Menorah](https://github.com/nupic-community/menorah)
+- Sergey: We have recently found that neurons do weird things. Here are some of them. 
