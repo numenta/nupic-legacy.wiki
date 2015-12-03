@@ -1,6 +1,6 @@
 This page contains a list of reading materials for further self-education on neuroscience and HTM.  
 
-There is also a more in depth annotated bibliography being maintained as a Mendeley group. If you are a Mendeley user, you can [go to this link](http://www.mendeley.com/groups/4799871/htm-neuroscience-papers/) and click on the "follow" button.
+For those interested there is also a very useful [in-depth annotated bibliography being maintained in nupic.research](https://github.com/numenta/nupic.research/tree/master/docs/bibliography). If you are a Mendeley user, you can [go to this link](http://www.mendeley.com/groups/4799871/htm-neuroscience-papers/) and click on the "follow" button to get updates to the list of papers.
 
 ## Neuroscience Books
 
