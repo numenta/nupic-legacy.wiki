@@ -12,8 +12,6 @@ _Notes: This is a nice free online introduction to Neuroscience. It covers basic
 
 _Notes: For those interested in going deeper into the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
 
-***
-
 * Montcastle, Vernon B. _Perceptual Neuroscience: The Cerebral Cortex._ 1998. ISBN-10: 0674661885 | ISBN-13: 978-0674661882.
 
 _Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail.org/message/pc6h2k2jgcl5qel3) - "It is a beautiful book and well written.  It will give you a good overview of the cortex but not a clue as to how it works."_
