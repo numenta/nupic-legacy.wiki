@@ -4,25 +4,29 @@ There is also a more in depth annotated bibliography being maintained as a Mende
 
 ## Neuroscience Books
 
+### Introductory Books
+
 * Neuroscience Online, an online electronic textbook, can be found here: http://neuroscience.uth.tmc.edu, provided by the Department of Neurobiology and Anatomy at The University of Texas Medical School at Houston. 
 
 _Notes: This is a nice free online introduction to Neuroscience. It covers basic cellular biology of neurons, as well as a detailed tour of sensory systems, and motor systems, and higher brain functions._
 
-* Sherman, S. Murray, and Rainer W. Guillery. _Functional Connections of Cortical Areas: A New View from the Thalamus_. MIT Press, 2013. ISBN-10: 0262019302 | ISBN-13: 978-0262019309. 
+* Kandel, Eric. _Principles of Neural Science._ 2013. ISBN-10: 0071390111 | ISBN-13:978-0071390118
 
-_Notes: For those interested in going deeper into the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
+_Notes: General neuroscience reference book. It's a classic text book and contains a ton of material._
 
 * Montcastle, Vernon B. _Perceptual Neuroscience: The Cerebral Cortex._ 1998. ISBN-10: 0674661885 | ISBN-13: 978-0674661882.
 
 _Notes: As suggested by Jeff Hawkins on the [mailing list](http://nupic.markmail.org/message/pc6h2k2jgcl5qel3) - "It is a beautiful book and well written.  It will give you a good overview of the cortex but not a clue as to how it works."_
 
+### More specific books
+
+* Sherman, S. Murray, and Rainer W. Guillery. _Functional Connections of Cortical Areas: A New View from the Thalamus_. MIT Press, 2013. ISBN-10: 0262019302 | ISBN-13: 978-0262019309. 
+
+_Notes: For those interested in going deeper into the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
+
 * O'Regan, J. Kevin. _Why Red Doesn't Sound Like a Bell._ 2011. ISBN-10: 0199775222 | ISBN-13: 978-0199775224
 
 _Notes: A book about consciousness.  His 2001 paper "A sensorimotor account of vision and visual consciousness" focuses on perception and is a harder read._
-
-* Kandel, Eric. _Principles of Neural Science._ 2013. ISBN-10: 0071390111 | ISBN-13:978-0071390118
-
-_Notes: General neuroscience reference book. It's a classic text book and contains a ton of material. _
 
 ## Neuroscience Papers
 
