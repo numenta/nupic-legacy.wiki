@@ -4,6 +4,10 @@ There is also a more in depth annotated bibliography being maintained as a Mende
 
 ## Neuroscience Books
 
+* Neuroscience Online, an online electronic textbook, can be found here: http://neuroscience.uth.tmc.edu, provided by the Department of Neurobiology and Anatomy at The University of Texas Medical School at Houston. 
+
+_Notes: This is a nice free online introduction to Neuroscience. It covers basic cellular biology of neurons, as well as a detailed tour of sensory systems, and motor systems, and higher brain functions._
+
 * Sherman, S. Murray, and Rainer W. Guillery. _Functional Connections of Cortical Areas: A New View from the Thalamus_. MIT Press, 2013. ISBN-10: 0262019302 | ISBN-13: 978-0262019309. 
 
 _Notes: For those interested in going deeper into the role of the thalamus, this is an excellent book. Suggested by Jeff, it is a well written summary of a modern view of cortico-thalamic connections. It describes, for example, the connections between every cortical region and the thalamus including the role of sub-cortical motor centers. It does require some neuroscience background but is much easier to read than many of the really dense neuroscience papers.  The diagrams are also very clear._
@@ -20,7 +24,7 @@ _Notes: A book about consciousness.  His 2001 paper "A sensorimotor account of v
 
 * Kandel, Eric. _Principles of Neural Science._ 2013. ISBN-10: 0071390111 | ISBN-13:978-0071390118
 
-_Notes: General neuroscience reference book._
+_Notes: General neuroscience reference book. It's a classic text book and contains a ton of material. _
 
 ## Neuroscience Papers
 
