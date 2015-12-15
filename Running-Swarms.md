@@ -64,7 +64,7 @@ In addition to the information printed to stdout, run_swarm also generates the f
 
 The result of the swarm is a model with the best discovered parameters. The directory ```model_0``` contains the full details. If you now want to run that best model by itself on additional data, issue the following command:
 
-    python $NTA/scripts/run_opf_experiment.py examples/swarm/simple/model_0/
+    python $NUPIC/scripts/run_opf_experiment.py examples/swarm/simple/model_0/
 
 
 ## Running a Swarm Programmatically
