@@ -2,11 +2,7 @@
 
 > **This initiative is a work in progress!**
 
-First steps toward a Windows build for NuPIC have been taken in `nupic.core`. See https://github.com/numenta/nupic.core/tree/master/external/windows64 for some details. 
-
-See also: http://www.youtube.com/watch?v=kwXHO8t8RrE
-
- ## Installing
+## Installing
 
 Out of the box, `pip install nupic`  won't work on windows, since nupic is 64 bit only, you need to have 64 bit python installed along with a 64bit compiler toolchain. Specifically VS2008 since that's what python2 is built with.
 
