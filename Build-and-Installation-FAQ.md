@@ -34,7 +34,9 @@ Try running the python installation command with the `--user` option. Alternativ
 
 You must install Python 2.7 development headers. This will be different depending on your environment. 
 
-- [OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
+- OS X
+    - Install [XCode](https://developer.apple.com/xcode/)
+    - Install XCode Command Line Tools: `xcode-select --install`
 - Ubuntu: `sudo apt-get python-dev`
 - Debian: `sudo yum install python-dev`
 
