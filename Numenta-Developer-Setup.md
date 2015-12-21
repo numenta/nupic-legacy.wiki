@@ -39,35 +39,9 @@ export MANPATH=${HOME}/local/man
 nupic.core
 ----------
 
-`nupic.core` is a c++11 library that includes some optimized, and 
+`nupic.core` is a C++11 library that includes some optimized, and 
 standalone, implementations of algorithms in HTM theory. We use CMake and make 
-to build `nupic.core`; this requires you have [Cap'n Proto](https://capnproto.org/install.html) installed:
-
-```
-cd <nupic.core directory>
-pip install -r bindings/py/requirements.txt --install-option="--prefix=${HOME}/local"
-rm –rf build (if exists)
-mkdir -p build/scripts
-cd build/scripts
-cmake ../.. -DCMAKE_INSTALL_PREFIX=${HOME}/local
-make -j6 install
-cd ../../bindings/py
-ARCHFLAGS=\"-arch x86_64\" python setup.py develop --nupic-core-dir=${HOME}/local --prefix=${HOME}/local
-```
-
-At this point, the `nupic.core` library is installed at `${HOME}/local`, as is `nupic.bindings`, which implements the python bindings necessary to use `nupic.core` in the `nupic` python project.
-
-A few salient points from the above command(s):
-
-- `ARCHFLAGS=\"-arch x86_64\"` sets the `ARCHFLAGS` environment variable to 
-  "-arch x86_64".  This is required by setup.py on OS X.
-- `python setup.py develop` installs `nupic.bindings` in development mode.  
-- `--nupic-core-dir=${HOME}/local` is a required argument to setup.py which
-  specifies the location of your `nupic.core` installation.
-- `--prefix=${HOME}/local` is an optional argument that instructs python on
-  the location in which the `nupic.bindings` python package will be installed.
-
-Re-run the above commands any time you make changes to `nupic.bindings` or `nupic.core`.
+to build `nupic.core` as detailed in the [nupic.core repository](https://github.com/numenta/nupic.core).
 
 #### Git Tip
 
