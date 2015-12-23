@@ -27,6 +27,7 @@
 ## Currently Supported Platforms:
 
  * 64-bit Linux
+ * 64-bit Windows
  * Mac OS X
  * [Docker](Install-NuPIC-using-Docker)
 
@@ -47,7 +48,7 @@ If you have any problems with binary installation, you may need to [compile manu
 You will need to install the following dependencies in order to compile `nupic.core` and `nupic`:
 
  * [Python 2.7 & development headers](https://docs.python.org/devguide/setup.html#build-dependencies)
- * Compiler toolchain with support for C++11 such as GCC == 4.8 (Linux-only), or llvm/clang
+ * Compiler toolchain with support for C++11 such as GCC == 4.8 (Linux-only), MinGWPy GCC (Windows-only), or llvm/clang
  * [Cap'n Proto](https://capnproto.org/)
  * Make
  * CMake
@@ -96,7 +97,9 @@ NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python
 
 **[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
-#### NuPIC
+And the [Platform-Specific Build Instructions](Platform-Specific Build Instructions) section below for further information.
+
+### NuPIC
 
 Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
 
@@ -138,7 +141,7 @@ Separate instructions are available for Running NuPIC on:
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
 * [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
 * [Mac OSX](Running-NuPIC-on-OS-X)
-* [Windows](running-nupic-on-windows) (experimental)
+* [Windows](Running-NuPIC-on-Windows)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
 * [Virtual Machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Cloud VPS - Amazon EC2, Google GCE, GROK](Running-NuPIC-on-Cloud---Amazon-EC2,-Google-GCE,-GROK)

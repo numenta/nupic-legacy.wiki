@@ -1,5 +1,7 @@
 We use [Travis-CI](https://travis-ci.org/) for our builds and validation of PRs (pull-requests). The environment for builds is documented [here](http://about.travis-ci.org/docs/user/ci-environment/).
 
+For Windows related automated building see the [AppVeyor-CI](https://github.com/numenta/nupic/wiki/AppVeyor-CI.md) Wiki page.
+
 ## Travis is Running for:
 
 - [`nupic.core`](https://travis-ci.org/numenta/nupic.core/)

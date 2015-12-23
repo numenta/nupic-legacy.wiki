@@ -39,6 +39,7 @@ You must install Python 2.7 development headers. This will be different dependin
     - Install XCode Command Line Tools: `xcode-select --install`
 - Ubuntu: `sudo apt-get python-dev`
 - Debian: `sudo yum install python-dev`
+- Windows: Install a [2.7.9+ x86-64 msi](https://www.python.org/downloads/windows/) version
 
 ### OS X: incorrect missing `Python.h` message
 
@@ -66,7 +67,7 @@ Try: `export MACOSX_DEPLOYMENT_TARGET=10.10`. See <https://github.com/numenta/nu
 
 ### `python setup.py develop` fails because of missing capnp include
 
-See <https://github.com/numenta/nupic/issues/1719>.
+See <https://github.com/numenta/nupic/issues/1719>. Changes have been made (circa. December 2015) so that the nupic.core CMake build downloads and uses the appropriate Cap'n Proto library and associated capnp compiler tools.
 
 ### RegionTest failure
 
@@ -89,7 +90,7 @@ Make sure libtoolize is installed. On OS X, install [homebrew](http://brew.sh/) 
 
 ### cmake: command not found
 
-Install `cmake`.
+Install `cmake` (https://cmake.org/).
 
 ### undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'
 

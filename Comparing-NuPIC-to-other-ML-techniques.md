@@ -8,3 +8,9 @@ And here's first fruit:
 data: real world, time-series prediction (hotgym dataset) 
 TODO: howto paste a file :P http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-September/001411.html
 
+## Evaluating Real-time Anomaly Detection Algorithms - the Numenta Anomaly Benchmark
+October 2015 - http://arxiv.org/abs/1510.03336 (https://github.com/numenta/NAB)
+
+## Continuous online sequence learning with an unsupervised neural network model
+December 2015 - http://arxiv.org/abs/1512.05463
+

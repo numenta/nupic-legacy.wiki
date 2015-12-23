@@ -2,7 +2,7 @@
 
 > **NOTE**: NuPIC does **not** work with 32b systems. 
 
-## OS X (10.9 & 10.10)
+## OS X (10.9 & 10.10) and Windows
 
     pip install nupic
 
