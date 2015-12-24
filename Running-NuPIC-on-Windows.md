@@ -41,8 +41,9 @@ pip install nupic
 
 ## Example installation steps
 
-1. Download and install Windows Python 2.7.11 x86-64 MSI installer into C:\Python27-x64\ (https://www.python.org/downloads/windows/)  
-2. Download and install Microsoft Visual C++ Compiler for Python 2.7 (https://www.microsoft.com/en-gb/download/details.aspx?id=44266)  
+1. Download and install `Windows Python 2.7.11 x86-64 MSI installer` into C:\Python27-x64\ (https://www.python.org/downloads/windows/)  
+2. Download and install `Microsoft Visual C++ Compiler for Python 2.7` (https://www.microsoft.com/en-gb/download/details.aspx?id=44266)  
+3. Download and install `MySQL for Windows` (http://dev.mysql.com/downloads/windows/)  
 
 From a cmd prompt;  
 
@@ -55,6 +56,6 @@ From a cmd prompt;
 Optional:  
 
 8. Download and `pip install` wheel files from Christoph Gohlke's website, cp27 amd64 versions (http://www.lfd.uci.edu/~gohlke/pythonlibs/)  
-9. Git clone nupic (includes tests and examples)  
-10. Git clone nupic.core (includes Python SWIG bindings)  
-
+9. Git clone nupic.core (includes Python SWIG bindings)  
+10. Git clone nupic (includes tests and examples)  
+11. Setup a `nupic-site.xml` with a valid MySQL username and password (needed for swarming/OPF)
