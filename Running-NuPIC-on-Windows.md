@@ -21,7 +21,7 @@ When you install it, you should have these options selected:
 
 Pre-built Python dependencies can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/ Make sure to download `cp27` `win_amd64` wheel files. Python `pip` can be used to install these wheel packages.
 
-## Building
+## Installing
 
 From command prompt -
 
@@ -38,4 +38,23 @@ For the VS2008 package install:
 "C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin\vcvarsx86_amd64.bat"
 pip install nupic
 ```
+
+## Example installation steps
+
+1. Download and install Windows Python 2.7.11 x86-64 MSI installer into C:\Python27-x64\ (https://www.python.org/downloads/windows/)  
+2. Download and install Microsoft Visual C++ Compiler for Python 2.7 (https://www.microsoft.com/en-gb/download/details.aspx?id=44266)  
+
+From a cmd prompt;  
+
+3. Run `echo %PATH%` to make sure `C:\Python27-x64\Scripts\;C:\Python27-x64\` in there  
+4. Run `pip install nupic` **Note:** NumPy can take a long time to install  
+5. Run `pip list` to make sure nupic install and is listed  
+6. Run `python -c "from nupic.bindings.math import Random; print Random().getUInt64();"` to see if nupic.bindings work  
+7. Run `python`, then `import nupic`, and finally `exit()` to check nupic install  
+
+Optional:  
+
+8. Download and `pip install` wheel files from Christoph Gohlke's website, cp27 amd64 versions (http://www.lfd.uci.edu/~gohlke/pythonlibs/)  
+9. Git clone nupic (includes tests and examples)  
+10. Git clone nupic.core (includes Python SWIG bindings)  
 
