@@ -47,15 +47,21 @@ pip install nupic
 
 From a cmd prompt;  
 
-3. Run `echo %PATH%` to make sure `C:\Python27-x64\Scripts\;C:\Python27-x64\` in there  
-4. Run `pip install nupic` **Note:** NumPy can take a long time to install  
-5. Run `pip list` to make sure nupic install and is listed  
-6. Run `python -c "from nupic.bindings.math import Random; print Random().getUInt64();"` to see if nupic.bindings work  
-7. Run `python`, then `import nupic`, and finally `exit()` to check nupic install  
+1. Run `echo %PATH%` to make sure `C:\Python27-x64\Scripts\;C:\Python27-x64\` in there  
+2. Run `pip install nupic` **Note:** NumPy can take a long time to install  
+3. Run `pip list` to make sure nupic install and is listed  
+4. Run `python -c "from nupic.bindings.math import Random; print Random().getUInt64();"` to see if nupic.bindings work  
+5. Run `python`, then `import nupic`, and finally `exit()` to check nupic install  
+
+MySQL setup for NuPIC;
+
+1. Copy https://github.com/numenta/nupic/blob/master/src/nupic/support/nupic-default.xml to `C:\Python27-x64\Lib\site-packages\nupic\support` directory
+2. Rename this copied file to `nupic-site.xml`
+3. Use a text editor (e.g. notepad) to edit the `nupic-site.xml` file
+4. Update the `<value>` field for `nupic.cluster.database.passwd` (and other nupic.cluster.database entries, if required)
 
 Optional:  
 
-8. Download and `pip install` wheel files from Christoph Gohlke's website, cp27 amd64 versions (http://www.lfd.uci.edu/~gohlke/pythonlibs/)  
-9. Git clone nupic.core (includes Python SWIG bindings)  
-10. Git clone nupic (includes tests and examples)  
-11. Setup a `nupic-site.xml` with a valid MySQL username and password (needed for swarming/OPF)
+1. Download and `pip install` wheel files from Christoph Gohlke's website, cp27 amd64 versions (http://www.lfd.uci.edu/~gohlke/pythonlibs/)  
+2. Git clone nupic.core (includes Python SWIG bindings)  
+3. Git clone nupic (includes tests and examples)  
