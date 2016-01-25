@@ -7,7 +7,7 @@ README instructions:
     cmake $NUPIC_CORE -DCMAKE_INSTALL_PREFIX=../release -DPY_EXTENSIONS_DIR=$NUPIC_CORE/bindings/py/nupic/bindings
     make -j6 install
 
-Problem occurred with local environment variable `CMAKE_OSX_DEPLOYMENT_TARGET`, which was set in my local `.bashrc` as `10.10` previously. Now it should be set to `10.11`, so I set it and got this error:
+Problem occurred with local environment variable `MACOSX_DEPLOYMENT_TARGET`, which was set in my local `.bashrc` as `10.10` previously. Now it should be set to `10.11`, so I set it and got this error:
 
     CMake Warning at /usr/local/Cellar/cmake/3.1.1/share/cmake/Modules/Platform/Darwin-Initialize.cmake:97 (message):
       CMAKE_OSX_DEPLOYMENT_TARGET is '10.11' but the matching SDK does not exist
