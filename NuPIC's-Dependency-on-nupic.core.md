@@ -7,4 +7,4 @@ The Travis pipeline is set up to install `nupic.bindings` using the `nupic.core`
 
 ## Submitting changes upstream
 
-First, commit your changes to `nupic.core` and submit a GitHub pull qequest in the `nupic.core` GitHub project.  Once merged, modify `.nupic_modules` in `nupic` to specify the appropriate `nupic.core` commit SHA and submit a GitHub pull request in the `nupic` project.
+First, commit your changes to `nupic.core` and submit a GitHub pull request in the `nupic.core` GitHub project.  Once merged, modify `.nupic_modules` in `nupic` to specify the appropriate `nupic.core` commit SHA and submit a GitHub pull request in the `nupic` project.
