@@ -26,6 +26,6 @@
 
 ### HTM.Java
 
-- Roaring Bitmaps
+- [Roaring Bitmaps](https://github.com/numenta/htm.java/issues/382)
 
 
