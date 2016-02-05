@@ -19,16 +19,15 @@
 
 ### C++ Algorithms Update
 
-...
+- Feature complete??
 
 ### Serialization Update
 
-...
+- ETA?
 
 ### HTM.Java
 
 - [Roaring Bitmaps](https://github.com/numenta/htm.java/issues/382)
-
 
 ### Q/A
 
