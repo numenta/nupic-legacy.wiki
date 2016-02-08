@@ -7,3 +7,7 @@
   - NuPIC
   - HTM.Java
   - Comportex
+
+## Minutes of Meetings Past
+
+- [Hackers'-Hangout-2016-02-05](Hackers'-Hangout-2016-02-05)
