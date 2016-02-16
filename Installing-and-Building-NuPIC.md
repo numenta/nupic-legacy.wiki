@@ -37,7 +37,7 @@ For binary installations (not from source code), please see the [NuPIC README](h
 
 [![Installing NuPIC on OS X](http://img.youtube.com/vi/6OPTMDO17XI/hqdefault.jpg)](https://www.youtube.com/watch?v=6OPTMDO17XI)
 
-[![Installing NuPIC on Ubuntu](http://img.youtube.com/vi/1fIpgXHXAZA/hqdefault.jpg)](https://www.youtube.com/watch?v=1fIpgXHXAZA)
+[![Installing NuPIC on Ubuntu 15](http://img.youtube.com/vi/rN-57iBvcT4/hqdefault.jpg)](https://www.youtube.com/watch?v=rN-57iBvcT4)
 
 If you have any problems with binary installation, you may need to [compile manually](#installation-from-source-code).
 
