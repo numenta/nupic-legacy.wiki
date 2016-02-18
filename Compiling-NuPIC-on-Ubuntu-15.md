@@ -1,8 +1,10 @@
-#### Install some basics
+## Setup
+
+#### Install some basic depedencies
 
 ```bash
 sudo apt-get update -y
-sudo apt-get install git -y
+sudo apt-get install git cmake python-dev -y
 ```
 
 #### Clone nupic.core and nupic
@@ -81,3 +83,48 @@ Press <enter> to keep the current choice[*], or type selection number:
 > g++ --version
 g++ (Ubuntu 4.8.5-1ubuntu1) 4.8.5
 
+## NuPIC Core
+
+#### Install nupic.core python dependencies
+
+This takes awhile because `numpy`!
+
+```bash
+cd $NUPIC_CORE
+pip install -r bindings/py/requirements.txt --user
+```
+
+#### Install `pycapnp`
+
+This will install the python Capnproto bindings and the C++ Capnproto program.
+
+```bash
+pip install pycapnp --user
+```
+
+#### Configure and generate C++ build files
+
+See the [README](https://github.com/numenta/nupic.core#configure-and-generate-c-build-files) for details about the following commands. 
+
+```bash
+mkdir -p $NUPIC_CORE/build/scripts
+cd $NUPIC_CORE/build/scripts
+cmake $NUPIC_CORE -DCMAKE_INSTALL_PREFIX=../release -DPY_EXTENSIONS_DIR=$NUPIC_CORE/bindings/py/nupic/bindings
+```
+#### Build
+
+> **Note:** The `-j3` option specifies '3' as the maximum number of parallel jobs/threads that Make will use during the build in order to gain speed. However, you can increase this number depending your CPU.
+
+```bash
+make -j3
+```
+
+#### Install
+
+Stay in the `$NUPIC_CORE/build/scripts` directory.
+
+```bash
+make install
+```
+
+## NuPIC
