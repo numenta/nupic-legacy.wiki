@@ -123,6 +123,20 @@ cmake $NUPIC_CORE -DCMAKE_INSTALL_PREFIX=../release -DPY_EXTENSIONS_DIR=$NUPIC_C
 make -j3
 ```
 
+[![explode](https://upload.wikimedia.org/wikipedia/commons/7/79/Operation_Upshot-Knothole_-_Badger_001.jpg)](https://gist.github.com/rhyolight/6a560b99d1749cc78699)
+
+```
+collect2: error: ld returned 1 exit status
+src/CMakeFiles/connections_performance_test.dir/build.make:99: recipe for target 'src/connections_performance_test' failed
+make[2]: *** [src/connections_performance_test] Error 1
+CMakeFiles/Makefile2:334: recipe for target 'src/CMakeFiles/connections_performance_test.dir/all' failed
+make[1]: *** [src/CMakeFiles/connections_performance_test.dir/all] Error 2
+Makefile:136: recipe for target 'all' failed
+make: *** [all] Error 2
+```
+
+[Full console output.](https://gist.github.com/rhyolight/6a560b99d1749cc78699)
+
 #### Install
 
 Stay in the `$NUPIC_CORE/build/scripts` directory.
