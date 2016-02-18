@@ -64,7 +64,7 @@ Simply input `1` or hit return. Now you should be using gcc 4.9:
 
 ```bash
 > gcc --version
-gcc (Ubuntu 4.9.5-1ubuntu1) 4.9.5
+gcc (Ubuntu 4.9.3-5ubuntu1) 4.9.3
 ```
 
 Do the same for g++:
@@ -84,7 +84,7 @@ Press <enter> to keep the current choice[*], or type selection number:
 
 ```bash
 > g++ --version
-g++ (Ubuntu 4.9.5-1ubuntu1) 4.9.5
+g++ (Ubuntu 4.9.3-5ubuntu1) 4.9.3
 ```
 
 ## NuPIC Core
