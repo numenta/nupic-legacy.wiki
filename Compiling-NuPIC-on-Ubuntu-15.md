@@ -137,6 +137,11 @@ make: *** [all] Error 2
 
 [Full console output.](https://gist.github.com/rhyolight/6a560b99d1749cc78699)
 
+* * *
+* * *
+* * *
+* * *
+
 #### Install
 
 Stay in the `$NUPIC_CORE/build/scripts` directory.
