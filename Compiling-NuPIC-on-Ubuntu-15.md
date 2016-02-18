@@ -16,6 +16,7 @@ git clone https://github.com/numenta/nupic.git
 #### Set some environment vars
 
 These point to our checkout directories. We'll need them later for running tests and scripts. (You'll probably want this in your `.bashrc` or `.bash_profile`.)
+
 ```bash
 export NUPIC=$HOME/nupic
 export NUPIC_CORE=$HOME/nupic.core
@@ -79,9 +80,12 @@ There are 2 choices for the alternative g++ (providing /usr/bin/g++).
   2            /usr/bin/g++-5     10        manual mode
 
 Press <enter> to keep the current choice[*], or type selection number: 
+```
 
+```bash
 > g++ --version
 g++ (Ubuntu 4.8.5-1ubuntu1) 4.8.5
+```
 
 ## NuPIC Core
 
