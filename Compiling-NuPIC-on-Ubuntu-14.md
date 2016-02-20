@@ -38,65 +38,6 @@ curl https://bootstrap.pypa.io/get-pip.py | sudo python
 sudo apt-get install g++
 ```
 
-* * *
-
-#### Downgrade to GCC 4.9
-
-Ubuntu 15 comes with GCC 5.2, which doesn't yet work with NuPIC.
-
-```bash
-sudo apt-get install gcc-4.9 g++-4.9 -y
-```
-
-Now gcc/g++ 4.9 is installed, but not the default. We'll use the `update-alternatives` method to properly set up both compiler versions, making it easy to switch between them. See [this article](http://askubuntu.com/questions/26498/choose-gcc-and-g-version) for a good explanation.
-
-```bash
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 10
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 20
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-5 10
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.9 20
-```
-
-Now we switch both gcc and g++ to 4.9:
-
-```bash
-> sudo update-alternatives --config gcc
-There are 2 choices for the alternative gcc (providing /usr/bin/gcc).
-
-  Selection    Path              Priority   Status
-------------------------------------------------------------
-* 0            /usr/bin/gcc-4.9   20        auto mode
-  1            /usr/bin/gcc-4.9   20        manual mode
-  2            /usr/bin/gcc-5     10        manual mode
-```
-
-Simply input `1` or hit return. Now you should be using gcc 4.9:
-
-```bash
-> gcc --version
-gcc (Ubuntu 4.9.3-5ubuntu1) 4.9.3
-```
-
-Do the same for g++:
-
-```bash
-> sudo update-alternatives --config g++
-There are 2 choices for the alternative g++ (providing /usr/bin/g++).
-
-  Selection    Path              Priority   Status
-------------------------------------------------------------
-* 0            /usr/bin/g++-4.9   20        auto mode
-  1            /usr/bin/g++-4.9   20        manual mode
-  2            /usr/bin/g++-5     10        manual mode
-
-Press <enter> to keep the current choice[*], or type selection number: 
-```
-
-```bash
-> g++ --version
-g++ (Ubuntu 4.9.3-5ubuntu1) 4.9.3
-```
-
 ## NuPIC Core
 
 #### Install nupic.core python dependencies
@@ -115,6 +56,8 @@ This will install the python Capnproto bindings and the C++ Capnproto program.
 ```bash
 pip install pycapnp --user
 ```
+
+* * *
 
 #### Configure and generate C++ build files
 
