@@ -111,6 +111,6 @@ export PATH=~/.local/bin:$PATH
 Now run unit tests.
 
 ```bash
-python $NUPIC/scripts/run_nupic-tests.py -u
+python $NUPIC/scripts/run_nupic_tests.py -u
 ```
 
