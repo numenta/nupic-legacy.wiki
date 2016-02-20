@@ -7,11 +7,6 @@ sudo apt-get update -y
 sudo apt-get install git cmake python-dev -y
 ```
 
-* * *
-* * *
-* * *
-* * *
-
 #### Clone nupic.core and nupic
 ```bash
 git clone https://github.com/numenta/nupic.core.git
@@ -34,6 +29,16 @@ Notice we are not using `apt-get` because it provides a very old version of pip 
 ```bash
 curl https://bootstrap.pypa.io/get-pip.py | sudo python
 ```
+
+* * *
+
+#### Install g++
+
+```bash
+sudo apt-get install g++
+```
+
+* * *
 
 #### Downgrade to GCC 4.9
 
