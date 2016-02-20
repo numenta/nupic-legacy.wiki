@@ -4,7 +4,7 @@
 
 ```bash
 sudo apt-get update -y
-sudo apt-get install git cmake python-dev -y
+sudo apt-get install git g++ cmake python-dev -y
 ```
 
 #### Clone nupic.core and nupic
@@ -30,14 +30,6 @@ Notice we are not using `apt-get` because it provides a very old version of pip 
 curl https://bootstrap.pypa.io/get-pip.py | sudo python
 ```
 
-* * *
-
-#### Install g++
-
-```bash
-sudo apt-get install g++
-```
-
 ## NuPIC Core
 
 #### Install nupic.core python dependencies
@@ -56,8 +48,6 @@ This will install the python Capnproto bindings and the C++ Capnproto program.
 ```bash
 pip install pycapnp --user
 ```
-
-* * *
 
 #### Configure and generate C++ build files
 
@@ -84,4 +74,43 @@ Stay in the `$NUPIC_CORE/build/scripts` directory.
 make install
 ```
 
+#### Run Tests
+
+```bash
+cd $NUPIC_CORE/build/release/bin
+./cpp_region_test
+./unit_tests
+```
+
+#### Install the Python Bindings
+
+This will expose the C++ nupic.core program to python by installing the `nupic.bindings` python module.
+
+```bash
+cd $NUPIC_CORE
+python setup.py install --user
+```
+
 ## NuPIC
+
+#### Install
+
+```bash
+cd $NUPIC
+python setup.py install --user
+```
+
+#### Run Tests
+
+First, make sure that `py.test` is on your path. It got installed into `~/.local/bin` in a previous step.
+
+```bash
+export PATH=~/.local/bin:$PATH
+```
+
+Now run unit tests.
+
+```bash
+python $NUPIC/scripts/run_nupic-tests.py -u
+```
+
