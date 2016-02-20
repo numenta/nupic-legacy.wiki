@@ -140,6 +140,7 @@ Separate instructions are available for Running NuPIC on:
 
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
 * [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
+  * [Compiling-NuPIC-on-Ubuntu-14](Compiling-NuPIC-on-Ubuntu-14)
 * [Mac OSX](Running-NuPIC-on-OS-X)
 * [Windows](Running-NuPIC-on-Windows)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
