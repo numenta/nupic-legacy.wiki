@@ -1,3 +1,7 @@
+## Quick Install Script
+
+If you don't care what's actually happening in the installation [described below](#setup), you can just [run this script](https://gist.github.com/rhyolight/15b8454780424f690d00) (with `sudo` rights!) on a freshly installed Ubuntu 14 LTS, and it should do everything you need. However, I suggest you install NuPIC by following the step-by-step directions below so you'll know exactly what the installation process does in your environment. 
+
 ## Setup
 
 #### Install some basic depedencies
