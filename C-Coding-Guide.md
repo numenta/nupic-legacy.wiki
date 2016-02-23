@@ -93,7 +93,8 @@ All header files should be bracketed by #define's to prevent multiple inclusion.
 #include <AHeader.hpp>
 #include <AnotherHeader.hpp>
 
-namespace nta {
+namespace nta
+{
 
 // Main content of ExampleClass.hpp header file
 
