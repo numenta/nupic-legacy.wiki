@@ -14,7 +14,7 @@
 
 ### Can I save and restore models?
 
-Yes. The [Model](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html) object has methods for saving and loading models to/from disk: 
+Yes. The [OPF](Online-Prediction-Framework) [Model](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html) object has methods for saving and loading models to/from disk: 
 
 - [save](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html#aba0970ece8740693d3b82e656500a9c0)
 - [load](http://numenta.org/docs/nupic/classnupic_1_1frameworks_1_1opf_1_1model_1_1_model.html#a34b4d3a01c4a6233a80fcbda3ba28c7f)
