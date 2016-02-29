@@ -109,7 +109,7 @@ The ModelResult object is the main data container in the OPF. When a record is f
 
 - **rawInput**: This is the exact record that is fed into the model. It is a dictionary-like object where the keys are the input field names, and the values are input values of the fields. All the input values maintain their original types.
 - **sensorInput**: The translated input record, as well as auxiliary information about the input (See below)
-- **inferences**: A dictionary that contains the output of a model (i.e. it's inference). The keys are InferenceElement values (described below), and the values are the corresponding inference values
+- **inferences**: A dictionary that contains the output of a model (i.e. its inference). The keys are InferenceElement values (described below), and the values are the corresponding inference values
 - **metrics**: A dictionary where the keys are the unique metric labels, and the values are the metric values (a single float). This is the only element that is not populated by the model object, but by the surrounding code.
 
 #### Raw Input vs. Sensor Input
