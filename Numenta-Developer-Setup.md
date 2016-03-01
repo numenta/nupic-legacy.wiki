@@ -173,7 +173,7 @@ pushd ${HOME}/nta/nupic.core
 pip install -r bindings/py/requirements.txt --install-option="--prefix=${HOME}/local"
 mkdir -p build/scripts
 cd build/scripts
-cmake ../../src -DCMAKE_INSTALL_PREFIX=${HOME}/local
+cmake ../.. -DCMAKE_INSTALL_PREFIX=${HOME}/local
 make -j6 install
 popd
 ```
@@ -183,7 +183,7 @@ popd
 ```
 #!/bin/bash
 pushd ${HOME}/nta/nupic.core/bindings/py
-ARCHFLAGS=\"-arch x86_64\" python setup.py develop --nupic-core-dir=${HOME}/local --prefix=${HOME}/local
+ARCHFLAGS=\"-arch x86_64\" python setup.py develop --prefix=${HOME}/local
 popd
 ```
 
@@ -232,3 +232,17 @@ A: remove $HOME/local and start over with a clean build. Or something like that
 Q: _When should you do "sudo" when installing one of our Python packages?_
 
 A: Never!!
+
+***
+
+Q: _How can I check nupic and nupic.core are in sync?_
+
+A: Check the SHAs are the same:
+
+```
+cd ~/nta/nupic.core/
+git log -1
+cd ~/nta/nupic
+cat .nupic_modules
+# the NUPIC_CORE_COMMITISH should match the nupic.core commit SHA
+```
