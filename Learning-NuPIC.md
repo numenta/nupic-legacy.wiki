@@ -34,7 +34,7 @@ Chetan Surpur describes the new Random Distributed Scalar Encoder in NuPIC.
 
 [![Getting Predictions out of HTM (CLA Classifier)](http://img.youtube.com/vi/QZBtaP_gcn0/hqdefault.jpg)](http://www.youtube.com/watch?v=QZBtaP_gcn0)
 
-#### [Getting Predictions out of HTM (CLA Classifier)](https://www.youtube.com/watch?v=g9yS9zFt3dM)
+#### [The NuPIC Network API](https://www.youtube.com/watch?v=g9yS9zFt3dM)
 
 [![The NuPIC Network API](http://img.youtube.com/vi/g9yS9zFt3dM/hqdefault.jpg)](http://www.youtube.com/watch?v=g9yS9zFt3dM)
 
