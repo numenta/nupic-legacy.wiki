@@ -1,4 +1,4 @@
-Useful reference: [Properties of Sparse Distributed Representations](http://numenta.com/learn/properties-of-sparse-distributed-representations.html)
+Useful reference: [Properties of Sparse Distributed Representations](http://arxiv.org/abs/1503.07469)
 
 1. What are disadvantages of SDR's?
 2. What does the "distributed" part of SDR mean?
