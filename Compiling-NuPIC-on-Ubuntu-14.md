@@ -117,4 +117,10 @@ Now run unit tests.
 ```bash
 python $NUPIC/scripts/run_nupic_tests.py -u
 ```
-
+**Note**:
+If executing that last line generates an error such as "ImportError: No module named _markerlib", it may be caused by Ubuntu's pre-installed pip version which seems to be outdated. Running these 3 lines should fix the problem.
+```bash
+sudo apt-get install python-pip python-dev build-essential
+sudo pip install --upgrade pip
+sudo pip install --upgrade virtualenv
+```
