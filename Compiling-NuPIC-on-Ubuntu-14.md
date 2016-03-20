@@ -124,3 +124,25 @@ sudo apt-get install python-pip python-dev build-essential
 sudo pip install --upgrade pip
 sudo pip install --upgrade virtualenv
 ```
+
+## Running swarms
+To run swarms, a MySQL database is necessary. If MySQL is already installed and has already been setup with a username and password, then you will need to modify the user and password values accordingly in the file nupic-default.xml located at `$NUPIC/config/default/nupic-default.xml`. However, if it is not installed, then simply executing 
+```bash
+sudo apt-get install mysql-server
+```
+will install MySQL on Ubuntu. During installation, you will be prompted to enter a password for the "root" user. Simply hit the `Enter` button to complete installation. By default, this should create a MySQL database located at "localhost" with the username "root" and an empty password. Once done, you can verify that everything was setup correctly by executing
+```bash
+python $NUPIC/examples/swarm/test_db.py
+```
+which should generate some text, with the very last line confirming that the connection test was successful.
+
+**Note**:
+To run swarms, the script 
+```bash
+run_swarm.py yoursearch_def.json
+```
+must be executed. For this to work, you must either add the script run_swarm.py to the python path or simply invoke the entire path everytime as such
+```bash
+$NUPIC/scripts/run_swarm.py $NUPIC/your_folder/yoursearch_def.json
+```
+More details and in-depth explanation about swarms and how to run them can be found [here](https://github.com/numenta/nupic/wiki/Running-Swarms)
