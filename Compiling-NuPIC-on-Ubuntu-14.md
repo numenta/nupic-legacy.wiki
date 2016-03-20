@@ -137,12 +137,8 @@ python $NUPIC/examples/swarm/test_db.py
 which should generate some text, with the very last line confirming that the connection test was successful.
 
 **Note**:
-To run swarms, the script 
+To run swarms, the script run_swarm.py must be executed. For this to work, you must either add the script run_swarm.py to the python path or simply invoke the entire path everytime as such
 ```bash
-run_swarm.py yoursearch_def.json
-```
-must be executed. For this to work, you must either add the script run_swarm.py to the python path or simply invoke the entire path everytime as such
-```bash
-$NUPIC/scripts/run_swarm.py $NUPIC/your_folder/yoursearch_def.json
+$NUPIC/scripts/run_swarm.py $NUPIC/your_folder/yoursearch_def.json --maxWorkers=4
 ```
 More details and in-depth explanation about swarms and how to run them can be found [here](https://github.com/numenta/nupic/wiki/Running-Swarms)
