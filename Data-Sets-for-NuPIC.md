@@ -9,6 +9,9 @@ This is a link to another list of public data sets maintained by other people. I
 - https://data.sparkfun.com/streams/ (IoT data, live & free)
 - http://www.acleddata.com/ (Armed Conflict Location and Event Data Project)
 
+## GPS Data
+- [Paso Robles Waste Management Truck Data Set](Paso-Robles-Waste-Management-Truck-Data-Set)
+
 ## NLP
 - http://faculty.nps.edu/cmartell/NPSChat.htm
 
