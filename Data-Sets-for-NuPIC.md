@@ -21,6 +21,7 @@ This is a link to another list of public data sets maintained by other people. I
 
 ## General Data Sets
 
+- https://cloud.google.com/bigquery/public-data/
 - http://webscope.sandbox.yahoo.com/catalog.php
 - http://www.quandl.com
 - http://archive.ics.uci.edu/ml/
