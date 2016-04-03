@@ -11,4 +11,3 @@ Useful reference: [HTM White Paper](http://numenta.org/htm-white-paper.html)
 9. Suppose a temporal memory has only learned the following two sequences: ABCDE and FGCDH. You now present the sequence FGCD - what will be predicted next?  Suppose you present the sequence CD - what will be predicted next? What is the exact representation of the temporal memory at this point in time (predicted and active cells). 
 10. How does online learning happen in the temporal memory?
 11. What are the disadvantages of the temporal memory?
-12. How does the temporal memory implementation described in the white paper differ from the implementation in NuPIC?
