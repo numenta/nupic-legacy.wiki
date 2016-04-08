@@ -18,6 +18,13 @@ We have several mailing list for the NuPIC community, one of which is dedicated 
 
 ### Videos
 
+### [HTM School](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqhsFQzwUC9V8MeeVOQ7eZ9)
+
+HTM School is an ongoing educational series. [See the blog post describing it here](numenta.org/blog/2016/04/01/htm-school.html). View the first episode here:
+
+[![HTM School Episode 0: HTM Overview](http://img.youtube.com/vi/XMB0ri4qgwc/hqdefault.jpg)](https://www.youtube.com/watch?v=XMB0ri4qgwc)
+
+
 #### [CLA Basics Video](http://www.youtube.com/watch?v=z6r3ekreRzY)
 
 [![CLA Basics Video](http://img.youtube.com/vi/z6r3ekreRzY/hqdefault.jpg)](http://www.youtube.com/watch?v=z6r3ekreRzY)
