@@ -97,7 +97,7 @@ NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python
 
 **[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
-And the [Platform-Specific Build Instructions](Platform-Specific Build Instructions) section below for further information.
+And the [Platform-Specific Build Instructions](#platform-specific-build-instructions) section below for further information.
 
 ### NuPIC
 
