@@ -4,439 +4,438 @@
 
 ## data.seattle.gov
 
-### Seattle Police Department Police Report Incident
+##### Seattle Police Department Police Report Incident
 
 *   [WEB](https://data.seattle.gov/d/7ais-f98f)
 *   [JSON](https://data.seattle.gov/resource/7ais-f98f.json?$limit=10) (first 10)
 
-### Public Outreach and Engagement Events
+##### Public Outreach and Engagement Events
 
 *   [WEB](https://data.seattle.gov/d/8pec-7ugc)
 *   [JSON](https://data.seattle.gov/resource/8pec-7ugc.json?$limit=10) (first 10)
 
-### Code Violation Cases
+##### Code Violation Cases
 
 *   [WEB](https://data.seattle.gov/d/dk8m-pdjf)
 *   [JSON](https://data.seattle.gov/resource/dk8m-pdjf.json?$limit=10) (first 10)
 
-### Building Permits : Current
+##### Building Permits : Current
 
 *   [WEB](https://data.seattle.gov/d/mags-97de)
 *   [JSON](https://data.seattle.gov/resource/mags-97de.json?$limit=10) (first 10)
 
-### Land Use Permits
+##### Land Use Permits
 
 *   [WEB](https://data.seattle.gov/d/uyyd-8gak)
 *   [JSON](https://data.seattle.gov/resource/uyyd-8gak.json?$limit=10) (first 10)
 
-### Seattle Channel Schedule
+##### Seattle Channel Schedule
 
 *   [WEB](https://data.seattle.gov/d/6853-bgsc)
 *   [JSON](https://data.seattle.gov/resource/6853-bgsc.json?$limit=10) (first 10)
 
 ## data.nola.gov
 
-### Calls for Service 2016
+##### Calls for Service 2016
 
 *   [WEB](https://data.nola.gov/d/wgrp-d3ma)
 *   [JSON](https://data.nola.gov/resource/wgrp-d3ma.json?$limit=10) (first 10)
 
-### Code Enforcement All Cases
+##### Code Enforcement All Cases
 
 *   [WEB](https://data.nola.gov/d/u6yx-v2tw)
 *   [JSON](https://data.nola.gov/resource/u6yx-v2tw.json?$limit=10) (first 10)
 
 ## data.cityofberkeley.info
 
-### Restaurant Inspections
+##### Restaurant Inspections
 
 *   [WEB](https://data.cityofberkeley.info/d/iuea-7eac)
 *   [JSON](https://data.cityofberkeley.info/resource/iuea-7eac.json?$limit=10) (first 10)
 
-### Crime Incidents
+##### Crime Incidents
 
 *   [WEB](https://data.cityofberkeley.info/d/k2nh-s5h5)
 *   [JSON](https://data.cityofberkeley.info/resource/k2nh-s5h5.json?$limit=10) (first 10)
 
 ## data.ny.gov
 
-### Retail Food Store Inspections – Current Critical Violations
+##### Retail Food Store Inspections – Current Critical Violations
 
 *   [WEB](https://data.ny.gov/d/d6dy-3h7r)
 *   [JSON](https://data.ny.gov/resource/d6dy-3h7r.json?$limit=10) (first 10)
 
 ## data.honolulu.gov
 
-### Honolulu 311 Reports
+##### Honolulu 311 Reports
 
 *   [WEB](https://data.honolulu.gov/d/6hui-dvrh)
 *   [JSON](https://data.honolulu.gov/resource/6hui-dvrh.json?$limit=10) (first 10)
 
 ## data.baltimorecity.gov
 
-### Parking Citations
+##### Parking Citations
 
 *   [WEB](https://data.baltimorecity.gov/d/n4ma-fj3m)
 *   [JSON](https://data.baltimorecity.gov/resource/n4ma-fj3m.json?$limit=10) (first 10)
 
 ## data.phila.gov
 
-### Geo Reference
+##### Geo Reference
 
 *   [WEB](https://data.phila.gov/d/bz79-67af)
 *   [JSON](https://data.phila.gov/resource/bz79-67af.json?$limit=10) (first 10)
 
 ## data.oaklandnet.com
 
-### Service requests received by Public Works through March 31, 2016
+##### Service requests received by Public Works through March 31, 2016
 
 *   [WEB](https://data.oaklandnet.com/d/quth-gb8e)
 *   [JSON](https://data.oaklandnet.com/resource/quth-gb8e.json?$limit=10) (first 10)
 
-### CrimeWatch Maps Past 90-Days
+##### CrimeWatch Maps Past 90-Days
 
 *   [WEB](https://data.oaklandnet.com/d/ym6k-rx7a)
 *   [JSON](https://data.oaklandnet.com/resource/ym6k-rx7a.json?$limit=10) (first 10)
 
-### Service requests received by Public Works through March 31, 2016
+##### Service requests received by Public Works through March 31, 2016
 
 *   [WEB](https://data.oaklandnet.com/d/quth-gb8e)
 *   [JSON](https://data.oaklandnet.com/resource/quth-gb8e.json?$limit=10) (first 10)
 
 ## data.austintexas.gov
 
-### Austin Code Complaint Cases
+##### Austin Code Complaint Cases
 
 *   [WEB](https://data.austintexas.gov/d/6wtj-zbtb)
 *   [JSON](https://data.austintexas.gov/resource/6wtj-zbtb.json?$limit=10) (first 10)
 
 ## data.vermont.gov
 
-### Rack Prices - Heating Fuel Prices
+##### Rack Prices - Heating Fuel Prices
 
 *   [WEB](https://data.vermont.gov/d/ucgh-wzkg)
 *   [JSON](https://data.vermont.gov/resource/ucgh-wzkg.json?$limit=10) (first 10)
 
 ## bronx.lehman.cuny.edu
 
-### Bronx 311 Industrial Waste 2010-current
+##### Bronx 311 Industrial Waste 2010-current
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/5ukt-6mti)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/5ukt-6mti.json?$limit=10) (first 10)
 
-### Bronx 311 Restaurant DOHMH Complaints
+##### Bronx 311 Restaurant DOHMH Complaints
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/b3ae-eupi)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/b3ae-eupi.json?$limit=10) (first 10)
 
-### Bronx 311 Rodent Sightings
+##### Bronx 311 Rodent Sightings
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/bzvb-yqyp)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/bzvb-yqyp.json?$limit=10) (first 10)
 
-### Bronx 311 Dirty Sidewalk
+##### Bronx 311 Dirty Sidewalk
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/fbbh-77rh)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/fbbh-77rh.json?$limit=10) (first 10)
 
-### Bronx 311 HPD Heat and Hot Water Complaints
+##### Bronx 311 HPD Heat and Hot Water Complaints
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/fwtz-drfg)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/fwtz-drfg.json?$limit=10) (first 10)
 
-### Bronx 311 Commercial Noise Complaints
+##### Bronx 311 Commercial Noise Complaints
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/i3h2-kpkf)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/i3h2-kpkf.json?$limit=10) (first 10)
 
-### Bronx 311 Consumer Complaints
+##### Bronx 311 Consumer Complaints
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/kme9-en7m)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/kme9-en7m.json?$limit=10) (first 10)
 
-### Bronx 311 Graffiti Complaints
+##### Bronx 311 Graffiti Complaints
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/knwc-f297)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/knwc-f297.json?$limit=10) (first 10)
 
-### Bronx 311 Noise Complaints- Street And Sidewalks
+##### Bronx 311 Noise Complaints- Street And Sidewalks
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/tnv8-hdqp)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/tnv8-hdqp.json?$limit=10) (first 10)
 
-### Bronx 311 Industrial Waste Complaints 2010-present
+##### Bronx 311 Industrial Waste Complaints 2010-present
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/yd79-p8gs)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/yd79-p8gs.json?$limit=10) (first 10)
 
-### Bronx 311 Derelict Vehicle
+##### Bronx 311 Derelict Vehicle
 
 *   [WEB](https://bronx.lehman.cuny.edu/d/y2f6-2j6j)
 *   [JSON](https://bronx.lehman.cuny.edu/resource/y2f6-2j6j.json?$limit=10) (first 10)
 
 ## data.hawaii.gov
 
-### Hawaii State Ethics Commission's Public Disclosures
+##### Hawaii State Ethics Commission's Public Disclosures
 
 *   [WEB](https://data.hawaii.gov/d/9cs6-et3n)
 *   [JSON](https://data.hawaii.gov/resource/9cs6-et3n.json?$limit=10) (first 10)
 
 ## datacatalog.cookcountyil.gov
 
-### Medical Examiner Indigent Cremations
+##### Medical Examiner Indigent Cremations
 
 *   [WEB](https://datacatalog.cookcountyil.gov/d/f9wk-2wb9)
 *   [JSON](https://datacatalog.cookcountyil.gov/resource/f9wk-2wb9.json?$limit=10) (first 10)
 
 ## www.dallasopendata.com
 
-### Dallas Police Public Data - RMS Incidents
+##### Dallas Police Public Data - RMS Incidents
 
 *   [WEB](https://www.dallasopendata.com/d/tbnj-w5hb)
 *   [JSON](https://www.dallasopendata.com/resource/tbnj-w5hb.json?$limit=10) (first 10)
 
 ## chhs.data.ca.gov
 
-### Enforcement Actions, Trend
+##### Enforcement Actions, Trend
 
 *   [WEB](https://chhs.data.ca.gov/d/hanh-ja5x)
 *   [JSON](https://chhs.data.ca.gov/resource/hanh-ja5x.json?$limit=10) (first 10)
 
 ## data.kingcounty.gov
 
-### Lost, found, adoptable pets
+##### Lost, found, adoptable pets
 
 *   [WEB](https://data.kingcounty.gov/d/yaai-7frk)
 *   [JSON](https://data.kingcounty.gov/resource/yaai-7frk.json?$limit=10) (first 10)
 
 ## data.raleighnc.gov
 
-### Daily Police Incidents
+##### Daily Police Incidents
 
 *   [WEB](https://data.raleighnc.gov/d/guyh-emm5)
 *   [JSON](https://data.raleighnc.gov/resource/guyh-emm5.json?$limit=10) (first 10)
 
 ## data.burlingtonvt.gov
 
-### Rental Housing
+##### Rental Housing
 
 *   [WEB](https://data.burlingtonvt.gov/d/t4kq-7vpk)
 *   [JSON](https://data.burlingtonvt.gov/resource/t4kq-7vpk.json?$limit=10) (first 10)
 
 ## data.colorado.gov
 
-### DWR Current Surface Water Conditions
+##### DWR Current Surface Water Conditions
 
 *   [WEB](https://data.colorado.gov/d/4yw9-a5y6)
 *   [JSON](https://data.colorado.gov/resource/4yw9-a5y6.json?$limit=10) (first 10)
 
-### DWR Current Surface Water Conditions
+##### DWR Current Surface Water Conditions
 
 *   [WEB](https://data.colorado.gov/d/4yw9-a5y6)
 *   [JSON](https://data.colorado.gov/resource/4yw9-a5y6.json?$limit=10) (first 10)
 
 ## data.energystar.gov
 
-### ENERGY STAR Certified Displays
+##### ENERGY STAR Certified Displays
 
 *   [WEB](https://data.energystar.gov/d/2wic-jicu)
 *   [JSON](https://data.energystar.gov/resource/2wic-jicu.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Residential Dishwashers
+##### ENERGY STAR Certified Residential Dishwashers
 
 *   [WEB](https://data.energystar.gov/d/58b3-559d)
 *   [JSON](https://data.energystar.gov/resource/58b3-559d.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Ventilating Fans
+##### ENERGY STAR Certified Ventilating Fans
 
 *   [WEB](https://data.energystar.gov/d/8dv7-nngq)
 *   [JSON](https://data.energystar.gov/resource/8dv7-nngq.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Computers
+##### ENERGY STAR Certified Computers
 
 *   [WEB](https://data.energystar.gov/d/ed9u-v8cw)
 *   [JSON](https://data.energystar.gov/resource/ed9u-v8cw.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Commercial Dishwashers
+##### ENERGY STAR Certified Commercial Dishwashers
 
 *   [WEB](https://data.energystar.gov/d/pk8q-dim8)
 *   [JSON](https://data.energystar.gov/resource/pk8q-dim8.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Room Air Conditioners
+##### ENERGY STAR Certified Room Air Conditioners
 
 *   [WEB](https://data.energystar.gov/d/rg68-9xmm)
 *   [JSON](https://data.energystar.gov/resource/rg68-9xmm.json?$limit=10) (first 10)
 
-### EU ENERGY STAR Certified Computers
+##### EU ENERGY STAR Certified Computers
 
 *   [WEB](https://data.energystar.gov/d/vyb3-tb5w)
 *   [JSON](https://data.energystar.gov/resource/vyb3-tb5w.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Light Fixtures
+##### ENERGY STAR Certified Light Fixtures
 
 *   [WEB](https://data.energystar.gov/d/wyt9-72bp)
 *   [JSON](https://data.energystar.gov/resource/wyt9-72bp.json?$limit=10) (first 10)
 
-### ENERGY STAR Certified Commercial Ice Machines
+##### ENERGY STAR Certified Commercial Ice Machines
 
 *   [WEB](https://data.energystar.gov/d/xsaq-9wt3)
 *   [JSON](https://data.energystar.gov/resource/xsaq-9wt3.json?$limit=10) (first 10)
 
 ## data.sfgov.org
 
-### SFMTA-Enforced Temporary Tow Zones
+##### SFMTA-Enforced Temporary Tow Zones
 
 *   [WEB](https://data.sfgov.org/d/cqn5-muyy)
 *   [JSON](https://data.sfgov.org/resource/cqn5-muyy.json?$limit=10) (first 10)
 
 ## open.whitehouse.gov
 
-### The White House - Nominations & Appointments (New)
+##### The White House - Nominations & Appointments (New)
 
 *   [WEB](https://open.whitehouse.gov/d/nmc8-q2uj)
 *   [JSON](https://open.whitehouse.gov/resource/nmc8-q2uj.json?$limit=10) (first 10)
 
 ## data.cms.gov
 
-### 2016 Medicare Shared Savings Program Organizations
+##### 2016 Medicare Shared Savings Program Organizations
 
 *   [WEB](https://data.cms.gov/d/5kdu-cnmy)
 *   [JSON](https://data.cms.gov/resource/5kdu-cnmy.json?$limit=10) (first 10)
 
-### 2016 Medicare Shared Savings Program Participants
+##### 2016 Medicare Shared Savings Program Participants
 
 *   [WEB](https://data.cms.gov/d/82gp-26ev)
 *   [JSON](https://data.cms.gov/resource/82gp-26ev.json?$limit=10) (first 10)
 
 ## data.edmonton.ca
 
-### Residential Street Cleaning Schedule
+##### Residential Street Cleaning Schedule
 
 *   [WEB](https://data.edmonton.ca/d/h9sn-ds8j)
 *   [JSON](https://data.edmonton.ca/resource/h9sn-ds8j.json?$limit=10) (first 10)
 
-### Residential Street Cleaning Schedule
+##### Residential Street Cleaning Schedule
 
 *   [WEB](https://data.edmonton.ca/d/h9sn-ds8j)
 *   [JSON](https://data.edmonton.ca/resource/h9sn-ds8j.json?$limit=10) (first 10)
 
 ## data.cityofchicago.org
 
-### Building Violations
+##### Building Violations
 
 *   [WEB](https://data.cityofchicago.org/d/22u3-xenr)
 *   [JSON](https://data.cityofchicago.org/resource/22u3-xenr.json?$limit=10) (first 10)
 
-### Food Inspections
+##### Food Inspections
 
 *   [WEB](https://data.cityofchicago.org/d/4ijn-s7e5)
 *   [JSON](https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=10) (first 10)
 
-### Crimes - 2001 to present
+##### Crimes - 2001 to present
 
 *   [WEB](https://data.cityofchicago.org/d/ijzp-q8t2)
 *   [JSON](https://data.cityofchicago.org/resource/ijzp-q8t2.json?$limit=10) (first 10)
 
-### Housing and Economic Development Payment Receipts
+##### Housing and Economic Development Payment Receipts
 
 *   [WEB](https://data.cityofchicago.org/d/w7c3-qjgj)
 *   [JSON](https://data.cityofchicago.org/resource/w7c3-qjgj.json?$limit=10) (first 10)
 
 ## finances.worldbank.org
 
-### Procurement Notices
+##### Procurement Notices
 
 *   [WEB](https://finances.worldbank.org/d/3y7n-xmbj)
 *   [JSON](https://finances.worldbank.org/resource/3y7n-xmbj.json?$limit=10) (first 10)
 
 ## data.providenceri.gov
 
-### Providence Police Case Log - Past 180 days
+##### Providence Police Case Log - Past 180 days
 
 *   [WEB](https://data.providenceri.gov/d/rz3y-pz8v)
 *   [JSON](https://data.providenceri.gov/resource/rz3y-pz8v.json?$limit=10) (first 10)
 
-### Providence Police Department Arrest Log - Past 30 Days
+##### Providence Police Department Arrest Log - Past 30 Days
 
 *   [WEB](https://data.providenceri.gov/d/vank-fyx9)
 *   [JSON](https://data.providenceri.gov/resource/vank-fyx9.json?$limit=10) (first 10)
 
 ## data.montgomerycountymd.gov
 
-### Public Right Of Way Permits
+##### Public Right Of Way Permits
 
 *   [WEB](https://data.montgomerycountymd.gov/d/2b9e-mbxk)
 *   [JSON](https://data.montgomerycountymd.gov/resource/2b9e-mbxk.json?$limit=10) (first 10)
 
 ## health.data.ny.gov
 
-### Nursing Home Weekly Bed Census: Last Submission
+##### Nursing Home Weekly Bed Census: Last Submission
 
 *   [WEB](https://health.data.ny.gov/d/izta-vnpq)
 *   [JSON](https://health.data.ny.gov/resource/izta-vnpq.json?$limit=10) (first 10)
 
-### Certificate of Need Applications: Beginning 1974
+##### Certificate of Need Applications: Beginning 1974
 
 *   [WEB](https://health.data.ny.gov/d/h343-jwie)
 *   [JSON](https://health.data.ny.gov/resource/h343-jwie.json?$limit=10) (first 10)
 
 ## data.winnipeg.ca
 
-### Councillor Representation Allowance Expense
+##### Councillor Representation Allowance Expense
 
 *   [WEB](https://data.winnipeg.ca/d/hf5d-j4aj)
 *   [JSON](https://data.winnipeg.ca/resource/hf5d-j4aj.json?$limit=10) (first 10)
 
 ## data.iowa.gov
 
-### Iowa Liquor Sales
+##### Iowa Liquor Sales
 
 *   [WEB](https://data.iowa.gov/d/m3tr-qhgy)
 *   [JSON](https://data.iowa.gov/resource/m3tr-qhgy.json?$limit=10) (first 10)
 
 ## data.mo.gov
 
-### HWP - Transporter
+##### HWP - Transporter
 
 *   [WEB](https://data.mo.gov/d/9y27-beyb)
 *   [JSON](https://data.mo.gov/resource/9y27-beyb.json?$limit=10) (first 10)
 
-### Open Meetings
+##### Open Meetings
 
 *   [WEB](https://data.mo.gov/d/au6r-w9n3)
 *   [JSON](https://data.mo.gov/resource/au6r-w9n3.json?$limit=10) (first 10)
 
-### New Liquor Licenses
+##### New Liquor Licenses
 
 *   [WEB](https://data.mo.gov/d/dymb-xy5c)
 *   [JSON](https://data.mo.gov/resource/dymb-xy5c.json?$limit=10) (first 10)
 
-### HWP - Transporter
+##### HWP - Transporter
 
 *   [WEB](https://data.mo.gov/d/9y27-beyb)
 *   [JSON](https://data.mo.gov/resource/9y27-beyb.json?$limit=10) (first 10)
 
-### New Liquor Licenses
+##### New Liquor Licenses
 
 *   [WEB](https://data.mo.gov/d/dymb-xy5c)
 *   [JSON](https://data.mo.gov/resource/dymb-xy5c.json?$limit=10) (first 10)
 
 ## opendata.lasvegasnevada.gov
 
-### Business Licenses
+##### Business Licenses
 
 *   [WEB](https://opendata.lasvegasnevada.gov/d/jv8a-mrfg)
 *   [JSON](https://opendata.lasvegasnevada.gov/resource/jv8a-mrfg.json?$limit=10) (first 10)
 
 ## data.healthcare.gov
 
-### Plan Attributes PUF 2016
+##### Plan Attributes PUF 2016
 
 *   [WEB](https://data.healthcare.gov/d/ehha-ptm6)
 *   [JSON](https://data.healthcare.gov/resource/ehha-ptm6.json?$limit=10) (first 10)
 
-### Rate PUF 2016
+##### Rate PUF 2016
 
 *   [WEB](https://data.healthcare.gov/d/ymjk-c2ng)
 *   [JSON](https://data.healthcare.gov/resource/ymjk-c2ng.json?$limit=10) (first 10)
-
