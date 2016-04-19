@@ -2,6 +2,13 @@
 
 > These data streams were scoured from the Socrata Open Data API (SODA) by inspecting each stream for a temporal component. Each data stream below could be used as a near real-time data stream for online data processing and analytics.
 
+## data.datamontana.us
+
+##### DOC Grants
+
+*   [WEB](https://data.datamontana.us/d/4r77-gwmp)
+*   [JSON](https://data.datamontana.us/resource/4r77-gwmp.json?$limit=10) (first 10)
+
 ## data.seattle.gov
 
 ##### Seattle Police Department Police Report Incident
@@ -65,6 +72,11 @@
 *   [WEB](https://data.ny.gov/d/d6dy-3h7r)
 *   [JSON](https://data.ny.gov/resource/d6dy-3h7r.json?$limit=10) (first 10)
 
+##### Oil, Gas, & Other Regulated Wells: Beginning 1860
+
+*   [WEB](https://data.ny.gov/d/szye-wmt3)
+*   [JSON](https://data.ny.gov/resource/szye-wmt3.json?$limit=10) (first 10)
+
 ## data.honolulu.gov
 
 ##### Honolulu 311 Reports
@@ -110,12 +122,41 @@
 *   [WEB](https://data.austintexas.gov/d/6wtj-zbtb)
 *   [JSON](https://data.austintexas.gov/resource/6wtj-zbtb.json?$limit=10) (first 10)
 
+## data.detroitmi.gov
+
+##### Property Sales History
+
+*   [WEB](https://data.detroitmi.gov/d/w8m7-eib7)
+*   [JSON](https://data.detroitmi.gov/resource/w8m7-eib7.json?$limit=10) (first 10)
+
+##### DPD: 2015 Homicide Offenses - Victims (Confirmed)
+
+*   [WEB](https://data.detroitmi.gov/d/xua9-f5af)
+*   [JSON](https://data.detroitmi.gov/resource/xua9-f5af.json?$limit=10) (first 10)
+
 ## data.vermont.gov
 
 ##### Rack Prices - Heating Fuel Prices
 
 *   [WEB](https://data.vermont.gov/d/ucgh-wzkg)
 *   [JSON](https://data.vermont.gov/resource/ucgh-wzkg.json?$limit=10) (first 10)
+
+## data.nj.gov
+
+##### Sandy DEP Master Data
+
+*   [WEB](https://data.nj.gov/d/bqxi-fi4r)
+*   [JSON](https://data.nj.gov/resource/bqxi-fi4r.json?$limit=10) (first 10)
+
+##### Sandy Mapping Detail
+
+*   [WEB](https://data.nj.gov/d/brpb-udxn)
+*   [JSON](https://data.nj.gov/resource/brpb-udxn.json?$limit=10) (first 10)
+
+##### Sandy DHS Master Data
+
+*   [WEB](https://data.nj.gov/d/e42x-mnay)
+*   [JSON](https://data.nj.gov/resource/e42x-mnay.json?$limit=10) (first 10)
 
 ## bronx.lehman.cuny.edu
 
@@ -202,6 +243,13 @@
 *   [WEB](https://chhs.data.ca.gov/d/hanh-ja5x)
 *   [JSON](https://chhs.data.ca.gov/resource/hanh-ja5x.json?$limit=10) (first 10)
 
+## finances.worldbank.org
+
+##### Procurement Notices
+
+*   [WEB](https://finances.worldbank.org/d/3y7n-xmbj)
+*   [JSON](https://finances.worldbank.org/resource/3y7n-xmbj.json?$limit=10) (first 10)
+
 ## data.kingcounty.gov
 
 ##### Lost, found, adoptable pets
@@ -216,13 +264,6 @@
 *   [WEB](https://data.raleighnc.gov/d/guyh-emm5)
 *   [JSON](https://data.raleighnc.gov/resource/guyh-emm5.json?$limit=10) (first 10)
 
-## data.burlingtonvt.gov
-
-##### Rental Housing
-
-*   [WEB](https://data.burlingtonvt.gov/d/t4kq-7vpk)
-*   [JSON](https://data.burlingtonvt.gov/resource/t4kq-7vpk.json?$limit=10) (first 10)
-
 ## data.colorado.gov
 
 ##### DWR Current Surface Water Conditions
@@ -234,6 +275,13 @@
 
 *   [WEB](https://data.colorado.gov/d/4yw9-a5y6)
 *   [JSON](https://data.colorado.gov/resource/4yw9-a5y6.json?$limit=10) (first 10)
+
+## data.acgov.org
+
+##### Solid Waste Inspections 6-1-2009 To 12-31-2015
+
+*   [WEB](https://data.acgov.org/d/6i4p-pwum)
+*   [JSON](https://data.acgov.org/resource/6i4p-pwum.json?$limit=10) (first 10)
 
 ## data.energystar.gov
 
@@ -284,6 +332,16 @@
 
 ## data.sfgov.org
 
+##### Large Utility Excavation Permits
+
+*   [WEB](https://data.sfgov.org/d/i926-ujnc)
+*   [JSON](https://data.sfgov.org/resource/i926-ujnc.json?$limit=10) (first 10)
+
+##### San Francisco Development Pipeline 2015 Quarter 4
+
+*   [WEB](https://data.sfgov.org/d/ra2x-jzmk)
+*   [JSON](https://data.sfgov.org/resource/ra2x-jzmk.json?$limit=10) (first 10)
+
 ##### SFMTA-Enforced Temporary Tow Zones
 
 *   [WEB](https://data.sfgov.org/d/cqn5-muyy)
@@ -308,6 +366,20 @@
 *   [WEB](https://data.cms.gov/d/82gp-26ev)
 *   [JSON](https://data.cms.gov/resource/82gp-26ev.json?$limit=10) (first 10)
 
+## data.smcgov.org
+
+##### Public Wifi Use Over Time
+
+*   [WEB](https://data.smcgov.org/d/dsfi-fpdz)
+*   [JSON](https://data.smcgov.org/resource/dsfi-fpdz.json?$limit=10) (first 10)
+
+## data.hampton.gov
+
+##### Quarterly Incidents Report - Listing
+
+*   [WEB](https://data.hampton.gov/d/r23z-sjdf)
+*   [JSON](https://data.hampton.gov/resource/r23z-sjdf.json?$limit=10) (first 10)
+
 ## data.edmonton.ca
 
 ##### Residential Street Cleaning Schedule
@@ -319,6 +391,13 @@
 
 *   [WEB](https://data.edmonton.ca/d/h9sn-ds8j)
 *   [JSON](https://data.edmonton.ca/resource/h9sn-ds8j.json?$limit=10) (first 10)
+
+## data.oregon.gov
+
+##### Oregon Elections Calendar
+
+*   [WEB](https://data.oregon.gov/d/i8qc-cakg)
+*   [JSON](https://data.oregon.gov/resource/i8qc-cakg.json?$limit=10) (first 10)
 
 ## data.cityofchicago.org
 
@@ -342,14 +421,19 @@
 *   [WEB](https://data.cityofchicago.org/d/w7c3-qjgj)
 *   [JSON](https://data.cityofchicago.org/resource/w7c3-qjgj.json?$limit=10) (first 10)
 
-## finances.worldbank.org
+## data.fortworthtexas.gov
 
-##### Procurement Notices
+##### Vehicle Accident Data
 
-*   [WEB](https://finances.worldbank.org/d/3y7n-xmbj)
-*   [JSON](https://finances.worldbank.org/resource/3y7n-xmbj.json?$limit=10) (first 10)
+*   [WEB](https://data.fortworthtexas.gov/d/kr8h-9zxd)
+*   [JSON](https://data.fortworthtexas.gov/resource/kr8h-9zxd.json?$limit=10) (first 10)
 
 ## data.providenceri.gov
+
+##### Active Business Licenses in Providence
+
+*   [WEB](https://data.providenceri.gov/d/ui7z-kv69)
+*   [JSON](https://data.providenceri.gov/resource/ui7z-kv69.json?$limit=10) (first 10)
 
 ##### Providence Police Case Log - Past 180 days
 
@@ -368,6 +452,44 @@
 *   [WEB](https://data.montgomerycountymd.gov/d/2b9e-mbxk)
 *   [JSON](https://data.montgomerycountymd.gov/resource/2b9e-mbxk.json?$limit=10) (first 10)
 
+## data.greensboro-nc.gov
+
+##### LOE All Cases
+
+*   [WEB](https://data.greensboro-nc.gov/d/whix-gx4j)
+*   [JSON](https://data.greensboro-nc.gov/resource/whix-gx4j.json?$limit=10) (first 10)
+
+## data.burlingtonvt.gov
+
+##### Public Works Department Requests for Service
+
+*   [WEB](https://data.burlingtonvt.gov/d/a8qg-ae5d)
+*   [JSON](https://data.burlingtonvt.gov/resource/a8qg-ae5d.json?$limit=10) (first 10)
+
+##### Rental Housing
+
+*   [WEB](https://data.burlingtonvt.gov/d/t4kq-7vpk)
+*   [JSON](https://data.burlingtonvt.gov/resource/t4kq-7vpk.json?$limit=10) (first 10)
+
+##### Public Works Inspection Services Division Permits
+
+*   [WEB](https://data.burlingtonvt.gov/d/vy58-ehsd)
+*   [JSON](https://data.burlingtonvt.gov/resource/vy58-ehsd.json?$limit=10) (first 10)
+
+## data.douglas.co.us
+
+##### Tax Liens
+
+*   [WEB](https://data.douglas.co.us/d/pmqw-3nt7)
+*   [JSON](https://data.douglas.co.us/resource/pmqw-3nt7.json?$limit=10) (first 10)
+
+## data.winnipeg.ca
+
+##### Councillor Representation Allowance Expense
+
+*   [WEB](https://data.winnipeg.ca/d/hf5d-j4aj)
+*   [JSON](https://data.winnipeg.ca/resource/hf5d-j4aj.json?$limit=10) (first 10)
+
 ## health.data.ny.gov
 
 ##### Nursing Home Weekly Bed Census: Last Submission
@@ -380,19 +502,19 @@
 *   [WEB](https://health.data.ny.gov/d/h343-jwie)
 *   [JSON](https://health.data.ny.gov/resource/h343-jwie.json?$limit=10) (first 10)
 
-## data.winnipeg.ca
-
-##### Councillor Representation Allowance Expense
-
-*   [WEB](https://data.winnipeg.ca/d/hf5d-j4aj)
-*   [JSON](https://data.winnipeg.ca/resource/hf5d-j4aj.json?$limit=10) (first 10)
-
 ## data.iowa.gov
 
 ##### Iowa Liquor Sales
 
 *   [WEB](https://data.iowa.gov/d/m3tr-qhgy)
 *   [JSON](https://data.iowa.gov/resource/m3tr-qhgy.json?$limit=10) (first 10)
+
+## data.ct.gov
+
+##### Leased State Buildings
+
+*   [WEB](https://data.ct.gov/d/khxa-vid2)
+*   [JSON](https://data.ct.gov/resource/khxa-vid2.json?$limit=10) (first 10)
 
 ## data.mo.gov
 
