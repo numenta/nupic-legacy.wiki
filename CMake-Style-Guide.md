@@ -3,11 +3,11 @@
 **Functions**: _lower_case_ name. Ex: 
 `do_something(...)`
 
-**Global variables**: _UPPER_CASE_ name. Ex: 
-`set(SOMEVARIABLE "...")`
-
-**Local variables**: _lower_case_ name. Ex: 
+**Local variables**: _lower_case_ name. Local variables are used exclusively inside the file that contained them, and their values were simply passed as parameters to CMake functions. Ex: 
 `set(some_variable "...")`
+
+**Global variables**: _UPPER_CASE_ name. Global variables(can also be called "export variables") are intended for exporting up/down-stream via the environment variable mechanism. Ex: 
+`set(SOME_VARIABLE "...")`
 
 **Control statements**: _lower_case_ name without repeat the condition in the closing brackets. Ex:
 ```
