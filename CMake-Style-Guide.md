@@ -1,3 +1,5 @@
+> Note: See also [A Quick Primer on CMake](https://github.com/numenta/nupic.core/wiki/Development-Workflow#a-quick-primer-on-cmake)
+
 ## Naming
 
 **Functions**: _lower_case_ name. Ex: 
