@@ -99,7 +99,8 @@ Learn more about how NuPIC is released through the wiki linked above.
 
 #### Coding Standards and Guides
 
-- [C Coding Guide](C-Coding-Guide)
+- [C/C++ Coding Guide](C-Coding-Guide)
+- [CMake Style Guide](CMake-Style-Guide)
 - [Python Style Guide](Python-Style-Guide)
 - [Contribution Standards](Contribution-Standards)
 - [C++11/14 References](C--11-14-References)
