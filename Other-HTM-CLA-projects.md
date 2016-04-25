@@ -39,6 +39,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 *Other and Multiplattform*
 * [HTM-Camera-Toolkit](http://github.com/binarybarry/HTM-Camera-Toolkit) (python, java, C, C++)
 * [zacg/htm](https://github.com/zacg/htm) (Go)
+* [Temporal-Pooler-in-Matlab](https://github.com/AndreasInVienna/Temporal-Pooler-in-Matlab) (old temporal pooler in MATLIB)
 
 ## Papers
 *2014*
