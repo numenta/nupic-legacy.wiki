@@ -5,6 +5,7 @@
 _if someone (authors?) were to describe state (active?) of the project + differences to NuPIC, it would be useful_ 
 
 *Python*
+* [bbHTM](https://github.com/vsraptor/bbhtm) [great docs!](http://ifni.co/bbHTM.html)
 * [pyHTM](https://github.com/carver/pyHTM)
 * [cla](https://github.com/gilsho/cla)
 
