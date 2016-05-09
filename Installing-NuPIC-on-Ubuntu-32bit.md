@@ -13,30 +13,17 @@ First step would be to follow the first two sections of the main instructions fo
 
 Make sure that GCC is version 4.7 or greater and you have installed swig
 
-## Build and Install Extra Dependencies
-These are normally included with nupic but have to be downloaded an installed manually here.
-
-### yaml-cpp
-The project page for this package can be found here: <https://code.google.com/p/yaml-cpp/>
-
-There you will find a link to download and instructions on how to build and install it. 
-
-### Cap'n Proto
-The project page is here: <http://kentonv.github.io/capnproto/>
-
-Have a look at the Installation section.
-
 ## Get NuPIC
 In the other instructions nupic was built on its own, and during that process nupic.core is also downloaded and built. However here these are build separately. More information about the relationship between the two can be found here: <https://github.com/numenta/nupic/wiki/NuPIC%27s-Dependency-on-nupic.core>.
 
 ### Clone and Build nupic.core
-These instructions are taken from the link above, but with some arguments added to the cmake command to indicate the location of yaml-cpp and cap'n proto files. For more information about building nupic.core look in the README at <https://github.com/numenta/nupic.core>
+These instructions are taken from the link above. For more information about building nupic.core look in the README at <https://github.com/numenta/nupic.core>
 
 First clone the repo from https://github.com/numenta/nupic.core. Then
 
     mkdir -p nupic.core/build/scripts
     cd nupic.core/build/scripts
-    cmake -DLIB_STATIC_YAML_CPP_LOC="/usr/local/lib/libyaml-cpp.a" -DLIB_STATIC_CAPNP_LOC="/usr/local/lib/libcapnp.a" -DLIB_STATIC_YAML_KJ_LOC="/usr/local/lib/libkj.a" ../../src -DCMAKE_INSTALL_PREFIX=../release
+    cmake ../../src -DCMAKE_INSTALL_PREFIX=../release -DPY_EXTENSIONS_DIR=../../bindings/py/nupic/bindings
     make -j4
     make install
 
