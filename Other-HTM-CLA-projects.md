@@ -26,7 +26,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 * [htm](http://code.google.com/p/htm/)
 * [htm-cla](http://github.com/breznak/htm-cla) (stalled-dev moved to NuPIC; more readable, object-oriented code; bugs :P)
 * [j-htm](http://github.com/wealth/j-htm)
-* [WalnutiQ](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2013-July/000538.html) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
+* [WalnutiQ](https://github.com/WalnutiQ/wAlnut) (object oriented java model of CLA algorithms working on vision modeling found here https://github.com/quinnliu/WalnutiQ)
 * [htm-cla-visualizer](https://github.com/solovyevk/htm-cla-visualizer) (java) detailed/interactive interface 
 * [Comportex](https://github.com/floybix/comportex/) & [ComportexVIZ](https://github.com/floybix/comportexviz/) (Clojure)
 * [scala-spatialpooler](https://github.com/oomagnitude/scala-spatialpooler) (Scala)
