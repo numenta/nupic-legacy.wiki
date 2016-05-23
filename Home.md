@@ -136,6 +136,6 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
 First, take a look through our [Frequently Asked Questions](FAQ) page.
 
-The best place by far to send general questions about NuPIC is our [nupic-discuss](http://numenta.org/lists) mailing list. There are several hundred subscribers to this list with an interest in NuPIC technologies.
+The best place to send general questions about NuPIC is [HTM Forum](https://discourse.numenta.org/c/nupic). This is our primary communication channel. 
 
 If you have other questions regarding this wiki or the [Numenta org on Github](http://github.com/numenta) and its projects, please contact <help@numenta.org>.
