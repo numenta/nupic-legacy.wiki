@@ -174,7 +174,7 @@ Details coming soon...
 
 ## Example Apps
 
-The NuPIC community keeps several experiments and example applications on the [NuPIC Community GitHub Organization](https://github.com/nupic-community). Anyone interested in sharing their example application is welcome to chat with us on the [nupic-discuss](http://numenta.org/lists/) mailing list or our [Gitter chat room](https://gitter.im/numenta/public?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
+The NuPIC community keeps several experiments and example applications on the [NuPIC Community GitHub Organization](https://github.com/nupic-community). Anyone interested in sharing their example application is welcome to chat with us on [HTM Forum](https://discourse.numenta.org/) or our [Gitter chat room](https://gitter.im/numenta/public).
 
 ### Reference Apps
 
