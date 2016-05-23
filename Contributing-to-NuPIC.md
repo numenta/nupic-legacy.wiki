@@ -28,9 +28,9 @@ What the future holds for NuPIC.
 
 ### Developer Communication
 
-#### The NuPIC-Hackers Mailing List
+#### [NuPIC Developers on HTM Forum](https://discourse.numenta.org/c/nupic/developers)
 
-We have several mailing list for the NuPIC community, one of which is dedicated entirely to NuPIC development. This is used for planning and discussion of new features, as well as questions about how to implement them. You can subscribe here: [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org).
+Our HTM Forum has a [sub-category dedicated only to development discussion of NuPIC](https://discourse.numenta.org/c/nupic/developers). This is used for planning and discussion of new features, as well as questions about how to implement them. 
 
 #### Developer Chat on Gitter
 
