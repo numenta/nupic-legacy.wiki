@@ -33,13 +33,13 @@ This is the first page users will see when they come to the wiki, so it needs to
 
 If you find a topic missing from the wiki, please feel free to create a new page. But before you do, search the current wiki to ensure a similar page doesn't already exist. It might be easier for you to update existing content instead of creating new content. 
 
-If you think you've created something useful for others, point it out on the [nupic-discuss mailing list](http://numenta.org/). Others in the community might enjoy your contributions, or even help populate it. 
+If you think you've created something useful for others, point it out on the [NuPIC Forum](https://discourse.numenta.org/c/nupic/). Others in the community might enjoy your contributions, or even help populate it. 
 
 ## Editing Existing Pages
 
-If you find a typo or grammatical error on *any page*, please fix it! If you are making considerable changes (especially deletions!), you might want to take your change suggestion to one of our [mailing lists](http://numenta.org/lists) first. Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
+If you find a typo or grammatical error on *any page*, please fix it! If you are making considerable changes (especially deletions!), you might want to take your change suggestion to the [NuPIC Forum](https://discourse.numenta.org/c/nupic/) first. Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
 
-Don't get into an editing war with someone! If you find yourself going back and forth making incompatible changes with another wiki author, please contact them and discuss the issue offline before deciding how to proceed. If you need more community involvement, make your plea to the [mailing list](http://numenta.org/lists).
+Don't get into an editing war with someone! If you find yourself going back and forth making incompatible changes with another wiki author, please contact them and discuss the issue offline before deciding how to proceed. If you need more community involvement, make your plea to the [NuPIC Forum](https://discourse.numenta.org/c/nupic/).
 
 ## Keeping the Wiki Clean
 
