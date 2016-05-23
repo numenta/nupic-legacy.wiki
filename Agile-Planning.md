@@ -11,16 +11,6 @@
 1. Sprint Planning Meetings
 1. Weekly PR merges (Thursday)
 
-## Daily Scrum Email
-
-We do scrums via email to the [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list. It contains:
-
-- What I accomplished yesterday
-- What I'm planning to work on today
-- What is currently blocking me from getting things done (blockers)
-
-If you are blocked from completing any tasks for any reason, please explain the problem and allow the rest of the team to decide if anyone is in a position to unblock them. If no one has sent a daily scrum email to the list, just post a new message entitled "Daily Scrum - <date>" and others can respond to that email with their scrum tasks.
-
 ### Agenda
 
 1. Review Travis-CI build status
