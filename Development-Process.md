@@ -6,13 +6,13 @@ This page details the proper process for submitting code into the NuPIC codebase
 - Modularize your contributions into small packages.
 - Include detailed commit messages.
 - Pull requests should only address one issue in the issue tracker.
-- Discuss ➡ Log ➡ Patch ➡ Review
+- Discuss <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:10% 32.5%;background-size:4100%" title="arrow_right"></span></span> Log <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:10% 32.5%;background-size:4100%" title="arrow_right"></span></span> Patch <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:10% 32.5%;background-size:4100%" title="arrow_right"></span></span> Review
 
 ## 1. Review the [Roadmap](Roadmap)
 
 As defined in our [Contributor Model](Contributor-model), the [Project Roadmap](Roadmap) defines the strategic direction of development for NuPIC and associated projects. Please review this document to ensure that your contribution fits within this stratetic direction. If it does not, your proposal may be rejected.
 
-The Roadmap is maintained by project Reviewers. If you think it needs to be updated in a way that includes room for your contribution, email the [NuPIC Hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) mailing list to plead your case.
+The Roadmap is maintained by project Reviewers. If you think it needs to be updated in a way that includes room for your contribution, use the [NuPIC Developer Forum](https://discourse.numenta.org/c/nupic/developers) to plead your case.
 
 ## 2. Define the proposed change
 
@@ -20,7 +20,7 @@ We don't like to see pull requests pop up with no explanation. So if one does, w
 
 ### 2.1 Discuss your proposal
 
-If you have a feature you'd like to add to NuPIC, that's great! To increase the chances it will be merged into master, it's a good idea to build some community support and discuss this change with the community. Send an email to the [NuPIC mailing list](http://numenta.org/lists) describing the feature you're thinking about adding. If you have code to reference, keep this on your own fork until you feel there is enough support and feedback to submit a pull request. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
+If you have a feature you'd like to add to NuPIC, that's great! To increase the chances it will be merged into master, it's a good idea to build some community support and discuss this change with the community. Create a topic in the [NuPIC Developer Forum](https://discourse.numenta.org/c/nupic/developers) describing the feature you're thinking about adding. If you have code to reference, keep this on your own fork until you feel there is enough support and feedback to submit a pull request. Other community members might like your idea and have suggestions on how to go about it. You'll probably get some good ideas about how to present the API for your feature.
 
 If the community doesn't understand your proposal, or disagrees with the direction you're going, there is less of a chance it will get merged into master.
 
@@ -32,7 +32,7 @@ You can use the links below to create new issues.
 - [new nupic.core issue](https://github.com/numenta/nupic.core/issues/new)
 - [new htm.java issue](https://github.com/numenta/htm.java/issues/new)
 
-This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the mailing list, find the original thread in the [mailing list archives](http://lists.numenta.org/pipermail/nupic_lists.numenta.org/) and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to post another message on the original mailing list thread with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker.
+This is where you'll describe the problem you're facing, or observing. If this is the continuation of a discussion on the [NuPIC Developer Forum](https://discourse.numenta.org/c/nupic/developers), find the original topic and provide a link back to the original discussion that caused the issue to be logged. You might get some technical discussion from other community members here. It would also be a good idea to reply the original [NuPIC Developer Forum](https://discourse.numenta.org/c/nupic/developers) post with a link to the issue you've created, effectively taking the implementation discussion into the issue tracker.
 
 ### 2.3 Issue Re-assignment
 
@@ -57,7 +57,7 @@ Contributors should never push their changes directly into the project.
 
 To submit a patch, create a pull request back to the project that references the originating issue using [keywords in commit messages or pull request descriptions](https://help.github.com/articles/closing-issues-via-commit-messages).
 
-To discuss a patch, people may comment on the pull request, on the commit, or elsewhere. (Major discussions about the validity of the initial idea should have been vetted on the [NuPIC mailing list](http://numenta.org/lists), however.)
+To discuss a patch, people may comment on the pull request, on the commit, or elsewhere. (Major discussions about the validity of the initial idea should have been vetted on the [NuPIC Developer Forum](https://discourse.numenta.org/c/nupic/developers), however.)
 
 Once you think your pull request is ready to be merged, add a comment referencing a [reviewer](https://github.com/orgs/numenta/teams/nupic-reviewers) letting us know it's ready to merge, and a Committer will tag it as "[ready](http://status.numenta.org/search/labels/ready)". This will indicate to Reviewers that your PR is prepared for master. If you fail to tell us your PR is ready for review, we might forget to look at it in a timely fashion. 
 
