@@ -12,9 +12,9 @@ Here are some great resources for learning more about Hierarchical Temporal Memo
 * [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) book
 * [HTM White Paper](http://numenta.com/learn/hierarchical-temporal-memory-white-paper.html)
 
-### The NuPIC-Theory Mailing List
+### [HTM Theory Forum](https://discourse.numenta.org/c/htm-theory)
 
-We have several mailing list for the NuPIC community, one of which is dedicated entirely to the theory behind NuPIC. If you have questions about the theory, or just want to lurk and read others discuss it, you can sign up for the [nupic-theory mailing list here](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org). Jeff Hawkins is a regular poster on this list, so you can ask him questions about his ideas and he might answer as he has the time.
+If you have questions about the theory, or just want to lurk and read others discuss it, you can use the [HTM Theory Forum](https://discourse.numenta.org/c/htm-theory). Jeff Hawkins is a regular user on this forum, so you can ask him questions about his ideas and he might answer as he has the time.
 
 ### Videos
 
