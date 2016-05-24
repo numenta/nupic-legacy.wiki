@@ -1,4 +1,6 @@
-> **THIS CONTENT IS DEPRECATED**: Please use [HTM Forum](https://discourse.numenta.org/).
+> ## **THIS CONTENT IS DEPRECATED**: Please use [HTM Forum](https://discourse.numenta.org/).
+
+* * *
 
 ## Digests Emails
 
