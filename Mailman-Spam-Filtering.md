@@ -1,3 +1,5 @@
+> ## This Content is Deprecated <small>now that we are using [HTM Forum](https://discourse.numenta.org/)</small>.
+
 You must be a mailing list moderator to do spam filtering.
 
 - [Spam Review NuPIC-Theory](http://lists.numenta.org/mailman/admindb/nupic-theory_lists.numenta.org)
