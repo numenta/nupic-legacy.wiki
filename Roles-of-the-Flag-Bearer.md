@@ -9,7 +9,7 @@
 
 ## Open Source Community Manager
 
-The OS Community Manager (OSCM) deals directly with individual personalities of the community of contributors and users within the NuPIC mailing lists, IRC channel, and Github. Within this role, the OSCM resolves conflicts between the OS community and the Numenta team. As users interact with each other, the OSCM should encourage them to properly report bugs and feature requests following the proper processes defined in the NuPIC Wiki.
+The OS Community Manager (OSCM) deals directly with individual personalities of the community of contributors and users within [HTM Forum](http://discourse.numenta.org/), IRC, Gitter, and Github. Within this role, the OSCM resolves conflicts between the OS community and the Numenta team. As users interact with each other, the OSCM should encourage them to properly report bugs and feature requests following the proper processes defined in the NuPIC Wiki.
 
 Some other responsibilities of an Open Source Community Manager are below.
 
@@ -21,20 +21,13 @@ Some other responsibilities of an Open Source Community Manager are below.
 1. Update [Github Teams](https://github.com/orgs/numenta/teams) to reflect change.
 1. Send a care package to new committer with signed copy of On Intelligence.
 
-### Manage Mailing Lists
+### Manage and Moderate [HTM Forum](http://discourse.numenta.org/)
 
-It's important to read every message sent to each mailing list maintained by NuPIC:
+It's important to read every post on [HTM Forum](http://discourse.numenta.org/).
 
-- [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org)
-- [nupic-theory](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org)
-- [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org)
-- [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org)
-
-Not all messages deserve a response, but open questions should be answered. Sometimes just directing someone else in the community to answer a question is sufficient. Some messages need to be turned into tickets, others should be directed to other mailing lists.
+Not all messages deserve a response, but open questions should be answered. Sometimes just directing someone else in the community to answer a question is sufficient. Some messages need to be turned into tickets, others should be moderated into other forum categories.
 
 This also includes recognizing when a [VOTE](Contributor-Model#52-voting) needs to occur over a issues, monitoring votes carefully, and ruling over any contention involved in voting situations.
-
-Mailing list management responsibilities also include [dealing with spam messages](Mailman-Spam-Filtering), helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
 
 ### Maintain Standard of Documentation
 
@@ -64,18 +57,6 @@ The OSCM is responsible for the public interactions on multiple social media net
 Important news, interesting developments, [blog posts](http://numenta.org/blog/), [news items](http://numenta.org/news/), etc. should be transmitted over these networks.
 
 ### [Contributor Recruitment](nupic-consumer-engagement-strategy)
-
-## Scrum Master
-
-A Scrum Master (SM) arranges work for NuPIC developers based upon feedback from the community and requirements defined by Numenta engineers building products upon NuPIC. The SM makes long-term plans to provide a vision for OS contributors, so they can understand what work most valuable for the project at any point in time. For example, based on community feedback, the current [NuPIC.Core extraction plan](nupic.core-Extraction-Plan) was created to help rally the community behind a commonly created goal.
-
-As a part of this role, the SM also plans 2-week sprints of work for team members, prioritizing the most important tickets within the current or upcoming sprints. It also falls upon the SM to attempt to find contributors willing and capable of working on specific tasks, so a strong familiarity with the NuPIC community is necessary.
-
-Sprint Planning meetings are hosted by the Scrum Master remotely, ensuring that anyone currently contributing to NuPIC are able to participate in the planning meeting. Currently, this is done using Google Hangouts, and supplemented by chat over IRC. These planning meetings are archived on YouTube for future reference, and the SM is responsible for transcribing important information from the sprint planning meetings to the [nupic-hackers mailing list](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org) to a broader audience if necessary.
-
-As a part of general sprint maintenance, the SM must maintain the proper Milestones in Github to represent the current and upcoming sprints in all Github repositories maintained in support of NuPIC. The repositories required to be maintained by the SM are listed in the [NuPIC Repositories](NuPIC-Repositories) wiki page. These issue trackers associated with all these repositories need to be kept current when sprints change.
-
-Sprint planning requires that all current pull requests for all monitored repositories be reviewed at the end of each sprint. During the Sprint Planning Meeting, the SM reviews all outstanding issues from the current sprint and moves them either to the backlog (if they are considered unimportant or unnecessary for the upcoming sprint) or into the upcoming sprint so work can continue. Conversations about ambiguous or confusing issues come up in the Sprint Planning Meetings, which should be moderated and initiated by the SM. After the planning meeting is complete, the SM should hold a retrospective of the ending sprint to see if any processed need improvement.
 
 ## NuPIC User
 
