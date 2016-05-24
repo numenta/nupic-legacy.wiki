@@ -18,7 +18,7 @@ If these FAQ do not address your build/installation problem, please post a new t
 - [undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'](#undeclared-identifier-ft_glyph_bbox_subpixels)
 - [error: command 'gcc' failed with exit status 1](#error-command-gcc-failed-with-exit-status-1)
 - [Fatal Python error: PyThreadState_Get: no current thread](#fatal-python-error-pythreadstate_get-no-current-thread)
-
+- [Numpy version conflict error on OS X El Capitan](#numpy version conflict error on OS X El Capitan)
 * * *
 
 ### I'm having trouble updating to a newer version of NuPIC
@@ -120,3 +120,16 @@ If you are on OS X, you may need to set the following environment variable.
 ### Fatal Python error: PyThreadState_Get: no current thread
 
 This means you have two or more versions of Python installed on your system, and there is a mismatch somewhere. The only known solution is to uninstall one or more version until you have one single version of Python on your system. 
+
+### numpy version conflict error on OS X El Capitan
+
+The following error might come up while running nupic tests after installation if you system numpy version is 1.8.
+```
+pkg_resources.VersionConflict: (numpy 1.8.0rc1 (/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python), Requirement.parse('numpy==1.9.2'))
+```
+
+The required numpy version for nupic is 1.9.2. To resolve this error, before installing numpy version 1.9.2, make sure that your `$PYTHONPATH` is set to `/Users/<yourusername>/Library/Python/2.7/lib/python/site-packages`.
+
+```sh
+export PYTHONPATH=${HOME}/local/lib/python2.7/sitepackages: /Users/<yourusername>/Library/Python/2.7/lib/python/site-packages:/usr/local/lib/python2.7/site-packages:${PYTHONPATH}
+```
