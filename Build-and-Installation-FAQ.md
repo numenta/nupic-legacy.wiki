@@ -4,7 +4,7 @@
 
 - Make sure you're using a recent version of `pip`.
 
-If these FAQ do not address your build/installation problem, please email the [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org) list for additional help. 
+If these FAQ do not address your build/installation problem, please post a new topic in the [NuPIC Installation Help Forum](https://discourse.numenta.org/c/nupic/installation-help) for additional help. 
 
 - [I'm having trouble updating to a newer version of NuPIC](#im-having-trouble-updating-to-a-newer-version-of-nupic)
 - [permissions errors on installation](#permissions-errors-on-installation)
