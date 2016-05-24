@@ -1,7 +1,6 @@
-### The NuPIC-Discuss Mailing List
+### [NuPIC Installation Help Forum](https://discourse.numenta.org/c/nupic/installation-help)
 
-> We have several mailing lists for the NuPIC community, one of which is general discussion of NuPIC, which includes installation and build questions. If you have questions about getting NuPIC up-and-running, or just want to lurk and read others discuss it, you can sign up for the [nupic-discuss mailing list here](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org). This is the most active mailing list, and you should get a response to your question soon.
-
+> In addition to other interesting subjects, [HTM Forum](https://discourse.numenta.org) contains a subcategory for [NuPIC Installation Help](https://discourse.numenta.org/c/nupic/installation-help).
 * * *
 
 # Contents
@@ -166,7 +165,7 @@ The `nupic` repo is directly dependent on `nupic.core`. This relationship is def
 
 ## Questions?
 
-First, please see our [Build and Installation FAQ](Build-and-Installation-FAQ). If that fails, please email the [mailing list](#the-nupic-discuss-mailing-list).
+First, please see our [Build and Installation FAQ](Build-and-Installation-FAQ). If that fails, please create a topic in [NuPIC Installation Help Forum](https://discourse.numenta.org/c/nupic/installation-help) describing the problem you are having. 
 
 <table>		
 <tr>		
