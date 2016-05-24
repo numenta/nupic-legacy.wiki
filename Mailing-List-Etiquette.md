@@ -1,3 +1,5 @@
+> **THIS CONTENT IS DEPRECATED**: Please use [HTM Forum](https://discourse.numenta.org/).
+
 ## Digests Emails
 
 When you subscribe to one of our mailing lists, you have the option of being a "regular" or "digest" subscriber. If you choose "digest", it means you are interested in reading the conversations, but will not likely send messages yourself. Digest subscribers get one email per day with a summary of all activity that day. Regular subscribers get individual messages in real-time.
