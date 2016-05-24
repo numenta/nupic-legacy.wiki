@@ -18,7 +18,7 @@ If these FAQ do not address your build/installation problem, please post a new t
 - [undeclared identifier 'FT_GLYPH_BBOX_SUBPIXELS'](#undeclared-identifier-ft_glyph_bbox_subpixels)
 - [error: command 'gcc' failed with exit status 1](#error-command-gcc-failed-with-exit-status-1)
 - [Fatal Python error: PyThreadState_Get: no current thread](#fatal-python-error-pythreadstate_get-no-current-thread)
-- [numpy version conflict error on OS X El Capitan](#numpy version conflict error on OS X El Capitan)
+- [numpy version conflict error on OS X El Capitan](#numpy-version-conflict-error-on-OS-X-El-Capitan)
 
 ### I'm having trouble updating to a newer version of NuPIC
 
