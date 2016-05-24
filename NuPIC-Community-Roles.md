@@ -11,16 +11,11 @@
 - [Jeff Fohl](https://github.com/jefffohl) (VMs)
 - [Allan Inocencio de Souza Costa](https://github.com/allanino) (Docker)
 
-### Mailing List Manager
+### [HTM Forum](https://discourse.numenta.org/) Staff
 
-- Celeste Barinski (Numenta)
-
-Mailing list management responsibilities include dealing with spam messages, helping people subscribe and unsubscribe from the lists, and helping them change their email addresses.
-
-- [nupic-discuss](http://lists.numenta.org/mailman/listinfo/nupic_lists.numenta.org)
-- [nupic-theory](http://lists.numenta.org/mailman/listinfo/nupic-theory_lists.numenta.org)
-- [nupic-hackers](http://lists.numenta.org/mailman/listinfo/nupic-hackers_lists.numenta.org)
-- [nupic-commit](http://lists.numenta.org/mailman/listinfo/nupic-commit_lists.numenta.org)
+- [Matt Taylor](https://github.com/rhyolight)
+- [Felix Andrews](https://github.com/floybix)
+- [Subutai Ahmad](https://github.com/subutai)
 
 ## Unfilled Roles
 
