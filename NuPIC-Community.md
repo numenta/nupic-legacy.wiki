@@ -19,12 +19,9 @@ We strive for the best community experience possible, please help us in this eff
 
 ## Contact
 
-### [Mailing Lists](http://numenta.org/lists/)
+### [HTM Forum](http://discourse.numenta.org/)
 
-- [Mailing List Etiquette](mailing-list-etiquette)
-- [Mailing List Status](mailing-list-status)
-
-![Mailman Logo](http://numenta.org/images/mailman_logo.png)
+[![HTM Forum logo](https://cdn-standard.discourse.org/uploads/numenta/original/1X/2a25d9be064ba18b36fcfb5eae686b29238757eb.png)](http://discourse.numenta.org/)
 
 ### Live Chat
 
