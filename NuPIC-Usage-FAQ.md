@@ -9,6 +9,7 @@
 - [How many steps ahead can a model predict at one time?](#how-many-steps-ahead-can-a-model-predict-at-one-time)
 - [Can an anomaly model also return predictions?](#can-an-anomaly-model-also-return-predictions)
 - [How many input fields can I pass into one model?](#how-many-input-fields-can-i-pass-into-one-model)
+- [What are the best model params for scalar anomaly detection?](#what-are-the-best-model-params-for-scalar-anomaly-detection)
 
 * * *
 
@@ -95,3 +96,7 @@ Yes, an anomaly model returns predictions. But non-anomaly models cannot return 
 Theoretically, as many as you want, but realistically, not many. The performance suffers exponentially with every new field introduced into the mix if they are encoded and processed as potentially affecting the predicted field. 
 
 We generally discourage people from using more than a few fields per model.
+
+### What are the best model params for scalar anomaly detection?
+
+[Answer on HTM Forum](https://discourse.numenta.org/t/why-am-i-seeing-lot-of-false-positives/810/2?u=rhyolight).
