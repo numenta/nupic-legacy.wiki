@@ -11,6 +11,7 @@ _if someone (authors?) were to describe state (active?) of the project + differe
 
 *JavaScript*
 * [nupic-js](https://github.com/iandanforth/nupic-js)
+* [htm.JavaScript](https://github.com/htm-community/htm.JavaScript) by Ralf Seliger
 
 *C++*
 * [hacktm](https://github.com/glguida/hacktm)
