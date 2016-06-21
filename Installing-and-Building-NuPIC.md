@@ -92,7 +92,7 @@ We have prepared these videos to walk through compilation for Ubuntu and OS X:
 
 #### NuPIC Core
 
-NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings. NuPIC depends opon NuPIC Core, so you must compile NuPIC Core first.
+NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings. NuPIC depends on NuPIC Core, so you must compile NuPIC Core first.
 
 **[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
