@@ -13,7 +13,7 @@ See [Temporal Pooling](Temporal-Pooling)
 
 ## Extended Temporal Memory
 
-Extended Temporal Memory (ETM), currently implemented in nupic.research, adds an improvement to regular Temporal Memory (TM), enabling learning from external activations, through apical dendritic segments. These external activations are typically used for feedback from high regions or external motor efference copy.
+Extended Temporal Memory (ETM), currently implemented in nupic.research, adds an improvement to regular Temporal Memory (TM), enabling learning from external activations, through apical dendritic segments. These external activations are typically used for feedback from higher regions or external motor efference copy.
 
 Learning through apical dendrites is done in a very similar manner as through distal segments, using Hebbian learning rules on synapse permanences, which are either reinforced or decremented depending on whether the presynaptic and postsynaptic cells fired simultaneously.
 
