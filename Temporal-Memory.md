@@ -20,7 +20,8 @@ Learning through apical dendrites is done in a very similar manner as through di
 The inhibitory mechanism is extended to apical activations, using the following rules. A neuron will _not_ become active if one of the following is true:
 * it is not receiving feed-forward input on its proximal segment
 * it is not receiving lateral input on a distal segment and another neuron in the same column is receiving lateral input
-* it is not receiving external input on an apical segment and another neuron in the same column is receiving lateral and external input
+* it is not receiving external input on an apical segment and another neuron in the same column is receiving lateral and external input.
+
 Otherwise the neuron will be activated.
  
 ## Quiz
