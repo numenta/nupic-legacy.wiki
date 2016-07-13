@@ -135,7 +135,7 @@ The Region can profile itself, recording accumulated time in `compute()` and in 
 
 Each Region has a set of `setParameter`/`getParameter` methods.
 These methods are typed (e.g. `getParameterInt32`) but not templated for several interacting reasons.
-They are typed because a typed interface is much faster an untyped interface (as in NuPIC 1) in which all values are converted to/from strings.
+They are typed because a typed interface is much faster than an untyped interface (as in NuPIC 1) in which all values are converted to/from strings.
 The typed methods could have been overloaded (for `setParameter` only) but SWIG generates very slow code in this case.
 They could not be templated because they are passed through to `RegionImpl`, and templated methods on `RegionImpl` could not be overridden by subclasses (which is the whole point). 
 
