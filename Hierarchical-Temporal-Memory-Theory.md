@@ -43,11 +43,11 @@ Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at ou
 
 Numenta engineer Chetan Surpur goes into great detail about the implementations of the spatial pooler and temporal memory in NuPIC.
 
-#### [Sensory-motor Integration in HTM Theory](http://www.youtube.com/watch?v=ZFazR5yqesk)
+#### [Newest theory on sensorimotor inference](https://www.youtube.com/watch?v=etSNEYeC01Q)
 
-![Sensory-motor Integration in HTM Theory](http://img.youtube.com/vi/ZFazR5yqesk/hqdefault.jpg)
+![Numenta Research Meeting, May 10 2016 - Sensorimotor inference ](http://img.youtube.com/vi/etSNEYeC01Q/hqdefault.jpg)
 
-The neocortex generates most of our high level behavior and every region in the neocortex has some form of motor output.  In this talk Jeff Hawkins will describe what we know about how the cortex generates behavior and how behavior fits within the framework of Hierarchical Temporal Memory theory.  Although we don't yet have a comprehensive theory of how the neocortex generates behavior we do understand several of the major components giving us hope that a comprehensive theory may be reachable in the near future.
+See further discussion on this on our forums: [Preliminary details about new theory work on sensory-motor inference](https://discourse.numenta.org/t/preliminary-details-about-new-theory-work-on-sensory-motor-inference/697/53)
 
 ### Quizzes
 
