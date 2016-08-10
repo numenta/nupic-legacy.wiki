@@ -9,6 +9,8 @@
 </tr>
 </table>
 
+Each model instance holds and InferenceType, which defines what "type" of predictions this model makes. In essence, and inferenceType indicates to the Model which set of inferenceElements should be produced.
+
 NuPIC CLA Models can be created with one of the following inference types.
 
 ## TemporalNextStep
