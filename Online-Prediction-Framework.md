@@ -249,8 +249,7 @@ Types: Different inference value types are handled differently. The OPF distingu
 - writing to a db
 - Types
 
-#### InferenceTypes
-Each model instance holds and InferenceType, which defines what "type" of predictions this model makes. In essence, and inferenceType indicates to the Model which set of inferenceElements should be produced.
+#### [InferenceTypes](Inference-Types)
 
 -------------------------------------
 
