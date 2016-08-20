@@ -50,7 +50,7 @@ pip install -r bindings/py/requirements.txt --user
 This will install the python Capnproto bindings and the C++ Capnproto program.
 
 ```bash
-pip install pycapnp --user
+pip install pycapnp==0.5.8 --user
 ```
 
 #### Configure and generate C++ build files
