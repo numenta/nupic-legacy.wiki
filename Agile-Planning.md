@@ -4,7 +4,6 @@
 
 ***
 
-
 ## Key Concepts
 
 1. Two week sprints
