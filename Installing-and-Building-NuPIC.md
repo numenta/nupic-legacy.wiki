@@ -1,6 +1,6 @@
 ### [NuPIC Help Forum](https://discourse.numenta.org/c/nupic)
 
-> In addition to other interesting subjects, [HTM Forum](https://discourse.numenta.org) contains a subcategory for [NuPIC Installation Help](https://discourse.numenta.org/c/nupic/installation-help).
+> In addition to other interesting subjects, [HTM Forum](https://discourse.numenta.org) contains a subcategory for [NuPIC Installation Help](https://discourse.numenta.org/c/nupic).
 * * *
 
 # Contents
