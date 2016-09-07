@@ -94,7 +94,7 @@ We have prepared these videos to walk through compilation for Ubuntu and OS X:
 
 NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension.
 
-NOTE: NuPIC depends on a specific version of `nupic.bindings` from PyPi, which may differ from the version you downloaded from the NuPIC Core repository. For this reason, you will need to uninstall `nupic.bindings` that was installed with `nupic`, followed by build/installation from source of `nupic.bindings`.
+**NOTE:** NuPIC depends on a specific version of `nupic.bindings` from PyPi, which may differ from the version you downloaded from the NuPIC Core repository. For this reason, you will need to uninstall `nupic.bindings` that was installed with `nupic`, followed by build/installation from source of `nupic.bindings`.
 
 Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
 
