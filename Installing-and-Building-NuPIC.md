@@ -13,9 +13,9 @@
     - [For Potential Contributors](#for-potential-contributors)
   - [Compiling](#compiling)
     - [Video Compilation Guides](#video-compilation-guides)
-    - [NuPIC Core](#nupic-core)
     - [NuPIC](#nupic)
-      - [Running Tests](#running-tests)
+    - [NuPIC Core and nupic.bindings](#nupic-core-and-nupic.bindings)
+    - [Running Tests](#running-tests)
 - [Platform-Specific Build Instructions](#platform-specific-build-instructions)
 - [Using an IDE](#using-an-ide)
 - [Relationship with `nupic.core`](#relationship-with-nupiccore)
@@ -90,7 +90,7 @@ We have prepared these videos to walk through compilation for Ubuntu and OS X:
 
 [![Compiling NuPIC on Ubuntu](http://img.youtube.com/vi/BrnPQJKpcWo/hqdefault.jpg)](https://www.youtube.com/watch?v=BrnPQJKpcWo)
 
-### NuPIC
+#### NuPIC
 
 NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension.
 
@@ -130,7 +130,7 @@ For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC
 
 And the [Platform-Specific Build Instructions](#platform-specific-build-instructions) section below for further information.
 
-##### Running Tests
+#### Running Tests
 
 If you are going to run tests, you might need to add `py.test` to your `$PATH` for tests to run. This will be in different locations depending on your python environment, so we'll leave this up to you. Then you can run tests with the following command:
 
