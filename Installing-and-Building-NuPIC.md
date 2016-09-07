@@ -14,7 +14,7 @@
   - [Compiling](#compiling)
     - [Video Compilation Guides](#video-compilation-guides)
     - [NuPIC](#nupic)
-    - [NuPIC Core and nupic.bindings](#nupic-core-and-nupic.bindings)
+    - [NuPIC Core and nupic.bindings](#nupic-core-and-nupicbindings)
     - [Running Tests](#running-tests)
 - [Platform-Specific Build Instructions](#platform-specific-build-instructions)
 - [Using an IDE](#using-an-ide)
