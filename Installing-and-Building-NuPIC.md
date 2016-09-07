@@ -115,7 +115,7 @@ Move into the NuPIC installation directory and run the following command to buil
 
 If you get a gcc exit code 1, you may consider running this instead:
 
-     `[sudo] CC=clang CXX=clang++ python setup.py install --user`
+     [sudo] CC=clang CXX=clang++ python setup.py install --user
 
 If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-arch x86_64"` before the python call:
 
