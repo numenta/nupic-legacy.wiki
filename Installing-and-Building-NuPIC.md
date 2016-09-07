@@ -48,7 +48,7 @@ You will need to install the following dependencies in order to compile `nupic.c
 
  * [Python 2.7 & development headers](https://docs.python.org/devguide/setup.html#build-dependencies)
  * Compiler toolchain with support for C++11 such as GCC == 4.8 (Linux-only), MinGWPy GCC (Windows-only), or llvm/clang
- * [Cap'n Proto](https://capnproto.org/)
+ * `pycapnp==0.5.8`
  * Make
  * CMake
  * [Numpy](http://www.numpy.org/)
@@ -90,40 +90,45 @@ We have prepared these videos to walk through compilation for Ubuntu and OS X:
 
 [![Compiling NuPIC on Ubuntu](http://img.youtube.com/vi/BrnPQJKpcWo/hqdefault.jpg)](https://www.youtube.com/watch?v=BrnPQJKpcWo)
 
-#### NuPIC Core
-
-NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings. NuPIC depends on NuPIC Core, so you must compile NuPIC Core first.
-
-**[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
-
-And the [Platform-Specific Build Instructions](#platform-specific-build-instructions) section below for further information.
-
 ### NuPIC
+
+NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension.
+
+NOTE: NuPIC depends on a specific version of `nupic.bindings` from PyPi, which may differ from the version you downloaded from the NuPIC Core repository. For this reason, you will need to uninstall `nupic.bindings` that was installed with `nupic`, followed by build/installation from source of `nupic.bindings`.
 
 Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
 
+```
     cd $NUPIC
     python setup.py install
+    pip uninstall nupic.bindings
+```
 
 If you get a gcc exit code 1, you may consider running this instead:
 
-     [sudo] CC=clang CXX=clang++ python setup.py install --user
+     `[sudo] CC=clang CXX=clang++ python setup.py install --user`
 
 If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-arch x86_64"` before the python call:
 
-    ARCHFLAGS="-arch x86_64" python setup.py install
+    `ARCHFLAGS="-arch x86_64" python setup.py install`
 
 Alternatively, you can use the `develop` command to link to Python source code in place. This is useful if you are changing NuPIC Python code because you don't need to recompile between changes.
 
-    python setup.py develop
+    `python setup.py develop`
 
 > _Note_: If you get a "permission denied" error when using the setup commands above, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run this with `sudo` (not recommended).
 
 Once it is installed, you can import NuPIC library to your python script using:
 
-    import nupic
+    `import nupic`
 
 For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC) wiki page.
+
+#### NuPIC Core and nupic.bindings
+
+**[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
+
+And the [Platform-Specific Build Instructions](#platform-specific-build-instructions) section below for further information.
 
 ##### Running Tests
 
