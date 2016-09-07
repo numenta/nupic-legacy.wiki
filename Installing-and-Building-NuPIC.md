@@ -119,17 +119,17 @@ If you get a gcc exit code 1, you may consider running this instead:
 
 If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-arch x86_64"` before the python call:
 
-    `ARCHFLAGS="-arch x86_64" python setup.py install`
+    ARCHFLAGS="-arch x86_64" python setup.py install
 
 Alternatively, you can use the `develop` command to link to Python source code in place. This is useful if you are changing NuPIC Python code because you don't need to recompile between changes.
 
-    `python setup.py develop`
+    python setup.py develop
 
 > _Note_: If you get a "permission denied" error when using the setup commands above, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run this with `sudo` (not recommended).
 
 Once it is installed, you can import NuPIC library to your python script using:
 
-    `import nupic`
+    import nupic
 
 For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC) wiki page.
 
