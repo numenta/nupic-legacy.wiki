@@ -96,7 +96,7 @@ NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python
 
 **NOTE:** NuPIC depends on a specific version of `nupic.bindings` from PyPi, which may differ from the version you downloaded from the NuPIC Core repository. For this reason, you will need to uninstall `nupic.bindings` that was installed with `nupic`, followed by build/installation from source of `nupic.bindings`.
 
-You will first need to uninstall `nupic` and `nupic.bindings` from your system, in case you had any of them installed
+To avoid installation conflicts, you will first need to uninstall `nupic` and `nupic.bindings` from your system, in case you had any of them installed
 
 ```
     pip uninstall nupic
