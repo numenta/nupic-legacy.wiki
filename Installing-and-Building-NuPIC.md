@@ -82,14 +82,6 @@ You may also find the [Numenta Developer Setup](Numenta-Developer-Setup) useful,
 
 ### Compiling
 
-#### Video Compilation Guides
-
-We have prepared these videos to walk through compilation for Ubuntu and OS X:
-
-[![Compiling NuPIC on OS X](http://img.youtube.com/vi/sxb_Zrls7Zs/hqdefault.jpg)](https://www.youtube.com/watch?v=sxb_Zrls7Zs)
-
-[![Compiling NuPIC on Ubuntu](http://img.youtube.com/vi/BrnPQJKpcWo/hqdefault.jpg)](https://www.youtube.com/watch?v=BrnPQJKpcWo)
-
 #### NuPIC
 
 NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension.
