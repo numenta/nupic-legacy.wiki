@@ -1,3 +1,14 @@
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    <strong>WARNING:</strong> These instructions are temporarily deprecated until we get new Bamboo pipelines running. See <a href="https://github.com/numenta/nupic/issues/3327">https://github.com/numenta/nupic/issues/3327</a> for complete explanation.
+  </td>
+</tr>
+</table>
+
 Numenta Developer Setup
 =======================
 
