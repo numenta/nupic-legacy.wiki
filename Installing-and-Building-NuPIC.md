@@ -119,6 +119,8 @@ Alternatively, you can use the `develop` command to link to Python source code i
 
 > _Note_: If you get a "permission denied" error when using the setup commands above, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run this with `sudo` (not recommended).
 
+Calling `python setup.py develop` will cause the installation of the latest stable release of `nupic.bindings`. If you are a developer trying to run nupic code against an older (or newer) version of `nupic.bindings` that what is declared in the `requirements.txt` file, you must re-install `nupic.bindings` from source manually to override the explicit version. You can do this easily by moving into the nupic.core checkout directory and re-running `python setup.py develop|install` there, which will install the version associated with the build `nupic.core` package there. [View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core).
+
 Once it is installed, you can import NuPIC library to your python script using:
 
     import nupic
