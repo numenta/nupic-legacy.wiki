@@ -86,40 +86,26 @@ NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python
 
 #### NuPIC
 
-**NOTE:** NuPIC depends on a specific version of `nupic.bindings` from PyPi, which may differ from the version you downloaded from the NuPIC Core repository. For this reason, you will need to uninstall `nupic.bindings` that was installed with `nupic`, followed by build/installation from source of `nupic.bindings`.
-
-To avoid installation conflicts, you will first need to uninstall `nupic` and `nupic.bindings` from your system, in case you had any of them installed
-
-```
-    pip uninstall nupic
-    pip uninstall nupic.bindings
-```
-
-You may need to repeat the above until `pip` informs you that the package couldn't be found.
-
 Move into the NuPIC installation directory and run the following command to build and install NuPIC onto your system:
 
 ```
     cd $NUPIC
-    python setup.py install
-    pip uninstall nupic.bindings
+    python setup.py develop --user
 ```
 
 If you get a gcc exit code 1, you may consider running this instead:
 
-     [sudo] CC=clang CXX=clang++ python setup.py install --user
+    CC=clang CXX=clang++ python setup.py develop --user
 
 If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-arch x86_64"` before the python call:
 
-    ARCHFLAGS="-arch x86_64" python setup.py install
+    ARCHFLAGS="-arch x86_64" python setup.py develop --user
 
-Alternatively, you can use the `develop` command to link to Python source code in place. This is useful if you are changing NuPIC Python code because you don't need to recompile between changes.
+> _Note_: In the above instructions we are relying on the `--user` flag to install to a location in your home directory. Doing this, you may need to add this location to your `$PATH` and `$PYTHONPATH` environment variables.
 
-    python setup.py develop
+Implicit in calling `python setup.py develop`, a release of `nupic.bindings` will be downloaded from https://pypi.python.org/pypi/nupic that matches the version specified in `requirements.txt`.  If, prior to installing `nupic`, you download, build, and install `nupic.bindings` from source, then you will have a `pre-release` version installed, as indicated by the `.dev0` suffix in the version.  The `nupic` installation process is cognizant of this and will not attempt to install `nupic.bindings` in the presence of a pre-release version and it is up to you, as the developer, to upgrade or downgrade `nupic.bindings` to match (or not, if you prefer).
 
-> _Note_: If you get a "permission denied" error when using the setup commands above, you may add the `--user` flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run this with `sudo` (not recommended).
-
-Calling `python setup.py develop` will cause the installation of the latest stable release of `nupic.bindings`. If you are a developer trying to run nupic code against an older (or newer) version of `nupic.bindings` that what is declared in the `requirements.txt` file, you must re-install `nupic.bindings` from source manually to override the explicit version. You can do this easily by moving into the nupic.core checkout directory and re-running `python setup.py develop|install` there, which will install the version associated with the build `nupic.core` package there. [View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core).
+If, after installing `nupic` without having already downloaded, built, and installed `nupic.bindings` from source and you decide to do so, you will need to explicitly remove the `nupic.bindings` release installed by `nupic`.  You can do so by running `pip uninstall nupic.bindings` or explicitly `rm`ing the `nupic.bindings-*` files from your `site-packages` directory.  Subsequent attempts to install, or re-install `nupic` will bypass the `nupic.bindings` installation process, and it is up to you to upgrade `nupic.bindings` separately.
 
 Once it is installed, you can import NuPIC library to your python script using:
 
