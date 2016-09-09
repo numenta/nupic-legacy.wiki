@@ -82,9 +82,9 @@ You may also find the [Numenta Developer Setup](Numenta-Developer-Setup) useful,
 
 ### Compiling
 
-#### NuPIC
-
 NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension.
+
+#### NuPIC
 
 **NOTE:** NuPIC depends on a specific version of `nupic.bindings` from PyPi, which may differ from the version you downloaded from the NuPIC Core repository. For this reason, you will need to uninstall `nupic.bindings` that was installed with `nupic`, followed by build/installation from source of `nupic.bindings`.
 
