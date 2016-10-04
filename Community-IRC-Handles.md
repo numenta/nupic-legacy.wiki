@@ -31,5 +31,6 @@ Our community IRC rooms are [#nupic](irc://irc.freenode.net/nupic) (for general 
 <tr><td>Arto Bendiken</td><td>bendiken</td></tr>
 <tr><td>Richard Crowder</td><td>rcrowder</td></tr>
 <tr><td>Kevin Lefevre</td><td>Kulssaka</td></tr>
+<tr><td>Rex O. Amin</td><td>aminorex</td></tr>
 <!-- <tr><td>NAME</td><td>HANDLE</td></tr> -->
 </tbody></table>
