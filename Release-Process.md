@@ -15,3 +15,7 @@ Release history and notes are kept on Github. Each release is tagged in git with
 ## Creating a Release
 
 See https://github.com/nupic-community/nupic.devtools for the official release scripts for both NuPIC and NuPIC Core.
+
+## Deploying a Release
+
+@scottpurdy please write something here.
