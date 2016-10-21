@@ -94,7 +94,7 @@ NuPIC can also be used for various classification-problems.
 See our example for a [text-based word classification](https://github.com/numenta/nupic/blob/master/examples/prediction/category_prediction/README.md).
 ### Audio Stream
 
-Try this [interesting example](https://github.com/htm-community/nupic-example-code/tree/master/examples/audiostream) of using NuPIC to analyze an audio stream from your computer's microphone.
+Try this [interesting example](https://github.com/htm-community/nupic-example-code/tree/master/audiostream) of using NuPIC to analyze an audio stream from your computer's microphone.
 
 ### Multiple Hierarchical Levels with Classifiers and Anomaly Detection
 
