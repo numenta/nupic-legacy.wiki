@@ -1,7 +1,6 @@
 ## The CLA CLassifier 
 
-https://www.youtube.com/watch?v=QZBtaP_gcn0
-
+[![CLA Classifier](http://img.youtube.com/vi/QZBtaP_gcn0/hqdefault.jpg)](http://www.youtube.com/watch?v=QZBtaP_gcn0)
 
  The CLA Classifier is not biologically inspired, but is a useful tool for interpreting the SDR output from the temporal memory and generating predictions. Essentially, it attempts to learn a function of an SDR at time ![](https://latex.codecogs.com/png.latex?t) (![](https://latex.codecogs.com/png.latex?%24SDR_t%24)), such that it produces a probability distribution over the predicted field (![](https://latex.codecogs.com/png.latex?PF)), ![](https://latex.codecogs.com/png.latex?k) steps into the future: 
 
