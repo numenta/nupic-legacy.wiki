@@ -1,3 +1,16 @@
+<table>
+<tr>
+  <td>
+    <img src="https://github.com/numenta/nupic/wiki/images/icons/warning.png"/>
+  </td>
+  <td>
+    This page is outdated and I'm working on a replacement! -- Matt
+  </td>
+</tr>
+</table>
+
+
+
 We need help documenting NuPIC! Please see the [Documentation Priority Listing](Documentation-Priority-Listing) if you're interested in helping.
 
 NuPIC API docs are hosted on <http://numenta.org/docs/>.
