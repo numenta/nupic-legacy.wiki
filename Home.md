@@ -1,6 +1,6 @@
 # NuPIC Wiki
 
-This is the official wiki for the *Numenta Platform for Intelligent Computing*, or **NuPIC**. For general information about NuPIC, Numenta, and the Hierarchical Temporal Memory (HTM), please go to <http://numenta.org>.
+The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's implementation of [Hierarchical Temporal Memory](http://numenta.org/hierarchical-temporal-memory/) (HTM). These pages contain guides and other information about using NuPIC and understanding how it implements HTM theory. Discussion of these topics is held on [**HTM Forum**](https://discourse.numenta.org/categories).
 
 ## Getting Started With NuPIC
 
@@ -14,7 +14,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </td>
     <td>
          <h3><a href="Hierarchical-Temporal-Memory-Theory">HTM Theory</a></h3>
-         <p>Learn about the Hierarchical Temporal Memory (HTM), sparse distributed representations, spatial pooling, temporal memory, etc.</p>
+         <p>Learn about what HTM is, how it works, and future theory.</p>
 
     </td>
     </tr>
@@ -83,17 +83,6 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
 
 ## Other Topics
 <table>
-    <tr>
-    <td>
-        <a href="http://htmchallenge.devpost.com/">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/hackathon.png"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="http://htmchallenge.devpost.com/">HTM Challenge</a></h3>
-         <p>Information about the the 2015 HTM Challenge contest and related events.</p>
-    </td>
-    </tr>
 
     <tr>
     <td>
@@ -103,7 +92,7 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </td>
     <td>
          <h3><a href="NuPIC-Community">NuPIC Community</a></h3>
-         <p>Wiki pages created for and maintained by the NuPIC Community of users and developers.</p>
+         <p>How to get involved in our community, even if you are not an engineer and just want to theorize.</p>
     </td>
     </tr>
 
@@ -119,23 +108,8 @@ This is the official wiki for the *Numenta Platform for Intelligent Computing*, 
     </td>
     </tr>
 
-    <tr>
-    <td>
-        <a href="Future-Plans">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/future.png"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="Future-Plans">Future Plans</a></h3>
-         <p>We have big plans for NuPIC. This is just the beginning of machine intelligence for us. Find out how we're planning on evolving NuPIC to be the catalyst for machine intelligence!</p>
-    </td>
-    </tr>
 </table>
 
 ## Questions?
 
-First, take a look through our [Frequently Asked Questions](FAQ) page.
-
-The best place to send general questions about NuPIC is [HTM Forum](https://discourse.numenta.org/c/nupic). This is our primary communication channel. 
-
-If you have other questions regarding this wiki or the [Numenta org on Github](http://github.com/numenta) and its projects, please contact <help@numenta.org>.
+First, take a look through our [Frequently Asked Questions](FAQ) page. The best place to send general questions about NuPIC is [HTM Forum](https://discourse.numenta.org/c/nupic). This is our primary communication channel. If you have other questions regarding this wiki or the [Numenta org on Github](http://github.com/numenta) and its projects, please contact <help@numenta.org>.
