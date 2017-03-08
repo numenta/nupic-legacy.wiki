@@ -3,15 +3,12 @@ See [HTM School](http://numenta.org/htm-school/) for an introduction to several 
 * [Scalar Encoding HTM School Video](https://www.youtube.com/watch?v=V3Yqtpytif0)
 * [Datetime Encoding HTM School Video](https://www.youtube.com/watch?v=PTYlge2K1G8)
 
-# SDR Resources
+# Encoder Resources
 
-* [Modeling Data Streams Using Sparse Distributed Representations](https://www.youtube.com/watch?v=iNMbsvK8Q8Y)
-* [Sparse Distributed Representations: Our Brain's Data Structure](http://numenta.com/papers-videos-and-more/resources/sparse-distributed-representations/)
-* [How Do Neurons Operate on Sparse Distributed Representations? A Mathematical Theory of Sparsity, Neurons and Active Dendrites](http://arxiv.org/abs/1601.00720)
-* [Properties of Sparse Distributed Representations and their Application To Hierarchical Temporal Memory](http://arxiv.org/abs/1503.07469)
-
-
-## Creating Encoders
+* [Encoding Data for HTM Systems](http://arxiv.org/abs/1602.05925)
+* [Geospatial Coordinate Encoder](https://www.youtube.com/watch?v=KxxHo-FtKRo)
+* [Random Distributed Scalar Encoder](https://www.youtube.com/watch?v=_q5W2Ov6C9E)
+* [Beginner's Guide to NuPIC](https://www.youtube.com/watch?v=BCwOgbSSDM4)
 
 When creating an encoder, the main focus is to make sure the semantics of the particular data type are captured. Specifically, this means that similar values should have a lot of overlapping 1's in their encodings while values that are not similar should have very few or none.
 
