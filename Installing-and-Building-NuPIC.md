@@ -1,25 +1,18 @@
-### [NuPIC Help Forum](https://discourse.numenta.org/c/nupic)
+## Questions?
 
-> In addition to other interesting subjects, [HTM Forum](https://discourse.numenta.org) contains a subcategory for [NuPIC Installation Help](https://discourse.numenta.org/c/nupic).
-* * *
+- Step 1: [Read the FAQ](Build-and-Installation-FAQ).
+- Step 2: [Search the Forum](https://discourse.numenta.org/search?expanded=true&q=installation%20%23nupic)
 
 # Contents
 - [Currently Supported Platforms](#currently-supported-platforms)
-- [Video Installation Guides](#video-installation-guides)
-- [Installation from Source Code](#installation-from-source-code)
-  - [Compile Dependencies](#compile-dependencies)
-  - [Code Setup](#code-setup)
-    - [Ready-Only](#read-only)
-    - [For Potential Contributors](#for-potential-contributors)
-  - [Compiling](#compiling)
-    - [Video Compilation Guides](#video-compilation-guides)
-    - [NuPIC](#nupic)
-    - [NuPIC Core and nupic.bindings](#nupic-core-and-nupicbindings)
-    - [Running Tests](#running-tests)
+- [Normal Installation](#normal-installation)
+- [Compiling from Source Code](#compiling-from-source-code)
+  - [NuPIC](#nupic)
+  - [NuPIC Core](#nupic-core)
+  - [Running Tests](#running-tests)
 - [Platform-Specific Build Instructions](#platform-specific-build-instructions)
 - [Using an IDE](#using-an-ide)
-- [Relationship with `nupic.core`](#relationship-with-nupiccore)
-- [Questions](#questions)
+- [Contributing](#contributing)
 
 * * *
 
@@ -30,17 +23,18 @@
  * Mac OS X
  * [Docker](Install-NuPIC-using-Docker)
 
-## Video Installation Guides
+## Normal Installation
 
-For binary installations (not from source code), please see the [NuPIC README](https://github.com/numenta/nupic/blob/master/README.md) instructions, or watch these videos:
+Simply follow the [installation instructions in the README](https://github.com/numenta/nupic#install).
 
-[![Installing NuPIC on OS X](http://img.youtube.com/vi/6OPTMDO17XI/hqdefault.jpg)](https://www.youtube.com/watch?v=6OPTMDO17XI)
+----------------------
 
-[![Installing NuPIC on Ubuntu 15](http://img.youtube.com/vi/rN-57iBvcT4/hqdefault.jpg)](https://www.youtube.com/watch?v=rN-57iBvcT4)
+## Compiling from Source Code
 
-If you have any problems with binary installation, you may need to [compile manually](#installation-from-source-code).
+### Compilation Guides
 
-## Installation from Source Code
+Some of these guides have not been updated for different platforms. If you find discrepancies, please update.
+Compiling-NuPIC-on-Ubuntu-14
 
 ### Compile Dependencies
 
@@ -68,21 +62,9 @@ If you want to use git:
 * Clone the nupic.core repository: `git clone https://github.com/numenta/nupic.core.git`
 * Clone the nupic repository: `git clone https://github.com/numenta/nupic.git`
 
-#### For Potential Contributors
-
-If you think you might contribute code back to NuPIC, follow the instructions below.
-
-* Create a [Github account](https://github.com/) if you don't have one already.
-* Install [git](http://git-scm.com/). Learn more about git [here](https://www.atlassian.com/git/tutorials/).
-* [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
-* Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
-* Clone your fork of `nupic` into your file system.
-
-You may also find the [Numenta Developer Setup](Numenta-Developer-Setup) useful, although this is primarily an internal Numenta engineering reference.
-
 ### Compiling
 
-NuPIC is a pure python project, and NuPIC Core is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension.
+NuPIC is a pure python project, and [NuPIC Core]([NuPIC Core](https://github.com/numenta/nupic.core) is a C++ project with SWiG Python bindings that generates the `nupic.bindings` python extension. NuPIC depends upon this module for faster algorithm performance. All HTM algorithms are implemented in both places (Python and C++).
 
 #### NuPIC
 
@@ -103,17 +85,25 @@ If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-a
 
 > _Note_: In the above instructions we are relying on the `--user` flag to install to a location in your home directory. Doing this, you may need to add this location to your `$PATH` and `$PYTHONPATH` environment variables.
 
-Implicit in calling `python setup.py develop`, a release of `nupic.bindings` will be downloaded from https://pypi.python.org/pypi/nupic that matches the version specified in `requirements.txt`.  If, prior to installing `nupic`, you download, build, and install `nupic.bindings` from source, then you will have a `pre-release` version installed, as indicated by the `.dev0` suffix in the version.  The `nupic` installation process is cognizant of this and will not attempt to install `nupic.bindings` in the presence of a pre-release version and it is up to you, as the developer, to upgrade or downgrade `nupic.bindings` to match (or not, if you prefer).
+Implicit in calling `python setup.py develop`, a release of `nupic.bindings` will be downloaded from https://pypi.python.org/pypi/nupic.bindings/ that matches the version specified in `requirements.txt`.  If, prior to installing `nupic`, you download, build, and install `nupic.bindings` from source, then you will have a `pre-release` version installed, as indicated by the `.dev0` suffix in the version.  The `nupic` installation process is cognizant of this and will not attempt to install `nupic.bindings` in the presence of a pre-release version and it is up to you, as the developer, to upgrade or downgrade `nupic.bindings` to match (or not, if you prefer).
 
-If, after installing `nupic` without having already downloaded, built, and installed `nupic.bindings` from source and you decide to do so, you will need to explicitly remove the `nupic.bindings` release installed by `nupic`.  You can do so by running `pip uninstall nupic.bindings` or explicitly `rm`ing the `nupic.bindings-*` files from your `site-packages` directory.  Subsequent attempts to install, or re-install `nupic` will bypass the `nupic.bindings` installation process, and it is up to you to upgrade `nupic.bindings` separately.
+If, after installing `nupic` without having already downloaded, built, and installed `nupic.bindings` from source and you decide to do so, you will need to explicitly remove the `nupic.bindings` release installed by `nupic` by [uninstalling NuPIC](Uninstalling-NuPIC).  Subsequent attempts to install, or re-install `nupic` will bypass the `nupic.bindings` installation process, and it is up to you to upgrade `nupic.bindings` separately.
 
 Once it is installed, you can import NuPIC library to your python script using:
 
     import nupic
 
+To ensure `nupic.bindings` was installed properly as well, try running:
+
+    import nupic.math
+
+This package uses the math module from `nupic.bindings`, and will fail if not installed properly.
+
 For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC](https://github.com/numenta/nupic/wiki/Using-NuPIC) wiki page.
 
-#### NuPIC Core and nupic.bindings
+#### NuPIC Core
+
+The `nupic` repo is directly dependent on `nupic.core`. This relationship is defined in [NuPIC's Dependency on nupic.core](NuPIC's-Dependency-on-nupic.core)
 
 **[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
@@ -151,15 +141,17 @@ See our [Development Tips](https://github.com/numenta/nupic/wiki/Development-Tip
 
  * Run any [test](#run-the-tests) project from your IDE (check `output` panel to see the results).
 
+## Contributing
 
-## Relationship with `nupic.core`
+If you think you might contribute code back to NuPIC, follow the instructions below.
 
-The `nupic` repo is directly dependent on `nupic.core`. This relationship is defined in [NuPIC's Dependency on nupic.core](NuPIC's-Dependency-on-nupic.core)
+* Create a [Github account](https://github.com/) if you don't have one already.
+* Install [git](http://git-scm.com/). Learn more about git [here](https://www.atlassian.com/git/tutorials/).
+* [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
+* Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
+* Clone your fork of `nupic` into your file system.
 
-
-## Questions?
-
-First, please see our [Build and Installation FAQ](Build-and-Installation-FAQ). If that fails, please create a topic in [NuPIC Installation Help Forum](https://discourse.numenta.org/c/nupic/installation-help) describing the problem you are having. 
+You may also find the [Numenta Developer Setup](Numenta-Developer-Setup) useful, although this is primarily an internal Numenta engineering reference.
 
 <table>		
 <tr>		
