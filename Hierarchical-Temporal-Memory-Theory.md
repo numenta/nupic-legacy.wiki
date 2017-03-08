@@ -1,35 +1,48 @@
 # Hierarchical Temporal Memory (HTM)
 
-There are many things humans find easy to do that computers are currently unable to do. Tasks such as visual pattern recognition, understanding spoken language, recognizing and manipulating objects by touch, and navigating in a complex world are easy for humans. Yet despite decades of research, we have few viable algorithms for achieving human-like performance on a computer.
+Hierarchical Temporal Memory (HTM) is a biologically-constrained theory of intelligence originally described in the book [On Intelligence](http://numenta.com/papers-videos-and-more/resources/on-intelligence/). HTM is not a Deep Learning or Machine Learning technology. It is a software intelligence framework strictly based on neuroscience and the physiology and interaction of pyramidal neurons in the neocortex of mammalian brains.
 
-In humans, these capabilities are largely performed by the neocortex. Hierarchal Temporal Memory (HTM) is a technology modeled on how the neocortex performs these functions. It offers the groundwork for building machines that approach or exceed human level performance for many cognitive tasks. HTM is implemented within the [NuPIC](http://numenta.org) open source project. NuPIC can run anywhere, including on embedded systems and distributed sensors.
+If you’re interested in learning more about HTM, visit our educational series [HTM School](https://numenta.org/htm-school/) or browse through the topics on [HTM Forum](https://discourse.numenta.org/categories/). You can also find a collection of research papers at [numenta.com/papers/](https://numenta.com/papers/) and a living book authored by Numenta researchers and engineers that documents HTM called [Biological and Machine Intelligence (BAMI)](http://numenta.com/biological-and-machine-intelligence/).
 
 **Note:** You may notice old references in our documents to the "Cortical Learning Algorithm", or "CLA". These are simply older terms used to describe our Hierarchical Temporal Memory (HTM) technology, which we no longer use.
 
-Here are some great resources for learning more about Hierarchical Temporal Memory (HTM), [Sparse Distributed Representations (SDRs)](Sparse-Distributed-Representations), [Online Learning](Online-Learning), Spatial Pooling, Temporal Sequence Memory, etc:
+# Components of HTM
 
-* [Numenta's Learning Center](http://numenta.com/learn/) (located at numenta.com)
+For an overview and introduction to HTM Theory, watch [HTM School](https://www.youtube.com/watch?v=XMB0ri4qgwc).
+
+* [Sparse Distributed Representations](Sparse-Distributed-Representations)
+* [Encoders](Encoders)
+* [Spatial Pooling](Spatial-Pooling)
+* [Temporal Memory](Temporal-Memory)
+
+## Works in Progress
+
+## Object Mapping / Sensorimotor
+
+Numenta is researching how Layer 4 of the cortex might represent spatial objects. Jeff talks about this in the research meeting below:
+
+[![Numenta Research Meeting, May 10 2016 - Sensorimotor inference ](http://img.youtube.com/vi/etSNEYeC01Q/hqdefault.jpg)](https://www.youtube.com/watch?v=etSNEYeC01Q)
+
+See further discussion on this on our forums: [Preliminary details about new theory work on sensory-motor inference](https://discourse.numenta.org/t/preliminary-details-about-new-theory-work-on-sensory-motor-inference/697/53)
+
+
+# More Resources
+
 * [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) book
-* [HTM White Paper](http://numenta.com/learn/hierarchical-temporal-memory-white-paper.html)
+* [Biological and Machine Intelligence](http://numenta.com/biological-and-machine-intelligence/) (lots of good stuff here, but we're still writing it)
 
-### [HTM Theory Forum](https://discourse.numenta.org/c/htm-theory)
 
-If you have questions about the theory, or just want to lurk and read others discuss it, you can use the [HTM Theory Forum](https://discourse.numenta.org/c/htm-theory). Jeff Hawkins is a regular user on this forum, so you can ask him questions about his ideas and he might answer as he has the time.
+### [HTM Forum](https://discourse.numenta.org/c/htm-theory)
 
-### Videos
+If you have questions about the theory, or just want to lurk and read others discuss it, you can use the [HTM Forum](https://discourse.numenta.org/c/htm-theory). Here is an interesting discussion about whether [spatial and temporal patterns are ultimately the same](https://discourse.numenta.org/t/are-spatial-and-temporal-ultimately-the-same/1421/).
 
-### [HTM School](https://www.youtube.com/playlist?list=PL3yXMgtrZmDqhsFQzwUC9V8MeeVOQ7eZ9)
-
-HTM School is an ongoing educational series. [See the blog post describing it here](numenta.org/blog/2016/04/01/htm-school.html). View the first episode here:
-
-[![HTM School Episode 0: HTM Overview](http://img.youtube.com/vi/XMB0ri4qgwc/hqdefault.jpg)](https://www.youtube.com/watch?v=XMB0ri4qgwc)
-
+### More Videos
 
 #### [CLA Basics Video](http://www.youtube.com/watch?v=z6r3ekreRzY)
 
 [![CLA Basics Video](http://img.youtube.com/vi/z6r3ekreRzY/hqdefault.jpg)](http://www.youtube.com/watch?v=z6r3ekreRzY)
 
-Rahul Agarwal, a former-Numenta engineer, gave a great introduction to some of the basics behind the CLA and its implementation within NuPIC. This is a great primer for anyone interested in learning more about how the neocortex works, as well as how it is implemented in NuPIC. 
+Rahul Agarwal, a former-Numenta engineer, gave a great introduction to some of the basics behind the CLA and its implementation within NuPIC. This is a great primer for anyone interested in learning more about how the neocortex works, as well as how it is implemented in NuPIC.
 
 #### [CLA Deep Dive](http://www.youtube.com/watch?v=QBs-2_wl_JM)
 
@@ -43,11 +56,6 @@ Subutai Ahmad, Numenta VP of Engineering, detailed some aspects of the CLA at ou
 
 Numenta engineer Chetan Surpur goes into great detail about the implementations of the spatial pooler and temporal memory in NuPIC.
 
-#### [Newest theory on sensorimotor inference](https://www.youtube.com/watch?v=etSNEYeC01Q)
-
-![Numenta Research Meeting, May 10 2016 - Sensorimotor inference ](http://img.youtube.com/vi/etSNEYeC01Q/hqdefault.jpg)
-
-See further discussion on this on our forums: [Preliminary details about new theory work on sensory-motor inference](https://discourse.numenta.org/t/preliminary-details-about-new-theory-work-on-sensory-motor-inference/697/53)
 
 ### Quizzes
 

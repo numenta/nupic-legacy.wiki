@@ -8,14 +8,11 @@ By contrast, brains use sparse distributed representations. The human neocortex 
 
 Sparse Distributed Representations are binary representations of data comprised of many bits with a small percentage of the bits active (1's).  The bits in these representations have semantic meaning and that meaning is distributed across the bits.
 
-<div class="image-wrapper">
-  <img alt="Example of a sparse distributed representation in an array of cells" src="http://numenta.org/images/sdr.png" />
-  <p>This diagram represents sparsity: two thousand circles with a small number of red circles active.</p>
-</div>
+![Example of a sparse distributed representation in an array of cells](images/sdr.png)
 
-This diagram represents a sparse distributed representation: two thousand circles with a small number of red circles active.
+This diagram represents a sparse distributed representation: a couple thousand cells with a small number of blue cells active.
 
-In SDRs, unlike in a dense representations, each bit has meaning. This means that if two vectors have 1s in the same position they are semantically similar in that attribute. SDRs are how brains solve the problem of knowledge
+In SDRs, unlike in a dense representations, each bit has meaning. This means that if two vectors have `1`s in the same position they are semantically similar in that attribute. SDRs are how brains solve the problem of knowledge
 representation that has plagued AI for decades.
 
 
@@ -81,9 +78,13 @@ Dense representations use a small number of bits and typically assign values to 
 
 Dense representations are very high capacity and thus good for storing large amounts of data.  But they do not share many of the properties of SDRs.  They are not fault tolerant as flipping a single bit will result in a completed different value with potentially no shared semantic meaning.
 
-## Quiz
+# Further Resources
 
-[Sparse Distributed Representations Quiz](Sparse-Distributed-Representations-Quiz)
+* [Sparse Distributed Representations Quiz](Sparse-Distributed-Representations-Quiz)
+* [Bit Arrays HTM School Video](https://www.youtube.com/watch?v=Ub1fE-bAroA&t=2s) (explains binary math and semantic storage)
+* [Capacity and Comparison HTM School Video](https://www.youtube.com/watch?v=ZDgCdWTuIzc)
+* [Overlap Sets and Subsampling HTM School Video](https://www.youtube.com/watch?v=vU2OZdgBXAQ)
+* [Sets and Unions HTM School](https://www.youtube.com/watch?v=8WIzIBaLXIs)
 
 ## References
 

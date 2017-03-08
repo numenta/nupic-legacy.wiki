@@ -1,4 +1,8 @@
-See the [CLA white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) for information on spatial pooling.
+[Spatial Pooling Algorithm Resources](https://numenta.com/spatial-pooling-algorithm/) (coming soon).
+
+-----------------------------------------
+
+> Years ago, Numenta published a paper called the "CLA White Paper". The spatial pooling implementation has changed since then. The differences are listed below.
 
 ## Differences Between White Paper and Implementation
 
@@ -17,7 +21,7 @@ Columns must have a certain overlap score in order to be considered for activati
 
 ### Orphan Columns
 
-Orphan columns are defined as columns which, for a given input pattern, all of their connected synapses were connected to input bits which are turned on, i.e. have a 100% overlap with the input. Yet despite this good match to the input, these columns did not become active after inhibition has been applied. Such columns are referred to as orphans since they have learned to represent a particular input pattern, but another column or columns have learned to represent the input patterns more accurately. 
+Orphan columns are defined as columns which, for a given input pattern, all of their connected synapses were connected to input bits which are turned on, i.e. have a 100% overlap with the input. Yet despite this good match to the input, these columns did not become active after inhibition has been applied. Such columns are referred to as orphans since they have learned to represent a particular input pattern, but another column or columns have learned to represent the input patterns more accurately.
 
 ### Input Border
 
@@ -45,7 +49,7 @@ Read the [CLA White Paper](http://numenta.org/resources/HTM_CorticalLearningAlgo
 
 | When | What |
 | ---- | ---- |
-| August 20 2013 | Cloning, orphan columns, shared inputs support removed. High Tier relegated to separate base class | 
+| August 20 2013 | Cloning, orphan columns, shared inputs support removed. High Tier relegated to separate base class |
 | ??? | Spatial Pooler Memorization (aka "high tier") was added to increase learning speed. TODO: describe this |
 | ??? | Reconstruction |
 | ??? | Cloning |

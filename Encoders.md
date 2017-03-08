@@ -1,10 +1,15 @@
-Encoders turn different data types into [Sparse Distributed Representations](Sparse-Distributed-Representations).  They take external inputs and convert them into a binary representation understood by the [CLA](Cortical-Learning-Algorithm), similar to how the retina or cochlea take external signals and convert them into binary neural representations.
+See [HTM School](http://numenta.org/htm-school/) for an introduction to several types of encoders in these two videos:
 
-Video lecture: See [this part of the CLA Basics talk](http://youtu.be/3gjVVNPnPYA?t=2m40s) to understand how encoders work for scalars.
+* [Scalar Encoding HTM School Video](https://www.youtube.com/watch?v=V3Yqtpytif0)
+* [Datetime Encoding HTM School Video](https://www.youtube.com/watch?v=PTYlge2K1G8)
 
-[![Scalar Encoding](http://img.youtube.com/vi/V3Yqtpytif0/hqdefault.jpg)](https://www.youtube.com/watch?v=V3Yqtpytif0)
+# SDR Resources
 
-[![Datetime Encoding](http://img.youtube.com/vi/PTYlge2K1G8/hqdefault.jpg)](https://www.youtube.com/watch?v=PTYlge2K1G8)
+* [Modeling Data Streams Using Sparse Distributed Representations](https://www.youtube.com/watch?v=iNMbsvK8Q8Y)
+* [Sparse Distributed Representations: Our Brain's Data Structure](http://numenta.com/papers-videos-and-more/resources/sparse-distributed-representations/)
+* [How Do Neurons Operate on Sparse Distributed Representations? A Mathematical Theory of Sparsity, Neurons and Active Dendrites](http://arxiv.org/abs/1601.00720)
+* [Properties of Sparse Distributed Representations and their Application To Hierarchical Temporal Memory](http://arxiv.org/abs/1503.07469)
+
 
 ## Creating Encoders
 
