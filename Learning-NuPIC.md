@@ -1,23 +1,25 @@
 The NuPIC source code is used by Numenta as a part of a commercial product development. Because of this, it is no longer a “pure” implementation of the HTM algorithms. We have made optimizations, added tweaks, and taken some short cuts to improve performance. For those interested in studying and characterizing a purer form of the HTM, please be aware of these changes. If you are interested in using NuPIC in a product, the code may be suitable as-is, or you may wish to make additional changes.
 
-## Prerequisites
+## Learning Resources
 
-1. Read the [HTM White Paper](http://numenta.org/htm-white-paper.html).
-1. Review content about [HTM Theory](Hierarchical-Temporal-Memory-Theory).
+1. Read [Biological and Machine Intelligence](http://numenta.com/biological-and-machine-intelligence/).
+1. Go to [HTM School](https://numenta.org/htm-school/)
+1. Review the [API](https://numenta.github.io/nupic/)
 3. Check out the [NuPIC Walkthrough](http://nbviewer.ipython.org/github/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb) ([source](http://github.com/numenta/nupic/blob/master/examples/NuPIC%20Walkthrough.ipynb))
 
 ### Visualization Tools
 
 It is useful for understanding and debugging to visualize the state of the CLA at any point during a model's lifetime. There are a few tools for this:
 
-- [Cerebro](https://github.com/numenta/nupic.cerebro) (no longer maintained)
-- [Cerebro2](https://github.com/numenta/nupic.cerebro2) ([see this video introduction from the 2014 Spring Hackathon](https://www.youtube.com/watch?v=8ITw_80NRys&list=UU8-ttzWLgXZOGuhUyrPlUuA))
-- [NuPIC Studio](https://github.com/nupic-community/nupic.studio) provides an intuitive HTM construction toolkit and 3D visualizations. Check out the [wiki for tutorials](https://github.com/nupic-community/nupic.studio/wiki).
-- [HTM School Visualizations](https://github.com/htm-community/htm-school-viz) (pretty complicated, see it in action on [HTM School](http://numenta.org/htm-school/))
+- [HTM School THREE.JS animations](https://github.com/htm-community/htm-school-viz) (pretty complicated, see it in action on [HTM School](http://numenta.org/htm-school/))
+- [Cerebro2](https://github.com/numenta/nupic.cerebro2) **[unmaintained]** ([see this video introduction from the 2014 Spring Hackathon](https://www.youtube.com/watch?v=8ITw_80NRys&list=UU8-ttzWLgXZOGuhUyrPlUuA))
+- [NuPIC Studio](https://github.com/nupic-community/nupic.studio) **[unmaintained]** provides an intuitive HTM construction toolkit and 3D visualizations. Check out the [wiki for tutorials](https://github.com/nupic-community/nupic.studio/wiki).
 
 ### Videos
 
 #### [CLA as Implemented in NuPIC](https://www.youtube.com/watch?v=H3lPxKhi1I0)
+
+> We don't call it "CLA" anymore.
 
 [![CLA as Implemented in NuPIC](http://img.youtube.com/vi/H3lPxKhi1I0/hqdefault.jpg)](http://www.youtube.com/watch?v=H3lPxKhi1I0)
 
