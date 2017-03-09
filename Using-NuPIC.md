@@ -9,7 +9,7 @@
 
 | [NuPIC API Docs](http://numenta.org/docs/nupic/) | [NuPIC Core API Docs](http://numenta.org/docs/nupic.core/) |
 | ---- | ---- |
-| [![NuPIC API Docs](/images/nupic-api-docs.png)](http://numenta.org/docs/nupic/) | [![NuPIC Core API Docs](/images/nupic-core-api-docs.png)](http://numenta.org/docs/nupic.core/) |
+| [![NuPIC API Docs](images/nupic-api-docs.png)](http://numenta.org/docs/nupic/) | [![NuPIC Core API Docs](images/nupic-core-api-docs.png)](http://numenta.org/docs/nupic.core/) |
 
 ## Guides
 
