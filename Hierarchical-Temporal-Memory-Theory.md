@@ -15,7 +15,7 @@ For an overview and introduction to HTM Theory, watch [HTM School](https://www.y
 
 ## Works in Progress
 
-## Object Mapping / Sensorimotor
+## HTM Sensorimotor Inference
 
 Numenta is researching how Layer 4 of the cortex might represent spatial objects. Jeff talks about this in the research meeting below:
 
