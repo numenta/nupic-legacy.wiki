@@ -1,9 +1,6 @@
-See the [HTM white paper](http://numenta.org/resources/HTM_CorticalLearningAlgorithms.pdf) for information on the temporal memory. There is a code example for using the temporal memory directly in `$NUPIC/examples/tp/hello_tm.py`.
+### [Temporal Memory Algorithm Resources](https://numenta.com/temporal-memory-algorithm/) (coming soon).
 
-- [Current production version](https://github.com/numenta/nupic/blob/master/src/nupic/research/temporal_memory.py)
-- [Current research/theory version](https://github.com/numenta/nupic.research/blob/master/htmresearch/algorithms/extended_temporal_memory.py) - Extended Temporal Memory (see below).
-
-## Differences Between White Paper and Implementation
+-----------------------------------------
 
 __TODO__
 
