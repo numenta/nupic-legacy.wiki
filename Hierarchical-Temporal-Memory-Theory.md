@@ -6,7 +6,7 @@ If you’re interested in learning more about HTM, visit our educational series 
 
 # Components of HTM
 
-For an overview and introduction to HTM Theory, watch [HTM School](https://www.youtube.com/watch?v=XMB0ri4qgwc).
+For an overview and introduction to HTM Theory, watch [HTM School](https://numenta.org/htm-school/).
 
 * [Sparse Distributed Representations](Sparse-Distributed-Representations)
 * [Encoders](Encoders)
