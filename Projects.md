@@ -19,6 +19,7 @@ Here is a list of open source applications using NuPIC.
 - https://github.com/FernandoMMartinez/NuPIC-ASCII-Street-Fighter
 - https://github.com/jeffk/pytexas-nupic
 - https://github.com/nupic-community/nostradamIQ
+- https://github.com/larvasapiens/htm-teul
 
 ## [Natural Language Processing](Natural-Language-Processing) (NLP)
 
