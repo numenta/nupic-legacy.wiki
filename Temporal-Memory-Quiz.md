@@ -1,4 +1,4 @@
-Useful reference: [HTM White Paper](http://numenta.org/htm-white-paper.html)
+Useful references: [Why Neurons Have Thousands of Synapses](http://journal.frontiersin.org/article/10.3389/fncir.2016.00023/abstract) and [Continous Online Sequence Learning with an Unsupervised Neural Network Model](http://www.mitpressjournals.org/doi/abs/10.1162/NECO_a_00893#.WCEj8uErI18)
 
 1. What is first order vs high order sequence memory? What is high order vs variable order sequence memory? Why do we need high order sequence memory?  
 2. Can the temporal memory learn an arbitrary sequence of inputs? 
