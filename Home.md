@@ -5,7 +5,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
 ## Getting Started With NuPIC
 
 <table>
-
     <tr>
     <td>
         <a href="Hierarchical-Temporal-Memory-Theory">
@@ -15,10 +14,8 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
     <td>
          <h3><a href="Hierarchical-Temporal-Memory-Theory">HTM Theory</a></h3>
          <p>Learn about what HTM is, how it works, and future theory.</p>
-
     </td>
     </tr>
-
     <tr>
     <td>
         <a href="Installing-and-Building-NuPIC">
@@ -30,7 +27,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Find help downloading, building, and running NuPIC in different environments.</p>
     </td>
     </tr>
-
     <tr>
     <td>
         <a href="Using-NuPIC">
@@ -42,7 +38,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Prep your data, swarm to find the best model parameters, and stream it into NuPIC to get predictions and anomaly scores.</p>
     </td>
     </tr>
-
     <tr>
     <td>
         <a href="Learning-NuPIC">
@@ -54,7 +49,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Dive into the NuPIC codebase and find out where the algorithms are implemented, how they work, and how to twiddle with them.</p>
     </td>
     </tr>
-
     <tr>
     <td>
         <a href="Creating-Applications">
@@ -66,7 +60,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Helpful tools and guides for creating your own HTM applications with NuPIC.</p>
     </td>
     </tr>
-
     <tr>
     <td>
         <a href="Contributing-to-NuPIC">
@@ -78,12 +71,11 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
     </td>
     </tr>
-
 </table>
 
 ## Other Topics
-<table>
 
+<table>
     <tr>
     <td>
         <a href="NuPIC-Community">
@@ -95,7 +87,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>How to get involved in our community, even if you are not an engineer and just want to theorize.</p>
     </td>
     </tr>
-
     <tr>
     <td>
         <a href="Projects">
@@ -107,7 +98,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Here lies a collection of projects Numenta and other NuPIC community members have created using NuPIC. There are good examples of NuPIC usage inside.</p>
     </td>
     </tr>
-
 </table>
 
 ## Questions?
