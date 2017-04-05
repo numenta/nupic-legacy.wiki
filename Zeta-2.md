@@ -1,1 +1,0 @@
-Zeta 2 was an early implementation of [HTM](Hierarchical-Temporal-Memory) that followed [Zeta 1](Zeta-1).  It was succeeded by the [CLA](Cortical-Learning-Algorithm), which also falls into the HTM category but is a completely different algorithm than Zeta 1 or 2.
