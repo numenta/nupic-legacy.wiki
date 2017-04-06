@@ -1,5 +1,5 @@
-## [Build and Installation FAQ](Build-and-Installation-FAQ)
-## [NuPIC Usage FAQ](NuPIC-Usage-FAQ)
+## [Build and Installation FAQ](https://discourse.numenta.org/t/build-and-installation-faq/2134/1)
+## [NuPIC Usage FAQ](https://discourse.numenta.org/t/nupic-usage-faq/2135)
 
 ### Where can I ask for help?
 
