@@ -1,0 +1,1 @@
+moved: https://discourse.numenta.org/t/development-tips/2140
