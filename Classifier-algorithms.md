@@ -1,1 +1,0 @@
-The CLA uses the [CLA Classifier](CLA-Classifier) to turn the output from the SP or TP into predicted values.
