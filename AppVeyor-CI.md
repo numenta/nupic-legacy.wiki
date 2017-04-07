@@ -1,1 +1,0 @@
-## Moved: https://discourse.numenta.org/t/appveyor-ci/2095
