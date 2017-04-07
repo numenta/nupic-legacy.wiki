@@ -23,17 +23,6 @@ Numenta is researching how Layer 4 of the cortex might represent spatial objects
 
 See further discussion on this on our forums: [Preliminary details about new theory work on sensory-motor inference](https://discourse.numenta.org/t/preliminary-details-about-new-theory-work-on-sensory-motor-inference/697/53)
 
-
-# More Resources
-
-* [On Intelligence](http://www.amazon.com/Intelligence-Jeff-Hawkins/dp/0805078533/ref=sr_1_1) book
-* [Biological and Machine Intelligence](http://numenta.com/biological-and-machine-intelligence/) (lots of good stuff here, but we're still writing it)
-
-
-### [HTM Forum](https://discourse.numenta.org/c/htm-theory)
-
-If you have questions about the theory, or just want to lurk and read others discuss it, you can use the [HTM Forum](https://discourse.numenta.org/c/htm-theory). Here is an interesting discussion about whether [spatial and temporal patterns are ultimately the same](https://discourse.numenta.org/t/are-spatial-and-temporal-ultimately-the-same/1421/).
-
 ### More Videos
 
 #### [CLA Basics Video](http://www.youtube.com/watch?v=z6r3ekreRzY)
