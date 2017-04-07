@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/2014-january-core-api-meeting-notes/2111
