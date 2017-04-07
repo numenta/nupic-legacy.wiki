@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/c-11-14-references/2136
