@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/2013-hackathon-nlp-planning-meeting-notes/2119
