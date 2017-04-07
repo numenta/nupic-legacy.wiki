@@ -49,55 +49,6 @@ The *Numenta Platform for Intelligent Computing*, or **NuPIC**, is Numenta's imp
          <p>Dive into the NuPIC codebase and find out where the algorithms are implemented, how they work, and how to twiddle with them.</p>
     </td>
     </tr>
-    <tr>
-    <td>
-        <a href="Creating-Applications">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/creating-apps.png"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="Creating-Applications">Creating Applications</a></h3>
-         <p>Helpful tools and guides for creating your own HTM applications with NuPIC.</p>
-    </td>
-    </tr>
-    <tr>
-    <td>
-        <a href="Contributing-to-NuPIC">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/contributing.png"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="Contributing-to-NuPIC">Contributing to NuPIC</a></h3>
-         <p>Get involved! Help us advance our cortical learning algorithms, hierarchical temporal memory, and <em>be the catalyst for machine intelligence!</em></p>
-    </td>
-    </tr>
-</table>
-
-## Other Topics
-
-<table>
-    <tr>
-    <td>
-        <a href="NuPIC-Community">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/nupic-community.png"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="NuPIC-Community">NuPIC Community</a></h3>
-         <p>How to get involved in our community, even if you are not an engineer and just want to theorize.</p>
-    </td>
-    </tr>
-    <tr>
-    <td>
-        <a href="Projects">
-            <img src="https://github.com/numenta/nupic/wiki/images/icons/projects.png"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="Projects">Projects</a></h3>
-         <p>Here lies a collection of projects Numenta and other NuPIC community members have created using NuPIC. There are good examples of NuPIC usage inside.</p>
-    </td>
-    </tr>
 </table>
 
 ## Questions?
