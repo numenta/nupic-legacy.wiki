@@ -1,1 +1,0 @@
-Moved: https://discourse.numenta.org/t/c-debugging-tips/2096
