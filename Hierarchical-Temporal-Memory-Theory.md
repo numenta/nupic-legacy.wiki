@@ -47,25 +47,8 @@ Numenta engineer Chetan Surpur goes into great detail about the implementations 
 ### Quizzes
 
 - [Sparse Distributed Representations Quiz](Sparse-Distributed-Representations-Quiz)
-- [Spatial Pooling Quiz](Spatial-Pooling-Quiz)
-- [Temporal Memory Quiz](Temporal-Memory-Quiz)
-
-### Wiki Pages About Theory
-
-- [Reading List](Reading-List)
-- [Cortical Learning Algorithm](Cortical-Learning-Algorithm)
-  - [Encoders](Encoders)
-  - [Spatial Pooler](Spatial-Pooler)
-  - [Temporal Memory](Temporal-Memory)
-  - [CLA Classifier](CLA-Classifier)
-- [Sparse Distributed Representations](Sparse-Distributed-Representations)
-- [Hierarchical Temporal Memory](Hierarchical-Temporal-Memory)
-- [Jeff's New Ideas About Temporal Pooling](New-Ideas-About-Temporal-Pooling)
-- [Sensorimotor Integration](Sensorimotor-Integration)
-- [CLA for ML and AI Researchers](CLA-for-ML-AI-Researchers)
-  - [Working Google Doc](https://docs.google.com/document/d/1wnd-V03uaBoUe7RkGH2k5sYHUl1jAoEtKTVTY_Fjr8I/edit)
-- [Community-Provided Content about CLA/HTM](http://numenta.org/community-content.html)
-
+- [Spatial Pooling Quiz](https://discourse.numenta.org/t/spatial-pooling-quiz/2173)
+- [Temporal Memory Quiz](https://discourse.numenta.org/t/temporal-memory-quiz/2174)
 
 <table>
 <tr>
