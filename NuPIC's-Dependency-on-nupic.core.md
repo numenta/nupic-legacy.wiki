@@ -1,1 +1,0 @@
-NuPIC has an explicit dependency upon nupic.core defined in its `requirements.txt` file. This defines which version of the "nupic.bindings" python module (which contains the compiled C++ nupic.core code) to use.
