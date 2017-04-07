@@ -1,3 +1,5 @@
+> **NOTE**: This document exists in this wiki because the content is too long for Discourse and HTM Forum.
+
 # Introduction
 
 NuPIC programmers are expected to follow sound programming techniques. This document outlines specific software coding standards and guidelines to be used by developers. We focus on those aspects of code guidelines that are specific to NuPIC, not on all possible techniques (see references for books on general programming methodologies).
