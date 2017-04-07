@@ -10,8 +10,8 @@ For an overview and introduction to HTM Theory, watch [HTM School](https://numen
 
 * [Sparse Distributed Representations](https://discourse.numenta.org/t/sparse-distributed-representations/2150)
 * [Encoders](https://discourse.numenta.org/t/nupic-encoders/2153)
-* [Spatial Pooling](https://numenta.com/spatial-pooling/)
-* [Temporal Memory](https://numenta.com/temporal-memory/)
+* [Spatial Pooling](https://numenta.com/spatial-pooling-algorithm/)
+* [Temporal Memory](https://numenta.com/temporal-memory-algorithm/)
 
 ## Works in Progress
 
