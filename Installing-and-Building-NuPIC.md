@@ -103,7 +103,7 @@ For examples, tutorials, and screencasts about using NuPIC, see the [Using NuPIC
 
 #### NuPIC Core
 
-The `nupic` repo is directly dependent on `nupic.core`. This relationship is defined in [NuPIC's Dependency on nupic.core](NuPIC's-Dependency-on-nupic.core)
+The `nupic` repo is directly dependent on `nupic.core`.
 
 **[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
@@ -124,10 +124,8 @@ Separate instructions are available for Running NuPIC on:
 * [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
 * [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
   * [Compiling-NuPIC-on-Ubuntu-14](Compiling-NuPIC-on-Ubuntu-14)
-* [Mac OSX](Running-NuPIC-on-OS-X)
 * [Windows](Running-NuPIC-on-Windows)
 * [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
-* [Virtual Machine](Running-NuPIC-in-a-Virtual-Machine)
 * [Cloud VPS - Amazon EC2, Google GCE, GROK](Running-NuPIC-on-Cloud---Amazon-EC2,-Google-GCE,-GROK)
 * [Crouton (Ubuntu), Chromebook](Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
 
@@ -150,8 +148,6 @@ If you think you might contribute code back to NuPIC, follow the instructions be
 * [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
 * Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
 * Clone your fork of `nupic` into your file system.
-
-You may also find the [Numenta Developer Setup](Numenta-Developer-Setup) useful, although this is primarily an internal Numenta engineering reference.
 
 <table>		
 <tr>		
