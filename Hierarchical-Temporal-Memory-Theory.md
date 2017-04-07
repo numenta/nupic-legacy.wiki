@@ -8,10 +8,10 @@ If you’re interested in learning more about HTM, visit our educational series 
 
 For an overview and introduction to HTM Theory, watch [HTM School](https://numenta.org/htm-school/).
 
-* [Sparse Distributed Representations](Sparse-Distributed-Representations)
-* [Encoders](Encoders)
-* [Spatial Pooling](Spatial-Pooling)
-* [Temporal Memory](Temporal-Memory)
+* [Sparse Distributed Representations](https://discourse.numenta.org/t/sparse-distributed-representations/2150)
+* [Encoders](https://discourse.numenta.org/t/nupic-encoders/2153)
+* [Spatial Pooling](https://numenta.com/spatial-pooling/)
+* [Temporal Memory](https://numenta.com/temporal-memory/)
 
 ## Works in Progress
 
