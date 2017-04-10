@@ -1,1 +1,0 @@
-moved: https://numenta.github.io/nupic/guides/anomaly-detection.html
