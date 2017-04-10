@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/running-nupic-on-windows/2166
