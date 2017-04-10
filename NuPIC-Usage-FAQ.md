@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/nupic-usage-faq/2135
