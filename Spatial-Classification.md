@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/spatial-classification/2152
