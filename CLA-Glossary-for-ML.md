@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/htm-glossary-for-machine-learning/2118
