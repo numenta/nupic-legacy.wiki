@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/htm-theory-reading-list/160
