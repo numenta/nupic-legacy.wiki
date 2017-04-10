@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/natural-language-processing/2121
