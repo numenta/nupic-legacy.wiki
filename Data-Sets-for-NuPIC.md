@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/temporal-data-sets-for-htm/2146
