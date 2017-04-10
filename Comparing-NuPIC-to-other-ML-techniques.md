@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/comparing-nupic-to-other-ml-techniques/2139
