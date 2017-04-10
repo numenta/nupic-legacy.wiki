@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/mysql-settings/2116
