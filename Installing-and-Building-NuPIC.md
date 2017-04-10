@@ -1,18 +1,7 @@
 ## Questions?
 
-- Step 1: [Read the FAQ](Build-and-Installation-FAQ).
+- Step 1: [Read the FAQ](https://discourse.numenta.org/t/build-and-installation-faq/2134).
 - Step 2: [Search the Forum](https://discourse.numenta.org/search?expanded=true&q=installation%20%23nupic)
-
-# Contents
-- [Currently Supported Platforms](#currently-supported-platforms)
-- [Normal Installation](#normal-installation)
-- [Compiling from Source Code](#compiling-from-source-code)
-  - [NuPIC](#nupic)
-  - [NuPIC Core](#nupic-core)
-  - [Running Tests](#running-tests)
-- [Platform-Specific Build Instructions](#platform-specific-build-instructions)
-- [Using an IDE](#using-an-ide)
-- [Contributing](#contributing)
 
 * * *
 
@@ -21,7 +10,7 @@
  * 64-bit Linux
  * 64-bit Windows
  * Mac OS X
- * [Docker](Install-NuPIC-using-Docker)
+ * [Docker](https://discourse.numenta.org/t/install-nupic-using-docker/2158)
 
 ## Normal Installation
 
@@ -87,7 +76,7 @@ If you are installing on Mac OS X, you should add the instruction `ARCHFLAGS="-a
 
 Implicit in calling `python setup.py develop`, a release of `nupic.bindings` will be downloaded from https://pypi.python.org/pypi/nupic.bindings/ that matches the version specified in `requirements.txt`.  If, prior to installing `nupic`, you download, build, and install `nupic.bindings` from source, then you will have a `pre-release` version installed, as indicated by the `.dev0` suffix in the version.  The `nupic` installation process is cognizant of this and will not attempt to install `nupic.bindings` in the presence of a pre-release version and it is up to you, as the developer, to upgrade or downgrade `nupic.bindings` to match (or not, if you prefer).
 
-If, after installing `nupic` without having already downloaded, built, and installed `nupic.bindings` from source and you decide to do so, you will need to explicitly remove the `nupic.bindings` release installed by `nupic` by [uninstalling NuPIC](Uninstalling-NuPIC).  Subsequent attempts to install, or re-install `nupic` will bypass the `nupic.bindings` installation process, and it is up to you to upgrade `nupic.bindings` separately.
+If, after installing `nupic` without having already downloaded, built, and installed `nupic.bindings` from source and you decide to do so, you will need to explicitly remove the `nupic.bindings` release installed by `nupic` by [uninstalling NuPIC](https://discourse.numenta.org/t/uninstalling-nupic/2175).  Subsequent attempts to install, or re-install `nupic` will bypass the `nupic.bindings` installation process, and it is up to you to upgrade `nupic.bindings` separately.
 
 Once it is installed, you can import NuPIC library to your python script using:
 
@@ -107,7 +96,7 @@ The `nupic` repo is directly dependent on `nupic.core`.
 
 **[View the `nupic.core` README for compilation instructions](https://github.com/numenta/nupic.core)**
 
-And the [Platform-Specific Build Instructions](#platform-specific-build-instructions) section below for further information.
+And the Platform-Specific Build Instructions section below for further information.
 
 #### Running Tests
 
@@ -121,50 +110,19 @@ The options are for `-u` unit tests, `-i` integration tests, `-w` swarming tests
 
 Separate instructions are available for Running NuPIC on:
 
-* [Linux, OSX, and Windows, using Docker](Install-NuPIC-using-Docker)
-* [Ubuntu Linux](Installing-NuPIC-on-Ubuntu)
-  * [Compiling-NuPIC-on-Ubuntu-14](Compiling-NuPIC-on-Ubuntu-14)
-* [Windows](Running-NuPIC-on-Windows)
-* [Raspberry Pi](Running-NuPIC-on-Raspberry-Pi)
-* [Cloud VPS - Amazon EC2, Google GCE, GROK](Running-NuPIC-on-Cloud---Amazon-EC2,-Google-GCE,-GROK)
-* [Crouton (Ubuntu), Chromebook](Running-NuPIC-on-Crouton-Ubuntu-Chromebook)
+* [Linux, OSX, and Windows, using Docker](https://discourse.numenta.org/t/install-nupic-using-docker/2158)
+* [Ubuntu Linux](https://discourse.numenta.org/search?q=install%20nupic%20ubuntu)
+* [Windows](https://discourse.numenta.org/t/running-nupic-on-windows/2166)
+* [Raspberry Pi](https://discourse.numenta.org/search?q=raspberry%20pi)
+* [Cloud VPS - Amazon EC2, Google GCE, GROK](https://discourse.numenta.org/t/running-nupic-on-cloud-amazon-ec2-google-gce-grok/2164)
+* [Crouton (Ubuntu), Chromebook](https://discourse.numenta.org/t/running-nupic-on-crouton-ubuntu-chromebook/2165)
 
-For advanced build options, see [Development Tips](Development-Tips).
+For advanced build options, see [Development Tips](https://discourse.numenta.org/t/development-tips/2140).
 
 ## Using an IDE
 
-See our [Development Tips](https://github.com/numenta/nupic/wiki/Development-Tips) wiki page for details.
+See our [Development Tips](https://discourse.numenta.org/t/development-tips/2140) wiki page for details.
 
 ### To run the tests:
 
- * Run any [test](#run-the-tests) project from your IDE (check `output` panel to see the results).
-
-## Contributing
-
-If you think you might contribute code back to NuPIC, follow the instructions below.
-
-* Create a [Github account](https://github.com/) if you don't have one already.
-* Install [git](http://git-scm.com/). Learn more about git [here](https://www.atlassian.com/git/tutorials/).
-* [Generate a key pair](https://help.github.com/articles/generating-ssh-keys) for Github
-* Follow the [Github instructions](https://help.github.com/articles/fork-a-repo) to fork and clone the repository and set up an upstream remote.
-* Clone your fork of `nupic` into your file system.
-
-<table>		
-<tr>		
-  <td>		
-    <a href="Hierarchical-Temporal-Memory-Theory"><strong>HTM Theory</strong></a>		
-  </td>		
-  <td>		
-    <a href="Hierarchical-Temporal-Memory-Theory"><img src="images/icons/left-arrow.png"/></a>		
-  </td>		
-  <td>		
-    <a href="Home"><img src="images/icons/home.png"/></a>		
-  </td>		
-  <td>		
-    <a href="Using-NuPIC"><img src="images/icons/right-arrow.png"/></a>		
-  </td>		
-  <td>		
-    <a href="Using-NuPIC"><strong>Using NuPIC</strong></a>		
-  </td>		
-</tr>		
-</table>
+* Run any test project from your IDE (check `output` panel to see the results).
