@@ -1,1 +1,0 @@
-## See [API Docs](http://numenta.github.io/nupic/guides/opf.html)
