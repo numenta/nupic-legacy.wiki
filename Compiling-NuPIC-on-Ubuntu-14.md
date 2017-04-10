@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/compiling-nupic-on-ubuntu-14/2102/4?u=rhyolight
