@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/new-serialization-plan/2112
