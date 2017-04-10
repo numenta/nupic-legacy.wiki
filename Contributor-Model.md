@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/contributor-model/2131
