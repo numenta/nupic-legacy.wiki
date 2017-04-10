@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/hackathon-planning-checklist/2110/1
