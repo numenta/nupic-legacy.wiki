@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/river-view-and-htm/2103
