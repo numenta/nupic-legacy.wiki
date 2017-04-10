@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/temporal-memory-quiz/2174
