@@ -1,1 +1,0 @@
-Moved: https://discourse.numenta.org/t/community-created-content/2097
