@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/cmake-style-guide/2137
