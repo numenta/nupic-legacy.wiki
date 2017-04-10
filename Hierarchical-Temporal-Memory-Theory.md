@@ -46,7 +46,7 @@ Numenta engineer Chetan Surpur goes into great detail about the implementations 
 
 ### Quizzes
 
-- [Sparse Distributed Representations Quiz](Sparse-Distributed-Representations-Quiz)
+- [Sparse Distributed Representations Quiz](https://discourse.numenta.org/t/sparse-distributed-representations-quiz/2151)
 - [Spatial Pooling Quiz](https://discourse.numenta.org/t/spatial-pooling-quiz/2173)
 - [Temporal Memory Quiz](https://discourse.numenta.org/t/temporal-memory-quiz/2174)
 

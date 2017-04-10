@@ -48,13 +48,13 @@ A walkthrough of the HTM Engine, which allows users to create and run hundreds o
 ## Code Examples
 
 -  [NuPIC Geospatial Tracking Tutorial](http://www.youtube.com/watch?v=M4dD9wCQLkA): This video describes the NuPIC Geospatial Tracking application and shows how it can be used to analyze GPS data. **[Source Code](https://github.com/numenta/nupic.geospatial)**
-- [OPF](Online-Prediction-Framework) example processing [CPU Usage](https://github.com/numenta/nupic/tree/master/examples/opf/clients/cpu)
+- [OPF](https://numenta.github.io/nupic/guides/opf.html) example processing [CPU Usage](https://github.com/numenta/nupic/tree/master/examples/opf/clients/cpu)
 - [Spatial Pooling example](https://github.com/numenta/nupic/tree/master/examples/sp)
 - [Temporal Memory example](https://github.com/numenta/nupic/blob/master/examples/tp/hello_tm.py)
 - [text-based word classification](https://github.com/numenta/nupic/blob/master/examples/prediction/category_prediction/README.md)
 - [audio processing](https://github.com/htm-community/nupic-example-code/tree/master/audiostream) (doesn't work well, but has potential)
 - [Multiple Hierarchical Levels with Classifiers and Anomaly Detection](https://github.com/numenta/nupic/blob/master/examples/network/hierarchy_network_demo.py)
-- [Other Projects Using NuPIC](Projects)
+- [Other Projects Using NuPIC](https://discourse.numenta.org/t/nupic-projects/2147)
 
 ### Swarming Using Multiple Fields
 
@@ -62,11 +62,11 @@ Subutai Ahmad put together a [set of examples](https://github.com/subutai/nupic.
 
 ### Creating CSV Data Files
 
-[NuPIC Input Data File Format](NuPIC-Input-Data-File-Format)
+[NuPIC Input Data File Format](https://numenta.github.io/nupic/quick-start/example-data.html)
 
 ### Public Data
 
-There are a myriad of free online [data sets](Data-Sets-for-NUPIC) that could be processed and used as input for NuPIC models.
+There are a myriad of free online [data sets](https://discourse.numenta.org/t/temporal-data-sets-for-htm/2146) that could be processed and used as input for NuPIC models.
 
 ### Tips and Tricks
 
@@ -84,8 +84,8 @@ There are a myriad of free online [data sets](Data-Sets-for-NUPIC) that could be
 
 [![Swarming in NuPIC](http://img.youtube.com/vi/xYPKjKQ4YZ0/hqdefault.jpg)](http://www.youtube.com/watch?v=xYPKjKQ4YZ0)
 
-- [Running Swarms](Running-Swarms)
-- [Swarming Algorithm](Swarming-Algorithm)
+- [Running Swarms](https://numenta.github.io/nupic/guides/swarming/running.html)
+- [Swarming Algorithm](https://numenta.github.io/nupic/guides/swarming/algorithm.html)
 
 <table>
 <tr>
