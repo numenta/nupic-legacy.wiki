@@ -44,15 +44,15 @@ Chetan Surpur describes the new Random Distributed Scalar Encoder in NuPIC.
 ## Pages About NuPIC Implementation
 
 - [NuPIC Guides](https://numenta.github.io/nupic/guides/index.html)
-- [Online Prediction Framework](Online-Prediction-Framework)
+- [Online Prediction Framework](https://numenta.github.io/nupic/guides/opf.html)
   - [OPF-Code-Review-(29-Aug-2011)](OPF-Code-Review-(29-Aug-2011))
-- [Anomaly Detection](Anomaly-Detection-and-Anomaly-Scores)
+- [Anomaly Detection](https://numenta.github.io/nupic/guides/anomaly-detection.html)
 - [CLA Classifier](https://discourse.numenta.org/t/cla-classifier/2143)
 - [HTM for Machine Learning / Artificial Intelligence Researchers](https://discourse.numenta.org/t/htm-for-ml-ai-researchers/2187)
-- [Comparing NuPIC to other ML techniques](Comparing-NuPIC-to-other-ML-techniques)
+- [Comparing NuPIC to other ML techniques](https://discourse.numenta.org/t/comparing-nupic-to-other-ml-techniques/2139)
 - [Models](Models)
-- [Spatial Classification](Spatial-Classification)
-- [Inference Types](inference-types)
+- [Spatial Classification](https://discourse.numenta.org/t/spatial-classification/2152)
+- [Inference Types](https://discourse.numenta.org/t/inference-types/2156)
 
 <table>
 <tr>
