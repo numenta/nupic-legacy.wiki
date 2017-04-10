@@ -1,1 +1,0 @@
-Moved: https://discourse.numenta.org/t/how-to-tell-what-version-of-nupic-you-have/2099
