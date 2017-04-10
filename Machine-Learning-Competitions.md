@@ -1,1 +1,0 @@
-Moved: https://discourse.numenta.org/t/machine-learning-competitions/2101
