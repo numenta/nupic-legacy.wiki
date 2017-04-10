@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/running-nupic-on-crouton-ubuntu-chromebook/2165
