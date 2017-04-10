@@ -1,1 +1,0 @@
-# This page has moved to [Network API](Network-API).
