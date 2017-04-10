@@ -1,1 +1,0 @@
-See: https://numenta.github.io/nupic/api/opf/models.html
