@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/development-process/2133
