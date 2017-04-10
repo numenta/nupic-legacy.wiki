@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/nupic-encoders/2153
