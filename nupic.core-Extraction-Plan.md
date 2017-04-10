@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/nupic-core-extraction-plan/2115
