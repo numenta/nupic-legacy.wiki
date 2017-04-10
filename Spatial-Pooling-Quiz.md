@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/spatial-pooling-quiz/2173/1
