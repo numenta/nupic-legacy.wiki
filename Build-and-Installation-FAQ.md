@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/build-and-installation-faq/2134
