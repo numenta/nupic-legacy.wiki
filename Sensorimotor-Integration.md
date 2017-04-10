@@ -1,2 +1,0 @@
-- [Jeff's Hackathon talk on Sensor-Motor Integration in the Neocortex](http://www.youtube.com/watch?v=v9LWbV3QO5A).
-- [Jeff's more recent talk at March 2014 Meetup](https://www.youtube.com/watch?v=ZFazR5yqesk)
