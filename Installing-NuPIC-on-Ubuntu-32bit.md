@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/installing-nupic-on-ubuntu-32bit/2117
