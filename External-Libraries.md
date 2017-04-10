@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/external-libraries/2141
