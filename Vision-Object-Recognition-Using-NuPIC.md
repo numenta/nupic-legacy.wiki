@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/vision-object-recognition-using-nupic/2105
