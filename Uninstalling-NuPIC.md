@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/uninstalling-nupic/2175
