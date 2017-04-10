@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/installing-nupic-on-ubuntu-12/2159
