@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/nupic-consumer-engagement-strategy/2108
