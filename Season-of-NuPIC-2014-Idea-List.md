@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/season-of-nupic-2014-idea-list/2168
