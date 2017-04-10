@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/optimization-profiling-speed/2142
