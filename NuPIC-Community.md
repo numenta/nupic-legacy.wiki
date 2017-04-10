@@ -1,1 +1,0 @@
-see: http://numenta.org/community/
