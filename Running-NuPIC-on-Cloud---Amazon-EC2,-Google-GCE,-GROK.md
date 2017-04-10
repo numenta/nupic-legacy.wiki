@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/running-nupic-on-cloud-amazon-ec2-google-gce-grok/2164
