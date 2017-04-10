@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/opf-code-review-29-aug-2011/2161
