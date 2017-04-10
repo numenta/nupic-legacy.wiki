@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/python-style-guide/2128
