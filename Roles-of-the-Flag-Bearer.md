@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/roles-of-the-os-community-manager/2114
