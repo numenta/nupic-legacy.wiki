@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/other-htm-projects/2163
