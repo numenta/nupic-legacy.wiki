@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/install-nupic-using-docker/2158
