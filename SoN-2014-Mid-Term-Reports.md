@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/son-2014-mid-term-reports/2169
