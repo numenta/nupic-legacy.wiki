@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/pearls-from-the-ml/2162
