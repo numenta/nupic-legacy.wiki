@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/inference-types/2156
