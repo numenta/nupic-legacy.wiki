@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/epilepsy-seizure-prediction/2120
