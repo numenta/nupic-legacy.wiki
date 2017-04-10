@@ -1,1 +1,0 @@
-## Moved to [API Docs](http://numenta.github.io/nupic/quick-start/example-data.html).
