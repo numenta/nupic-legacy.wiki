@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/creating-nupic-applications/2157
