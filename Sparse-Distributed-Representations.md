@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/sparse-distributed-representations/2150
