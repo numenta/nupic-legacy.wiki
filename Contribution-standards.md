@@ -1,1 +1,0 @@
-moved: https://discourse.numenta.org/t/contribution-standards/2130
